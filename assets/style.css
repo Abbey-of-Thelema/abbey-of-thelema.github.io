@@ -220,3 +220,12 @@ ul.list li.version p.says{margin:0;font-size:17px}
 .vote:disabled{opacity:.7}
 .vote:not(:disabled){cursor:pointer}
 section.upcoming{margin:0 0 28px}
+
+/* Display line on the Antichrist room: very large and bold, Stele face, same size as the page title. */
+.will-teach{font-family:var(--stele);font-weight:800;font-size:var(--fs-h1);line-height:1.15;letter-spacing:.02em;margin:16px 0 28px;text-wrap:balance;color:var(--ink)}
+.oath-block{background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:20px 18px;margin:0 0 26px}
+.oath-block h2{margin:0 0 12px}
+.oath-sub{margin:0 0 14px;color:var(--soft);font-size:17px;line-height:1.5}
+.oath-lines p{margin:0 0 .45em;font-size:var(--fs-body);line-height:var(--lh-body)}
+.oath-lines p:last-child{margin-bottom:0}
+.oath-block .src{margin:14px 0 0}

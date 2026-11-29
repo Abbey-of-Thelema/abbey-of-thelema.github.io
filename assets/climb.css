@@ -99,3 +99,9 @@ body.climb{margin:0;background:#07060a;color:#efe6cc;font-family:var(--book);tex
 .climb .room p.src{font-size:16px;color:#c4b48a}
 
 .climb .fine a{color:#f3ead0;text-decoration:underline;text-underline-offset:3px}
+
+/* Oath slot on the Abyss page: title and clauses at a readable size (body 19px, heading above the 14px floor). */
+.climb .oath-slot h2{font-size:21px;line-height:1.25;letter-spacing:.12em;font-weight:800}
+.climb .oath-slot .oath-sub{margin:0 0 14px;font-size:17px;line-height:1.5;color:#f3ead0;text-transform:none;letter-spacing:0;font-family:var(--book);font-weight:400}
+.climb .oath-slot .oath-lines p{margin:0 0 .45em;font-size:19px;line-height:1.65;color:#efe6cc}
+.climb .oath-slot .visitor-note{margin:14px 0 0;font-size:17px;line-height:1.5;color:#cfc7b0}
