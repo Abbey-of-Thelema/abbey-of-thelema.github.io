@@ -12,7 +12,7 @@
 <meta property="og:description" content="Song and film meanings read on the Tree of Life. Every decode in full on its own page, grouped by artist and by film.">
 <style>
 
-/* Self-hosted OFL fonts. Google Fonts links are removed (ORDER 1122-003). Cinzel 700 uses the 800 file. */
+/* Self-hosted OFL fonts. Google Fonts links are removed. Cinzel 700 uses the 800 file. */
 @font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url(/assets/fonts/cinzel-500.woff2) format("woff2")}
 @font-face{font-family:"Cinzel";font-weight:700;font-style:normal;font-display:swap;src:url(/assets/fonts/cinzel-800.woff2) format("woff2")}
 @font-face{font-family:"Cinzel";font-weight:800;font-style:normal;font-display:swap;src:url(/assets/fonts/cinzel-800.woff2) format("woff2")}
@@ -20,10 +20,10 @@
 @font-face{font-family:"IM Fell English";font-weight:400;font-style:italic;font-display:swap;src:url(/assets/fonts/imfell-english-italic.woff2) format("woff2")}
 @font-face{font-family:"IM Fell English SC";font-weight:400;font-style:normal;font-display:swap;src:url(/assets/fonts/imfell-english-sc.woff2) format("woff2")}
 .doorhead .star{display:block;margin:0 auto 6px;width:clamp(30px,9.5vw,52px);width:clamp(30px,9.5cqw,52px);height:auto;color:var(--gold);filter:drop-shadow(0 2px 10px rgba(0,0,0,.9))}
-.doorfoot .skip{display:inline-block;margin-top:12px;padding:10px 12px;font-family:var(--stele);font-size:11px;letter-spacing:.2em;color:var(--ivory);opacity:.85;text-decoration:none;border-bottom:1px solid rgba(217,181,90,.6)}
+.doorfoot .skip{display:inline-flex;align-items:center;justify-content:center;margin-top:12px;min-height:44px;padding:10px 16px;font-family:var(--stele);font-size:14px;letter-spacing:.2em;color:var(--ivory);opacity:.85;text-decoration:none;border-bottom:1px solid rgba(217,181,90,.6)}
 .doorfoot .skip:hover{opacity:1;color:var(--gold)}
 .doorfoot .skip:focus-visible{outline:3px solid var(--sun);outline-offset:2px;opacity:1}
-.doorfoot .oto{margin:6px 0 0;font-family:var(--book);font-size:13px;line-height:1.4;color:var(--ivory);opacity:.85;letter-spacing:.02em;text-transform:none}
+.doorfoot .oto{margin:6px 0 0;font-family:var(--book);font-size:14px;line-height:1.5;color:var(--ivory);opacity:.85;letter-spacing:.02em;text-transform:none}
 /* Three places, one house.
    Outside: the door at night, the house's own film.
    Threshold and hall: the Stele, lapis and gold, the winged disk.
@@ -67,7 +67,7 @@ svg.disk{display:block;width:min(100%,360px);height:auto}
 @container (min-aspect-ratio:3/4){.stage{width:56.25cqh}}
 .stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .stage::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 40px 22px var(--night)}
-.plaque{position:absolute;left:41.7%;top:20.2%;width:16.6%;height:13.8%;margin:0;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--caps);font-size:9px;font-size:2.5cqw;line-height:1.6;letter-spacing:.03em;color:#ecbb68;opacity:.82;text-shadow:0 0 5px rgba(240,160,50,.8);pointer-events:none}
+.plaque{position:absolute;left:41.7%;top:20.2%;width:16.6%;height:13.8%;margin:0;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--caps);font-size:max(14px, 2.5cqw);line-height:1.25;letter-spacing:.03em;color:#ecbb68;opacity:.82;text-shadow:0 0 5px rgba(240,160,50,.8);pointer-events:none}
 .doorhit{position:absolute;left:37%;top:45%;width:26%;height:31%;padding:0;border:0;background:transparent;border-radius:50% 50% 0 0/24% 24% 0 0;cursor:pointer}
 .bloom{position:absolute;left:50%;top:62%;width:30%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) scale(.2);background:radial-gradient(circle,#fff6dc 0,#f6d68a 35%,rgba(233,170,70,.55) 60%,rgba(233,170,70,0) 72%);opacity:0;pointer-events:none;transition:transform 1.4s cubic-bezier(.5,0,.9,.5),opacity .5s ease-in}
 #view-door.opening .stage{transform:translate(-50%,-50%) scale(3)}
@@ -92,8 +92,8 @@ svg.disk{display:block;width:min(100%,360px);height:auto}
 .stele{min-height:100%;display:flex;flex-direction:column;color:var(--ivory);text-align:center;color-scheme:dark;background:radial-gradient(120% 620px at 50% 150px,#1d2b66 0,var(--lapis) 48%,var(--deep) 100%)}
 .stele .col{flex:1;width:100%;max-width:520px;margin:0 auto;padding:26px 20px 34px;display:flex;flex-direction:column;align-items:center;gap:20px}
 .stele h1{margin:0;font-family:var(--caps);font-weight:400;font-size:clamp(40px,11.5vw,56px);line-height:1;letter-spacing:.05em;color:var(--gold);text-wrap:balance}
-.stele .say{margin:0;font-family:var(--stele);font-weight:500;font-size:15px;letter-spacing:.07em;line-height:1.7;text-transform:uppercase}
-.stele .lede{margin:0;font-size:20px;line-height:1.45;max-width:32ch}
+.stele .say{margin:0;font-family:var(--stele);font-weight:500;font-size:18px;letter-spacing:.07em;line-height:1.7;text-transform:uppercase}
+.stele .lede{margin:0;font-size:20px;line-height:1.5;max-width:32ch}
 .stele .bar{width:120px;border-top:2px solid var(--gold)}
 .choice{width:100%;display:flex;flex-direction:column;align-items:center;gap:12px;padding:20px 18px 22px;border:1px solid rgba(217,181,90,.55);background:rgba(8,11,34,.6)}
 .choice h2{margin:0;font-family:var(--stele);font-weight:700;font-size:20px;letter-spacing:.34em;padding-left:.34em;color:var(--gold)}
@@ -102,21 +102,21 @@ svg.disk{display:block;width:min(100%,360px);height:auto}
 .btn.gold{background:var(--gold);color:var(--deep)}
 .btn.line{background:transparent;color:var(--gold)}
 .btn.line:hover{background:rgba(217,181,90,.14)}
-.stele .law{margin:8px 0 0;font-family:var(--stele);font-size:14px;letter-spacing:.14em;line-height:1.7;max-width:30ch;text-transform:uppercase}
-.stele .plain{margin:0;font-size:16px;line-height:1.5;max-width:36ch;color:#cfc7b0}
+.stele .law{margin:8px 0 0;font-family:var(--stele);font-size:18px;letter-spacing:.14em;line-height:1.7;max-width:30ch;text-transform:uppercase}
+.stele .plain{margin:0;font-size:18px;line-height:1.5;max-width:36ch;color:#cfc7b0}
 .orders{width:100%;display:flex;flex-direction:column;align-items:center;gap:12px;padding:20px 16px 22px;border:1px solid rgba(217,181,90,.35)}
-.orders h2{margin:0;font-family:var(--stele);font-weight:700;font-size:12px;letter-spacing:.24em;padding-left:.24em;color:var(--gold);text-transform:uppercase}
+.orders h2{margin:0;font-family:var(--stele);font-weight:700;font-size:13px;letter-spacing:.24em;padding-left:.24em;color:var(--gold);text-transform:uppercase}
 .orders p{margin:0;font-size:16px;line-height:1.5;max-width:36ch;color:#cfc7b0}
 .roll{list-style:none;margin:0;padding:0;font-family:var(--caps);font-size:16px;line-height:1.6;color:var(--ivory)}
 .roll li{display:inline}
 .roll li:not(:last-child)::after{content:" \00b7 ";color:var(--gold)}
 .gate{width:100%;display:flex;flex-direction:column;gap:8px;text-align:left}
-.gate label,.rooms-h{font-family:var(--stele);font-weight:700;font-size:12px;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
+.gate label,.rooms-h{font-family:var(--stele);font-weight:700;font-size:13px;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
 .gate .row{display:flex;gap:8px}
 .gate input{flex:1;min-width:0;height:54px;padding:0 14px;font-family:var(--book);font-size:19px;background:var(--ivory);color:var(--ink);border:2px solid var(--gold);border-radius:0}
 .gate button{height:54px;padding:0 18px 0 calc(18px + .2em);font-family:var(--stele);font-weight:800;font-size:15px;letter-spacing:.2em;background:var(--gold);color:var(--deep);border:0;border-radius:0;cursor:pointer}
 .latest{width:100%;display:block;padding:16px;border:1px solid rgba(217,181,90,.55);background:rgba(8,11,34,.6);text-align:left;text-decoration:none}
-.latest small{display:block;margin-bottom:6px;font-family:var(--stele);font-weight:700;font-size:12px;letter-spacing:.24em;color:var(--gold)}
+.latest small{display:block;margin-bottom:6px;font-family:var(--stele);font-weight:700;font-size:13px;letter-spacing:.24em;color:var(--gold)}
 .latest b{display:block;font-family:var(--caps);font-weight:400;font-size:28px;line-height:1.1}
 .latest span{display:block;margin-top:4px;font-size:18px;line-height:1.4}
 .rooms-h{margin:8px 0 -8px;align-self:flex-start}
@@ -133,7 +133,7 @@ svg.disk{display:block;width:min(100%,360px);height:auto}
 header.top{background:var(--lapis);color:var(--gold);font-family:var(--stele)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
 header.top a.name{font-weight:800;font-size:17px;letter-spacing:.14em;text-decoration:none}
-header.top span{font-size:12px;letter-spacing:.2em;color:var(--ivory)}
+header.top span{font-size:14px;letter-spacing:.2em;color:var(--ivory)}
 nav{position:sticky;top:0;z-index:5;background:var(--board);border-bottom:3px double var(--ink)}
 nav .wrap{display:flex;gap:2px;overflow-x:auto}
 nav a{flex:none;padding:14px 10px 11px;text-decoration:none;font-family:var(--caps);font-size:17px;letter-spacing:.08em;color:var(--soft);border-bottom:3px solid transparent}
@@ -207,20 +207,20 @@ footer .small{font-style:normal}
 .doorfoot .oto.foot-links{margin-top:2px}
 </style>
 <style>
-/* ORDER 2026-1123-025 A: three choices in place of ENTER. */
+/* Three choices in place of ENTER. */
 .doorfoot .choose{display:flex;flex-direction:column;align-items:center;gap:7px;margin:0 auto;max-width:320px}
-.doorfoot .as{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-height:44px;padding:7px 10px;font-family:var(--stele);font-weight:700;font-size:12px;letter-spacing:.08em;line-height:1.3;text-transform:uppercase;text-decoration:none;color:var(--gold);background:rgba(7,6,10,.66);border:1px solid var(--gold);border-radius:0}
+.doorfoot .as{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-height:44px;padding:7px 10px;font-family:var(--stele);font-weight:700;font-size:14px;letter-spacing:.08em;line-height:1.3;text-transform:uppercase;text-decoration:none;color:var(--gold);background:rgba(7,6,10,.66);border:1px solid var(--gold);border-radius:0}
 .doorfoot .as.first{background:var(--gold);color:var(--night)}
 .doorfoot .as:hover{background:var(--gold);color:var(--night)}
 .doorfoot .as:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .doorfoot .skip{margin-top:6px}
-@media (max-width:360px){.doorfoot .as{font-size:11px;letter-spacing:.05em}}
-@media (max-height:700px){.doorfoot .as{min-height:40px;padding:5px 10px}.doorfoot{padding-bottom:16px}.doorfoot .skip{margin-top:2px;padding:8px 12px}}
+@media (max-width:360px){.doorfoot .as{font-size:14px;letter-spacing:.05em}}
+@media (max-height:700px){.doorfoot .as{min-height:44px;padding:7px 10px}.doorfoot{padding-bottom:16px}.doorfoot .skip{margin-top:2px;padding:10px 16px}}
 </style>
 <style>
 /* Two plain sentences on the door, readable with scripts off. */
-.doorfoot .what{margin:0 auto 9px;max-width:330px;font-family:var(--book);font-size:14px;line-height:1.35;color:var(--ivory);text-shadow:0 1px 6px rgba(0,0,0,.95);letter-spacing:.01em;text-transform:none}
-@media (max-height:700px){.doorfoot .what{font-size:13px;margin-bottom:6px}}
+.doorfoot .what{margin:0 auto 9px;max-width:330px;font-family:var(--book);font-size:18px;line-height:1.5;color:var(--ivory);text-shadow:0 1px 6px rgba(0,0,0,.95);letter-spacing:.01em;text-transform:none}
+@media (max-height:700px){.doorfoot .what{margin-bottom:6px}}
 </style>
 </head>
 <body class="at-door">
@@ -393,7 +393,7 @@ function go(next){
 }
 function enter(){ go("climb"); }
 function skip(e){ if(e) e.preventDefault(); to("climb"); }
-/* ORDER 2026-1124-003 A2: window.abbeyCount is defined in /assets/door-count.js. While the Worker URL is empty or the Worker is down, the hook does nothing and the door still opens. */
+/* window.abbeyCount is defined in /assets/door-count.js. While the Worker URL is empty or the Worker is down, the hook does nothing and the door still opens. */
 window.abbeyCount = window.abbeyCount || function(choice){};
 Array.prototype.forEach.call(document.querySelectorAll("[data-choice]"), function(a){
   a.addEventListener("click", function(e){
