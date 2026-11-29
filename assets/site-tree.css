@@ -1,0 +1,17 @@
+/* Every page past the door in the new Tree look (Nov 29, 2026). Loaded after style.css and frame.css. Same sky, gold and sheet as /climb/; the nav bar stays as it is on /climb/. */
+body:not([class]){--board:#05060f;--leaf:#0b1024;--ink:#f1ecdf;--soft:#cfc7b0;--rule:rgba(226,184,74,.35);--mark:#e2b84a;color-scheme:dark;
+ background:radial-gradient(1px 1px at 12% 140px,rgba(241,236,223,.6) 50%,transparent 51%),radial-gradient(1px 1px at 78% 90px,rgba(241,236,223,.5) 50%,transparent 51%),radial-gradient(1px 1px at 44% 310px,rgba(241,236,223,.45) 50%,transparent 51%),radial-gradient(1px 1px at 88% 420px,rgba(241,236,223,.45) 50%,transparent 51%),linear-gradient(180deg,#0b1024 0,#05060f 520px) #05060f;color:var(--ink)}
+body:not([class]) nav.main{--board:#e7e1d1;--ink:#1b1a17;--soft:#4f4a40;--mark:#16306b;--rule:#b9b19c;color-scheme:light}
+body:not([class]) main h1{font-family:var(--stele);font-weight:800;color:var(--gold);letter-spacing:.06em;font-size:clamp(28px,7.5vw,40px)}
+body:not([class]) main h2{color:var(--gold)}
+body:not([class]) .posted-text,body:not([class]) .treebox,body:not([class]) .oath-block,body:not([class]) .gapbox,body:not([class]) .notice{background:var(--leaf);border:1px solid var(--gold);border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+body:not([class]) .notice{border-left:4px solid var(--gold)}
+body:not([class]) ul.list,body:not([class]) .corrections{border-top:1px solid var(--gold)}
+body:not([class]) .rm h2{border-bottom-color:var(--gold)}
+body:not([class]) .btn{background:var(--leaf);color:var(--gold);border:1px solid var(--gold);border-radius:10px}
+body:not([class]) .btn.alt{background:transparent}
+body:not([class]) .find input{border:1px solid var(--gold);border-radius:10px}
+body:not([class]) :where(main p,main li,main td,main dd)>a:where(:not([class])){color:var(--gold)}
+body:not([class]) a:focus-visible,body:not([class]) button:focus-visible,body:not([class]) input:focus-visible{outline-color:var(--gold)}
+body:not([class]) footer{background:var(--leaf);border-top:1px solid var(--gold)}
+body:not([class]) .rm-pic img,body:not([class]) .rm-vids img{border-color:rgba(226,184,74,.45)}
