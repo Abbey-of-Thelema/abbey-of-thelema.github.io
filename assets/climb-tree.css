@@ -1,0 +1,29 @@
+/* The sphere pages under /climb/ in the new Tree look (Nov 29, 2026). Loaded after climb.css on the seven sphere pages only. Colours and type match the sheet on /climb/. */
+@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url(/assets/fonts/cinzel-500.woff2) format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:800;font-style:normal;font-display:swap;src:url(/assets/fonts/cinzel-800.woff2) format("woff2")}
+body.climb{--tgold:#e2b84a;--ttext:#f1ecdf;--tsheet:#0b1024;--tsky:#05060f;
+ background:radial-gradient(1px 1px at 12% 18%,rgba(241,236,223,.7) 50%,transparent 51%),radial-gradient(1px 1px at 78% 9%,rgba(241,236,223,.6) 50%,transparent 51%),radial-gradient(1px 1px at 44% 31%,rgba(241,236,223,.5) 50%,transparent 51%),radial-gradient(1px 1px at 88% 42%,rgba(241,236,223,.5) 50%,transparent 51%),radial-gradient(1px 1px at 22% 63%,rgba(241,236,223,.4) 50%,transparent 51%),linear-gradient(180deg,#0b1024 0,var(--tsky) 420px) var(--tsky);color:var(--ttext)}
+.climb .cwrap{gap:16px}
+.climb h1{font-family:Cinzel,var(--stele),serif;color:var(--tgold)}
+.climb h1::before{content:"";display:block;width:46px;height:46px;margin:0 auto 12px;border-radius:50%;box-shadow:inset -2px -3px 6px rgba(0,0,0,.35),inset 2px 2px 5px rgba(255,255,255,.18),0 0 18px rgba(226,184,74,.25)}
+.sph-yesod h1::before{background:radial-gradient(circle at 35% 30%,#e3c9ff,#7b3fb0 55%,#2c0f4d)}
+.sph-hod h1::before{background:radial-gradient(circle at 35% 30%,#ffd9a3,#e8791a 55%,#7a3406)}
+.sph-netzach h1::before{background:radial-gradient(circle at 35% 30%,#9be3b6,#157a45 55%,#06351c)}
+.sph-tiphareth h1::before{background:radial-gradient(circle at 35% 30%,#fff6c2,#e8b923 55%,#8a5a06)}
+.sph-chesed h1::before{background:radial-gradient(circle at 35% 30%,#9dbdff,#2f5db3 55%,#142a5c)}
+.sph-geburah h1::before{background:radial-gradient(circle at 35% 30%,#ff9a86,#c92a2a 55%,#5e0f12)}
+.sph-abyss h1::before{background:rgba(210,205,230,.22);border:2px solid var(--tgold)}
+.climb .say{font-family:Cinzel,var(--stele),serif;color:var(--ttext)}
+.climb .crumbs{font-family:Cinzel,var(--stele),serif}
+.climb .room,.climb .station,.climb .further,.climb .oath-slot,.climb .gate{background:var(--tsheet);border:1px solid var(--tgold);border-radius:14px;padding:14px 14px 12px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.climb .further{opacity:.85}
+.climb .room h2,.climb .station h2,.climb .further h2,.climb .oath-slot h2,.climb .gate h2{font-family:Cinzel,var(--stele),serif;font-weight:800;font-size:13px;letter-spacing:.12em;color:var(--tgold);margin:0 0 6px}
+.climb .room h2{font-size:14px}
+.climb .oath-slot h2{font-size:21px}
+.climb .room p,.climb .station p{color:var(--ttext)}
+.climb .doorlist a,.climb .doorlist li.shut .dl,.climb .down a{background:var(--tsheet);border:1px solid var(--tgold);border-radius:14px}
+.climb .doorlist li.shut .dl{border-color:rgba(226,184,74,.35)}
+.climb .doorlist .side,.climb .doorlist .what b,.climb .down b{font-family:Cinzel,var(--stele),serif}
+.climb .further .tile{border-radius:10px;background:rgba(5,6,15,.7)}
+.climb .shelf li{border-bottom-color:rgba(226,184,74,.28)}
+.climb .law{font-family:Cinzel,var(--stele),serif;color:var(--tgold)}
