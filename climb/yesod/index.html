@@ -18,12 +18,13 @@
 <link rel="stylesheet" href="/assets/climb-tree.css">
 
 <style>
-.sview{display:block;width:100%;max-width:430px;height:auto;margin:0 auto}
+.sview{display:block;flex:none;width:calc(100% + 36px);max-width:430px;height:auto;margin:0 -18px}
 .sview .pth{stroke:#e2b84a;stroke-width:1;stroke-opacity:.6}
 .sview .road{stroke:#e2b84a;stroke-width:3;stroke-opacity:.95}
+.sview .shut{stroke:#e2b84a;stroke-width:2;stroke-opacity:.6;stroke-dasharray:3 6}
 .sview text{font-family:Cinzel,Georgia,serif;fill:#f1ecdf;font-style:normal}
 .sview .lab{font-size:14px;font-weight:500;letter-spacing:.14em}
-.sview .lab.sm{font-size:12px}
+.sview .lab.sm{font-size:13px}
 .sview .sub{font-family:"IM Fell English",Georgia,serif;font-size:13.5px;letter-spacing:0}
 .sview .gate{font-size:13px;font-weight:800;letter-spacing:.08em;fill:#e2b84a}
 .sview .gold{fill:#e2b84a}
@@ -31,6 +32,7 @@
 .sview .heresub{font-family:"IM Fell English",Georgia,serif;font-size:16px}
 .sview .moon{font-size:34px}
 .sview .lab,.sview .sub,.sview .gate{paint-order:stroke;stroke:#0a1030;stroke-width:4px;stroke-linejoin:round}
+.sview .here,.sview .heresub,.sview .moon{paint-order:stroke;stroke:rgba(10,16,48,.72);stroke-width:3px;stroke-linejoin:round}
 .sview a{cursor:pointer}
 .climb h1::before{display:none}
 .sview a:focus-visible{outline:2px solid #e2b84a}
@@ -42,67 +44,57 @@
 <nav class="main" aria-label="Rooms"><div class="wrap"><a href="/decodes/">Decodes</a><a href="/climb/hod/">Library</a><a href="/antichrist/">Antichrist</a><a href="/house/">House</a><a href="/climb/" aria-current="page">Climb</a></div></nav>
 <div class="band"></div>
 <main id="main" class="cwrap">
-<svg class="sview" viewBox="0 0 390 844" role="img" aria-labelledby="sview-t" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg class="sview" viewBox="0 0 390 900" role="img" aria-labelledby="sview-t" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <title id="sview-t">Yesod, looking up the Tree. Hod is ahead on the left, Tiphareth straight ahead, Netzach on the right.</title>
-<defs><linearGradient id="ysky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27397f"/><stop offset=".5" stop-color="#0c1436"/><stop offset="1" stop-color="#05060f"/></linearGradient>
-<filter id="yglow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<radialGradient id="g-kether" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#cfcfcf"/><stop offset="1" stop-color="#8a8a8a"/></radialGradient>
-<radialGradient id="g-chokmah" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#d0d0d0"/><stop offset=".55" stop-color="#8a8a8a"/><stop offset="1" stop-color="#3a3a3a"/></radialGradient>
-<radialGradient id="g-binah" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#2a2a2a"/><stop offset=".55" stop-color="#111"/><stop offset="1" stop-color="#000"/></radialGradient>
-<radialGradient id="g-chesed" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#9dbdff"/><stop offset=".55" stop-color="#2f5db3"/><stop offset="1" stop-color="#142a5c"/></radialGradient>
-<radialGradient id="g-geburah" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ff9a86"/><stop offset=".55" stop-color="#c92a2a"/><stop offset="1" stop-color="#5e0f12"/></radialGradient>
-<radialGradient id="g-tiphareth" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff6c2"/><stop offset=".55" stop-color="#e8b923"/><stop offset="1" stop-color="#8a5a06"/></radialGradient>
-<radialGradient id="g-netzach" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#9be3b6"/><stop offset=".55" stop-color="#157a45"/><stop offset="1" stop-color="#06351c"/></radialGradient>
-<radialGradient id="g-hod" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffd9a3"/><stop offset=".55" stop-color="#e8791a"/><stop offset="1" stop-color="#7a3406"/></radialGradient>
-<radialGradient id="g-yesod" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#e3c9ff"/><stop offset=".55" stop-color="#7b3fb0"/><stop offset="1" stop-color="#2c0f4d"/></radialGradient>
-</defs><rect width="390" height="844" fill="url(#ysky)"/>
-<circle cx="241" cy="631" r="0.9" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="74" cy="194" r="0.6" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="261" cy="478" r="0.6" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="287" cy="635" r="0.6" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="198" cy="177" r="1.1" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="220" cy="164" r="0.7" fill="#f1ecdf" opacity="0.5"/>
-<circle cx="30" cy="117" r="0.7" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="306" cy="68" r="1.1" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="56" cy="302" r="0.7" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="118" cy="435" r="0.6" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="111" cy="410" r="0.9" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="26" cy="208" r="0.6" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="32" cy="391" r="1.1" fill="#f1ecdf" opacity="0.5"/>
-<circle cx="16" cy="246" r="1.1" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="61" cy="615" r="0.6" fill="#f1ecdf" opacity="0.5"/>
-<circle cx="300" cy="206" r="0.7" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="8" cy="89" r="0.7" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="12" cy="516" r="0.6" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="258" cy="554" r="0.7" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="39" cy="411" r="0.7" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="51" cy="597" r="0.7" fill="#f1ecdf" opacity="0.5"/>
-<circle cx="315" cy="46" r="0.6" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="288" cy="624" r="0.7" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="141" cy="593" r="0.6" fill="#f1ecdf" opacity="0.5"/>
-<circle cx="365" cy="416" r="0.7" fill="#f1ecdf" opacity="0.5"/>
-<circle cx="316" cy="521" r="0.6" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="191" cy="538" r="0.6" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="60" cy="602" r="0.9" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="111" cy="415" r="0.7" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="385" cy="22" r="1.1" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="172" cy="4" r="1.1" fill="#f1ecdf" opacity="0.5"/>
-<circle cx="113" cy="231" r="1.1" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="170" cy="94" r="0.9" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="149" cy="109" r="0.6" fill="#f1ecdf" opacity="0.5"/>
-<circle cx="199" cy="577" r="1.1" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="181" cy="258" r="0.6" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="335" cy="240" r="0.6" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="265" cy="385" r="0.9" fill="#f1ecdf" opacity="0.5"/>
-<circle cx="345" cy="301" r="0.7" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="136" cy="34" r="0.6" fill="#f1ecdf" opacity="0.5"/>
-<circle cx="138" cy="172" r="0.6" fill="#f1ecdf" opacity="0.85"/>
-<circle cx="79" cy="16" r="0.6" fill="#f1ecdf" opacity="0.5"/>
-<circle cx="234" cy="217" r="1.1" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="317" cy="19" r="0.9" fill="#f1ecdf" opacity="0.7"/>
-<circle cx="76" cy="496" r="0.9" fill="#f1ecdf" opacity="0.5"/>
-<circle cx="48" cy="573" r="0.9" fill="#f1ecdf" opacity="0.85"/>
-<rect x="0" y="102" width="390" height="22" fill="rgba(210,205,230,.2)"/><text x="8" y="118" class="lab sm">THE ABYSS</text>
+<defs><linearGradient id="ysky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27397f"/><stop offset=".5" stop-color="#0c1436"/><stop offset="1" stop-color="#05060f"/></linearGradient><filter id="yglow" filterUnits="userSpaceOnUse" x="-10" y="-10" width="410" height="920"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><radialGradient id="g-kether" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#cfcfcf"/><stop offset="1" stop-color="#8a8a8a"/></radialGradient><radialGradient id="g-chokmah" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#d0d0d0"/><stop offset=".55" stop-color="#8a8a8a"/><stop offset="1" stop-color="#3a3a3a"/></radialGradient><radialGradient id="g-binah" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#2a2a2a"/><stop offset=".55" stop-color="#111"/><stop offset="1" stop-color="#000"/></radialGradient><radialGradient id="g-chesed" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#9dbdff"/><stop offset=".55" stop-color="#2f5db3"/><stop offset="1" stop-color="#142a5c"/></radialGradient><radialGradient id="g-geburah" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ff9a86"/><stop offset=".55" stop-color="#c92a2a"/><stop offset="1" stop-color="#5e0f12"/></radialGradient><radialGradient id="g-tiphareth" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff6c2"/><stop offset=".55" stop-color="#e8b923"/><stop offset="1" stop-color="#8a5a06"/></radialGradient><radialGradient id="g-netzach" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#9be3b6"/><stop offset=".55" stop-color="#157a45"/><stop offset="1" stop-color="#06351c"/></radialGradient><radialGradient id="g-hod" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffd9a3"/><stop offset=".55" stop-color="#e8791a"/><stop offset="1" stop-color="#7a3406"/></radialGradient><radialGradient id="g-yesod" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#e3c9ff"/><stop offset=".55" stop-color="#7b3fb0"/><stop offset="1" stop-color="#2c0f4d"/></radialGradient><radialGradient id="g-malkuth" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#d9c98a"/><stop offset=".55" stop-color="#7a6a2f"/><stop offset="1" stop-color="#2b2410"/></radialGradient></defs>
+<rect width="390" height="900" fill="url(#ysky)"/>
+<circle cx="241" cy="631" r=".9" fill="#f1ecdf" opacity=".7"/>
+<circle cx="74" cy="194" r=".6" fill="#f1ecdf" opacity=".7"/>
+<circle cx="261" cy="478" r=".6" fill="#f1ecdf" opacity=".7"/>
+<circle cx="287" cy="635" r=".6" fill="#f1ecdf" opacity=".85"/>
+<circle cx="198" cy="177" r="1.1" fill="#f1ecdf" opacity=".85"/>
+<circle cx="220" cy="164" r=".7" fill="#f1ecdf" opacity=".5"/>
+<circle cx="30" cy="117" r=".7" fill="#f1ecdf" opacity=".85"/>
+<circle cx="306" cy="68" r="1.1" fill="#f1ecdf" opacity=".85"/>
+<circle cx="56" cy="302" r=".7" fill="#f1ecdf" opacity=".85"/>
+<circle cx="118" cy="435" r=".6" fill="#f1ecdf" opacity=".7"/>
+<circle cx="111" cy="410" r=".9" fill="#f1ecdf" opacity=".7"/>
+<circle cx="26" cy="208" r=".6" fill="#f1ecdf" opacity=".7"/>
+<circle cx="32" cy="391" r="1.1" fill="#f1ecdf" opacity=".5"/>
+<circle cx="16" cy="246" r="1.1" fill="#f1ecdf" opacity=".85"/>
+<circle cx="61" cy="615" r=".6" fill="#f1ecdf" opacity=".5"/>
+<circle cx="300" cy="206" r=".7" fill="#f1ecdf" opacity=".7"/>
+<circle cx="8" cy="89" r=".7" fill="#f1ecdf" opacity=".85"/>
+<circle cx="12" cy="516" r=".6" fill="#f1ecdf" opacity=".85"/>
+<circle cx="258" cy="554" r=".7" fill="#f1ecdf" opacity=".7"/>
+<circle cx="39" cy="411" r=".7" fill="#f1ecdf" opacity=".85"/>
+<circle cx="51" cy="597" r=".7" fill="#f1ecdf" opacity=".5"/>
+<circle cx="315" cy="46" r=".6" fill="#f1ecdf" opacity=".7"/>
+<circle cx="288" cy="624" r=".7" fill="#f1ecdf" opacity=".85"/>
+<circle cx="141" cy="593" r=".6" fill="#f1ecdf" opacity=".5"/>
+<circle cx="365" cy="416" r=".7" fill="#f1ecdf" opacity=".5"/>
+<circle cx="316" cy="521" r=".6" fill="#f1ecdf" opacity=".85"/>
+<circle cx="191" cy="538" r=".6" fill="#f1ecdf" opacity=".7"/>
+<circle cx="60" cy="602" r=".9" fill="#f1ecdf" opacity=".7"/>
+<circle cx="111" cy="415" r=".7" fill="#f1ecdf" opacity=".85"/>
+<circle cx="385" cy="22" r="1.1" fill="#f1ecdf" opacity=".85"/>
+<circle cx="172" cy="4" r="1.1" fill="#f1ecdf" opacity=".5"/>
+<circle cx="113" cy="231" r="1.1" fill="#f1ecdf" opacity=".7"/>
+<circle cx="170" cy="94" r=".9" fill="#f1ecdf" opacity=".85"/>
+<circle cx="149" cy="109" r=".6" fill="#f1ecdf" opacity=".5"/>
+<circle cx="199" cy="577" r="1.1" fill="#f1ecdf" opacity=".7"/>
+<circle cx="181" cy="258" r=".6" fill="#f1ecdf" opacity=".7"/>
+<circle cx="335" cy="240" r=".6" fill="#f1ecdf" opacity=".7"/>
+<circle cx="265" cy="385" r=".9" fill="#f1ecdf" opacity=".5"/>
+<circle cx="345" cy="301" r=".7" fill="#f1ecdf" opacity=".85"/>
+<circle cx="136" cy="34" r=".6" fill="#f1ecdf" opacity=".5"/>
+<circle cx="138" cy="172" r=".6" fill="#f1ecdf" opacity=".85"/>
+<circle cx="79" cy="16" r=".6" fill="#f1ecdf" opacity=".5"/>
+<circle cx="234" cy="217" r="1.1" fill="#f1ecdf" opacity=".7"/>
+<circle cx="317" cy="19" r=".9" fill="#f1ecdf" opacity=".7"/>
+<circle cx="76" cy="496" r=".9" fill="#f1ecdf" opacity=".5"/>
+<circle cx="48" cy="573" r=".9" fill="#f1ecdf" opacity=".85"/>
+<rect x="0" y="102" width="390" height="22" fill="rgba(210,205,230,.2)"/><text x="8" y="117.5" text-anchor="start" class="lab sm">THE ABYSS</text>
 <line class="pth" x1="195" y1="50" x2="292" y2="84"/>
 <line class="pth" x1="195" y1="50" x2="98" y2="84"/>
 <line class="pth" x1="195" y1="50" x2="195" y2="214"/>
@@ -117,44 +109,41 @@
 <line class="pth" x1="90" y1="150" x2="195" y2="214"/>
 <line class="pth" x1="90" y1="150" x2="72" y2="330"/>
 <line class="pth" x1="195" y1="214" x2="318" y2="330"/>
-<line class="road" x1="195" y1="214" x2="195" y2="381" filter="url(#yglow)"/>
 <line class="pth" x1="195" y1="214" x2="72" y2="330"/>
 <line class="pth" x1="318" y1="330" x2="72" y2="330"/>
-<line class="road" x1="318" y1="330" x2="260" y2="592" filter="url(#yglow)"/>
-<line class="pth" x1="318" y1="330" x2="290.94" y2="451.0"/>
-<line class="road" x1="72" y1="330" x2="130" y2="592" filter="url(#yglow)"/>
-<line class="pth" x1="72" y1="330" x2="99.06" y2="451.0"/>
+<line class="road" x1="195" y1="244" x2="195" y2="373" filter="url(#yglow)"/>
+<line class="road" x1="96" y1="430" x2="130" y2="594" filter="url(#yglow)"/>
+<line class="road" x1="294" y1="430" x2="260" y2="594" filter="url(#yglow)"/>
 <image href="/climb/cards/small-2x/00-fool.webp" x="238.7" y="58.7" width="9.7" height="16.6" preserveAspectRatio="xMidYMid slice"/>
 <image href="/climb/cards/small-2x/01-magician.webp" x="141.7" y="58.7" width="9.7" height="16.6" preserveAspectRatio="xMidYMid slice"/>
-<image href="/climb/cards/small-2x/02-high-priestess.webp" x="188.9" y="121.5" width="12.2" height="21.0" preserveAspectRatio="xMidYMid slice"/>
+<image href="/climb/cards/small-2x/02-high-priestess.webp" x="188.9" y="121.5" width="12.2" height="21" preserveAspectRatio="xMidYMid slice"/>
 <image href="/climb/cards/small-2x/03-empress.webp" x="189.8" y="75.1" width="10.3" height="17.8" preserveAspectRatio="xMidYMid slice"/>
 <image href="/climb/cards/small-2x/17-star.webp" x="237.1" y="137.9" width="12.9" height="22.2" preserveAspectRatio="xMidYMid slice"/>
-<image href="/climb/cards/small-2x/05-hierophant.webp" x="290.2" y="107.0" width="11.6" height="20.0" preserveAspectRatio="xMidYMid slice"/>
+<image href="/climb/cards/small-2x/05-hierophant.webp" x="290.2" y="107" width="11.6" height="20" preserveAspectRatio="xMidYMid slice"/>
 <image href="/climb/cards/small-2x/06-lovers.webp" x="140.1" y="137.9" width="12.9" height="22.2" preserveAspectRatio="xMidYMid slice"/>
-<image href="/climb/cards/small-2x/07-chariot.webp" x="86.1" y="121.0" width="12.2" height="21.0" preserveAspectRatio="xMidYMid slice"/>
+<image href="/climb/cards/small-2x/07-chariot.webp" x="86.1" y="121" width="12.2" height="21" preserveAspectRatio="xMidYMid slice"/>
 <image href="/climb/cards/small-2x/08-strength.webp" x="188.5" y="138.9" width="12.9" height="22.2" preserveAspectRatio="xMidYMid slice"/>
 <image href="/climb/cards/small-2x/09-hermit.webp" x="240.4" y="169.8" width="14.2" height="24.4" preserveAspectRatio="xMidYMid slice"/>
-<image href="/climb/cards/small-2x/10-wheel-of-fortune.webp" x="300.8" y="225.8" width="16.5" height="28.3" preserveAspectRatio="xMidYMid slice"/>
+<image href="/climb/cards/small-2x/10-wheel-of-fortune.webp" x="302.8" y="250.2" width="17.5" height="30" preserveAspectRatio="xMidYMid slice"/>
 <image href="/climb/cards/small-2x/11-justice.webp" x="135.4" y="169.8" width="14.2" height="24.4" preserveAspectRatio="xMidYMid slice"/>
-<image href="/climb/cards/small-2x/12-hanged-man.webp" x="72.8" y="225.8" width="16.5" height="28.3" preserveAspectRatio="xMidYMid slice"/>
+<image href="/climb/cards/small-2x/12-hanged-man.webp" x="69.8" y="250.2" width="17.5" height="30" preserveAspectRatio="xMidYMid slice"/>
 <image href="/climb/cards/small-2x/13-death.webp" x="262.1" y="270.2" width="18.3" height="31.4" preserveAspectRatio="xMidYMid slice"/>
 <image href="/climb/cards/small-2x/15-devil.webp" x="109.6" y="270.2" width="18.3" height="31.4" preserveAspectRatio="xMidYMid slice"/>
-<image href="/climb/cards/small-2x/16-tower.webp" x="185.0" y="312.8" width="20.0" height="34.4" preserveAspectRatio="xMidYMid slice"/>
-<a href="/climb/abyss/" aria-label="Kether"><circle cx="195" cy="50" r="9" fill="url(#g-kether)" opacity="0.55"/><text x="195" y="32" text-anchor="middle" class="lab sm">KETHER</text></a>
-<a href="/climb/abyss/" aria-label="Chokmah"><circle cx="292" cy="84" r="11" fill="url(#g-chokmah)" opacity="0.6"/><text x="318" y="70" text-anchor="middle" class="lab sm">CHOKMAH</text></a>
-<a href="/climb/abyss/" aria-label="Binah"><circle cx="98" cy="84" r="11" fill="url(#g-binah)" opacity="0.75"/><circle cx="98" cy="84" r="11" fill="none" stroke="#e2b84a" stroke-opacity=".4"/><text x="72" y="70" text-anchor="middle" class="lab sm">BINAH</text></a>
-<a href="/climb/chesed/" aria-label="Chesed"><circle cx="300" cy="150" r="16" fill="url(#g-chesed)" opacity="1"/><text x="300" y="186" text-anchor="middle" class="lab sm">CHESED</text><text x="300" y="201" text-anchor="middle" class="sub">Mercy</text></a>
-<a href="/climb/geburah/" aria-label="Geburah"><circle cx="90" cy="150" r="16" fill="url(#g-geburah)" opacity="1"/><text x="90" y="186" text-anchor="middle" class="lab sm">GEBURAH</text><text x="90" y="201" text-anchor="middle" class="sub">Strength</text></a>
-<a href="/climb/tiphareth/" aria-label="Tiphareth"><circle cx="195" cy="214" r="30" fill="url(#g-tiphareth)" opacity="1"/><text x="195" y="264" text-anchor="middle" class="lab">TIPHARETH</text><text x="195" y="279" text-anchor="middle" class="sub">Beauty · the House</text></a>
-<a href="/climb/netzach/" aria-label="Netzach"><circle cx="318" cy="330" r="44" fill="url(#g-netzach)" opacity="1"/><text x="384" y="394" text-anchor="end" class="lab">NETZACH</text><text x="384" y="409" text-anchor="end" class="sub">Victory</text></a>
-<a href="/climb/hod/" aria-label="Hod"><circle cx="72" cy="330" r="44" fill="url(#g-hod)" opacity="1"/><text x="6" y="394" text-anchor="start" class="lab">HOD</text><text x="6" y="409" text-anchor="start" class="sub">Splendour</text></a>
-<text x="384" y="424" text-anchor="end" class="sub">the Antichrist room</text><text x="6" y="424" class="sub">the Library</text>
-<a href="/climb/hod/" aria-label="THE SUN: Walk to Hod"><g transform="rotate(-5 62 500)"><rect x="26.0" y="439.0" width="72" height="122" rx="3" fill="#f1ecdf"/><image href="/climb/cards/medium/19-sun.webp" x="28.0" y="441.0" width="68" height="118" preserveAspectRatio="xMidYMid slice"/></g><text x="62" y="578.0" text-anchor="middle" class="gate">THE SUN</text><text x="62" y="593.0" text-anchor="middle" class="sub">Path 30 · Resh</text><text x="62" y="608.0" text-anchor="middle" class="sub gold">Walk to Hod</text></a>
-<a href="/climb/tiphareth/" aria-label="TEMPERANCE: Walk to Tiphareth"><g transform="rotate(0 195 440)"><rect x="159.0" y="379.0" width="72" height="122" rx="3" fill="#f1ecdf"/><image href="/climb/cards/medium/14-temperance.webp" x="161.0" y="381.0" width="68" height="118" preserveAspectRatio="xMidYMid slice"/></g><text x="195" y="518.0" text-anchor="middle" class="gate">TEMPERANCE</text><text x="195" y="533.0" text-anchor="middle" class="sub">Path 25 · Thoth: Art</text><text x="195" y="548.0" text-anchor="middle" class="sub gold">Walk to Tiphareth</text></a>
-<a href="/climb/netzach/" aria-label="THE EMPEROR: Walk to Netzach"><g transform="rotate(5 328 500)"><rect x="292.0" y="439.0" width="72" height="122" rx="3" fill="#f1ecdf"/><image href="/climb/cards/medium/04-emperor.webp" x="294.0" y="441.0" width="68" height="118" preserveAspectRatio="xMidYMid slice"/></g><text x="328" y="578.0" text-anchor="middle" class="gate">THE EMPEROR</text><text x="328" y="593.0" text-anchor="middle" class="sub">Path 28 · Tzaddi</text><text x="328" y="608.0" text-anchor="middle" class="sub gold">Walk to Netzach</text></a>
-<circle cx="195" cy="668" r="109" fill="none" stroke="#e2b84a" stroke-width="2" opacity=".9" filter="url(#yglow)"/><circle cx="195" cy="668" r="104" fill="url(#g-yesod)"/>
-<text x="195" y="634" text-anchor="middle" class="moon">&#9789;</text><text x="195" y="674" text-anchor="middle" class="here">YESOD</text><text x="195" y="696" text-anchor="middle" class="heresub">The Foundation · the Moon</text><text x="195" y="720" text-anchor="middle" class="heresub gold">You are standing here</text><text x="195" y="740" text-anchor="middle" class="heresub">The Decodes</text>
-<a href="/climb/" aria-label="Down by The World to Malkuth, the door"><rect x="118" y="786" width="24" height="42" rx="2" fill="#f1ecdf"/><image href="/climb/cards/small-2x/21-world.webp" x="119" y="787" width="22" height="40" preserveAspectRatio="xMidYMid slice"/><text x="150" y="803" class="gate">DOWN · THE WORLD</text><text x="150" y="820" class="sub gold">Back to Malkuth, the door</text></a>
+<image href="/climb/cards/small-2x/16-tower.webp" x="185" y="312.8" width="20" height="34.4" preserveAspectRatio="xMidYMid slice"/>
+<circle cx="195" cy="50" r="9" fill="url(#g-kether)" opacity="0.55"/><text x="195" y="30" text-anchor="middle" class="lab sm">KETHER</text>
+<circle cx="292" cy="84" r="11" fill="url(#g-chokmah)" opacity="0.6"/><text x="306" y="62" text-anchor="middle" class="lab sm">CHOKMAH</text>
+<circle cx="98" cy="84" r="11" fill="url(#g-binah)" opacity="0.75"/><circle cx="98" cy="84" r="11" fill="none" stroke="#e2b84a" stroke-opacity=".4"/><text x="84" y="62" text-anchor="middle" class="lab sm">BINAH</text>
+<a href="/climb/chesed/" aria-label="Chesed"><circle cx="300" cy="150" r="16" fill="url(#g-chesed)"/><text x="300" y="186" text-anchor="middle" class="lab sm">CHESED</text><text x="300" y="201" text-anchor="middle" class="sub">Mercy</text></a>
+<a href="/climb/geburah/" aria-label="Geburah"><circle cx="90" cy="150" r="16" fill="url(#g-geburah)"/><text x="90" y="186" text-anchor="middle" class="lab sm">GEBURAH</text><text x="90" y="201" text-anchor="middle" class="sub">Strength</text></a>
+<a href="/climb/tiphareth/" aria-label="Tiphareth"><circle cx="195" cy="214" r="30" fill="url(#g-tiphareth)"/><text x="232" y="226" text-anchor="start" class="lab">TIPHARETH</text><text x="232" y="241" text-anchor="start" class="sub">Beauty · the House</text></a>
+<a href="/climb/netzach/" aria-label="Netzach"><circle cx="318" cy="330" r="44" fill="url(#g-netzach)"/><text x="384" y="390" text-anchor="end" class="lab">NETZACH</text><text x="384" y="405" text-anchor="end" class="sub">Victory</text><text x="384" y="420" text-anchor="end" class="sub">the Antichrist room</text></a>
+<a href="/climb/hod/" aria-label="Hod"><circle cx="72" cy="330" r="44" fill="url(#g-hod)"/><text x="6" y="390" text-anchor="start" class="lab">HOD</text><text x="6" y="405" text-anchor="start" class="sub">Splendour</text><text x="6" y="420" text-anchor="start" class="sub">the Library</text></a>
+<a href="/climb/hod/" aria-label="The Sun: walk to Hod"><g transform="rotate(-5 62 490)"><rect x="26" y="429" width="72" height="122" rx="3" fill="#f1ecdf"/><image href="/climb/cards/medium/19-sun.webp" x="28" y="431" width="68" height="118" preserveAspectRatio="xMidYMid slice"/></g><text x="8" y="568" text-anchor="start" class="gate">THE SUN</text><text x="8" y="583" text-anchor="start" class="sub">Path 30 · Resh</text><text x="8" y="598" text-anchor="start" class="sub gold">Walk to Hod</text></a>
+<a href="/climb/tiphareth/" aria-label="Temperance: walk to Tiphareth"><g transform="rotate(0 195 432)"><rect x="159" y="371" width="72" height="122" rx="3" fill="#f1ecdf"/><image href="/climb/cards/medium/14-temperance.webp" x="161" y="373" width="68" height="118" preserveAspectRatio="xMidYMid slice"/></g><text x="195" y="510" text-anchor="middle" class="gate">TEMPERANCE</text><text x="195" y="525" text-anchor="middle" class="sub">Path 25 · Samekh</text><text x="195" y="540" text-anchor="middle" class="sub">Thoth: Art</text><text x="195" y="555" text-anchor="middle" class="sub gold">Walk to Tiphareth</text></a>
+<a href="/climb/netzach/" aria-label="The Emperor: walk to Netzach"><g transform="rotate(5 328 490)"><rect x="292" y="429" width="72" height="122" rx="3" fill="#f1ecdf"/><image href="/climb/cards/medium/04-emperor.webp" x="294" y="431" width="68" height="118" preserveAspectRatio="xMidYMid slice"/></g><text x="382" y="568" text-anchor="end" class="gate">THE EMPEROR</text><text x="382" y="583" text-anchor="end" class="sub">Path 28 · Tzaddi</text><text x="382" y="598" text-anchor="end" class="sub gold">Walk to Netzach</text></a>
+<circle cx="195" cy="672" r="109" fill="none" stroke="#e2b84a" stroke-width="2" opacity=".9" filter="url(#yglow)"/><circle cx="195" cy="672" r="104" fill="url(#g-yesod)"/>
+<text x="195" y="638" text-anchor="middle" class="moon" style="font-size:34px">&#9789;</text><text x="195" y="678" text-anchor="middle" class="here" style="font-size:30px">YESOD</text><text x="195" y="700" text-anchor="middle" class="heresub">The Foundation · the Moon</text><text x="195" y="724" text-anchor="middle" class="heresub gold">You are standing here</text><text x="195" y="744" text-anchor="middle" class="heresub">The Decodes</text>
+<a href="/climb/" aria-label="Down by The World to Malkuth, the door"><circle cx="175" cy="832" r="12" fill="url(#g-malkuth)"/><rect x="186" y="805" width="32" height="54" rx="2" fill="#f1ecdf"/><image href="/climb/cards/small-2x/21-world.webp" x="187" y="806" width="30" height="52" preserveAspectRatio="xMidYMid slice"/><text x="202" y="876" text-anchor="middle" class="gate">THE WORLD</text><text x="202" y="892" text-anchor="middle" class="sub gold">Down to Malkuth</text></a>
 </svg>
 <nav class="crumbs" aria-label="Where you are on the climb"><a href="/climb/">Malkuth</a> &gt; <span aria-current="page">Yesod</span></nav>
 <h1>Yesod · The Foundation</h1>
