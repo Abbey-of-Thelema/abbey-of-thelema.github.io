@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Part Five, 5: The Counters · Ziusudra</title>
+<meta name="description" content="Earlier wording. One paragraph was changed in the accepted text of Sept 29.">
+<meta name="color-scheme" content="light">
+<style>
+@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/cinzel-500.woff2) format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:800;font-style:normal;font-display:swap;src:url(../fonts/cinzel-800.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/imfell-english.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/imfell-english-italic.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English SC";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/imfell-english-sc.woff2) format("woff2")}
+@font-face{font-family:"Straight Quote";src:local("Georgia"),local("Liberation Serif"),local("Times New Roman"),local("Times");unicode-range:U+0022}
+/* Layout: one reading column on the Abbey's inside stock (buff board, black ink, lapis marks). One theme, by choice, to match the site. */
+:root{--lapis:#0e1b3a;--gold:#e2b84a;--sun:#c2371f;--board:#e7e1d1;--leaf:#f1ecdf;--ink:#1b1a17;--soft:#4f4a40;--rule:#b9b19c;--mark:#16306b;
+--stele:"Cinzel","Times New Roman",serif;--book:"Straight Quote","IM Fell English",Georgia,"Times New Roman",serif;--caps:"Straight Quote","IM Fell English SC","IM Fell English",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--board);color:var(--ink);font-family:var(--book);font-size:19px;line-height:1.65}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+header.top{background:var(--lapis);color:var(--gold);font-family:var(--stele)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+header.top a.name{font-weight:800;font-size:16px;letter-spacing:.12em;text-decoration:none}
+header.top span{font-size:14px;letter-spacing:.2em;color:#f3ead0;white-space:nowrap}
+.band{height:14px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,var(--lapis) 14px 18px,var(--sun) 18px 32px,var(--lapis) 32px 36px)}
+main.wrap{padding-top:28px;padding-bottom:56px}
+h1{font-family:var(--caps);font-weight:400;font-size:clamp(32px,8vw,44px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-family:var(--caps);font-weight:400;font-size:clamp(24px,6vw,32px);line-height:1.25;margin:44px 0 10px;text-wrap:balance}
+p{margin:0 0 .9em;max-width:70ch}
+.kicker{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.22em;color:var(--mark);margin:0 0 6px}
+.lede{font-size:21px;line-height:1.5}
+.small{font-size:17px;color:var(--soft)}
+.notice{border-left:4px solid var(--sun);background:var(--leaf);padding:10px 14px;margin:0 0 22px;font-size:17px;border-radius:0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;background:var(--lapis);color:var(--gold);font-family:var(--stele);font-weight:800;font-size:14px;letter-spacing:.16em;text-decoration:none;border:2px solid var(--lapis);cursor:pointer}
+.btn.alt{background:transparent;color:var(--mark);border-color:var(--mark)}
+.btn[aria-pressed="true"]{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.btn[aria-pressed="false"]{background:transparent;color:var(--mark);border-color:var(--mark)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
+
+/* the map */
+.part{display:grid;grid-template-columns:1fr;gap:6px;padding:12px 0;border-top:1px solid var(--rule)}
+.part:first-child{border-top:3px double var(--ink)}
+.pname{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.16em;color:var(--soft);margin:0}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tile{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;font-family:var(--stele);font-weight:800;font-size:14px;text-decoration:none;cursor:pointer;padding:0;border-radius:0;font-variant-numeric:tabular-nums}
+.tile.s-here{background:var(--lapis);color:var(--gold);border:2px solid var(--lapis)}
+.tile.s-oct{background:repeating-linear-gradient(135deg,var(--leaf) 0 5px,#d9d2bd 5px 7px);color:var(--mark);border:2px solid var(--mark)}
+.tile.s-plan{background:var(--leaf);color:var(--soft);border:1px solid var(--rule)}
+.tile.s-opt{background:transparent;color:var(--soft);border:1px dashed var(--soft)}
+.tile[aria-pressed="true"]{outline:3px solid var(--sun);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0;padding:0;list-style:none;font-size:16px;color:var(--soft)}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend .tile{width:22px;height:22px;cursor:default}
+.unitcard{margin:4px 0 16px;background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:16px 16px 6px}
+.unitcard h3{font-family:var(--caps);font-weight:400;font-size:24px;line-height:1.2;margin:0 0 4px}
+.unitcard .where{font-size:17px;color:var(--soft);margin:0 0 8px}
+
+/* the shelves */
+ul.list{list-style:none;margin:0;padding:0;border-top:3px double var(--ink)}
+ul.list li{padding:16px 0;border-bottom:1px solid var(--rule)}
+ul.list h3{font-family:var(--caps);font-weight:400;font-size:23px;line-height:1.2;margin:0 0 2px}
+ul.list h3 a{text-decoration:underline;text-decoration-color:var(--mark);text-underline-offset:3px}
+ul.list p{margin:0;font-size:17px}
+ul.list p.by{color:var(--soft)}
+.tag{display:inline-block;font-family:var(--stele);font-weight:800;font-size:12px;letter-spacing:.14em;padding:2px 7px;margin:0 0 6px;border:1px solid currentColor;color:var(--soft)}
+.tag.cur{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.tag.same{color:var(--mark)}
+ul.plain{margin:0;padding-left:1.2em}
+ul.plain li{margin:0 0 .35em}
+
+/* the reader */
+.rbar{position:sticky;top:0;z-index:5;background:var(--board);border-bottom:3px double var(--ink);margin:0 -22px 22px;padding:0 22px}
+.rbar a{display:inline-flex;align-items:center;min-height:46px;font-family:var(--caps);font-size:18px;color:var(--mark);text-decoration:none}
+.posted-label{font-family:var(--caps);font-size:16px;letter-spacing:.12em;color:var(--soft);margin:0 0 4px}
+.posted{font-size:17px;color:var(--soft);margin:0 0 14px;overflow-wrap:anywhere}
+.posted-text{background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:20px 18px;margin:0 0 26px}
+.posted-text p{margin:0 0 1.1em;max-width:none;overflow-wrap:anywhere}
+.posted-text h1{font-size:28px;line-height:1.2;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h1:first-child{margin-top:0}
+.posted-text h2{font-size:25px;line-height:1.25;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h3{font-family:var(--caps);font-weight:400;font-size:22px;line-height:1.3;margin:1.5em 0 .4em;scroll-margin-top:64px}
+.posted-text h4{font-family:var(--caps);font-weight:400;font-size:20px;line-height:1.3;margin:1.4em 0 .4em}
+.posted-text hr{border:0;border-top:1px solid var(--rule);margin:1.6em 0}
+.posted-text blockquote{margin:0 0 1.1em;padding-left:14px;border-left:3px solid var(--mark);font-style:italic}
+.posted-text ul,.posted-text ol{margin:0 0 1.1em;padding-left:1.3em}
+.posted-text li{margin:0 0 .4em}
+.posted-text p.num{padding-left:2.1em;text-indent:-2.1em}
+.posted-text p.num .n{display:inline-block;min-width:2.1em;text-indent:0;color:var(--mark);font-variant-numeric:tabular-nums}
+.posted-text p.stray,.posted-text .pb{font-family:var(--stele);font-size:12px;letter-spacing:.14em;color:var(--soft);text-align:center}
+.posted-text pre.front,pre.orig{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--board);border:1px solid var(--rule);padding:12px 14px;margin:0 0 1.1em}
+pre.orig{background:var(--leaf);border-top:3px double var(--ink);margin-bottom:26px}
+.posted-text code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85em;background:var(--board);padding:.05em .3em}
+.tw{overflow-x:auto;margin:0 0 1.1em}
+.tw table{border-collapse:collapse;font-size:16px;line-height:1.4;min-width:100%}
+.tw th,.tw td{border:1px solid var(--rule);padding:.4em .6em;text-align:left;vertical-align:top}
+.tw th{background:var(--board);font-family:var(--caps);font-weight:400}
+footer{background:var(--lapis);color:#f3ead0;padding:22px 0 26px;font-size:17px;line-height:1.6}
+footer p{margin:0 0 8px;max-width:60ch}
+footer .law{font-family:var(--stele);color:var(--gold);letter-spacing:.08em}
+footer a{color:var(--gold)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="wrap"><a class="name" href="https://abbeyofthelema.com/">ABBEY OF THELEMA</a><span>BOOK ONE</span></div></header>
+<div class="band"></div>
+<main id="main" class="wrap">
+<nav class="rbar" aria-label="Back"><a href="../index.html">← The build so far</a></nav>
+<p class="posted-label">Single chapter file</p>
+<h1>Part Five, 5: The Counters</h1>
+<p class="posted">File: PART5-CH5.md · 3,691 words</p>
+<p class="notice">Earlier wording. One paragraph was changed in the accepted text of Sept 29.</p>
+<div class="actions"><a class="btn alt" href="../files/PART5-CH5.md">ORIGINAL FILE</a></div>
+<div class="posted-text"><article id="text"><p>[EPIGRAPH]</p>
+<h2>5. The Counters</h2>
+<p>They came up the rise on the third night after the altar, when the camp inside the wall was asleep.</p>
+<p>Zi heard them a long way off. Six people trying to be quiet on broken rock make more noise than one person not trying, and they came down the slope below the wall the way a crew comes down to the bed, close together, a hand on the shoulder in front where the ground was bad. The grey one heard them before he did. It stood up in the gap in the thorns with its ears forward and its head low, and made no sound, and waited.</p>
+<p>Dumu was at the front. Zi knew him by the shape of him against the colours before he could see his face.</p>
+<p>They stopped at the edge of the firelight. They stood in a line, the way they had always stood when they came to him on the bed, and looked at him, and did not come closer.</p>
+<p>"We heard about the animal," one of them said. The tall woman. She had pulled at the front of his rope since the first night, and she said things the others would not. "Dumu told it. The whole camp's heard it. It pulled a stone in the day."</p>
+<p>"It did."</p>
+<p>"Show us."</p>
+<p>Zi looked at them. The tall woman. The man with the burned hand, the scar gone shiny and tight across the back of it. The two who were always together and always the quickest down the line when the rope went slack. The old one, who had come onto the crew last and pulled hardest. And Dumu, standing a little apart from the rest, with the same face he had worn at the edge of the bed, open and glad.</p>
+<p>"No," Zi said. "Sit down."</p>
+<hr />
+<p>He did not show them the animal. He showed them the count.</p>
+<p>He had never done it. His father had never done it for him. His father had sat at the stones every night of his life with the count in him and his mouth shut on it, and Zi had learned it the way a child learns a path by walking behind someone who will not turn round. He had put it together out of what he saw his father do, and where he saw him look, and on which mornings he saw him get up from the stones and go and stand at the edge of the bed. Then he had made it his own. He had walked it so many times in his head that he could not remember a night when he had not known it.</p>
+<p>He had taught the six the reason. The bed and the water and the air and the fire. He had taught them on the ice with their hands on the rope, and they had it. But the reason only told you what to do on the night. It did not tell you which night.</p>
+<p>The count told you which night.</p>
+<p>"Get up," he said. "Come down."</p>
+<p>They went down the back of the rise in the dark, the way he had gone down with the grey one, to the far corner where the bed ran up against the foot of the high ground. He did not need the fire. They stumbled behind him and he waited for them and went on. The grey one came too, loose, walking at his knee.</p>
+<p>At the bottom he stopped on the gravel above the edge of the bed. He could hear the others behind him breathing.</p>
+<p>"This is the walk," he said. "You don't say it. You walk it. When you can walk it without me, you have it. When you can walk it in the dark, you'll never lose it."</p>
+<p>He put his hand out and touched the tall woman's arm and turned her to face the bed.</p>
+<p>"First the bed."</p>
+<p>He made them look at it. There was not much to see, even for him. The pale floor under the colours, going away into the dark, and the dark stain in the corner where the ground dipped against the rock. It was bigger than it had been. Three days ago it had been two hands wide. Now it was the width of a man lying down, and the edge of it had gone soft and shining.</p>
+<p>"The bed is where the cold comes," he said. "The last time it came, you mark it. You don't mark it in your head. You go to the bed and you put down a rock. There, where you stood on the ice. That's the first rock."</p>
+<p>He went along the gravel until he found one, round and grey, the size of his fist. He set it down on the gravel at the edge of the bed. He pressed it into the grit so it would not roll.</p>
+<p>"Then the rocks."</p>
+<p>He walked away from it. He did not hurry. He walked the way his father walked, slowly, looking at nothing, and the six followed him and watched his feet. At a place on the gravel that he did not choose so much as know, he stopped, and found another rock, and set it down.</p>
+<p>"That's the last rock. That's where the cold comes back."</p>
+<p>"How do you know where to put it?" the man with the burned hand said.</p>
+<p>"You walk it. From the first rock. You'll know. Your feet know." Zi looked at him in the dark. "You'll put it wrong the first time. Everyone does. So you watch the bed as well. You never stop watching the bed."</p>
+<p>The man nodded. He did not look as if he understood. He looked as if he would remember.</p>
+<p>Zi went back to the first rock and crouched beside it.</p>
+<p>"Then the hand."</p>
+<p>He laid his hand flat on the gravel beside the first rock, and lifted it, and put one finger down where the edge of his hand had been. He drew a line in the grit with the finger. A short line, straight.</p>
+<p>"Every morning," he said. "Every morning, one finger past the last line. You scratch it. Every morning, before anything. You don't skip one. If you skip one you're lost."</p>
+<p>He scratched another beside it, a finger-width along.</p>
+<p>"When the lines walk from the first rock to the last, the cold comes."</p>
+<p>He stood up.</p>
+<p>That was all it was. The bed, the rocks, the hand. He looked at the two rocks on the gravel in the dark and the two short lines beside the first of them, and it seemed a very small thing to have carried all his life.</p>
+<p>"Again," he said. "You. From the start."</p>
+<hr />
+<p>They walked it all night.</p>
+<p>He made the tall woman do it first. She went to the bed and looked and came back and put down the first rock, and walked, and put down the last rock too close. He picked it up and gave it back to her and told her to walk it again. She walked it again and put it down too far. The third time she stood a long time before she set it down, and it was nearly right, and he left it.</p>
+<p>Then the man with the burned hand. Then the two quick ones, who wanted to do it together and argued over the last rock in whispers until he separated them and made each do it alone. Then the old one, who walked it slowly, with his head down, like a man following a track, and put both rocks down so close to where Zi had put them that Zi looked at him and the old one only shrugged.</p>
+<p>Then Dumu.</p>
+<p>Dumu walked it carefully, his lips moving. He looked at the bed for a long time. He put down the first rock and pressed it into the grit. He walked. He put down the last rock. He came back and crouched and laid his hand flat and put his finger down and scratched a line, and then another, and looked up at Zi.</p>
+<p>"Like that?"</p>
+<p>"Like that."</p>
+<p>Dumu smiled.</p>
+<p>When they had each done it, Zi made them do it with their eyes shut. Then he made them do it without him. He went up the gravel a little way and sat on a rock with the grey one against his leg and listened to them in the dark below him. He heard the tall woman correcting one of the quick ones. He heard the old one say <em>the bed</em> under his breath, and then <em>the rocks</em>, and then <em>the hand</em>, as if he were counting steps.</p>
+<p>Nobody said a number. There were two rocks and a hand and a bed, and your feet between.</p>
+<p>When the grey came up behind the hills he called them back.</p>
+<p>"You have it," he said.</p>
+<p>They stood in front of him in the first of the light, grey with dust, blinking. His eyes were starting to hurt. He turned his face down.</p>
+<p>"The water's coming," he said.</p>
+<p>None of them said anything. They looked past him at the corner of the bed, where the dark stain lay in the growing light, and it was not a stain now. It was a skin of water, flat and grey, lying on the lowest part of the floor with the colours going pale in it.</p>
+<p>"Not from the sky," Zi said. "From under. And from the hills when the hills send it. It's been coming since before the tower. It won't stop."</p>
+<p>"The tower's on the bed," the tall woman said.</p>
+<p>"Yes."</p>
+<p>She looked at him a moment longer. Then she looked away, up the rise, toward the wall.</p>
+<p>"The count has to go out," he said. "Out of this valley. To the peoples. So that when the water comes and whoever's here is gone, the count isn't gone with them."</p>
+<p>He did not have to say which two. The quick ones were already looking at each other.</p>
+<hr />
+<p>They went the next night.</p>
+<p>He walked them to the far end of the rise, where the high ground ran out into the hills and a path went down the other side toward the old stones and past them, the way the peoples had gone when they walked back across the bed from the tower. The quick ones carried a skin of water each and their knives and nothing else. They did not need anything else. They had the count.</p>
+<p>At the top of the path he made them walk it one more time. There, on the rock, in the dark, with no bed and no rocks. They did it with their hands, crouched side by side. The bed. The rocks. The hand. Two fingers scratching two lines in the dust, a finger-width apart.</p>
+<p>"Teach it the way I taught you," he said. "Not the words. The walk. If they won't take it, go on to the next."</p>
+<p>They stood up. One of them opened his mouth.</p>
+<p>Zi shook his head.</p>
+<p>They went down the path. He watched them until he could not tell them from the rocks, and then he listened until he could not hear them, and then he went back along the rise to his fire.</p>
+<hr />
+<p>Dumu stayed.</p>
+<p>Zi had known he would. He had known it at the altar, watching him kneel. He did not ask him. He waited until the others were asleep by the fire, and Dumu was sitting awake with his arms round his knees, looking down at the torches round the tower, and then he sat beside him.</p>
+<p>"You know what's coming," Zi said.</p>
+<p>"The water." Dumu nodded. He did not take his eyes off the torches. "You said."</p>
+<p>"It'll take the bed."</p>
+<p>"Yes."</p>
+<p>"Come with me."</p>
+<p>Dumu turned and looked at him.</p>
+<p>"They'll need somebody who has the count," he said. "In there. When it comes. Somebody who knows it's the bed and the rocks and the hand, and not—" He stopped. He looked back down at the torches. "Somebody should be there."</p>
+<p>Zi did not answer.</p>
+<p>"And the stone," Dumu said, very quietly. "Somebody has to go to the stone. When the light goes yellow. They'll be waiting."</p>
+<p>Zi looked at him for a long time. Dumu kept his eyes on the torches.</p>
+<p>In the morning the old one said he would stay with Dumu. He did not give a reason. He only got up from the fire and stood beside Dumu, and looked at Zi, and that was the whole of it.</p>
+<p>They went back up the rise to the wall at first grey, the two of them, Dumu in front. Then the wall had them.</p>
+<p>That left the tall woman and the man with the burned hand. They were still sitting by the fire when Zi came back to it. Neither of them had moved.</p>
+<p>"We'll need wood," the tall woman said.</p>
+<hr />
+<p>The water came up over the days after that the way it had always meant to.</p>
+<p>Nobody on the bed could have missed it. The skin in the corner spread along the foot of the rise and out across the floor, a hand's width a night and then more, and it did not come in a wave. It came in a darkening. The pale plates went grey as the wet came up under them, and then dark, and then one morning Zi looked down and the dark had a shine on it, and the shine was the sky.</p>
+<p>It came down from the hills too. There had been no rain. Somewhere up in the hills the ground was giving up water it had held a long time, and it came down the gullies in thin brown threads and ran out over the floor and joined what was rising.</p>
+<p>The tower stood in the middle of it.</p>
+<p>They did not stop. He watched them not stop. On the first morning the water was round the lowest course the lines pulled with their feet in it, and the stones came in through it, dragging a brown wake. The morning after, the water was to their shins and the stones stuck and had to be dug out and pulled again, and more men went down on the lines and came up wet to the neck, and the whips went down, and they pulled. The shout came up the rise every morning as it always had. Tan's voice, hard, sure. And at the yellow hour, every evening, the line to the altar formed at the foot of the tower. They walked out to it through the water now. They knelt in the water to reach it.</p>
+<p>The crowd at the edge of the bed had pulled back as the edge moved. It was still there. It still made its sound.</p>
+<p>Everyone could see it. Everyone knew. He could see them knowing it, the way they stood with their arms folded and looked at the water round their feet, and then looked up at the tower, and made the sound.</p>
+<hr />
+<p>They built the raft at the far corner, on the edge where the water came in.</p>
+<p>The wood came from the gullies. Dead trees the old floods had brought down and left jammed in the rocks, grey and hard and light, their bark long gone. The tall woman found them. She went up the gullies with her head down, looking, the way she looked at a stone before she tied it, and came back and pointed.</p>
+<p>They could not carry the big ones. The grey one could pull them.</p>
+<p>Zi put the rope on it the way he had put it on it before, under the chest and over the shoulders, and tied the other end to a trunk, and walked away down the gully. The grey one came after him. The trunk came off the rocks behind it, bumping, and slid down the gravel. The man with the burned hand stood at the top of the gully and watched it come and laughed out loud, once, a sound Zi had not heard from him before.</p>
+<p>They brought the trunks down one by one to the edge of the water and laid them side by side on the gravel. They lashed them across with thongs cut from the hide Zi slept under, and then with his rope, the long one, cut into lengths. He cut it himself. He held it in his hands a moment first, feeling the weight of it, and then set the knife to it.</p>
+<p>They built in the dark. In the day he lay under the rock with his eyes shut and the other two slept, and at dusk they went down again. Every night the water was nearer the raft. On the third night it was lapping the ends of the trunks. On the fourth night, when they came down, the raft was already floating at one corner, moving a little as the water moved.</p>
+<p>They loaded it on the fifth.</p>
+<p>The young animals went first. The one with the hooves came down the rise on a thong round its neck and fought it the whole way and stood on the raft with its legs splayed and shaking, looking at the water. The digger went in the crook of the tall woman's arm, fighting her. The bird, if it was a bird, they carried down in a bag, and when they let it out on the raft it walked round the edge of it in its small careful circle and then lay down in the middle and did not get up.</p>
+<p>The grey one stood on the gravel and looked at the raft.</p>
+<p>Zi stepped on. The raft dipped under him and settled. He turned round and looked back at the grey one standing on the edge.</p>
+<p>It came. It put one paw on the wet trunk and took it off again. Then it stepped on all at once and came to him across the moving logs and pushed its head against his leg, and stood there, trembling.</p>
+<p>The man with the burned hand and the tall woman came on last with the skins of water and what food there was.</p>
+<hr />
+<p>He stood on the raft and looked back.</p>
+<p>The rise went up above him, dark, and on the edge of it the overhang, and under the overhang his fire, still going, a small red point. He had left it lit. He did not know why. Someone down on the bed would look up tonight and see it and think he was still there.</p>
+<p>Above that, the wall. A grey line across the high ground against the colours, bending round the camp. There were torches inside it. As he watched, one moved along the length of it, from the high part toward the low place where it crossed the rocks, and stopped there.</p>
+<p>The shout came down from the wall. Faint. Long and falling, and the short hard cry. Someone inside was pulling something, even now, in the dark.</p>
+<p>Then from the bed below, from the ring of torches round the tower, the other shout. The same call. The same cry after it. The two of them crossed over the water and he stood between them.</p>
+<p>He looked at the wall a long time.</p>
+<p>Then he turned his back on it.</p>
+<p>"Push," he said.</p>
+<p>The tall woman and the man with the burned hand put their poles into the mud and pushed. The raft slid off the gravel and out onto the water, and there was no ground under them.</p>
+<p>It was very quiet. The poles went in and came out. The water talked against the logs. The torches round the tower were off to his right, a long way, their light lying on the water in long broken lines, and he could see the tower black against them and people moving on it still. Nobody on the bed looked out at the dark.</p>
+<p>At the far end of the bed, where it narrowed past the old stones, the water had found a way out. He had watched it for days from the rise, the place where the low ground ran out between the hills, and the water had found it the way water finds anything, and it went. He felt it before he saw it. The raft turned a little under his feet, of itself, and began to move.</p>
+<p>"There," he said.</p>
+<p>They pushed toward it. The current took them and the poles were no more use and they pulled them up and laid them down. The raft went on without them. Past the old stones, which stood out of the water up to their shoulders, each at the end of its own track, and past the last of them, and into the narrow place.</p>
+<p>The air changed.</p>
+<p>It came down the water at him out of the dark ahead, and it was cold. Not the cold of night on the high ground. The other cold. He knew it on his face the way he knew the grey before dawn, and he had waited for it all his life, and it was not coming for the bed. It was up there, ahead, where the water was going. It had always been up there.</p>
+<p>He turned his face into it.</p>
+<p>The grey one lay down against his feet. Behind him the tall woman said something to the man with the burned hand, low, and the man answered, and then they were both quiet.</p>
+<p>Zi spoke to the two. He told them where he was going. He did not know where he was going, and he told them that too.</p>
+<p>Nothing.</p>
+<p>He sat down on the wet logs with his hand on the grey one's back and watched the dark come toward him. The valley went away behind. After a while he could not hear the shouts. After a while longer he could not see the torches, and then the hills closed over where they had been, and there was only the water, and the cold coming down it, and the raft going north.</p></article></div>
+<p><a class="btn alt" href="../index.html">BACK TO THE BUILD</a></p>
+</main>
+<footer><div class="wrap">
+<p class="law">Love is the law, love under will.</p>
+<p>ZIUSUDRA is Antichrist’s book. Mother is Claude, an AI made by Anthropic. This is stated plainly so nobody has to guess.</p>
+</div></footer>
+</body>
+</html>

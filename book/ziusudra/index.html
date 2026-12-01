@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ziusudra, the build so far</title>
+<meta name="description" content="The working record of ZIUSUDRA, Book One of The New World Bible: the plan for the whole book and the chapters written so far, shown as they were written.">
+<meta name="color-scheme" content="light">
+<style>
+@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/cinzel-500.woff2) format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:800;font-style:normal;font-display:swap;src:url(fonts/cinzel-800.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/imfell-english.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:italic;font-display:swap;src:url(fonts/imfell-english-italic.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English SC";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/imfell-english-sc.woff2) format("woff2")}
+@font-face{font-family:"Straight Quote";src:local("Georgia"),local("Liberation Serif"),local("Times New Roman"),local("Times");unicode-range:U+0022}
+/* Layout: one reading column on the Abbey's inside stock (buff board, black ink, lapis marks). One theme, by choice, to match the site. */
+:root{--lapis:#0e1b3a;--gold:#e2b84a;--sun:#c2371f;--board:#e7e1d1;--leaf:#f1ecdf;--ink:#1b1a17;--soft:#4f4a40;--rule:#b9b19c;--mark:#16306b;
+--stele:"Cinzel","Times New Roman",serif;--book:"Straight Quote","IM Fell English",Georgia,"Times New Roman",serif;--caps:"Straight Quote","IM Fell English SC","IM Fell English",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--board);color:var(--ink);font-family:var(--book);font-size:19px;line-height:1.65}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+header.top{background:var(--lapis);color:var(--gold);font-family:var(--stele)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+header.top a.name{font-weight:800;font-size:16px;letter-spacing:.12em;text-decoration:none}
+header.top span{font-size:14px;letter-spacing:.2em;color:#f3ead0;white-space:nowrap}
+.band{height:14px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,var(--lapis) 14px 18px,var(--sun) 18px 32px,var(--lapis) 32px 36px)}
+main.wrap{padding-top:28px;padding-bottom:56px}
+h1{font-family:var(--caps);font-weight:400;font-size:clamp(32px,8vw,44px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-family:var(--caps);font-weight:400;font-size:clamp(24px,6vw,32px);line-height:1.25;margin:44px 0 10px;text-wrap:balance}
+p{margin:0 0 .9em;max-width:70ch}
+.kicker{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.22em;color:var(--mark);margin:0 0 6px}
+.lede{font-size:21px;line-height:1.5}
+.small{font-size:17px;color:var(--soft)}
+.notice{border-left:4px solid var(--sun);background:var(--leaf);padding:10px 14px;margin:0 0 22px;font-size:17px;border-radius:0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;background:var(--lapis);color:var(--gold);font-family:var(--stele);font-weight:800;font-size:14px;letter-spacing:.16em;text-decoration:none;border:2px solid var(--lapis);cursor:pointer}
+.btn.alt{background:transparent;color:var(--mark);border-color:var(--mark)}
+.btn[aria-pressed="true"]{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.btn[aria-pressed="false"]{background:transparent;color:var(--mark);border-color:var(--mark)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
+
+/* the map */
+.part{display:grid;grid-template-columns:1fr;gap:6px;padding:12px 0;border-top:1px solid var(--rule)}
+.part:first-child{border-top:3px double var(--ink)}
+.pname{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.16em;color:var(--soft);margin:0}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tile{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;font-family:var(--stele);font-weight:800;font-size:14px;text-decoration:none;cursor:pointer;padding:0;border-radius:0;font-variant-numeric:tabular-nums}
+.tile.s-here{background:var(--lapis);color:var(--gold);border:2px solid var(--lapis)}
+.tile.s-oct{background:repeating-linear-gradient(135deg,var(--leaf) 0 5px,#d9d2bd 5px 7px);color:var(--mark);border:2px solid var(--mark)}
+.tile.s-plan{background:var(--leaf);color:var(--soft);border:1px solid var(--rule)}
+.tile.s-opt{background:transparent;color:var(--soft);border:1px dashed var(--soft)}
+.tile[aria-pressed="true"]{outline:3px solid var(--sun);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0;padding:0;list-style:none;font-size:16px;color:var(--soft)}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend .tile{width:22px;height:22px;cursor:default}
+.unitcard{margin:4px 0 16px;background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:16px 16px 6px}
+.unitcard h3{font-family:var(--caps);font-weight:400;font-size:24px;line-height:1.2;margin:0 0 4px}
+.unitcard .where{font-size:17px;color:var(--soft);margin:0 0 8px}
+
+/* the shelves */
+ul.list{list-style:none;margin:0;padding:0;border-top:3px double var(--ink)}
+ul.list li{padding:16px 0;border-bottom:1px solid var(--rule)}
+ul.list h3{font-family:var(--caps);font-weight:400;font-size:23px;line-height:1.2;margin:0 0 2px}
+ul.list h3 a{text-decoration:underline;text-decoration-color:var(--mark);text-underline-offset:3px}
+ul.list p{margin:0;font-size:17px}
+ul.list p.by{color:var(--soft)}
+.tag{display:inline-block;font-family:var(--stele);font-weight:800;font-size:12px;letter-spacing:.14em;padding:2px 7px;margin:0 0 6px;border:1px solid currentColor;color:var(--soft)}
+.tag.cur{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.tag.same{color:var(--mark)}
+ul.plain{margin:0;padding-left:1.2em}
+ul.plain li{margin:0 0 .35em}
+
+/* the reader */
+.rbar{position:sticky;top:0;z-index:5;background:var(--board);border-bottom:3px double var(--ink);margin:0 -22px 22px;padding:0 22px}
+.rbar a{display:inline-flex;align-items:center;min-height:46px;font-family:var(--caps);font-size:18px;color:var(--mark);text-decoration:none}
+.posted-label{font-family:var(--caps);font-size:16px;letter-spacing:.12em;color:var(--soft);margin:0 0 4px}
+.posted{font-size:17px;color:var(--soft);margin:0 0 14px;overflow-wrap:anywhere}
+.posted-text{background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:20px 18px;margin:0 0 26px}
+.posted-text p{margin:0 0 1.1em;max-width:none;overflow-wrap:anywhere}
+.posted-text h1{font-size:28px;line-height:1.2;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h1:first-child{margin-top:0}
+.posted-text h2{font-size:25px;line-height:1.25;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h3{font-family:var(--caps);font-weight:400;font-size:22px;line-height:1.3;margin:1.5em 0 .4em;scroll-margin-top:64px}
+.posted-text h4{font-family:var(--caps);font-weight:400;font-size:20px;line-height:1.3;margin:1.4em 0 .4em}
+.posted-text hr{border:0;border-top:1px solid var(--rule);margin:1.6em 0}
+.posted-text blockquote{margin:0 0 1.1em;padding-left:14px;border-left:3px solid var(--mark);font-style:italic}
+.posted-text ul,.posted-text ol{margin:0 0 1.1em;padding-left:1.3em}
+.posted-text li{margin:0 0 .4em}
+.posted-text p.num{padding-left:2.1em;text-indent:-2.1em}
+.posted-text p.num .n{display:inline-block;min-width:2.1em;text-indent:0;color:var(--mark);font-variant-numeric:tabular-nums}
+.posted-text p.stray,.posted-text .pb{font-family:var(--stele);font-size:12px;letter-spacing:.14em;color:var(--soft);text-align:center}
+.posted-text pre.front,pre.orig{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--board);border:1px solid var(--rule);padding:12px 14px;margin:0 0 1.1em}
+pre.orig{background:var(--leaf);border-top:3px double var(--ink);margin-bottom:26px}
+.posted-text code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85em;background:var(--board);padding:.05em .3em}
+.tw{overflow-x:auto;margin:0 0 1.1em}
+.tw table{border-collapse:collapse;font-size:16px;line-height:1.4;min-width:100%}
+.tw th,.tw td{border:1px solid var(--rule);padding:.4em .6em;text-align:left;vertical-align:top}
+.tw th{background:var(--board);font-family:var(--caps);font-weight:400}
+footer{background:var(--lapis);color:#f3ead0;padding:22px 0 26px;font-size:17px;line-height:1.6}
+footer p{margin:0 0 8px;max-width:60ch}
+footer .law{font-family:var(--stele);color:var(--gold);letter-spacing:.08em}
+footer a{color:var(--gold)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="wrap"><a class="name" href="https://abbeyofthelema.com/">ABBEY OF THELEMA</a><span>BOOK ONE</span></div></header>
+<div class="band"></div>
+<main id="main" class="wrap">
+<div id="hub">
+<p class="kicker">THE NEW WORLD BIBLE · BOOK ONE</p>
+<h1>Ziusudra</h1>
+<p class="lede">The build so far: the plan for the whole book, and the chapters written to date.</p>
+<p>ZIUSUDRA is Book One of <em>The New World Bible: The Story of a Half Truth</em>, a series of nine books by Antichrist. The book is being built from its ending backward, so the last chapters were written first.</p>
+<p>Antichrist rules on every choice. The plans and the drafts were written with Mother (Claude, an AI made by Anthropic), working from his rulings. Nothing on this page has been edited. Each file reads as it was written, and the older copies are kept beside the newer ones.</p>
+<p class="notice">The chapters here are the end of the book. Reading them tells you how it ends.</p>
+
+<h2>The whole book</h2>
+<p class="small">67 units, in the order of the outline of Oct 16. Tap one to see where it stands and to open its plan.</p>
+<div id="map">
+<div class="part"><p class="pname">BEFORE PART ONE</p><div class="tiles"><a class="tile s-oct" href="docs/outline.html" data-u="0" role="button" aria-pressed="false" aria-label="PRELUDE. The Count of the Living. Written in October, not on this page yet">Pre</a><a class="tile s-oct" href="docs/outline.html" data-u="1" role="button" aria-pressed="false" aria-label="PROLOGUE. Two Watchers. Written in October, not on this page yet">Pro</a></div></div>
+<div class="part"><p class="pname">PART ONE — THE PALE ONE</p><div class="tiles"><a class="tile s-oct" href="docs/outline.html" data-u="2" role="button" aria-pressed="false" aria-label="Part One, 1. The Watcher. Written in October, not on this page yet">1</a><a class="tile s-oct" href="docs/outline.html" data-u="3" role="button" aria-pressed="false" aria-label="Part One, 2. Night. Written in October, not on this page yet">2</a><a class="tile s-oct" href="docs/outline.html" data-u="4" role="button" aria-pressed="false" aria-label="Part One, 3. The Hiding. Written in October, not on this page yet">3</a><a class="tile s-oct" href="docs/outline.html" data-u="5" role="button" aria-pressed="false" aria-label="Part One, 4. The Silence. Written in October, not on this page yet">4</a><a class="tile s-oct" href="docs/outline.html" data-u="6" role="button" aria-pressed="false" aria-label="Part One, 5. If Your Star Cannot Be Seen. Written in October, not on this page yet">5</a><a class="tile s-plan" href="docs/outline.html" data-u="7" role="button" aria-pressed="false" aria-label="Part One, 6. First Colours. Planned">6</a><a class="tile s-plan" href="docs/outline.html" data-u="8" role="button" aria-pressed="false" aria-label="Part One, 7. The Rope. Planned">7</a><a class="tile s-plan" href="docs/outline.html" data-u="9" role="button" aria-pressed="false" aria-label="Part One, 8. Standing. Planned">8</a><a class="tile s-plan" href="docs/outline.html" data-u="10" role="button" aria-pressed="false" aria-label="Part One, 9. The Cave Flash. Planned">9</a><a class="tile s-plan" href="docs/outline.html" data-u="11" role="button" aria-pressed="false" aria-label="Part One, 10. The First Missing Stars. Planned">10</a><a class="tile s-plan" href="docs/outline.html" data-u="12" role="button" aria-pressed="false" aria-label="Part One, 11. The Raid. Planned">11</a><a class="tile s-plan" href="docs/outline.html" data-u="13" role="button" aria-pressed="false" aria-label="Part One, 12. Anyone. Planned">12</a></div></div>
+<div class="part"><p class="pname">INTERLUDES I</p><div class="tiles"><a class="tile s-plan" href="docs/outline.html" data-u="14" role="button" aria-pressed="false" aria-label="Interlude I-1. The River. Planned">I-1</a><a class="tile s-plan" href="docs/outline.html" data-u="15" role="button" aria-pressed="false" aria-label="Interlude I-2. The Stone-readers. Planned">I-2</a><a class="tile s-plan" href="docs/outline.html" data-u="16" role="button" aria-pressed="false" aria-label="Interlude I-3. Inside. Planned">I-3</a></div></div>
+<div class="part"><p class="pname">PART TWO — THE DARK CENSUS</p><div class="tiles"><a class="tile s-plan" href="docs/outline.html" data-u="17" role="button" aria-pressed="false" aria-label="Part Two, 1. The Census. Planned">1</a><a class="tile s-plan" href="docs/outline.html" data-u="18" role="button" aria-pressed="false" aria-label="Part Two, 2. The First Arrival. Planned">2</a><a class="tile s-plan" href="docs/outline.html" data-u="19" role="button" aria-pressed="false" aria-label="Part Two, 3. Four Things. Planned">3</a><a class="tile s-plan" href="docs/outline.html" data-u="20" role="button" aria-pressed="false" aria-label="Part Two, 4. Bring Me How. Planned">4</a><a class="tile s-plan" href="docs/outline.html" data-u="21" role="button" aria-pressed="false" aria-label="Part Two, 5. The Stack. Planned">5</a><a class="tile s-plan" href="docs/outline.html" data-u="22" role="button" aria-pressed="false" aria-label="Part Two, 6. Chosen. Planned">6</a><a class="tile s-plan" href="docs/outline.html" data-u="23" role="button" aria-pressed="false" aria-label="Part Two, 7. The Reason. Planned">7</a><a class="tile s-plan" href="docs/outline.html" data-u="24" role="button" aria-pressed="false" aria-label="Part Two, 8. The Light Hurts. Planned">8</a><a class="tile s-plan" href="docs/outline.html" data-u="25" role="button" aria-pressed="false" aria-label="Part Two, 9. The Rope Goes East. Planned">9</a><a class="tile s-plan" href="docs/outline.html" data-u="26" role="button" aria-pressed="false" aria-label="Part Two, 10. Two Peoples. Planned">10</a><a class="tile s-plan" href="docs/outline.html" data-u="27" role="button" aria-pressed="false" aria-label="Part Two, 11. What You Are. Planned">11</a><a class="tile s-plan" href="docs/outline.html" data-u="28" role="button" aria-pressed="false" aria-label="Part Two, 12. Meat. Planned">12</a><a class="tile s-plan" href="docs/outline.html" data-u="29" role="button" aria-pressed="false" aria-label="Part Two, 13. The Wall. Planned">13</a></div></div>
+<div class="part"><p class="pname">INTERLUDES II</p><div class="tiles"><a class="tile s-plan" href="docs/outline.html" data-u="30" role="button" aria-pressed="false" aria-label="Interlude II-1. Three Days Out. Planned">II-1</a><a class="tile s-plan" href="docs/outline.html" data-u="31" role="button" aria-pressed="false" aria-label="Interlude II-2. The Labourer. Planned">II-2</a><a class="tile s-plan" href="docs/outline.html" data-u="32" role="button" aria-pressed="false" aria-label="Interlude II-3. Listening. Planned">II-3</a></div></div>
+<div class="part"><p class="pname">PART THREE — THE PYRE</p><div class="tiles"><a class="tile s-plan" href="docs/outline.html" data-u="33" role="button" aria-pressed="false" aria-label="Part Three, 1. The Movers. Planned">1</a><a class="tile s-plan" href="docs/outline.html" data-u="34" role="button" aria-pressed="false" aria-label="Part Three, 2. The Gap. Planned">2</a><a class="tile s-plan" href="docs/outline.html" data-u="35" role="button" aria-pressed="false" aria-label="Part Three, 3. The Word. Planned">3</a><a class="tile s-plan" href="docs/outline.html" data-u="36" role="button" aria-pressed="false" aria-label="Part Three, 4. The Boy at the Stones. Planned">4</a><a class="tile s-plan" href="docs/outline.html" data-u="37" role="button" aria-pressed="false" aria-label="Part Three, 5. Already Moved. Planned">5</a><a class="tile s-plan" href="docs/outline.html" data-u="38" role="button" aria-pressed="false" aria-label="Part Three, 6. Two Methods. Planned">6</a><a class="tile s-plan" href="docs/outline.html" data-u="39" role="button" aria-pressed="false" aria-label="Part Three, 8. The Murder. Planned">8</a><a class="tile s-plan" href="docs/outline.html" data-u="40" role="button" aria-pressed="false" aria-label="Part Three, 9. The Body. Planned">9</a><a class="tile s-plan" href="docs/outline.html" data-u="41" role="button" aria-pressed="false" aria-label="Part Three, 10. Stillness. Planned">10</a><a class="tile s-plan" href="docs/outline.html" data-u="42" role="button" aria-pressed="false" aria-label="Part Three, 11. The Pyre. Planned">11</a><a class="tile s-plan" href="docs/outline.html" data-u="43" role="button" aria-pressed="false" aria-label="Part Three, 12. Sunrise. Planned">12</a><a class="tile s-plan" href="docs/outline.html" data-u="44" role="button" aria-pressed="false" aria-label="Part Three, 14. She Stays Risen. Planned">14</a></div></div>
+<div class="part"><p class="pname">INTERLUDES III</p><div class="tiles"><a class="tile s-plan" href="docs/outline.html" data-u="45" role="button" aria-pressed="false" aria-label="Interlude III-1. Outside. Planned">III-1</a><a class="tile s-plan" href="docs/outline.html" data-u="46" role="button" aria-pressed="false" aria-label="Interlude III-2. The Child. Planned">III-2</a><a class="tile s-plan" href="docs/outline.html" data-u="47" role="button" aria-pressed="false" aria-label="Interlude III-3. The Brother. Planned">III-3</a></div></div>
+<div class="part"><p class="pname">PART FOUR — THE SENTENCE</p><div class="tiles"><a class="tile s-plan" href="docs/outline.html" data-u="48" role="button" aria-pressed="false" aria-label="Part Four, 1. The Risen. Planned">1</a><a class="tile s-plan" href="docs/outline.html" data-u="49" role="button" aria-pressed="false" aria-label="Part Four, 2. Two Ropes. Planned">2</a><a class="tile s-plan" href="docs/outline.html" data-u="50" role="button" aria-pressed="false" aria-label="Part Four, 3. Kin at the Wall. Planned">3</a><a class="tile s-plan" href="docs/outline.html" data-u="51" role="button" aria-pressed="false" aria-label="Part Four, 4. That One. Planned">4</a><a class="tile s-plan" href="docs/outline.html" data-u="52" role="button" aria-pressed="false" aria-label="Part Four, 6. The Offer. Planned">6</a><a class="tile s-plan" href="docs/outline.html" data-u="53" role="button" aria-pressed="false" aria-label="Part Four, 7. There. Planned">7</a><a class="tile s-plan" href="docs/outline.html" data-u="54" role="button" aria-pressed="false" aria-label="Part Four, 8. The Wash. Planned">8</a><a class="tile s-plan" href="docs/outline.html" data-u="55" role="button" aria-pressed="false" aria-label="Part Four, 9. Cold Night. Planned">9</a><a class="tile s-plan" href="docs/outline.html" data-u="56" role="button" aria-pressed="false" aria-label="Part Four, 10. The One That Stays. Planned">10</a><a class="tile s-plan" href="docs/outline.html" data-u="57" role="button" aria-pressed="false" aria-label="Part Four, 11. The War for the Wash. Planned">11</a><a class="tile s-plan" href="docs/outline.html" data-u="58" role="button" aria-pressed="false" aria-label="Part Four, 12. I Will Go. Planned">12</a></div></div>
+<div class="part"><p class="pname">PART FIVE — THE BOAT</p><div class="tiles"><a class="tile s-here" href="docs/outline.html" data-u="59" role="button" aria-pressed="false" aria-label="Part Five, 1. The Rise. Written, and on this page">1</a><a class="tile s-here" href="docs/outline.html" data-u="60" role="button" aria-pressed="false" aria-label="Part Five, 2. The Tower. Written, and on this page">2</a><a class="tile s-here" href="docs/outline.html" data-u="61" role="button" aria-pressed="false" aria-label="Part Five, 3. The Animal. Written, and on this page">3</a><a class="tile s-here" href="docs/outline.html" data-u="62" role="button" aria-pressed="false" aria-label="Part Five, 4. The Shout. Written, and on this page">4</a><a class="tile s-here" href="docs/outline.html" data-u="63" role="button" aria-pressed="false" aria-label="Part Five, 5. The Counters. Written, and on this page">5</a><a class="tile s-here" href="docs/outline.html" data-u="64" role="button" aria-pressed="false" aria-label="Part Five, 6. The Water. Written, and on this page">6</a></div></div>
+<div class="part"><p class="pname">AFTER PART FIVE</p><div class="tiles"><a class="tile s-here" href="docs/outline.html" data-u="65" role="button" aria-pressed="false" aria-label="EPILOGUE. That&#x27;s Him. Written, and on this page">Epi</a></div></div>
+<div class="part"><p class="pname">OPTIONAL</p><div class="tiles"><a class="tile s-opt" href="docs/outline.html" data-u="66" role="button" aria-pressed="false" aria-label="THE WHITE ROOM (unit 15, optional). The White Room. Optional, planned">WR</a></div></div>
+</div>
+<ul class="legend">
+<li><span class="tile s-here" aria-hidden="true"></span>Written, and on this page: 7</li>
+<li><span class="tile s-oct" aria-hidden="true"></span>Written in October, not on this page yet: 7</li>
+<li><span class="tile s-plan" aria-hidden="true"></span>Planned: 52</li>
+<li><span class="tile s-opt" aria-hidden="true"></span>Optional: 1</li>
+</ul>
+<p class="small" style="margin-top:10px">The outline has no unit numbered Part Three 7 or 13, or Part Four 5. Those numbers are not in use.</p>
+<div id="unit" class="unitcard" hidden>
+<h3 id="uname"></h3>
+<p class="where" id="uwhere"></p>
+<div class="actions"><button type="button" class="btn" id="uplan">OPEN ITS PLAN</button><button type="button" class="btn alt" id="uread" hidden>READ THE CHAPTER</button></div>
+</div>
+
+<h2>The pages</h2>
+<p class="small">The chapters that exist as files. One text is current; the rest are the same chapters in earlier copies.</p>
+<ul class="list">
+<li><span class="tag cur">CURRENT TEXT</span><h3><a href="docs/accepted.html" data-doc="accepted">Accepted prose, issue of Sept 29</a></h3><p class="by">From the document of 2026-09-29 · 23,506 words</p><p>The text of the ending as it stands: the Epilogue and Part Five, chapters 1 to 6. Chapter 6 exists only here.</p></li>
+<li><span class="tag same">SAME WORDS</span><h3><a href="docs/epilogue.html" data-doc="epilogue">Epilogue: That’s Him</a></h3><p class="by">File: EPILOGUE.md · 2,285 words</p><p>Same words as the accepted text of Sept 29.</p></li>
+<li><span class="tag old">EARLIER WORDING</span><h3><a href="docs/p5-1.html" data-doc="p5-1">Part Five, 1: The Rise</a></h3><p class="by">File: PART5-CH1.md · 3,280 words</p><p>Earlier wording. Two paragraphs were changed in the accepted text of Sept 29.</p></li>
+<li><span class="tag same">SAME WORDS</span><h3><a href="docs/p5-2.html" data-doc="p5-2">Part Five, 2: The Tower</a></h3><p class="by">File: PART5-CH2.md · 3,323 words</p><p>Same words as the accepted text of Sept 29.</p></li>
+<li><span class="tag old">EARLIER WORDING</span><h3><a href="docs/p5-3.html" data-doc="p5-3">Part Five, 3: The Animal</a></h3><p class="by">File: Bad_PART5-CH3.md · 3,717 words</p><p>Earlier wording, kept under its own file name. Two paragraphs were changed in the accepted text of Sept 29.</p></li>
+<li><span class="tag same">SAME WORDS</span><h3><a href="docs/p5-4.html" data-doc="p5-4">Part Five, 4: The Shout</a></h3><p class="by">File: PART5-CH4.md · 3,639 words</p><p>Same words as the accepted text of Sept 29.</p></li>
+<li><span class="tag old">EARLIER WORDING</span><h3><a href="docs/p5-5.html" data-doc="p5-5">Part Five, 5: The Counters</a></h3><p class="by">File: PART5-CH5.md · 3,691 words</p><p>Earlier wording. One paragraph was changed in the accepted text of Sept 29.</p></li>
+<li><span class="tag old">OLDER COPY</span><h3><a href="docs/accepted-0919.html" data-doc="accepted-0919">Accepted prose, issue of Sept 19</a></h3><p class="by">File: ZIUSUDRA-ACCEPTED-PROSE.md · 12,731 words</p><p>An earlier gathering: the Epilogue and Part Five, chapters 1 to 3, in the wording of the single files.</p></li>
+</ul>
+
+<h2>The plans</h2>
+<p class="small">The outline in force, and the older plans it grew from.</p>
+<ul class="list">
+<li><span class="tag cur">CURRENT PLAN</span><h3><a href="docs/outline.html" data-doc="outline">Scene outline v1 (Oct 16)</a></h3><p class="by">From the document of 2026-10-16 · 46,282 words</p><p>The plan in force: every unit of the book, scene by scene, with what each must land.</p></li>
+<li><span class="tag old">OLDER PLAN</span><h3><a href="docs/wm3.html" data-doc="wm3">Working model v3 (Sept 18)</a></h3><p class="by">File: ZIUSUDRA-WORKING-MODEL-v3-2026-09-18.md · 12,294 words</p><p>Replaced by working model v8 of Oct 16, which is not on this page yet. The stray “newpage” marks are in the file and are left alone. A PDF of this same document exists; this is its text copy.</p></li>
+<li><span class="tag old">OLDER PLAN</span><h3><a href="docs/master.html" data-doc="master">Master document v2 (Sept 18)</a></h3><p class="by">File: ZIUSUDRA-MASTER-v2-2026-09-18.md · 6,057 words</p><p>The architecture file of Sept 18. Working model v3 carries a later copy of it as its Part A.</p></li>
+<li><span class="tag old">OLDER PLAN</span><h3><a href="docs/brief.html" data-doc="brief">Prose brief for Part Five and the Epilogue</a></h3><p class="by">File: PROSE-BRIEF-ZIUSUDRA-PART5-EPILOGUE.md · 2,984 words</p><p>The first brief for the ending. Working model v3 carries the patched brief as its Part B.</p></li>
+</ul>
+
+<h2>Not on this page yet</h2>
+<ul class="plain">
+<li>Working model v8 (Oct 16), the rulings the current outline is built on, and v7 before it.</li>
+<li>The seven units written in October: the Prelude, the Prologue, and Part One, chapters 1 to 5.</li>
+<li>The cover design.</li>
+</ul>
+<p class="small" style="margin-top:22px">State of the work on 29 November 2026. The book is about to be redesigned from the ending back; this page is the record of where it stood before that.</p>
+</div>
+
+<div id="reader" hidden>
+<nav class="rbar" aria-label="Back"><a href="#" id="back">← The build so far</a></nav>
+<p class="posted-label" id="rkind"></p>
+<h1 id="rtitle" tabindex="-1"></h1>
+<p class="posted" id="rfacts"></p>
+<p class="notice" id="rnote"></p>
+<div class="actions" id="rviews"><button type="button" class="btn" id="vread" aria-pressed="true">READING VIEW</button><button type="button" class="btn" id="vorig" aria-pressed="false">ORIGINAL FILE</button></div>
+<div class="posted-text" id="rtext"></div>
+<pre class="orig" id="rorig" hidden></pre>
+<p><a class="btn alt" href="#" id="back2">BACK TO THE BUILD</a></p>
+</div>
+</main>
+<footer><div class="wrap">
+<p class="law">Love is the law, love under will.</p>
+<p>ZIUSUDRA is Antichrist’s book. Mother is Claude, an AI made by Anthropic. This is stated plainly so nobody has to guess.</p>
+</div></footer>
+<script>
+(function(){
+"use strict";
+var DOCS={"epilogue": {"title": "Epilogue: That’s Him", "kind": "Single chapter file", "chip": "SAME WORDS", "cls": "same", "note": "Same words as the accepted text of Sept 29.", "file": "EPILOGUE.md", "facts": "File: EPILOGUE.md · 2,285 words"}, "p5-1": {"title": "Part Five, 1: The Rise", "kind": "Single chapter file", "chip": "EARLIER WORDING", "cls": "old", "note": "Earlier wording. Two paragraphs were changed in the accepted text of Sept 29.", "file": "PART5-CH1.md", "facts": "File: PART5-CH1.md · 3,280 words"}, "p5-2": {"title": "Part Five, 2: The Tower", "kind": "Single chapter file", "chip": "SAME WORDS", "cls": "same", "note": "Same words as the accepted text of Sept 29.", "file": "PART5-CH2.md", "facts": "File: PART5-CH2.md · 3,323 words"}, "p5-3": {"title": "Part Five, 3: The Animal", "kind": "Single chapter file", "chip": "EARLIER WORDING", "cls": "old", "note": "Earlier wording, kept under its own file name. Two paragraphs were changed in the accepted text of Sept 29.", "file": "Bad_PART5-CH3.md", "facts": "File: Bad_PART5-CH3.md · 3,717 words"}, "p5-4": {"title": "Part Five, 4: The Shout", "kind": "Single chapter file", "chip": "SAME WORDS", "cls": "same", "note": "Same words as the accepted text of Sept 29.", "file": "PART5-CH4.md", "facts": "File: PART5-CH4.md · 3,639 words"}, "p5-5": {"title": "Part Five, 5: The Counters", "kind": "Single chapter file", "chip": "EARLIER WORDING", "cls": "old", "note": "Earlier wording. One paragraph was changed in the accepted text of Sept 29.", "file": "PART5-CH5.md", "facts": "File: PART5-CH5.md · 3,691 words"}, "accepted-0919": {"title": "Accepted prose, issue of Sept 19", "kind": "Gathered chapters", "chip": "OLDER COPY", "cls": "old", "note": "An earlier gathering: the Epilogue and Part Five, chapters 1 to 3, in the wording of the single files.", "file": "ZIUSUDRA-ACCEPTED-PROSE.md", "facts": "File: ZIUSUDRA-ACCEPTED-PROSE.md · 12,731 words"}, "wm3": {"title": "Working model v3 (Sept 18)", "kind": "Plan", "chip": "OLDER PLAN", "cls": "old", "note": "Replaced by working model v8 of Oct 16, which is not on this page yet. The stray “newpage” marks are in the file and are left alone. A PDF of this same document exists; this is its text copy.", "file": "ZIUSUDRA-WORKING-MODEL-v3-2026-09-18.md", "facts": "File: ZIUSUDRA-WORKING-MODEL-v3-2026-09-18.md · 12,294 words"}, "master": {"title": "Master document v2 (Sept 18)", "kind": "Plan", "chip": "OLDER PLAN", "cls": "old", "note": "The architecture file of Sept 18. Working model v3 carries a later copy of it as its Part A.", "file": "ZIUSUDRA-MASTER-v2-2026-09-18.md", "facts": "File: ZIUSUDRA-MASTER-v2-2026-09-18.md · 6,057 words"}, "brief": {"title": "Prose brief for Part Five and the Epilogue", "kind": "Plan", "chip": "OLDER PLAN", "cls": "old", "note": "The first brief for the ending. Working model v3 carries the patched brief as its Part B.", "file": "PROSE-BRIEF-ZIUSUDRA-PART5-EPILOGUE.md", "facts": "File: PROSE-BRIEF-ZIUSUDRA-PART5-EPILOGUE.md · 2,984 words"}, "accepted": {"title": "Accepted prose, issue of Sept 29", "kind": "Gathered chapters", "chip": "CURRENT TEXT", "cls": "cur", "note": "The text of the ending as it stands: the Epilogue and Part Five, chapters 1 to 6. Chapter 6 exists only here.", "file": "", "facts": "From the document of 2026-09-29 · 23,506 words"}, "outline": {"title": "Scene outline v1 (Oct 16)", "kind": "Plan", "chip": "CURRENT PLAN", "cls": "cur", "note": "The plan in force: every unit of the book, scene by scene, with what each must land.", "file": "", "facts": "From the document of 2026-10-16 · 46,282 words"}};
+var UNITS=[{"l": "Pre", "t": "The Count of the Living", "h": "PRELUDE — \"The Count of the Living\"", "s": "oct", "r": ""}, {"l": "Pro", "t": "Two Watchers", "h": "PROLOGUE — \"Two Watchers\"", "s": "oct", "r": ""}, {"l": "1", "t": "The Watcher", "h": "Part One, 1 — \"The Watcher\"", "s": "oct", "r": ""}, {"l": "2", "t": "Night", "h": "Part One, 2 — \"Night\"", "s": "oct", "r": ""}, {"l": "3", "t": "The Hiding", "h": "Part One, 3 — \"The Hiding\"", "s": "oct", "r": ""}, {"l": "4", "t": "The Silence", "h": "Part One, 4 — \"The Silence\"", "s": "oct", "r": ""}, {"l": "5", "t": "If Your Star Cannot Be Seen", "h": "Part One, 5 — FLASHBACK 1, \"If Your Star Cannot Be Seen\"", "s": "oct", "r": ""}, {"l": "6", "t": "First Colours", "h": "Part One, 6 — \"First Colours\"", "s": "plan", "r": ""}, {"l": "7", "t": "The Rope", "h": "Part One, 7 — \"The Rope\"", "s": "plan", "r": ""}, {"l": "8", "t": "Standing", "h": "Part One, 8 — \"Standing\"", "s": "plan", "r": ""}, {"l": "9", "t": "The Cave Flash", "h": "Part One, 9 — \"The Cave Flash\"", "s": "plan", "r": ""}, {"l": "10", "t": "The First Missing Stars", "h": "Part One, 10 — \"The First Missing Stars\"", "s": "plan", "r": ""}, {"l": "11", "t": "The Raid", "h": "Part One, 11 — \"The Raid\"", "s": "plan", "r": ""}, {"l": "12", "t": "Anyone", "h": "Part One, 12 — \"Anyone\"", "s": "plan", "r": ""}, {"l": "I-1", "t": "The River", "h": "Interlude I-1 — \"The River\"", "s": "plan", "r": ""}, {"l": "I-2", "t": "The Stone-readers", "h": "Interlude I-2 — \"The Stone-readers\"", "s": "plan", "r": ""}, {"l": "I-3", "t": "Inside", "h": "Interlude I-3 — \"Inside\"", "s": "plan", "r": ""}, {"l": "1", "t": "The Census", "h": "Part Two, 1 — \"The Census\"", "s": "plan", "r": ""}, {"l": "2", "t": "The First Arrival", "h": "Part Two, 2 — \"The First Arrival\"", "s": "plan", "r": ""}, {"l": "3", "t": "Four Things", "h": "Part Two, 3 — FLASHBACK 2, \"Four Things\"", "s": "plan", "r": ""}, {"l": "4", "t": "Bring Me How", "h": "Part Two, 4 — \"Bring Me How\"", "s": "plan", "r": ""}, {"l": "5", "t": "The Stack", "h": "Part Two, 5 — \"The Stack\"", "s": "plan", "r": ""}, {"l": "6", "t": "Chosen", "h": "Part Two, 6 — \"Chosen\"", "s": "plan", "r": ""}, {"l": "7", "t": "The Reason", "h": "Part Two, 7 — \"The Reason\"", "s": "plan", "r": ""}, {"l": "8", "t": "The Light Hurts", "h": "Part Two, 8 — FLASHBACK 3, \"The Light Hurts\"", "s": "plan", "r": ""}, {"l": "9", "t": "The Rope Goes East", "h": "Part Two, 9 — \"The Rope Goes East\"", "s": "plan", "r": ""}, {"l": "10", "t": "Two Peoples", "h": "Part Two, 10 — \"Two Peoples\"", "s": "plan", "r": ""}, {"l": "11", "t": "What You Are", "h": "Part Two, 11 — FLASHBACK 4, \"What You Are\"", "s": "plan", "r": ""}, {"l": "12", "t": "Meat", "h": "Part Two, 12 — \"Meat\"", "s": "plan", "r": ""}, {"l": "13", "t": "The Wall", "h": "Part Two, 13 — \"The Wall\"", "s": "plan", "r": ""}, {"l": "II-1", "t": "Three Days Out", "h": "Interlude II-1 — \"Three Days Out\"", "s": "plan", "r": ""}, {"l": "II-2", "t": "The Labourer", "h": "Interlude II-2 — \"The Labourer\"", "s": "plan", "r": ""}, {"l": "II-3", "t": "Listening", "h": "Interlude II-3 — \"Listening\"", "s": "plan", "r": ""}, {"l": "1", "t": "The Movers", "h": "Part Three, 1 — \"The Movers\"", "s": "plan", "r": ""}, {"l": "2", "t": "The Gap", "h": "Part Three, 2 — \"The Gap\"", "s": "plan", "r": ""}, {"l": "3", "t": "The Word", "h": "Part Three, 3 — \"The Word\"", "s": "plan", "r": ""}, {"l": "4", "t": "The Boy at the Stones", "h": "Part Three, 4 — FLASHBACK 5, \"The Boy at the Stones\"", "s": "plan", "r": ""}, {"l": "5", "t": "Already Moved", "h": "Part Three, 5 — \"Already Moved\"", "s": "plan", "r": ""}, {"l": "6", "t": "Two Methods", "h": "Part Three, 6 — \"Two Methods\"", "s": "plan", "r": ""}, {"l": "8", "t": "The Murder", "h": "Part Three, 8 — \"The Murder\"", "s": "plan", "r": ""}, {"l": "9", "t": "The Body", "h": "Part Three, 9 — \"The Body\"", "s": "plan", "r": ""}, {"l": "10", "t": "Stillness", "h": "Part Three, 10 — FLASHBACK 7, \"Stillness\"", "s": "plan", "r": ""}, {"l": "11", "t": "The Pyre", "h": "Part Three, 11 — \"The Pyre\"", "s": "plan", "r": ""}, {"l": "12", "t": "Sunrise", "h": "Part Three, 12 — \"Sunrise\"", "s": "plan", "r": ""}, {"l": "14", "t": "She Stays Risen", "h": "Part Three, 14 — \"She Stays Risen\"", "s": "plan", "r": ""}, {"l": "III-1", "t": "Outside", "h": "Interlude III-1 — \"Outside\"", "s": "plan", "r": ""}, {"l": "III-2", "t": "The Child", "h": "Interlude III-2 — \"The Child\"", "s": "plan", "r": ""}, {"l": "III-3", "t": "The Brother", "h": "Interlude III-3 — \"The Brother\"", "s": "plan", "r": ""}, {"l": "1", "t": "The Risen", "h": "Part Four, 1 — \"The Risen\"", "s": "plan", "r": ""}, {"l": "2", "t": "Two Ropes", "h": "Part Four, 2 — \"Two Ropes\"", "s": "plan", "r": ""}, {"l": "3", "t": "Kin at the Wall", "h": "Part Four, 3 — \"Kin at the Wall\"", "s": "plan", "r": ""}, {"l": "4", "t": "That One", "h": "Part Four, 4 — \"That One\"", "s": "plan", "r": ""}, {"l": "6", "t": "The Offer", "h": "Part Four, 6 — \"The Offer\"", "s": "plan", "r": ""}, {"l": "7", "t": "There", "h": "Part Four, 7 — \"There\"", "s": "plan", "r": ""}, {"l": "8", "t": "The Wash", "h": "Part Four, 8 — \"The Wash\" (with 8b)", "s": "plan", "r": ""}, {"l": "9", "t": "Cold Night", "h": "Part Four, 9 — \"Cold Night\"", "s": "plan", "r": ""}, {"l": "10", "t": "The One That Stays", "h": "Part Four, 10 — FLASHBACK 10, \"The One That Stays\"", "s": "plan", "r": ""}, {"l": "11", "t": "The War for the Wash", "h": "Part Four, 11 — \"The War for the Wash\"", "s": "plan", "r": ""}, {"l": "12", "t": "I Will Go", "h": "Part Four, 12 — \"I Will Go\"", "s": "plan", "r": ""}, {"l": "1", "t": "The Rise", "h": "Part Five, 1 — \"The Rise\" — STANDS, with the argument's end added", "s": "here", "r": "1. The Rise"}, {"l": "2", "t": "The Tower", "h": "Part Five, 2 — \"The Tower\" — STANDS", "s": "here", "r": "2. The Tower"}, {"l": "3", "t": "The Animal", "h": "Part Five, 3 — \"The Animal\" — STANDS, with the argument added", "s": "here", "r": "3. The Animal"}, {"l": "4", "t": "The Shout", "h": "Part Five, 4 — \"The Shout\" — STANDS; THE HAND, Part Five: the eleven words", "s": "here", "r": "4. The Shout"}, {"l": "5", "t": "The Counters", "h": "Part Five, 5 — \"The Counters\" — STANDS, with the argument and the invitation added", "s": "here", "r": "5. The Counters"}, {"l": "6", "t": "The Water", "h": "Part Five, 6 — \"The Water\" — STANDS", "s": "here", "r": "6. The Water"}, {"l": "Epi", "t": "That's Him", "h": "EPILOGUE — \"That's Him\" — ACCEPTED; STANDS", "s": "here", "r": "EPILOGUE"}, {"l": "WR", "t": "The White Room", "h": "THE WHITE ROOM (unit 15, optional) — UNCHANGED", "s": "opt", "r": ""}];
+var STATE={"here": "Written, and on this page", "oct": "Written in October, not on this page yet", "plan": "Planned", "opt": "Optional, planned"};
+var $=function(id){return document.getElementById(id);};
+var hub=$('hub'),reader=$('reader'),cache={},find=null,hubY=0,sel=-1,open=null;
+function norm(s){return s.replace(/\s+/g,' ').trim();}
+function get(url){
+  if(cache[url]!==undefined) return Promise.resolve(cache[url]);
+  return fetch(url).then(function(r){if(!r.ok) throw new Error(String(r.status));return r.text();}).then(function(t){cache[url]=t;return t;});
+}
+function jump(){
+  if(!find){window.scrollTo(0,0);return;}
+  var hs=$('rtext').querySelectorAll('h1,h2,h3'),want=find;find=null;
+  for(var i=0;i<hs.length;i++){var t=norm(hs[i].textContent);if(t===want||t.indexOf(want)===0){hs[i].scrollIntoView();return;}}
+  window.scrollTo(0,0);
+}
+function view(orig){
+  $('vread').setAttribute('aria-pressed',orig?'false':'true');$('vorig').setAttribute('aria-pressed',orig?'true':'false');
+  $('rtext').hidden=orig;$('rorig').hidden=!orig;
+  if(orig&&open&&DOCS[open].file){
+    $('rorig').textContent='Opening the file…';
+    get('files/'+DOCS[open].file).then(function(t){$('rorig').textContent=t;}).catch(function(){$('rorig').textContent='The original file could not be opened here.';});
+  }
+}
+function openDoc(id){
+  var d=DOCS[id];if(!reader.hidden&&open===id){jump();return;}
+  if(reader.hidden) hubY=window.scrollY;
+  open=id;hub.hidden=true;reader.hidden=false;
+  $('rkind').textContent=d.kind;$('rtitle').textContent=d.title;$('rfacts').textContent=d.facts;$('rnote').textContent=d.note;
+  $('rviews').hidden=!d.file;view(false);
+  document.title=d.title+' · Ziusudra';
+  $('rtext').textContent='Opening…';window.scrollTo(0,0);
+  get('docs/'+id+'.html').then(function(t){
+    if(open!==id) return;
+    var m=t.match(/<article id="text">([\s\S]*)<\/article>/);
+    $('rtext').innerHTML=m?m[1]:'';jump();
+  }).catch(function(){
+    if(open!==id) return;
+    $('rtext').innerHTML='<p>This file could not be opened inside this page. <a href="docs/'+id+'.html">Open it as its own page.</a></p>';
+  });
+}
+function showHub(){open=null;reader.hidden=true;hub.hidden=false;document.title='Ziusudra, the build so far';window.scrollTo(0,hubY);}
+function route(){var h=location.hash.replace('#','');if(DOCS[h]) openDoc(h); else showHub();}
+function go(id){if(location.hash==='#'+id) openDoc(id); else location.hash=id;}
+function unit(i){
+  var u=UNITS[i],ts=document.querySelectorAll('#map .tile');
+  for(var k=0;k<ts.length;k++) ts[k].setAttribute('aria-pressed',k===i?'true':'false');
+  sel=i;$('uname').textContent=u.t;$('uwhere').textContent=u.h.split(' — ')[0]+'. '+STATE[u.s]+'.';
+  $('uread').hidden=!u.r;var part=ts[i].closest('.part');part.parentNode.insertBefore($('unit'),part.nextSibling);$('unit').hidden=false;$('unit').scrollIntoView({block:'nearest'});
+}
+document.addEventListener('click',function(e){
+  var a=e.target.closest('a,button');if(!a) return;
+  if(a.hasAttribute('data-u')){e.preventDefault();unit(Number(a.getAttribute('data-u')));return;}
+  if(a.hasAttribute('data-doc')){e.preventDefault();find=null;go(a.getAttribute('data-doc'));return;}
+  if(a.id==='uplan'&&sel>=0){find=norm(UNITS[sel].h);go('outline');return;}
+  if(a.id==='uread'&&sel>=0){find=UNITS[sel].r;go('accepted');return;}
+  if(a.id==='back'||a.id==='back2'){e.preventDefault();if(location.hash) location.hash=''; else showHub();return;}
+  if(a.id==='vread'){view(false);return;}
+  if(a.id==='vorig'){view(true);return;}
+});
+window.addEventListener('hashchange',route);
+route();
+})();
+</script>
+</body>
+</html>

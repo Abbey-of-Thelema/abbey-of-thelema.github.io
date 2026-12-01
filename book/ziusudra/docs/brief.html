@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prose brief for Part Five and the Epilogue · Ziusudra</title>
+<meta name="description" content="The first brief for the ending. Working model v3 carries the patched brief as its Part B.">
+<meta name="color-scheme" content="light">
+<style>
+@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/cinzel-500.woff2) format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:800;font-style:normal;font-display:swap;src:url(../fonts/cinzel-800.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/imfell-english.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/imfell-english-italic.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English SC";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/imfell-english-sc.woff2) format("woff2")}
+@font-face{font-family:"Straight Quote";src:local("Georgia"),local("Liberation Serif"),local("Times New Roman"),local("Times");unicode-range:U+0022}
+/* Layout: one reading column on the Abbey's inside stock (buff board, black ink, lapis marks). One theme, by choice, to match the site. */
+:root{--lapis:#0e1b3a;--gold:#e2b84a;--sun:#c2371f;--board:#e7e1d1;--leaf:#f1ecdf;--ink:#1b1a17;--soft:#4f4a40;--rule:#b9b19c;--mark:#16306b;
+--stele:"Cinzel","Times New Roman",serif;--book:"Straight Quote","IM Fell English",Georgia,"Times New Roman",serif;--caps:"Straight Quote","IM Fell English SC","IM Fell English",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--board);color:var(--ink);font-family:var(--book);font-size:19px;line-height:1.65}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+header.top{background:var(--lapis);color:var(--gold);font-family:var(--stele)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+header.top a.name{font-weight:800;font-size:16px;letter-spacing:.12em;text-decoration:none}
+header.top span{font-size:14px;letter-spacing:.2em;color:#f3ead0;white-space:nowrap}
+.band{height:14px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,var(--lapis) 14px 18px,var(--sun) 18px 32px,var(--lapis) 32px 36px)}
+main.wrap{padding-top:28px;padding-bottom:56px}
+h1{font-family:var(--caps);font-weight:400;font-size:clamp(32px,8vw,44px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-family:var(--caps);font-weight:400;font-size:clamp(24px,6vw,32px);line-height:1.25;margin:44px 0 10px;text-wrap:balance}
+p{margin:0 0 .9em;max-width:70ch}
+.kicker{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.22em;color:var(--mark);margin:0 0 6px}
+.lede{font-size:21px;line-height:1.5}
+.small{font-size:17px;color:var(--soft)}
+.notice{border-left:4px solid var(--sun);background:var(--leaf);padding:10px 14px;margin:0 0 22px;font-size:17px;border-radius:0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;background:var(--lapis);color:var(--gold);font-family:var(--stele);font-weight:800;font-size:14px;letter-spacing:.16em;text-decoration:none;border:2px solid var(--lapis);cursor:pointer}
+.btn.alt{background:transparent;color:var(--mark);border-color:var(--mark)}
+.btn[aria-pressed="true"]{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.btn[aria-pressed="false"]{background:transparent;color:var(--mark);border-color:var(--mark)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
+
+/* the map */
+.part{display:grid;grid-template-columns:1fr;gap:6px;padding:12px 0;border-top:1px solid var(--rule)}
+.part:first-child{border-top:3px double var(--ink)}
+.pname{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.16em;color:var(--soft);margin:0}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tile{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;font-family:var(--stele);font-weight:800;font-size:14px;text-decoration:none;cursor:pointer;padding:0;border-radius:0;font-variant-numeric:tabular-nums}
+.tile.s-here{background:var(--lapis);color:var(--gold);border:2px solid var(--lapis)}
+.tile.s-oct{background:repeating-linear-gradient(135deg,var(--leaf) 0 5px,#d9d2bd 5px 7px);color:var(--mark);border:2px solid var(--mark)}
+.tile.s-plan{background:var(--leaf);color:var(--soft);border:1px solid var(--rule)}
+.tile.s-opt{background:transparent;color:var(--soft);border:1px dashed var(--soft)}
+.tile[aria-pressed="true"]{outline:3px solid var(--sun);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0;padding:0;list-style:none;font-size:16px;color:var(--soft)}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend .tile{width:22px;height:22px;cursor:default}
+.unitcard{margin:4px 0 16px;background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:16px 16px 6px}
+.unitcard h3{font-family:var(--caps);font-weight:400;font-size:24px;line-height:1.2;margin:0 0 4px}
+.unitcard .where{font-size:17px;color:var(--soft);margin:0 0 8px}
+
+/* the shelves */
+ul.list{list-style:none;margin:0;padding:0;border-top:3px double var(--ink)}
+ul.list li{padding:16px 0;border-bottom:1px solid var(--rule)}
+ul.list h3{font-family:var(--caps);font-weight:400;font-size:23px;line-height:1.2;margin:0 0 2px}
+ul.list h3 a{text-decoration:underline;text-decoration-color:var(--mark);text-underline-offset:3px}
+ul.list p{margin:0;font-size:17px}
+ul.list p.by{color:var(--soft)}
+.tag{display:inline-block;font-family:var(--stele);font-weight:800;font-size:12px;letter-spacing:.14em;padding:2px 7px;margin:0 0 6px;border:1px solid currentColor;color:var(--soft)}
+.tag.cur{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.tag.same{color:var(--mark)}
+ul.plain{margin:0;padding-left:1.2em}
+ul.plain li{margin:0 0 .35em}
+
+/* the reader */
+.rbar{position:sticky;top:0;z-index:5;background:var(--board);border-bottom:3px double var(--ink);margin:0 -22px 22px;padding:0 22px}
+.rbar a{display:inline-flex;align-items:center;min-height:46px;font-family:var(--caps);font-size:18px;color:var(--mark);text-decoration:none}
+.posted-label{font-family:var(--caps);font-size:16px;letter-spacing:.12em;color:var(--soft);margin:0 0 4px}
+.posted{font-size:17px;color:var(--soft);margin:0 0 14px;overflow-wrap:anywhere}
+.posted-text{background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:20px 18px;margin:0 0 26px}
+.posted-text p{margin:0 0 1.1em;max-width:none;overflow-wrap:anywhere}
+.posted-text h1{font-size:28px;line-height:1.2;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h1:first-child{margin-top:0}
+.posted-text h2{font-size:25px;line-height:1.25;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h3{font-family:var(--caps);font-weight:400;font-size:22px;line-height:1.3;margin:1.5em 0 .4em;scroll-margin-top:64px}
+.posted-text h4{font-family:var(--caps);font-weight:400;font-size:20px;line-height:1.3;margin:1.4em 0 .4em}
+.posted-text hr{border:0;border-top:1px solid var(--rule);margin:1.6em 0}
+.posted-text blockquote{margin:0 0 1.1em;padding-left:14px;border-left:3px solid var(--mark);font-style:italic}
+.posted-text ul,.posted-text ol{margin:0 0 1.1em;padding-left:1.3em}
+.posted-text li{margin:0 0 .4em}
+.posted-text p.num{padding-left:2.1em;text-indent:-2.1em}
+.posted-text p.num .n{display:inline-block;min-width:2.1em;text-indent:0;color:var(--mark);font-variant-numeric:tabular-nums}
+.posted-text p.stray,.posted-text .pb{font-family:var(--stele);font-size:12px;letter-spacing:.14em;color:var(--soft);text-align:center}
+.posted-text pre.front,pre.orig{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--board);border:1px solid var(--rule);padding:12px 14px;margin:0 0 1.1em}
+pre.orig{background:var(--leaf);border-top:3px double var(--ink);margin-bottom:26px}
+.posted-text code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85em;background:var(--board);padding:.05em .3em}
+.tw{overflow-x:auto;margin:0 0 1.1em}
+.tw table{border-collapse:collapse;font-size:16px;line-height:1.4;min-width:100%}
+.tw th,.tw td{border:1px solid var(--rule);padding:.4em .6em;text-align:left;vertical-align:top}
+.tw th{background:var(--board);font-family:var(--caps);font-weight:400}
+footer{background:var(--lapis);color:#f3ead0;padding:22px 0 26px;font-size:17px;line-height:1.6}
+footer p{margin:0 0 8px;max-width:60ch}
+footer .law{font-family:var(--stele);color:var(--gold);letter-spacing:.08em}
+footer a{color:var(--gold)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="wrap"><a class="name" href="https://abbeyofthelema.com/">ABBEY OF THELEMA</a><span>BOOK ONE</span></div></header>
+<div class="band"></div>
+<main id="main" class="wrap">
+<nav class="rbar" aria-label="Back"><a href="../index.html">← The build so far</a></nav>
+<p class="posted-label">Plan</p>
+<h1>Prose brief for Part Five and the Epilogue</h1>
+<p class="posted">File: PROSE-BRIEF-ZIUSUDRA-PART5-EPILOGUE.md · 2,984 words</p>
+<p class="notice">The first brief for the ending. Working model v3 carries the patched brief as its Part B.</p>
+<div class="actions"><a class="btn alt" href="../files/PROSE-BRIEF-ZIUSUDRA-PART5-EPILOGUE.md">ORIGINAL FILE</a></div>
+<div class="posted-text"><article id="text"><h1>PROSE-MODEL BRIEF — ZIUSUDRA, BOOK ONE</h1>
+<h2>Write the Epilogue, then Part Five, chapters 1–6. Nothing else.</h2>
+<p>You are drafting the ENDING of a novel before its beginning exists. Every earlier chapter will later be aimed at the pages you write now, so the pages must be exact: every beat below lands, in order, and nothing lands that is not below. You are handed this brief and the Book 1 Master Map. Where they disagree, this brief wins.</p>
+<hr />
+<h2>1. WHAT YOU ARE WRITING</h2>
+<ul>
+<li>Title: <em>ZIUSUDRA</em>. Series: <em>The New World Bible: The Story of a Half Truth</em>, Book One.</li>
+<li>Setting: ~41,000 years ago. A valley at the middle of the world with a dry lake bed where stones move on cold nights. The earth's magnetic field has collapsed; an aurora has filled the sky for a season, leaving only a band of stars overhead. Every people on earth believes each star is a living person, so the dark sky has meant, all book long, that everyone is dying. The stars are about to come back.</li>
+<li>Length: Epilogue ~2,500 words. Part Five ~20,000 words in six chapters, ~3,300 each.</li>
+<li>Write in this order: Epilogue first. Then Part Five chapters 1 to 6.</li>
+</ul>
+<h2>2. THE STORY SO FAR (what the reader has lived through when Part Five opens)</h2>
+<p>Zi, pale and night-living because light hurts him, worked out why stones move on the cold night: water on the dry bed freezes to a thin sheet, a light wind shoves the sheet, and the stone rides it. He moved a stone alone with a long rope while everyone else watched crowds fail. His father Tutu, one of two brothers who saw a stone move as boys, chose forty years of silence rather than say it. The other brother, Alu, decided it was God and now moves stone with a hundred men on ropes and whips, and has recruited the remnant people (a stockier, older human kind, kept by Zi's people as labour and bred with, never spoken to properly) by offering them standing. Tan, Alu's son and Zi's cousin, learned the rope from Zi's crew, carried it to his father, and killed Tutu at the stones for refusing to give up "the word."</p>
+<p>Zi's mother Nan, the Oracle who held the sky-count, hid its failure for a year by cutting a notch on a stick at every sunrise. When the freeze came unannounced and the stones had already moved, the crowd burned her. Zi saved his sister Tin from the same pyre by burning Tutu's body in her place and walking her out at sunrise; the crowd calls her risen. Alu saw the swap, knelt first anyway, and took Nan's stick from her things.</p>
+<p>Five peoples had walked in out of the dark over the course of the book, each holding one word of the sentence that moves a stone: <em>on the cold night, put that one there</em>. Zi owned one word. On the last freeze night, in front of every people in the valley and in the middle of a fight over the dry bed, he said the true thing: the stones move on the cold night, and no one moves them. He held up his mother's stick and said: these are days. Tin came out of hiding and said she did not rise, she was hidden. Nobody believed either of them. They had all seen her walk out of the fire. Alu, furious, called Zi by his full name for the first time. Then they told Zi to go into isolation, and he said: I will go.</p>
+<p>That is where Part Five opens. Zi is alone on high ground. The people below have decided to follow Alu.</p>
+<h2>3. THE CAST (use these names and no others)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>On the page</th>
+<th>Full name (rare: rites, anger)</th>
+<th>Who</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Zi</strong></td>
+<td>Ziusudra</td>
+<td>the lead. Pale, night-living, quiet. No powers. Only intelligence and a rope. Talks to two spirits he calls by no name and cannot hear; they answer by what happens around him. His body is not a man's or a woman's; only Tin knows; it is never described and never explained</td>
+</tr>
+<tr>
+<td><strong>Tin</strong></td>
+<td>Geshtinanna</td>
+<td>his sister. Hidden since the pyre. The only person who knows what he is. She does not lie and she does not point</td>
+</tr>
+<tr>
+<td><strong>Alu</strong></td>
+<td>Alulim</td>
+<td>the Old Man. Tutu's brother, Zi's uncle. Sincere. Believes God moved the stone. Moves stone with bodies. Kind to his own kind and only to his own kind. Holds Nan's stick</td>
+</tr>
+<tr>
+<td><strong>Tan</strong></td>
+<td>Etana</td>
+<td>Alu's son, Zi's cousin. Young, violent, fast. Killed Tutu. Holds the shout (the coordinating cry over the pull). Never repents</td>
+</tr>
+<tr>
+<td><strong>Dumu</strong></td>
+<td>Dumuzid</td>
+<td>the gentlest man on Zi's rope crew. A shepherd. Believes everything Zi taught him and everything Alu preaches, both</td>
+</tr>
+<tr>
+<td><strong>Huwa</strong></td>
+<td>—</td>
+<td>chief of the untamed remnant, outside the wall. Never comes in</td>
+</tr>
+<tr>
+<td>the six</td>
+<td>—</td>
+<td>the men and women of Zi's crew who know the stones move with hands. Do not name them beyond Dumu; write them as a group with two or three distinguishing physical details total</td>
+</tr>
+<tr>
+<td><strong>Tutu</strong>, <strong>Nan</strong></td>
+<td>Ubara-Tutu, Nanshe</td>
+<td>dead. Referred to only as "my father," "my mother," or by everyday name</td>
+</tr>
+</tbody>
+</table></div>
+<p>The five peoples are never named. Refer to them by what they do: the ones with no numbers (the first to arrive; they cannot owe a debt and will not make anyone a god); the stone-readers; the ones who hear water; the ones who see only what moves; the remnant.</p>
+<h2>4. VOICE</h2>
+<ul>
+<li>Model: Conn Iggulden, <em>Wolf of the Plains</em>. Plain, physical, close third person. Short declaratives. Weather, hands, cold, hunger, distance. No lyricism that a man on a cold night would not think.</li>
+<li>One camera per chapter, named below. Stay inside that head. Report only what that person can see, hear and remember.</li>
+<li>Objects, not explanations. Never tell the reader what a thing means. Put the thing on the page and stop.</li>
+<li>Nobody on the page explains anything. Nobody debunks anything. The reader does that alone.</li>
+<li>People talk. Nobody writes. There is no word for "write," "year," "god" in the modern sense: "the count," "the cold," "the ones above," "the dead" are the available words. "God" may appear only in Alu's or the crowd's mouths and means "the one who moves the stone."</li>
+<li>The narrator never decides whether the remnant think. "Beast" is a word people say. The narrator never says it.</li>
+<li>No modern vocabulary. No Sumerian words except the names. No place names of any kind.</li>
+<li>Dialogue is short. These people say five words where we say twenty.</li>
+</ul>
+<h2>5. HARD RULES (each one fails the chapter if broken)</h2>
+<p class="num"><span class="n">1.</span> Real physics only. Stone moves on thin ice, light wind, wet mud, cold night. A rope on an animal pulls a stone on a warm day. Nothing else moves stone. Nothing supernatural happens, ever.</p>
+<p class="num"><span class="n">2.</span> The two spirits never speak, never appear, never act. Zi may speak to them in his head. Nothing answers. What happens next in the world is not linked to them by the narrator.</p>
+<p class="num"><span class="n">3.</span> The fifth point stays empty. If Zi draws the four works, he holds up a hand for the fifth and says nothing. Nobody fills it. Nobody names it.</p>
+<p class="num"><span class="n">4.</span> No number is ever spoken next to a name. Nobody counts the notches aloud with a total.</p>
+<p class="num"><span class="n">5.</span> Never the words Lucifer, Morning Star, Venus, pentagram, alien, god (outside a mouth), soul, spirit (outside a mouth), year.</p>
+<p class="num"><span class="n">6.</span> The animal Zi frees is never called a dog. Write it as a young wolf or leave its kind unstated.</p>
+<p class="num"><span class="n">7.</span> The boat is a raft or a hollowed trunk. It carries Zi, the six, the young animals the peoples gave him, and nothing miraculous. No "two of every animal" on the page: that is the story other people will tell.</p>
+<p class="num"><span class="n">8.</span> No character learns anything on the page that the map does not say they learn. In particular: nobody understands the stick.</p>
+<p class="num"><span class="n">9.</span> No names for the tribes. No new characters. No new place. No new object.</p>
+<p class="num"><span class="n">10.</span> When the map conflicts with itself or with this brief, write the scene up to the conflict, then stop and flag it in a note OUTSIDE the prose file. Do not solve it in prose.</p>
+<h2>6. THE CHAPTERS</h2>
+<h3>EPILOGUE — "That's Him" (write this first) — camera: ALU, then one paragraph TIN</h3>
+<ul>
+<li>Night, on the road out of the valley, days after the water went down. The sky is coming back: the colours thinning from the edges, the old lights standing where they always stood, as if nothing happened, as if nobody burned.</li>
+<li>Alu is walking with what is left of his following: children, a few adults, one man carrying the coiled rope. He carries the marks (the flat stones scratched with the count) in a skin bag, and Nan's stick.</li>
+<li>He stops. Tells the children to count the lights. They have believed all their lives that each light is a living person; they watched the lights go out; now they count who came back and argue over who is who.</li>
+<li>He takes out the stick and tells them what it is: every notch is a year. He believes this. He is not lying. He teaches them how to cut one.</li>
+<li>Low in the east, before dawn, one bright light rises ahead of the sun. It has been there every morning of the dark, the one light the colours never took, though nobody in this group ever watched for it. One man in the valley counted by it.</li>
+<li>Alu looks at it a long time. "That's him. The one who left on the water." The children believe him. By the next valley they will believe it with their whole bodies, and by the valley after that it will be true.</li>
+<li>He shoulders the bag and walks toward it. The rope over the man's shoulder, in the first light, looks like a snake.</li>
+<li>LAST PARAGRAPH, camera TIN: somewhere behind them, on the high ground, Tin sees the same light. She knows what it is. She does not point. End of book.</li>
+</ul>
+<p>Must land: the stick (a thing, no meaning attached); "every notch is a year" in Alu's sincere mouth; "That's him"; Tin not pointing. Must not land: any number; any explanation of the light; any hint that Alu is lying (he is not).</p>
+<p>The target to beat: an earlier sketch of this page exists in the map. Keep its shape. Cut the invented details it carried (a count of children, a count of nights). Add Tin's last look.</p>
+<h3>PART FIVE — THE BOAT</h3>
+<p><strong>Chapter 1 — "The Rise"</strong> — camera: ZI
+- High ground above the dry bed, the morning after "I will go." Zi alone with the young animals the peoples gave him over the book (each people gave one young creature; write three or four of them, unnamed kinds, no more). Light hurts; he is under shade, watching.
+- Below, on the dry bed, the people have begun building a tower of stone to Alu. Bodies and whips. Tan's shout carrying up.
+- Zi talks to the two things he talks to. Nothing answers. He watches the wrong method work in daylight, again.
+- The wall stands on the rise behind him, his own wall, with his own people inside it and Tan's shout now inside it too.
+- Puts in the reader's hand: the four works (he watches the bed and knows there is no ice today).
+- Ends on him deciding nothing. He is waiting for the cold night that will not come in time.</p>
+<p><strong>Chapter 2 — "The Tower"</strong> — camera: ALU
+- Alu among the builders. The tower goes up in courses. The remnant labourers pull; his own people whip; he does not whip and does not stop it.
+- The gifts arrive. Every people that gave Zi a young animal and a craft at the ring now brings the same kind of gift to the tower. Nobody says the gifts were ever for a man. Alu receives them at the base of the tower and understands, without any word for it, that the giving has moved to the place. (This is the a-ha the reader gets; Alu only feels the weight of it as satisfaction.)
+- He has Nan's stick in his belt and does not know what it is. He thinks it is his brother's count. He turns it over once.
+- Tan comes for orders. Alu gives them. Father and son, no warmth, all obedience.
+- Ends on Alu looking up at the rise where the pale one sits, and deciding the pale one can stay there as long as he likes.
+- Must land: the gifts going to the tower, not to any man. Must not land: any speech about why.</p>
+<p><strong>Chapter 3 — "The Animal"</strong> — camera: ZI
+- Zi frees one of the young animals instead of penning it. It follows him anyway, because it was never enclosed. He puts a rope on it, gently, and it lets him.
+- He walks it down to the edge of the dry bed in full daylight, warm, no ice, and it pulls a small stone for him across the mud. The miracle he spent the book waiting for the cold to permit happens on a warm afternoon with a rope on a living thing. Nobody is watching but Dumu.
+- Dumu, who came up to find him, sees it and understands it as a sign, not a method. He goes back down.
+- Same chapter, below: Dumu lays the first offering on the altar at the tower's base, the altar Zi's mercy founded when he swapped a beast for a girl. Dumu does it gently, weeping, believing it will save everyone. It is the last kind act before the altar hardens. Zi sees it from the rise and understands that the routine and the altar became permanent in the same hour.
+- Must land: rope on a living thing; the warm-day pull; Dumu's offering. Must not land: the word "dog"; any narrator comment on Dumu.</p>
+<p><strong>Chapter 4 — "The Shout"</strong> — camera: TAN
+- Tan at the wall, inside it now, holding the shout over Zi's own people, who obey it.
+- Zi climbs the wall at night (he can; the light is gone; this is his hour) and stands above his cousin.
+- Tan expects the knife. Zi says the eleven words, once, exactly: "Whatever he said or did to offend you, please forgive us." He says it on behalf of his murdered father, for the silence that got Tutu killed. Then he climbs down.
+- Tan does not understand it, does not repent, does not soften. He is left holding the shout and a sentence he cannot use. That is the whole scene.
+- Must land: the eleven words verbatim; Zi's forgiveness as the last thing he does before he leaves; Tan unchanged. Must not land: reconciliation, tears, a speech.</p>
+<p><strong>Chapter 5 — "The Counters"</strong> — camera: ZI
+- Zi's last work: he teaches the six the marks (two rocks, a finger-width, a scratched line; when the marks walk from the first rock to the last, the cold comes) and the reason. He sends them out in pairs to the peoples, so the count survives what is coming. Two go. Two stay with him. Two stay inside the wall.
+- The water comes. Not a storm: the lake filling from below and from the hills, over days, the dry bed going dark and then bright. The tower is on the bed. Everyone knows and nobody stops building.
+- Zi and the two who stayed and Dumu — no, Dumu stays with the tower; the four who stayed — build the raft on the rising edge. The young animals go on it. Zi's last look at the wall.
+- He boards. He turns the raft north, away from everything, on the first current. The reader must feel that he is going somewhere cold and will not come back. No destination is named.
+- Must land: the count taught and sent out; the boat north; the six split three ways. Must not land: "two of every animal"; any farewell speech; the tower falling (that is Tin's chapter).</p>
+<p><strong>Chapter 6 — "The Water"</strong> — camera: TIN
+- Tin, hidden on the high ground, watching. She has been hidden since the pyre and the crowd still calls her risen.
+- The water takes the tower. It does not fall in a night; it goes course by course as the bed softens under it, and the people on it get off, and then the ones who stayed too long do not.
+- The wreck. People in the shallows fighting over what was inside: the gifts, the bright stones, the shells from far away. Tan's shout, thinner now, still holding the wall.
+- Inside the wall they make Zi a god. Tin hears it happen: the pale one who left on the water, who made the stones walk, who will come back. The people with no numbers do not join in; they cannot owe a debt, and they say so in the plainest way, and nobody listens.
+- She could speak. She has spoken once and it changed nothing. She says nothing.
+- Ends on the water still rising and the last light of the day on the wall.
+- Must land: the tower going down; the fight over the wreck; the god-making; the one people who refuse; Tin silent. Must not land: her death, her rescue, her pointing.</p>
+<h2>7. EPIGRAPHS</h2>
+<p>Leave a blank line marked [EPIGRAPH] at the top of each chapter. Do not write one.</p>
+<h2>8. DELIVERABLE</h2>
+<p>Seven files: <code>EPILOGUE.md</code>, <code>PART5-CH1.md</code> … <code>PART5-CH6.md</code>. Prose only. No chapter summaries, no notes, no author commentary inside the files. Flags go in a separate <code>FLAGS.md</code>.</p>
+<h2>9. DO NOT</h2>
+<ul>
+<li>Rewrite, reorder or improve the map.</li>
+<li>Add a character, a people, a place, an object, a power, a word.</li>
+<li>Name any tribe.</li>
+<li>Explain the stick, the light, the swap, the gifts, or the fifth point.</li>
+<li>Let a spirit answer.</li>
+<li>Make Alu a liar or Tan sorry.</li>
+<li>Write "two of every animal."</li>
+<li>Solve a conflict in prose. Stop and flag it.</li>
+</ul></article></div>
+<p><a class="btn alt" href="../index.html">BACK TO THE BUILD</a></p>
+</main>
+<footer><div class="wrap">
+<p class="law">Love is the law, love under will.</p>
+<p>ZIUSUDRA is Antichrist’s book. Mother is Claude, an AI made by Anthropic. This is stated plainly so nobody has to guess.</p>
+</div></footer>
+</body>
+</html>

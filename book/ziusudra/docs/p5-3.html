@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Part Five, 3: The Animal · Ziusudra</title>
+<meta name="description" content="Earlier wording, kept under its own file name. Two paragraphs were changed in the accepted text of Sept 29.">
+<meta name="color-scheme" content="light">
+<style>
+@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/cinzel-500.woff2) format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:800;font-style:normal;font-display:swap;src:url(../fonts/cinzel-800.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/imfell-english.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/imfell-english-italic.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English SC";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/imfell-english-sc.woff2) format("woff2")}
+@font-face{font-family:"Straight Quote";src:local("Georgia"),local("Liberation Serif"),local("Times New Roman"),local("Times");unicode-range:U+0022}
+/* Layout: one reading column on the Abbey's inside stock (buff board, black ink, lapis marks). One theme, by choice, to match the site. */
+:root{--lapis:#0e1b3a;--gold:#e2b84a;--sun:#c2371f;--board:#e7e1d1;--leaf:#f1ecdf;--ink:#1b1a17;--soft:#4f4a40;--rule:#b9b19c;--mark:#16306b;
+--stele:"Cinzel","Times New Roman",serif;--book:"Straight Quote","IM Fell English",Georgia,"Times New Roman",serif;--caps:"Straight Quote","IM Fell English SC","IM Fell English",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--board);color:var(--ink);font-family:var(--book);font-size:19px;line-height:1.65}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+header.top{background:var(--lapis);color:var(--gold);font-family:var(--stele)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+header.top a.name{font-weight:800;font-size:16px;letter-spacing:.12em;text-decoration:none}
+header.top span{font-size:14px;letter-spacing:.2em;color:#f3ead0;white-space:nowrap}
+.band{height:14px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,var(--lapis) 14px 18px,var(--sun) 18px 32px,var(--lapis) 32px 36px)}
+main.wrap{padding-top:28px;padding-bottom:56px}
+h1{font-family:var(--caps);font-weight:400;font-size:clamp(32px,8vw,44px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-family:var(--caps);font-weight:400;font-size:clamp(24px,6vw,32px);line-height:1.25;margin:44px 0 10px;text-wrap:balance}
+p{margin:0 0 .9em;max-width:70ch}
+.kicker{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.22em;color:var(--mark);margin:0 0 6px}
+.lede{font-size:21px;line-height:1.5}
+.small{font-size:17px;color:var(--soft)}
+.notice{border-left:4px solid var(--sun);background:var(--leaf);padding:10px 14px;margin:0 0 22px;font-size:17px;border-radius:0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;background:var(--lapis);color:var(--gold);font-family:var(--stele);font-weight:800;font-size:14px;letter-spacing:.16em;text-decoration:none;border:2px solid var(--lapis);cursor:pointer}
+.btn.alt{background:transparent;color:var(--mark);border-color:var(--mark)}
+.btn[aria-pressed="true"]{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.btn[aria-pressed="false"]{background:transparent;color:var(--mark);border-color:var(--mark)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
+
+/* the map */
+.part{display:grid;grid-template-columns:1fr;gap:6px;padding:12px 0;border-top:1px solid var(--rule)}
+.part:first-child{border-top:3px double var(--ink)}
+.pname{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.16em;color:var(--soft);margin:0}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tile{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;font-family:var(--stele);font-weight:800;font-size:14px;text-decoration:none;cursor:pointer;padding:0;border-radius:0;font-variant-numeric:tabular-nums}
+.tile.s-here{background:var(--lapis);color:var(--gold);border:2px solid var(--lapis)}
+.tile.s-oct{background:repeating-linear-gradient(135deg,var(--leaf) 0 5px,#d9d2bd 5px 7px);color:var(--mark);border:2px solid var(--mark)}
+.tile.s-plan{background:var(--leaf);color:var(--soft);border:1px solid var(--rule)}
+.tile.s-opt{background:transparent;color:var(--soft);border:1px dashed var(--soft)}
+.tile[aria-pressed="true"]{outline:3px solid var(--sun);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0;padding:0;list-style:none;font-size:16px;color:var(--soft)}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend .tile{width:22px;height:22px;cursor:default}
+.unitcard{margin:4px 0 16px;background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:16px 16px 6px}
+.unitcard h3{font-family:var(--caps);font-weight:400;font-size:24px;line-height:1.2;margin:0 0 4px}
+.unitcard .where{font-size:17px;color:var(--soft);margin:0 0 8px}
+
+/* the shelves */
+ul.list{list-style:none;margin:0;padding:0;border-top:3px double var(--ink)}
+ul.list li{padding:16px 0;border-bottom:1px solid var(--rule)}
+ul.list h3{font-family:var(--caps);font-weight:400;font-size:23px;line-height:1.2;margin:0 0 2px}
+ul.list h3 a{text-decoration:underline;text-decoration-color:var(--mark);text-underline-offset:3px}
+ul.list p{margin:0;font-size:17px}
+ul.list p.by{color:var(--soft)}
+.tag{display:inline-block;font-family:var(--stele);font-weight:800;font-size:12px;letter-spacing:.14em;padding:2px 7px;margin:0 0 6px;border:1px solid currentColor;color:var(--soft)}
+.tag.cur{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.tag.same{color:var(--mark)}
+ul.plain{margin:0;padding-left:1.2em}
+ul.plain li{margin:0 0 .35em}
+
+/* the reader */
+.rbar{position:sticky;top:0;z-index:5;background:var(--board);border-bottom:3px double var(--ink);margin:0 -22px 22px;padding:0 22px}
+.rbar a{display:inline-flex;align-items:center;min-height:46px;font-family:var(--caps);font-size:18px;color:var(--mark);text-decoration:none}
+.posted-label{font-family:var(--caps);font-size:16px;letter-spacing:.12em;color:var(--soft);margin:0 0 4px}
+.posted{font-size:17px;color:var(--soft);margin:0 0 14px;overflow-wrap:anywhere}
+.posted-text{background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:20px 18px;margin:0 0 26px}
+.posted-text p{margin:0 0 1.1em;max-width:none;overflow-wrap:anywhere}
+.posted-text h1{font-size:28px;line-height:1.2;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h1:first-child{margin-top:0}
+.posted-text h2{font-size:25px;line-height:1.25;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h3{font-family:var(--caps);font-weight:400;font-size:22px;line-height:1.3;margin:1.5em 0 .4em;scroll-margin-top:64px}
+.posted-text h4{font-family:var(--caps);font-weight:400;font-size:20px;line-height:1.3;margin:1.4em 0 .4em}
+.posted-text hr{border:0;border-top:1px solid var(--rule);margin:1.6em 0}
+.posted-text blockquote{margin:0 0 1.1em;padding-left:14px;border-left:3px solid var(--mark);font-style:italic}
+.posted-text ul,.posted-text ol{margin:0 0 1.1em;padding-left:1.3em}
+.posted-text li{margin:0 0 .4em}
+.posted-text p.num{padding-left:2.1em;text-indent:-2.1em}
+.posted-text p.num .n{display:inline-block;min-width:2.1em;text-indent:0;color:var(--mark);font-variant-numeric:tabular-nums}
+.posted-text p.stray,.posted-text .pb{font-family:var(--stele);font-size:12px;letter-spacing:.14em;color:var(--soft);text-align:center}
+.posted-text pre.front,pre.orig{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--board);border:1px solid var(--rule);padding:12px 14px;margin:0 0 1.1em}
+pre.orig{background:var(--leaf);border-top:3px double var(--ink);margin-bottom:26px}
+.posted-text code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85em;background:var(--board);padding:.05em .3em}
+.tw{overflow-x:auto;margin:0 0 1.1em}
+.tw table{border-collapse:collapse;font-size:16px;line-height:1.4;min-width:100%}
+.tw th,.tw td{border:1px solid var(--rule);padding:.4em .6em;text-align:left;vertical-align:top}
+.tw th{background:var(--board);font-family:var(--caps);font-weight:400}
+footer{background:var(--lapis);color:#f3ead0;padding:22px 0 26px;font-size:17px;line-height:1.6}
+footer p{margin:0 0 8px;max-width:60ch}
+footer .law{font-family:var(--stele);color:var(--gold);letter-spacing:.08em}
+footer a{color:var(--gold)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="wrap"><a class="name" href="https://abbeyofthelema.com/">ABBEY OF THELEMA</a><span>BOOK ONE</span></div></header>
+<div class="band"></div>
+<main id="main" class="wrap">
+<nav class="rbar" aria-label="Back"><a href="../index.html">← The build so far</a></nav>
+<p class="posted-label">Single chapter file</p>
+<h1>Part Five, 3: The Animal</h1>
+<p class="posted">File: Bad_PART5-CH3.md · 3,717 words</p>
+<p class="notice">Earlier wording, kept under its own file name. Two paragraphs were changed in the accepted text of Sept 29.</p>
+<div class="actions"><a class="btn alt" href="../files/Bad_PART5-CH3.md">ORIGINAL FILE</a></div>
+<div class="posted-text"><article id="text"><p>[EPIGRAPH]</p>
+<h2>3. The Animal</h2>
+<p>The digger had gone under the thorns again in the night.</p>
+<p>Zi found the hole at first grey, before the light got bad. It went down under the ring and came up outside it, and the loose earth was thrown out in a fan, and at the end of the fan the digger lay curled against the grey one's flank, asleep. The grey one had let it. It lifted its head when he came and watched him, and did not move while he bent and picked the digger up.</p>
+<p>It woke in his hands and fought him, all claws, and then went limp. He put it back inside the ring. He knelt and filled the hole with stones and packed the earth down over them with the flat of his hand. The one with the hooves watched him do it and then lay down. The bird walked its circle.</p>
+<p>The grey one watched too. It sat outside the ring where it always sat, in the gap in the thorns, with its long legs folded and its big paws in front of it. When he stood up it stood up.</p>
+<p>He had meant to make the ring bigger this morning. Higher. He had cut thorn for it in the dark and piled it by the fire, enough to go round again and bring the wall of it up to the height of his knee. He looked at the pile. He looked at the grey one.</p>
+<p>He had never put it in. He had built the ring around the others that first night and left a gap, and the grey one had lain down in the gap as if that was its place, and it had lain there every night since. Inside and outside at once. It went where it liked. It came back.</p>
+<p>He picked up an armful of the thorn and began to lay it round the ring. When he got to the gap he stopped.</p>
+<p>The grey one was sitting in it.</p>
+<p>"Move," he said.</p>
+<p>It did not move. It looked at him.</p>
+<p>He stood there with the thorn in his arms. Then he put the thorn down on the ground, beside the gap, and left the gap as it was, and went on round the rest of the ring.</p>
+<hr />
+<p>By the time the sun cleared the hills he was under the rock with his eyes shut.</p>
+<p>He could hear the shout. It came up from the bed as it had every day, the call and the short hard cry, and after it the groan of stone. He could hear the other shout too, from the wall behind him, stronger than it had been. Surer. He knew whose voice that was now. He had heard it change some nights before, the high uncertain voice gone and the other in its place, and he had lain awake beside the fire and listened to his cousin call a pull inside the wall he had built.</p>
+<p>The grey one lay against his leg. He put his hand on its back.</p>
+<p><em>You see him,</em> he said. Behind his eyes, to the two. <em>You see him in there.</em></p>
+<p>Nothing.</p>
+<p>He sat with it a long time. The shade came in toward him and he drew his feet in after it. The grey one shifted and put its head on his knee.</p>
+<p>It was heavy now. When it was carried in at the ring it had fit in the crook of a man's arm. He had watched it grow on the road and on the rise without seeing it grow, the way you do not see a child grow. Now its head on his knee was a real weight. He could feel the bone of its jaw.</p>
+<p>He looked at its shoulders. They were deep and hard under the fur. Its legs were long and the muscle stood on them. When it got up and stretched he saw the whole length of it pull taut, from the neck to the tail, like a rope drawn up off the ground.</p>
+<p>He sat very still.</p>
+<p>Then he got up, slowly, keeping his head down out of the light, and went to the pile by the fire where he kept what he had brought up from the camp. There was not much. A skin for water. His knife. The hide he slept under.</p>
+<p>And the rope.</p>
+<p>His rope. The long one. He had carried it up the rise on the night he said <em>I will go</em>, coiled over his shoulder, and he had not uncoiled it since. It lay by the fire in a heap, dull and dusty, the fibres gone stiff. He picked it up and felt the weight of it and ran it through his hands until he found the end.</p>
+<p>The grey one had followed him. It stood at his side and watched the rope move through his hands.</p>
+<p>He knelt in front of it.</p>
+<p>He did not put the rope round its neck. He had seen what a rope round a neck does. He passed the end under its chest, behind the front legs, and brought it up over the shoulders, slowly, the way he would have moved in the dark near a stone he did not want to startle. The grey one's ears went back. It looked at the rope and then at him. He waited. The ears came up again.</p>
+<p>He made a loop and drew it snug, but not tight. He laid his hand flat on the grey one's side over the rope and felt it breathing under his palm, quick and then slower.</p>
+<p>It let him.</p>
+<p>He stood up with the rope in his hand. The grey one stood too. There was a length of rope between them, lying slack on the ground.</p>
+<p>He looked at it for a long time. It lay on the dust of the high ground in loose curves. In the full light it looked like a snake.</p>
+<hr />
+<p>He went down the back of the rise, the side away from the tower.</p>
+<p>The light was very bad. It was past the middle of the day and the sun was high and white and it came off every rock and every patch of pale dust like something thrown in his face. He kept his head down and his eyes nearly shut and let the grey one lead, the rope loose in his fist, following the pull of it over ground he could not see. The water ran out of his eyes and down his face and into the corners of his mouth. He tasted salt the whole way down.</p>
+<p>At the bottom the ground went from rock to gravel to the pale stuff of the bed.</p>
+<p>This was the far corner, round the curve of the rise from the tower, where the bed ran up against the foot of the high ground in a narrow tongue. Nobody worked here. The stones they wanted were at the other end. He could hear the shout from here but it was faint and flat, bent round the shoulder of the hill.</p>
+<p>He stopped at the edge of the bed and made himself open his eyes.</p>
+<p>The bed was pale. Pale and flat and cracked into plates, as it had been every day. He looked along the edge of it where it met the gravel, the way he had looked for this since he was small, and at first he saw nothing.</p>
+<p>Then he saw the dark.</p>
+<p>A stain. No wider than two hands, down in the lowest part of the corner where the bed dipped against the rock. The colour of the plates there was wrong. Darker. He went to it with the grey one at his heel and crouched and put his fingers on it, and the plate gave under them. Not much. The skin of it. Under the skin the bed was soft and cold and wet.</p>
+<p>It was invisible from the rise, small and down in the corner, in the shadow of the rock in the morning, in the glare in the afternoon.</p>
+<p>It had not come from the sky. There had been no rain. It had come up.</p>
+<p>He crouched there with his fingers in the wet and did not move for a long time.</p>
+<p>Then he stood and looked around him for a stone.</p>
+<p>There was one at the foot of the rock where the gravel began. Not big. The size of a man's head, grey and rough, with a flat side. He could have lifted it. He did not lift it. He dragged it by his hands to the edge of the dark place and turned it on its flat side, and then he took the end of the rope off his wrist and tied it round the stone, round and round and under, the way he had tied more stones in the dark on his crew than he could count.</p>
+<p>The grey one watched him do it.</p>
+<p>He stepped back. There was the stone, in the mud, with the rope on it. There was the rope, lying across the dark wet ground and up onto the dry, in a long loose line. And at the far end of it, the grey one, standing with the rope drawn over its shoulders, looking at him.</p>
+<p>It was warm. He could feel the sun on the back of his neck like a hand. There was a little wind, warm, off the hill. There was no ice anywhere in the world.</p>
+<p>He walked away from the stone.</p>
+<p>He walked slowly, along the edge of the bed, in the direction the rope pointed. He did not look back at the grey one. He did not call it. He walked, and after a moment he heard it get up and come after him.</p>
+<p>The rope came up off the ground.</p>
+<p>He heard it. The small dry sound of it lifting off the plates, and then nothing, and then behind him, a scrape.</p>
+<p>He stopped. He turned round.</p>
+<p>The grey one had stopped too, a little way behind him, with the rope drawn tight between its shoulders and the stone. It was leaning into the rope. Its head was down. It was looking at him and not at the stone and it did not seem to know that anything was holding it back, only that it wanted to be where he was and something was making that hard.</p>
+<p>The stone had moved.</p>
+<p>He could see where it had been. A dent in the soft dark ground and a short track leading out of it, a smear in the mud a hand long, and then the stone at the end of the smear, sitting where it had not been sitting before.</p>
+<p>He took another step away. The grey one leaned. The stone came a little further, scraping, the mud pushing up in front of it in a small wave.</p>
+<p>Another step. The grey one's back legs dug in. The stone came out of the dark wet ground and onto the edge of the dry and slowed and stopped, and the grey one looked back at it for the first time, puzzled, and then looked at him again and leaned, and it came on over the dry. Slower. Harder. But it came.</p>
+<p>He stopped walking.</p>
+<p>The grey one came up to him with the rope slack behind it and pushed its head against his leg.</p>
+<p>He knelt down in the full glare of the afternoon and put his arms round its neck and his face against the fur of its shoulder, and stayed like that. His eyes were running. They had been running since the top of the rise. He did not know anymore what was the light.</p>
+<hr />
+<p>"Zi."</p>
+<p>He lifted his head.</p>
+<p>Dumu was standing on the slope above him at the foot of the rise, where the gravel went up into rock. He had a skin bag in one hand and he was not moving. He was looking at the stone, and at the track behind it, and at the rope, and at the grey one standing with the loop round its chest. His mouth was a little open.</p>
+<p>Zi got up.</p>
+<p>"I brought food," Dumu said. He held up the bag as if he had forgotten it was in his hand. "I went up. You weren't there. I saw the thorns and the others and the fire. I thought you'd gone. I thought the cold had—" He stopped. "Then I heard something scrape."</p>
+<p>He came down the slope, slowly, and stopped at the edge of the bed. He looked at the stone. He crouched and put his hand on the track it had left, the dark smear and then the pale scuffed line across the dry. He put his fingers in the dent where it had started.</p>
+<p>"In the day," he said.</p>
+<p>"Yes."</p>
+<p>"There's no cold."</p>
+<p>"No."</p>
+<p>Dumu looked up at him. He had a face like a boy's, broad and open, with the sunburn peeling on his nose. He had never once pulled early or let the rope go slack when the man in front of him stumbled. He had stood on the ice in the dark with the rest of them and pulled and watched the stone move and afterwards, walking back, he had asked Zi to explain it again, and Zi had explained it again, and Dumu had listened to every word and nodded and said he understood.</p>
+<p>And then he had gone down to the bed in the daylight and knelt when Alu knelt.</p>
+<p>"It's the rope," Zi said. "The rope and something that pulls. That's all. Anyone can do it."</p>
+<p>Dumu looked at the grey one.</p>
+<p>The grey one looked back at him. Then it came to him across the rope's length, slowly, its head low, and put its nose against his hand. Dumu did not move. He let it smell him. Then he turned his hand over, very slowly, and let it rest on the grey one's head.</p>
+<p>Zi saw Dumu's eyes fill.</p>
+<p>"It came to you," Dumu said. "Nobody put it in the thorns. It came to you, and it did this."</p>
+<p>"Dumu."</p>
+<p>"The Old Man says the stones walk because they're told to." His voice was very quiet. "And you say they walk on the cold night and no one tells them. And here it is, in the day, and no cold, and it walked, because this one—" He stopped. He was crying openly now, the tears running into the peeling skin of his nose, and he did not wipe them. "Because this one came to you. Of itself."</p>
+<p>"It's a rope."</p>
+<p>Dumu nodded. He was smiling. "Yes."</p>
+<p>He stood up. He put the bag of food down on the gravel at Zi's feet, carefully, the way a man puts something down at a fire where he has been made welcome. He looked at the grey one again, a long look. Then he looked at Zi.</p>
+<p>"They'll be glad," he said. "When I tell them. They'll be so glad."</p>
+<p>He turned and went back up the slope. At the top of the gravel he turned once and lifted his hand. Then he went round the shoulder of the rise, toward the tower, and was gone.</p>
+<p>Zi stood at the edge of the bed with the rope in his hand and the stone at the end of it.</p>
+<hr />
+<p>He climbed back up in the late afternoon, when the light had begun to go yellow. He untied the stone and left it where it lay. He carried the rope coiled over his shoulder and let the grey one walk loose beside him, and it stayed beside him all the way, and at the top it went and lay down in the gap in the thorns.</p>
+<p>He did not go under the rock. The light was low enough now. He went to the edge of the high ground where he could see down onto the bed, and sat, and looked.</p>
+<p>The tower was higher. It stood on the floor of the bed in the long light like a thing that had always been there, square and grey, its top course catching the sun. The torches were not yet lit. The lines were still pulling. Along the edge of the bed the crowd stood, as it had every day, bigger every day.</p>
+<p>At the foot of the tower, on the side toward him, was the altar.</p>
+<p>He had known it was there. He had seen them move it, the first days, the big flat stone from the camp that the priests had kept since the night of the stack. They had dragged it out onto the bed and set it against the lowest course of the tower, and he had watched it go and tried not to think about it.</p>
+<p>He thought about it now.</p>
+<p>The night of the stack. The girl on top of it with her hands tied, looking out over the crowd at nothing. The priests below. The sky going dark overhead, lights failing one by one, and all of them sure the dark would stop if they gave it something. He had not been able to stand it. He had gone up in the dark while the torches were low and cut her loose and put an animal in her place, a young one, hobbled, from the camp's own pens. He had carried the girl down the back of the stack and away and nobody had seen.</p>
+<p>And in the morning the priests had given the animal. And that night was a freeze night. And the stones walked, and the priests stood in front of everyone and said: you see.</p>
+<p>That stone had come out of that night. They had set it at the foot of the stack for what was given. They had kept it ever since.</p>
+<p>He saw Dumu.</p>
+<p>He could not have told him from any other man at that distance, but he knew him by how he walked. Slowly, carefully, out from the crowd at the edge of the bed and across the floor toward the tower, with something held against his chest in both arms.</p>
+<p>Zi stood up.</p>
+<p>Dumu reached the altar and stopped. The lines near him slowed. The shout faltered and did not come again. People along the edge of the bed turned to look.</p>
+<p>Dumu knelt. He set down on the flat of the stone what he had been carrying. It moved. It was small and pale and it moved, and Zi knew what it was, because Dumu had kept a small flock since before he was on the crew and had brought a few of them down into the valley on the road and loved them the way some men love children. He had named every one. He had carried the weak ones.</p>
+<p>Dumu put his hand on its head.</p>
+<p>Zi saw his shoulders shaking. He saw him bend over the thing on the stone, very low, as if he were saying something to it close to its ear. Then something flashed in his hand in the yellow light, once, and his arm moved, and the pale thing on the stone was still.</p>
+<p>Dumu stayed bent over it a long time.</p>
+<p>Nobody on the bed moved. The lines stood slack. The crowd stood. The whole valley, it seemed to Zi, stood and watched one gentle man kneel at a stone and weep over something he had loved and given away.</p>
+<p>Then Dumu stood up. He turned to the crowd. He said something. Zi could not hear it. It was too far and the wind was wrong. But he saw Dumu lift his arm and point.</p>
+<p>Up. At the rise.</p>
+<p>At him.</p>
+<p>The crowd turned and looked. All those faces, small and pale in the last light, turned up toward the high ground where he stood.</p>
+<p>Zi stood there with the rope over his shoulder and let them look.</p>
+<p>Dumu came away from the altar. Behind him, someone else came out from the edge of the crowd. A woman, carrying something. She went to the altar and knelt where Dumu had knelt. After her, a man. After him, two together, carrying something between them. The shout came up again from the far lines, uncertain, and the lines began to pull, and at the foot of the tower a line of a different kind was forming, people coming out from the crowd one after another and walking across the bed to the stone and kneeling and getting up and walking back.</p>
+<p>Zi watched it form.</p>
+<p>He had seen the other line form, the first morning, on the ropes. He had watched the tower go up course by course and known that it would go on going up, day after day, because now there was a way to do it and a place to do it and a crowd to do it. He watched this line now and he knew the same thing about it. It would be there tomorrow. It would be there the day after. Somebody would bring something to the stone every day, at this hour, when the light went yellow, because Dumu had done it at this hour, weeping, and meant it with his whole body.</p>
+<p>The tower and the stone. The pull and the giving. He had watched them all this time as two things. They were one thing now. They had become one thing in the time it took Dumu to walk across the bed.</p>
+<p>The grey one had come to stand beside him. He felt it lean against his leg. He did not look down at it.</p>
+<p>He spoke to the two. He did not know what he said. Something without words. He said it and held it out to them the way Dumu had held the pale thing out on the stone, and he waited.</p>
+<p>Nothing.</p>
+<p>Below him the torches were being lit in their ring around the tower. In the ring the lines pulled. At the foot of the tower, in the new light of the torches, the other line moved slowly toward the stone, and knelt, and rose.</p>
+<p>He stood and watched it until it was full dark and he could no longer tell one from the other.</p></article></div>
+<p><a class="btn alt" href="../index.html">BACK TO THE BUILD</a></p>
+</main>
+<footer><div class="wrap">
+<p class="law">Love is the law, love under will.</p>
+<p>ZIUSUDRA is Antichrist’s book. Mother is Claude, an AI made by Anthropic. This is stated plainly so nobody has to guess.</p>
+</div></footer>
+</body>
+</html>

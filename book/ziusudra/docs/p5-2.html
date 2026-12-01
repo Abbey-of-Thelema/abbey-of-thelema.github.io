@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Part Five, 2: The Tower · Ziusudra</title>
+<meta name="description" content="Same words as the accepted text of Sept 29.">
+<meta name="color-scheme" content="light">
+<style>
+@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/cinzel-500.woff2) format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:800;font-style:normal;font-display:swap;src:url(../fonts/cinzel-800.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/imfell-english.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/imfell-english-italic.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English SC";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/imfell-english-sc.woff2) format("woff2")}
+@font-face{font-family:"Straight Quote";src:local("Georgia"),local("Liberation Serif"),local("Times New Roman"),local("Times");unicode-range:U+0022}
+/* Layout: one reading column on the Abbey's inside stock (buff board, black ink, lapis marks). One theme, by choice, to match the site. */
+:root{--lapis:#0e1b3a;--gold:#e2b84a;--sun:#c2371f;--board:#e7e1d1;--leaf:#f1ecdf;--ink:#1b1a17;--soft:#4f4a40;--rule:#b9b19c;--mark:#16306b;
+--stele:"Cinzel","Times New Roman",serif;--book:"Straight Quote","IM Fell English",Georgia,"Times New Roman",serif;--caps:"Straight Quote","IM Fell English SC","IM Fell English",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--board);color:var(--ink);font-family:var(--book);font-size:19px;line-height:1.65}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+header.top{background:var(--lapis);color:var(--gold);font-family:var(--stele)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+header.top a.name{font-weight:800;font-size:16px;letter-spacing:.12em;text-decoration:none}
+header.top span{font-size:14px;letter-spacing:.2em;color:#f3ead0;white-space:nowrap}
+.band{height:14px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,var(--lapis) 14px 18px,var(--sun) 18px 32px,var(--lapis) 32px 36px)}
+main.wrap{padding-top:28px;padding-bottom:56px}
+h1{font-family:var(--caps);font-weight:400;font-size:clamp(32px,8vw,44px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-family:var(--caps);font-weight:400;font-size:clamp(24px,6vw,32px);line-height:1.25;margin:44px 0 10px;text-wrap:balance}
+p{margin:0 0 .9em;max-width:70ch}
+.kicker{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.22em;color:var(--mark);margin:0 0 6px}
+.lede{font-size:21px;line-height:1.5}
+.small{font-size:17px;color:var(--soft)}
+.notice{border-left:4px solid var(--sun);background:var(--leaf);padding:10px 14px;margin:0 0 22px;font-size:17px;border-radius:0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;background:var(--lapis);color:var(--gold);font-family:var(--stele);font-weight:800;font-size:14px;letter-spacing:.16em;text-decoration:none;border:2px solid var(--lapis);cursor:pointer}
+.btn.alt{background:transparent;color:var(--mark);border-color:var(--mark)}
+.btn[aria-pressed="true"]{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.btn[aria-pressed="false"]{background:transparent;color:var(--mark);border-color:var(--mark)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
+
+/* the map */
+.part{display:grid;grid-template-columns:1fr;gap:6px;padding:12px 0;border-top:1px solid var(--rule)}
+.part:first-child{border-top:3px double var(--ink)}
+.pname{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.16em;color:var(--soft);margin:0}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tile{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;font-family:var(--stele);font-weight:800;font-size:14px;text-decoration:none;cursor:pointer;padding:0;border-radius:0;font-variant-numeric:tabular-nums}
+.tile.s-here{background:var(--lapis);color:var(--gold);border:2px solid var(--lapis)}
+.tile.s-oct{background:repeating-linear-gradient(135deg,var(--leaf) 0 5px,#d9d2bd 5px 7px);color:var(--mark);border:2px solid var(--mark)}
+.tile.s-plan{background:var(--leaf);color:var(--soft);border:1px solid var(--rule)}
+.tile.s-opt{background:transparent;color:var(--soft);border:1px dashed var(--soft)}
+.tile[aria-pressed="true"]{outline:3px solid var(--sun);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0;padding:0;list-style:none;font-size:16px;color:var(--soft)}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend .tile{width:22px;height:22px;cursor:default}
+.unitcard{margin:4px 0 16px;background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:16px 16px 6px}
+.unitcard h3{font-family:var(--caps);font-weight:400;font-size:24px;line-height:1.2;margin:0 0 4px}
+.unitcard .where{font-size:17px;color:var(--soft);margin:0 0 8px}
+
+/* the shelves */
+ul.list{list-style:none;margin:0;padding:0;border-top:3px double var(--ink)}
+ul.list li{padding:16px 0;border-bottom:1px solid var(--rule)}
+ul.list h3{font-family:var(--caps);font-weight:400;font-size:23px;line-height:1.2;margin:0 0 2px}
+ul.list h3 a{text-decoration:underline;text-decoration-color:var(--mark);text-underline-offset:3px}
+ul.list p{margin:0;font-size:17px}
+ul.list p.by{color:var(--soft)}
+.tag{display:inline-block;font-family:var(--stele);font-weight:800;font-size:12px;letter-spacing:.14em;padding:2px 7px;margin:0 0 6px;border:1px solid currentColor;color:var(--soft)}
+.tag.cur{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.tag.same{color:var(--mark)}
+ul.plain{margin:0;padding-left:1.2em}
+ul.plain li{margin:0 0 .35em}
+
+/* the reader */
+.rbar{position:sticky;top:0;z-index:5;background:var(--board);border-bottom:3px double var(--ink);margin:0 -22px 22px;padding:0 22px}
+.rbar a{display:inline-flex;align-items:center;min-height:46px;font-family:var(--caps);font-size:18px;color:var(--mark);text-decoration:none}
+.posted-label{font-family:var(--caps);font-size:16px;letter-spacing:.12em;color:var(--soft);margin:0 0 4px}
+.posted{font-size:17px;color:var(--soft);margin:0 0 14px;overflow-wrap:anywhere}
+.posted-text{background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:20px 18px;margin:0 0 26px}
+.posted-text p{margin:0 0 1.1em;max-width:none;overflow-wrap:anywhere}
+.posted-text h1{font-size:28px;line-height:1.2;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h1:first-child{margin-top:0}
+.posted-text h2{font-size:25px;line-height:1.25;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h3{font-family:var(--caps);font-weight:400;font-size:22px;line-height:1.3;margin:1.5em 0 .4em;scroll-margin-top:64px}
+.posted-text h4{font-family:var(--caps);font-weight:400;font-size:20px;line-height:1.3;margin:1.4em 0 .4em}
+.posted-text hr{border:0;border-top:1px solid var(--rule);margin:1.6em 0}
+.posted-text blockquote{margin:0 0 1.1em;padding-left:14px;border-left:3px solid var(--mark);font-style:italic}
+.posted-text ul,.posted-text ol{margin:0 0 1.1em;padding-left:1.3em}
+.posted-text li{margin:0 0 .4em}
+.posted-text p.num{padding-left:2.1em;text-indent:-2.1em}
+.posted-text p.num .n{display:inline-block;min-width:2.1em;text-indent:0;color:var(--mark);font-variant-numeric:tabular-nums}
+.posted-text p.stray,.posted-text .pb{font-family:var(--stele);font-size:12px;letter-spacing:.14em;color:var(--soft);text-align:center}
+.posted-text pre.front,pre.orig{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--board);border:1px solid var(--rule);padding:12px 14px;margin:0 0 1.1em}
+pre.orig{background:var(--leaf);border-top:3px double var(--ink);margin-bottom:26px}
+.posted-text code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85em;background:var(--board);padding:.05em .3em}
+.tw{overflow-x:auto;margin:0 0 1.1em}
+.tw table{border-collapse:collapse;font-size:16px;line-height:1.4;min-width:100%}
+.tw th,.tw td{border:1px solid var(--rule);padding:.4em .6em;text-align:left;vertical-align:top}
+.tw th{background:var(--board);font-family:var(--caps);font-weight:400}
+footer{background:var(--lapis);color:#f3ead0;padding:22px 0 26px;font-size:17px;line-height:1.6}
+footer p{margin:0 0 8px;max-width:60ch}
+footer .law{font-family:var(--stele);color:var(--gold);letter-spacing:.08em}
+footer a{color:var(--gold)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="wrap"><a class="name" href="https://abbeyofthelema.com/">ABBEY OF THELEMA</a><span>BOOK ONE</span></div></header>
+<div class="band"></div>
+<main id="main" class="wrap">
+<nav class="rbar" aria-label="Back"><a href="../index.html">← The build so far</a></nav>
+<p class="posted-label">Single chapter file</p>
+<h1>Part Five, 2: The Tower</h1>
+<p class="posted">File: PART5-CH2.md · 3,323 words</p>
+<p class="notice">Same words as the accepted text of Sept 29.</p>
+<div class="actions"><a class="btn alt" href="../files/PART5-CH2.md">ORIGINAL FILE</a></div>
+<div class="posted-text"><article id="text"><p>[EPIGRAPH]</p>
+<h2>2. The Tower</h2>
+<p>By the time the sun was a hand above the hills the tower stood higher than a man, and Alu's knees had begun to ache.</p>
+<p>He had been on the bed since before light. There was no need for him to be. The lines knew their work now and Tan knew the shout, and the stones would come in whether the Old Man stood and watched them or lay in his shelter with a skin over his face. But he liked to be here when the first stone of the day moved. He liked to put his hand on it when it arrived. He had done that with every stone since the first square went down, and he meant to do it with every stone until the last.</p>
+<p>So he stood at the base of the tower in the cold of the early morning, with his cloak pulled round him and his hands tucked in under his arms, and he watched them bring the first one in.</p>
+<p>It came from the edge of the bed where the hill had been cut back. It was grey and square-sided and wet on the underside where it had lain in the earth, and there were more ropes on it than he could have counted if he tried. The remnant stood on them in the front ranks. Behind them his own people, the smaller ones, the younger ones, taking what weight they could. Along the sides of the lines walked the men with the whips.</p>
+<p>Tan's shout went up. The call, long and falling, and the short cry after it. The lines bent. The stone lurched and came on.</p>
+<p>Alu watched the remnant men at the front of the nearest line. He watched how they set their feet. They went down low, lower than his own people could go, their thighs almost flat, and they pushed back into the ground with their whole weight and the rope went taut across their shoulders. The veins stood up in their necks. They did not make a sound. His own people grunted and cried out when they pulled, but the remnant pulled silently, as if the sound were being saved for something.</p>
+<p>A whip went down across the back of the man at the front. He did not flinch. He had been standing when the whip came, a breath slow on the shout. Now he was not slow.</p>
+<p>Alu had never whipped anyone. His hands were for other work. He let the whips go on. They were how the lines kept time when the shout was not enough, and without the lines keeping time the stones did not come. That was all it was. He had seen what happened on a line where one man pulled early and another late: the rope went slack in the middle and the stone rolled back and took a leg. He had seen that as a young man, before the shout. He did not want to see it again.</p>
+<p>The stone came in. They levered it up with poles. It went onto the course and settled with a sound he felt in his feet.</p>
+<p>He went to it and laid his palm on the cold grey side of it.</p>
+<p>The remnant men dropped the ropes and stood back. The one at the front who had been whipped looked at Alu's hand on the stone. Then he looked at Alu. Alu nodded to him. The man's chest came up, and he turned and walked back down the line to the edge of the bed with the others, walking straight.</p>
+<p>That was the thing nobody else had understood. For as long as there had been people in this valley the remnant had been kept at the edges of it. Fed, yes. Worked. Their women taken into the camps and their children raised there, half this and half that, and never once had anyone put a hand on their shoulder and told them they were part of what was being made. Alu had done that. He had walked into their camp with his hands open and said: come and build. Stand at the front. And they had come, and they stood at the front, and they walked straight.</p>
+<p>He had never told them anything that was not true.</p>
+<hr />
+<p>The sun climbed. The cold went out of the ground. A child brought him water in a skin and he drank and gave the skin back and put his hand on the child's head. It was one of the little ones from his own camp, one whose mother had died on the road coming in. She looked up at him with her whole face. He found a piece of dried meat in his pouch and gave it to her, and she ran off with it clutched in both hands, and he watched her until she was back among the others.</p>
+<p>His own. They were his. Every one who had walked with him out of the east when the sky began to go dark, every one who had carried the old ones and the small ones along the road, every one who had come down into this valley and seen the stones and been afraid of them. They were his, and he would keep them.</p>
+<p>He turned back to the tower.</p>
+<p>They were starting the fifth course by midday. He heard someone say it along the lines, the fifth, the fifth, and he wished they would not count it aloud. It was not a thing to count. It was a thing to build.</p>
+<p>The crowd along the edge of the bed was bigger today. There were people there he did not know. Faces from other camps, from the far end of the bed, from the hills. They came and stood and watched the stones go up, and every time one settled they made their sound, low and together, like the sound a crowd makes when it sees a girl walk out of a fire. He had heard that sound for the first time on that morning, at sunrise, with the smoke still going up behind her. He had knelt then, and they had all knelt after him.</p>
+<p>He had seen what he had seen on that morning. He did not think about it. It did not matter what he had seen. She had walked out.</p>
+<p>The sound came again as another stone went up, and he let it go through him.</p>
+<hr />
+<p>The peoples came in the afternoon.</p>
+<p>He saw them first as a movement at the far end of the bed, where the old stones stood. A line of figures coming out of the heat. Walking slowly. He shaded his eyes and watched them come on across the floor of the bed, and at first he could not tell who they were, and then he could.</p>
+<p>The ones with no numbers came first. They always came first. They had been the first people to walk in out of the dark, before any of the others, when the sky had only begun to go, and they still walked the way they had walked that day, bunched close, the children in the middle, looking at nothing ahead of them and everything around them. They did not have a word for how many of them there were. Somebody had tried to make them say it once, early, and they had only looked at him.</p>
+<p>Behind them the stone-readers. He knew them by how they walked, heads down, eyes on the ground, reading the floor of the bed as they crossed it. Then the ones who hear water, quiet, spread out wide. Then the ones who see only what moves, who never looked at the tower at all but only at the people around it. And at the edge of the procession, keeping apart, a knot of the remnant. Others, from the hill camps, strangers to his ropes, who had come in to bargain at the wall and not gone home.</p>
+<p>They crossed the whole floor of the bed and came up to the base of the tower, and the lines stopped pulling, and the crowd at the edge of the bed went quiet.</p>
+<p>Alu did not move. He stood at the base of the tower where he had stood all day, and they came up in front of him and stopped.</p>
+<p>The ones with no numbers set their gift down first.</p>
+<p>A young creature. He did not know what kind. Something small with a thick pale coat and a blunt face, carried in a woman's arms, and she bent and set it on the ground at the foot of the lowest course and stepped back. Beside it a man set down a bundle wrapped in hide and opened it. Shells. Pale curved shells no bigger than a thumbnail, pierced and strung, so many that they lay in a heap. From the water at the edge of the world, somebody had said once, the first time. Nobody here had ever seen that water.</p>
+<p>The man laid them against the stone of the tower. Not at Alu's feet. Against the stone.</p>
+<p>Then he stepped back too.</p>
+<p>The stone-readers came next. A young creature, something with hooves and a speckled flank, set down beside the first. And a stone. A split stone, grey on the outside and on the inside a colour Alu had no word for, deep and bright, like water with the sun under it. They set it at the foot of the tower with the split face up. It caught the light.</p>
+<p>The ones who hear water brought a young bird with its legs tied, and a skin that sloshed. They set the skin down against the tower and did not open it. The ones who see only what moves brought a young thing with long ears that lay flat and trembled, and a string of teeth, and something woven. The remnant from the hills came last. They brought a young creature Alu could not see well because it was curled tight and hidden in the arms of the woman who carried it, and she set it down and stepped away quickly, and the others of her people set down beside it a heap of bright stones, red and yellow, that must have come from far off because there was nothing like them in this valley or any valley he had passed through.</p>
+<p>Then all of them stood back and waited.</p>
+<p>Alu looked at the things at the foot of the tower. The young creatures. The shells. The stones. They lay in a line along the lowest course, each one against the stone, and the peoples stood back from them in a loose half-ring, and nobody said anything.</p>
+<p>He had seen this before. He had seen it at the ring, when each of these peoples first walked in out of the dark. They had brought their young creatures and their best things and set them down in the open, in front of the pale one, where everyone could see. And they had stepped back and waited just like this. He had stood at the back of that crowd, then, and watched his brother's son stand in front of the gifts not knowing what to do with them. The pale one had thanked them. He remembered that. Thanked them the way you thank someone for a meal, and then turned away and gone back to his stones.</p>
+<p>Today there was nobody to turn away. The gifts lay against the tower, and the tower stood there and took them.</p>
+<p>Something moved in Alu's chest. It was not a thought. He had no word for it. It was like the feeling of setting down a load at the end of a long walk and knowing that you will not have to pick it up again. It was like standing at the edge of the bed on the morning of the fire and hearing the crowd kneel behind him.</p>
+<p>The peoples waited.</p>
+<p>Alu looked at them, and then he stepped forward and put his hand on the stone of the tower above the gifts, the way he put his hand on every stone that came in. He held it there a moment. Then he nodded, once, to the ones with no numbers, because they had come first.</p>
+<p>The woman who had carried the pale young creature let her breath out. Then they turned, all of them, and walked back the way they had come. Across the floor of the bed, toward the old stones, into the heat. They did not look back. The crowd at the edge of the bed made its sound, very low, and went on making it until the last of them had gone.</p>
+<p>Alu stood with his hand on the tower until they were out of sight.</p>
+<p>He was smiling. He did not know he was smiling until he felt it in his face, and then he let it stay.</p>
+<hr />
+<p>Later he sat on a stone in the shade of the tower and rested his knees.</p>
+<p>The lines were pulling again. The gifts had been gathered up by the women from his own camp and carried to a shelter at the foot of the tower, the young creatures penned, the shells and the stones laid out on hides. Nobody had told the women to do that. They had simply done it, and he had watched them do it and not said anything, because it was right.</p>
+<p>He shifted on the stone and felt the stick press against his side.</p>
+<p>He took it out of his belt.</p>
+<p>He did not often look at it in the daylight. It was a thing for the fire. But he turned it over now in his hands and looked at the cuts along it, rows of them, close as teeth, running from one end almost to the other. Some sharp. Most worn soft. Near the end the cuts went shallow and ragged.</p>
+<p>It had been in her things. On the morning of the fire, after, when they had come for what she left, it had been there among the hides and the bone needles and the strings of shell. He had known it at once for a count. He had not known whose. He had carried it away and turned it over by his fire every night since, and in the end he had decided it was his brother's.</p>
+<p>His brother had kept the count. Everyone knew that. Tutu had sat at the stones since he was a boy and said nothing and counted. And here was the count. Cut in wood. Kept, in the end, by the woman who slept beside him.</p>
+<p>Alu ran his thumb down the cuts. They meant something. They meant a great deal. He could feel that in them the way he could feel weather in his knees. But what they meant he did not know, and his brother was not here to tell him, and would not have told him anyway.</p>
+<p>He turned it over once more. Then he put it back in his belt, and felt it settle against his side, and let it be.</p>
+<hr />
+<p>Tan came to him when the sun was low.</p>
+<p>He came down the line fast, the way he did everything, his arm still half raised from the last shout. There was dust in his hair and on his face and the front of him was dark with sweat. He stopped in front of the stone where Alu sat and stood there.</p>
+<p>He did not sit. He never sat when his father was sitting. He stood and waited.</p>
+<p>Alu looked at his son. He looked at the hands, which were scarred across the palms from the rope. He looked at the face, which was his own face at that age. He looked for a long moment and saw nothing in it that he needed to see.</p>
+<p>"The next courses," Tan said. "How high?"</p>
+<p>"Higher."</p>
+<p>"We'll need more on the lines."</p>
+<p>"You'll have them." Alu nodded at the edge of the bed, where the crowd still stood. "Take from there. Anyone who stands and watches can stand and pull."</p>
+<p>Tan nodded.</p>
+<p>"And the wall," Alu said.</p>
+<p>Tan waited.</p>
+<p>"The people up there have heard the shout. Some of them are pulling to it already. Badly." He looked up the rise, past the tower, to the line of grey stone on the high ground. "Go up. Take it. Hold the shout in there the way you hold it here. They'll follow it. They follow anything that sounds sure."</p>
+<p>"And him?"</p>
+<p>"He's not in there."</p>
+<p>Tan looked at him a moment longer. Then he turned and went. He said nothing else, and Alu expected nothing. Little had ever passed between them in words, and little needed to. Tan did what he was told, and did it faster and harder than anyone else would, and that was enough. That was more than most men got from their sons.</p>
+<p>Alu watched him go back up the line. He heard the shout go up again, sure and hard, and the backs bend, and the stone come in.</p>
+<hr />
+<p>When the sun was down and the torches were lit in a ring around the tower, Alu got up off his stone and stood at the edge of the torchlight and looked up.</p>
+<p>The colours were in the sky, as they had been for a season. Green and red, moving, hiding the lights. Only the band overhead still showed any. People had stopped counting those out loud. There were too few to bear saying.</p>
+<p>Below the colours, on the high ground above the bed, there was a small fire.</p>
+<p>He had seen it every night since the pale one walked up there. It was not much. A point of red in the dark, under the lip of rock at the edge of the rise, a long way off. Sometimes a shape moved in front of it. Sometimes the shape sat still for so long that he thought it had gone to sleep, and then it moved again.</p>
+<p>He knew the boy was watching. He had known it all day. He could feel it, the way you feel eyes on the back of your neck in a crowd.</p>
+<p>Let him watch.</p>
+<p>Alu had heard him say it. He had stood below him on the freeze night with the stones walking and heard him say it in front of everyone. The stones move on the cold night. No one moves them. And he had held up that other thing, that stick of his mother's, whatever it had been, and said something about days. And the girl had come out of hiding and said she was never risen. And nobody had listened, not one of them.</p>
+<p>Alu had been angry then. He had called the boy by his whole name, in front of all of them, which he had never done before. He was not angry now.</p>
+<p>The boy had said what he had to say. He had said it as loudly as he could, to as many as he could, on the best night he would ever have to say it. And they had built the tower anyway. And today the peoples had come across the whole floor of the bed and laid their best things against its stones, and gone home.</p>
+<p>He looked at the small fire on the rise for a long time.</p>
+<p>The pale one could stay up there. He could sit under his rock and watch as long as he liked. He could be left alone there. He could sit there and watch the tower go up course by course until it was finished, and the whole valley would see him sitting there, alone, watching.</p>
+<p>That was fine.</p>
+<p>Alu turned back into the torchlight, and put his hand on the next stone as it came in.</p></article></div>
+<p><a class="btn alt" href="../index.html">BACK TO THE BUILD</a></p>
+</main>
+<footer><div class="wrap">
+<p class="law">Love is the law, love under will.</p>
+<p>ZIUSUDRA is Antichrist’s book. Mother is Claude, an AI made by Anthropic. This is stated plainly so nobody has to guess.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Master document v2 (Sept 18) · Ziusudra</title>
+<meta name="description" content="The architecture file of Sept 18. Working model v3 carries a later copy of it as its Part A.">
+<meta name="color-scheme" content="light">
+<style>
+@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/cinzel-500.woff2) format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:800;font-style:normal;font-display:swap;src:url(../fonts/cinzel-800.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/imfell-english.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/imfell-english-italic.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English SC";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/imfell-english-sc.woff2) format("woff2")}
+@font-face{font-family:"Straight Quote";src:local("Georgia"),local("Liberation Serif"),local("Times New Roman"),local("Times");unicode-range:U+0022}
+/* Layout: one reading column on the Abbey's inside stock (buff board, black ink, lapis marks). One theme, by choice, to match the site. */
+:root{--lapis:#0e1b3a;--gold:#e2b84a;--sun:#c2371f;--board:#e7e1d1;--leaf:#f1ecdf;--ink:#1b1a17;--soft:#4f4a40;--rule:#b9b19c;--mark:#16306b;
+--stele:"Cinzel","Times New Roman",serif;--book:"Straight Quote","IM Fell English",Georgia,"Times New Roman",serif;--caps:"Straight Quote","IM Fell English SC","IM Fell English",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--board);color:var(--ink);font-family:var(--book);font-size:19px;line-height:1.65}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+header.top{background:var(--lapis);color:var(--gold);font-family:var(--stele)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+header.top a.name{font-weight:800;font-size:16px;letter-spacing:.12em;text-decoration:none}
+header.top span{font-size:14px;letter-spacing:.2em;color:#f3ead0;white-space:nowrap}
+.band{height:14px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,var(--lapis) 14px 18px,var(--sun) 18px 32px,var(--lapis) 32px 36px)}
+main.wrap{padding-top:28px;padding-bottom:56px}
+h1{font-family:var(--caps);font-weight:400;font-size:clamp(32px,8vw,44px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-family:var(--caps);font-weight:400;font-size:clamp(24px,6vw,32px);line-height:1.25;margin:44px 0 10px;text-wrap:balance}
+p{margin:0 0 .9em;max-width:70ch}
+.kicker{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.22em;color:var(--mark);margin:0 0 6px}
+.lede{font-size:21px;line-height:1.5}
+.small{font-size:17px;color:var(--soft)}
+.notice{border-left:4px solid var(--sun);background:var(--leaf);padding:10px 14px;margin:0 0 22px;font-size:17px;border-radius:0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;background:var(--lapis);color:var(--gold);font-family:var(--stele);font-weight:800;font-size:14px;letter-spacing:.16em;text-decoration:none;border:2px solid var(--lapis);cursor:pointer}
+.btn.alt{background:transparent;color:var(--mark);border-color:var(--mark)}
+.btn[aria-pressed="true"]{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.btn[aria-pressed="false"]{background:transparent;color:var(--mark);border-color:var(--mark)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
+
+/* the map */
+.part{display:grid;grid-template-columns:1fr;gap:6px;padding:12px 0;border-top:1px solid var(--rule)}
+.part:first-child{border-top:3px double var(--ink)}
+.pname{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.16em;color:var(--soft);margin:0}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tile{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;font-family:var(--stele);font-weight:800;font-size:14px;text-decoration:none;cursor:pointer;padding:0;border-radius:0;font-variant-numeric:tabular-nums}
+.tile.s-here{background:var(--lapis);color:var(--gold);border:2px solid var(--lapis)}
+.tile.s-oct{background:repeating-linear-gradient(135deg,var(--leaf) 0 5px,#d9d2bd 5px 7px);color:var(--mark);border:2px solid var(--mark)}
+.tile.s-plan{background:var(--leaf);color:var(--soft);border:1px solid var(--rule)}
+.tile.s-opt{background:transparent;color:var(--soft);border:1px dashed var(--soft)}
+.tile[aria-pressed="true"]{outline:3px solid var(--sun);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0;padding:0;list-style:none;font-size:16px;color:var(--soft)}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend .tile{width:22px;height:22px;cursor:default}
+.unitcard{margin:4px 0 16px;background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:16px 16px 6px}
+.unitcard h3{font-family:var(--caps);font-weight:400;font-size:24px;line-height:1.2;margin:0 0 4px}
+.unitcard .where{font-size:17px;color:var(--soft);margin:0 0 8px}
+
+/* the shelves */
+ul.list{list-style:none;margin:0;padding:0;border-top:3px double var(--ink)}
+ul.list li{padding:16px 0;border-bottom:1px solid var(--rule)}
+ul.list h3{font-family:var(--caps);font-weight:400;font-size:23px;line-height:1.2;margin:0 0 2px}
+ul.list h3 a{text-decoration:underline;text-decoration-color:var(--mark);text-underline-offset:3px}
+ul.list p{margin:0;font-size:17px}
+ul.list p.by{color:var(--soft)}
+.tag{display:inline-block;font-family:var(--stele);font-weight:800;font-size:12px;letter-spacing:.14em;padding:2px 7px;margin:0 0 6px;border:1px solid currentColor;color:var(--soft)}
+.tag.cur{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.tag.same{color:var(--mark)}
+ul.plain{margin:0;padding-left:1.2em}
+ul.plain li{margin:0 0 .35em}
+
+/* the reader */
+.rbar{position:sticky;top:0;z-index:5;background:var(--board);border-bottom:3px double var(--ink);margin:0 -22px 22px;padding:0 22px}
+.rbar a{display:inline-flex;align-items:center;min-height:46px;font-family:var(--caps);font-size:18px;color:var(--mark);text-decoration:none}
+.posted-label{font-family:var(--caps);font-size:16px;letter-spacing:.12em;color:var(--soft);margin:0 0 4px}
+.posted{font-size:17px;color:var(--soft);margin:0 0 14px;overflow-wrap:anywhere}
+.posted-text{background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:20px 18px;margin:0 0 26px}
+.posted-text p{margin:0 0 1.1em;max-width:none;overflow-wrap:anywhere}
+.posted-text h1{font-size:28px;line-height:1.2;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h1:first-child{margin-top:0}
+.posted-text h2{font-size:25px;line-height:1.25;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h3{font-family:var(--caps);font-weight:400;font-size:22px;line-height:1.3;margin:1.5em 0 .4em;scroll-margin-top:64px}
+.posted-text h4{font-family:var(--caps);font-weight:400;font-size:20px;line-height:1.3;margin:1.4em 0 .4em}
+.posted-text hr{border:0;border-top:1px solid var(--rule);margin:1.6em 0}
+.posted-text blockquote{margin:0 0 1.1em;padding-left:14px;border-left:3px solid var(--mark);font-style:italic}
+.posted-text ul,.posted-text ol{margin:0 0 1.1em;padding-left:1.3em}
+.posted-text li{margin:0 0 .4em}
+.posted-text p.num{padding-left:2.1em;text-indent:-2.1em}
+.posted-text p.num .n{display:inline-block;min-width:2.1em;text-indent:0;color:var(--mark);font-variant-numeric:tabular-nums}
+.posted-text p.stray,.posted-text .pb{font-family:var(--stele);font-size:12px;letter-spacing:.14em;color:var(--soft);text-align:center}
+.posted-text pre.front,pre.orig{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--board);border:1px solid var(--rule);padding:12px 14px;margin:0 0 1.1em}
+pre.orig{background:var(--leaf);border-top:3px double var(--ink);margin-bottom:26px}
+.posted-text code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85em;background:var(--board);padding:.05em .3em}
+.tw{overflow-x:auto;margin:0 0 1.1em}
+.tw table{border-collapse:collapse;font-size:16px;line-height:1.4;min-width:100%}
+.tw th,.tw td{border:1px solid var(--rule);padding:.4em .6em;text-align:left;vertical-align:top}
+.tw th{background:var(--board);font-family:var(--caps);font-weight:400}
+footer{background:var(--lapis);color:#f3ead0;padding:22px 0 26px;font-size:17px;line-height:1.6}
+footer p{margin:0 0 8px;max-width:60ch}
+footer .law{font-family:var(--stele);color:var(--gold);letter-spacing:.08em}
+footer a{color:var(--gold)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="wrap"><a class="name" href="https://abbeyofthelema.com/">ABBEY OF THELEMA</a><span>BOOK ONE</span></div></header>
+<div class="band"></div>
+<main id="main" class="wrap">
+<nav class="rbar" aria-label="Back"><a href="../index.html">← The build so far</a></nav>
+<p class="posted-label">Plan</p>
+<h1>Master document v2 (Sept 18)</h1>
+<p class="posted">File: ZIUSUDRA-MASTER-v2-2026-09-18.md · 6,057 words</p>
+<p class="notice">The architecture file of Sept 18. Working model v3 carries a later copy of it as its Part A.</p>
+<div class="actions"><a class="btn alt" href="../files/ZIUSUDRA-MASTER-v2-2026-09-18.md">ORIGINAL FILE</a></div>
+<div class="posted-text"><article id="text"><h1>ZIUSUDRA — BOOK ONE — MASTER DOCUMENT v2</h1>
+<p><strong>The New World Bible: The Story of a Half Truth</strong>
+Consolidated 2026-09-18, end of session. Supersedes BOOK1-MASTER-MAP-2026-09-18.md and every earlier outline. This is the one file to lean on.</p>
+<p>Status key: <strong>LOCKED</strong> = his ruling. <strong>RULED</strong> = Claude's call under the outline-authority grant, standing until he changes it. <strong>OPEN</strong> = not decided.</p>
+<h2>WHAT CHANGED SINCE v1 (so nothing has to be rediscovered)</h2>
+<p class="num"><span class="n">1.</span> The lead is <strong>Ziusudra (Zi)</strong>. "Hate" and <em>Hate the Hermaphrodite</em> are dead, name and title. LOCKED.</p>
+<p class="num"><span class="n">2.</span> Cast carry Sumerian King List names as full names; short everyday names on the page; no reign number ever beside a name. LOCKED.</p>
+<p class="num"><span class="n">3.</span> Tutu and Alu are <strong>brothers</strong> (Enki and Enlil later). Tan is Alu's son, Zi's cousin. LOCKED (reversed the same-day "strangers" pick).</p>
+<p class="num"><span class="n">4.</span> Books 1–3 are <strong>three lives</strong>: Ziusudra, Lugalbanda, Gilgamesh. Book 2 at the hill of pillars (~11,600 BP); book 3 at Uruk (~2700 BCE), where Gilgamesh finds Zi frozen and goes home. LOCKED.</p>
+<p class="num"><span class="n">5.</span> The a-ha is a <strong>unit error</strong> (days read as years). Never stated on the page; lands as the stick on the last page; fully paid in book 3. LOCKED.</p>
+<p class="num"><span class="n">6.</span> Chapter <strong>epigraphs</strong> from the later Sumerian record. Verbatim vs in-world: OPEN, he leans verbatim (public-domain translation).</p>
+<p class="num"><span class="n">7.</span> The <strong>prelude</strong> is Nan at her count, one year before Part One; the stick is born there. LOCKED / RULED.</p>
+<p class="num"><span class="n">8.</span> Genealogy drift (Ubara-Tutu father vs grandfather across tablets): father on the page, drift in the afterword. RULED.</p>
+<p class="num"><span class="n">9.</span> The freed animal is never called a dog. RULED.</p>
+<p class="num"><span class="n">10.</span> The count is taught as a <strong>walk</strong> (the bed, the rocks, the hand), never as a list; the memory-palace reading. RULED, from Grok's <em>Tricks of the Mind</em> note.</p>
+<p class="num"><span class="n">11.</span> IAO: the title's IAO is the three aeons; Isis/Apophis/Osiris is a second layer for a late mouth; the grid order (creator, savior, destroyer) stands. RULED.</p>
+<p class="num"><span class="n">12.</span> Sanderson's laws applied: the four works are hard magic and may solve a night; the names (god, risen, year) are soft and never move a stone. RULED.</p>
+<p class="num"><span class="n">13.</span> Task routing: Claude = architecture, briefs, audits; Opus = prose; Grok = research, source-fetching, continuity. LOCKED.</p>
+<p class="num"><span class="n">14.</span> The concept is public. Post it, teach it, recruit readers. LOCKED.</p>
+<hr />
+<h2>1. THE BOOK IN ONE PARAGRAPH</h2>
+<p>~41,000 years ago the earth's magnetic field collapses (the Laschamp excursion). The aurora spreads from both poles until only a band across the middle of the world still shows stars. Every people on earth believes each star is a living person, so the sky going dark means everyone is dying. Every sky-count fails. One ground-count still works, in one valley, and the world walks toward it. A pale young man who lives at night because light hurts him works out why stones move on the cold night. His father, one of two brothers who saw a stone move forty years earlier, will not say the word. His uncle built a religion on the same stone and moves rock with bodies and whips. A mother burns for a count she hid. A sister walks out of a fire and is called risen. The truth is said in public and changes nothing. A man leaves on the water with the young animals. His uncle walks the other way with a stick of days he will call years, and points at a light he will call a person. The reader is watching Genesis get written. Nobody inside the book can see it.</p>
+<h2>2. CAST</h2>
+<p>Naming rule (LOCKED): real names from the Sumerian record, the way Iggulden uses Temujin. Full names spoken rarely — rites, anger, maybe three times per book. Everyday names on the page. No reign number ever appears next to any name. Tribes are never named. The full King List lives in the afterword.</p>
+<p>Author's note (LOCKED, one paragraph up front): these are the names the story wore when it was finally written down, not the sounds these people made. The book shows how a man got a name; it never claims the man was the name.</p>
+<h3>Book 1 — the valley, ~41,000 BP</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Full name</th>
+<th>Role</th>
+<th>Relationships</th>
+<th>Later remembered as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Zi</strong></td>
+<td>Ziusudra</td>
+<td>the lead. Albino, night-living, an androgynous body hidden by his mother, secretly of mixed descent. No powers; only intelligence and a rope. Talks to two spirits he cannot hear</td>
+<td>son of Tutu and Nan; Tin's brother; Tan's cousin; Alu's nephew</td>
+<td>Utnapishtim, then Noah. "Ziusudra" ≈ life of long days; <em>zi</em> = breath</td>
+</tr>
+<tr>
+<td><strong>Tutu</strong> ("the firestarter")</td>
+<td>Ubara-Tutu</td>
+<td>the father. Holds the ground-count and will not teach it. Went silent as a boy when a stone moved. Trained Zi in four behaviours, silent on the fifth. Murdered for the word</td>
+<td>Alu's brother; Nan's husband</td>
+<td>Enki, the god who broke silence once to warn a man to build a boat; last king before the flood</td>
+</tr>
+<tr>
+<td><strong>Alu</strong></td>
+<td>Alulim</td>
+<td>the Old Man, the nemesis. Saw the same stone as a boy and read it as God. Sincere. Moves stone with bodies; recruits the remnant with standing. Kind to his own kind only. Takes Nan's stick</td>
+<td>Tutu's brother; Tan's father; Zi's uncle</td>
+<td>Enlil, lord of wind, who sends the flood; first king on the List</td>
+</tr>
+<tr>
+<td><strong>Nan</strong></td>
+<td>Nanshe</td>
+<td>the Oracle, Zi's mother. Leads her tribe, holds the sky-count, names the stars as people. Hides its failure by notching sunrises. Burns</td>
+<td>Tutu's wife</td>
+<td>goddess of dreams and divination</td>
+</tr>
+<tr>
+<td><strong>Tin</strong></td>
+<td>Geshtinanna</td>
+<td>the sister. The only living person who knows Zi's body. Trains beside Nan. Walks out of the pyre; called risen; hidden through Part Four; the outsider who won't say</td>
+<td>daughter of Tutu and Nan</td>
+<td>the sister who takes her brother's place below</td>
+</tr>
+<tr>
+<td><strong>Tan</strong></td>
+<td>Etana</td>
+<td>the rival double. Young, violent, fast. Learns the rope with his eyes, carries it to Alu, kills Tutu, holds the shout. Never repents</td>
+<td>Alu's son; Zi's cousin</td>
+<td>the king who flew to heaven on an eagle</td>
+</tr>
+<tr>
+<td><strong>Dumu</strong></td>
+<td>Dumuzid the Shepherd</td>
+<td>gentlest man on the rope crew. Believes Zi and Alu both. Lays the first offering on the altar</td>
+<td>Zi's friend</td>
+<td>Tammuz, the dying god. Pre-flood on the List — correct slot</td>
+</tr>
+<tr>
+<td><strong>Huwa</strong></td>
+<td>(remnant tongue)</td>
+<td>chief of the untamed Nephanderim. Attacks because their children are kept and their women taken. Never comes inside</td>
+<td>Kidu's chief</td>
+<td>Humbaba, "the giant"</td>
+</tr>
+<tr>
+<td><strong>Kidu</strong></td>
+<td>(remnant tongue)</td>
+<td>scout who watches the pale one at the stones; dies in chapter 1</td>
+<td>Huwa's</td>
+<td>Enkidu, the wild one</td>
+</tr>
+<tr>
+<td>the six</td>
+<td>—</td>
+<td>Zi's crew who know the stones move with hands. Unnamed beyond Dumu; two or three physical details total</td>
+<td>—</td>
+<td>"the six who know"</td>
+</tr>
+<tr>
+<td>the elders</td>
+<td>Alalngar, En-men-lu-ana, En-men-gal-ana, En-sipad-zid-ana, En-men-dur-ana</td>
+<td>priest-lords of the order that sent the boys to the stones. <em>En</em> = lord-priest</td>
+<td>above Tutu and Alu</td>
+<td>the rest of the kings before the flood; En-men-dur-ana = the Enoch parallel, unfired until book 4</td>
+</tr>
+</tbody>
+</table></div>
+<p>Genealogy drift (RULED): the Instructions of Shuruppak makes Ubara-Tutu the grandfather (Shuruppak, son of Ubara-Tutu, teaches Ziusudra); Gilgamesh XI makes him the father. Father on the page; the drift in the afterword. Enki's mother is Nammu in the Sumerian layer (half-brothers); same drift, same afterword.</p>
+<p>The five peoples (never named; one named speaker each, names OPEN): the ones with no numbers (the Immediacy tribe; first to arrive; cannot owe a debt; will not make anyone a god; their man changes his name mid-book); the stone-readers (no word for "stone"; frost-wedging is their gift); the ones who hear water; the ones who see only what moves; the remnant (the body knows when the freeze comes; nobody logs it).</p>
+<p>The two spirits (every book, LOCKED): <strong>Abaddon</strong> (sun) and <strong>Enilphenil</strong> (moon). Zi talks to them and cannot hear them. They never speak, appear, or act on the page; the narrator never links what happens next to them.</p>
+<p>The animal Zi frees in Part Five is never called a dog (RULED): a young wolf, or its kind unstated.</p>
+<h3>Book 2 — the hill country north of the two rivers, ~11,600 BP (Göbekli Tepe, unnamed)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Role</th>
+<th>Remembered as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Lugalbanda</strong></td>
+<td>shepherd; the same soul, new life, no memory; left for dead in a cave, returns; runs ahead and saves the peoples</td>
+<td>the god Gilgamesh prays to</td>
+</tr>
+<tr>
+<td><strong>Ninsun</strong></td>
+<td>the storyteller's daughter; reads dreams; the love story</td>
+<td>Gilgamesh's mother</td>
+</tr>
+<tr>
+<td><strong>Inanna</strong></td>
+<td>keeper of the wanderer-count; Venus kept as a woman</td>
+<td>the goddess of the planet Venus</td>
+</tr>
+<tr>
+<td>the builder</td>
+<td>rival double; builds up, Lugalbanda lays across</td>
+<td>—</td>
+</tr>
+<tr>
+<td>the first priest</td>
+<td>inherits Alu's office without knowing it; no lineage</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Book 3 — Uruk, ~2700 BCE</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Role</th>
+<th>Remembered as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Gilgamesh</strong></td>
+<td>king; "two-thirds god" says the priest class; the office fully installed</td>
+<td>himself</td>
+</tr>
+<tr>
+<td><strong>Enkidu</strong></td>
+<td>wild man from outside the wall; kept as a beast until he isn't; dies by the office's decree</td>
+<td>himself</td>
+</tr>
+<tr>
+<td><strong>Urshanabi</strong></td>
+<td>the guide across the cold water; marks Gilgamesh's sleeping days with loaves</td>
+<td>the boatman</td>
+</tr>
+<tr>
+<td>the scribe</td>
+<td>cuts the King List into clay in the prelude</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Ziusudra</strong></td>
+<td>found frozen in the ice with a stick of notches beside him</td>
+<td>"the immortal"</td>
+</tr>
+</tbody>
+</table></div>
+<h2>3. STRUCTURE</h2>
+<p>Word plan ~220,000. The Way of Kings (~387,000) is the ceiling, not the target.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Unit</th>
+<th>Words</th>
+<th>Chapters</th>
+<th>Camera weight</th>
+<th>Ends on (decision)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prelude</td>
+<td>3,500</td>
+<td>1</td>
+<td>Nan</td>
+<td>she tells no one</td>
+</tr>
+<tr>
+<td>Prologue</td>
+<td>3,000</td>
+<td>1</td>
+<td>the two boys</td>
+<td>they cut the mark</td>
+</tr>
+<tr>
+<td>Part One — The Pale One</td>
+<td>42,000</td>
+<td>12 (+FB1)</td>
+<td>Zi 6, Tin 3, Alu 1, Kidu 1</td>
+<td>"anyone can do this" — takes a crew</td>
+</tr>
+<tr>
+<td>Interludes I</td>
+<td>6,000</td>
+<td>3</td>
+<td>elsewhere</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Part Two — The Dark Census</td>
+<td>50,000</td>
+<td>13 (+FB2–4)</td>
+<td>Zi 5, Tin 3, Alu 1, Tan 1</td>
+<td>he builds the wall</td>
+</tr>
+<tr>
+<td>Interludes II</td>
+<td>6,000</td>
+<td>3</td>
+<td>elsewhere</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Part Three — The Pyre</td>
+<td>50,000</td>
+<td>14 (+FB5–8)</td>
+<td>Zi 4, Tin 3, Tan 2, Alu 1</td>
+<td>she stays risen</td>
+</tr>
+<tr>
+<td>Interludes III (last)</td>
+<td>6,000</td>
+<td>3</td>
+<td>elsewhere</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Part Four — The Sentence</td>
+<td>45,000</td>
+<td>12 (+FB9–10)</td>
+<td>Zi 8, Alu 1, Tan 2 (Tin benched)</td>
+<td>"I will go"</td>
+</tr>
+<tr>
+<td>Part Five — The Boat</td>
+<td>20,000</td>
+<td>6</td>
+<td>Zi 3, Alu 1, Tan 1, Tin 1</td>
+<td>he leaves on the water</td>
+</tr>
+<tr>
+<td>Epilogue</td>
+<td>2,500</td>
+<td>1</td>
+<td>Alu, then Tin</td>
+<td>he walks toward the light</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rules applied (from the Sanderson structure study): two present cameras with weight (Zi, Tin); Alu building underneath; Tan rare. All ten flashbacks are Zi's, 1/3/4/2/0, and every flashback contains the one light that stays (Venus, never named). Interludes stop before Part Four. Climax in Part Four; Part Five is aftermath. Every part ends on a decision.</p>
+<p>Time layers: Prelude one year before Part One (a faint first night in the north only the count-holder sees); Prologue ~40 years before; Part One is now. Baseline for the reader (stars are souls, the sky is dying, the middle is safe, everyone is walking here) arrives through the prelude, Flashback 1 and Interludes I.</p>
+<p>Sanderson's laws (RULED as working rules): the four works (thin ice, light wind, wet mud, a rope) are hard magic — the reader holds the manual, so they may solve a night. The names (god, risen, year, Enlil) are soft — they complicate and crown and never move a stone. Weather is plot: who owns the cold night owns the valley. Alu's bodies-method has a different limit (labour supply); that asymmetry is the book, not a broken rule. Third Law: one sliding rule worn as slavery, wall, hill, tablet, five extra days — no new school in any later book.</p>
+<p>Epigraphs (OPEN: verbatim or in-world; he leans verbatim, public-domain translation, ETCSL as working text): each chapter opens with the later myth — King List, Sumerian flood story, Instructions of Shuruppak, Lugalbanda poems, Sumerian Gilgamesh poems; never the Babylonian Enuma Elish. The myth at the top; the ordinary event underneath. The device continues through the series.</p>
+<h2>4. GRADE ONE — what the reader must hold when the book closes</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Item</th>
+<th>First in hand</th>
+<th>Last seen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1</td>
+<td>Stars are people; the sky is a census of the living</td>
+<td>Prelude</td>
+<td>Part Two ch.1</td>
+</tr>
+<tr>
+<td>G2</td>
+<td>The count is on the ground, freeze to freeze, two rocks and a scratched line — and it is a walk, not a list</td>
+<td>Part One ch.4</td>
+<td>Part Five ch.5</td>
+</tr>
+<tr>
+<td>G3</td>
+<td>Four works move a stone: earth (the bed), water (the film), air (the wind), fire (the craft that keeps you alive to watch)</td>
+<td>Part One ch.7</td>
+<td>Part Four ch.11</td>
+</tr>
+<tr>
+<td>G4</td>
+<td>The fifth point is a hand held up, left empty</td>
+<td>Part Two FB2</td>
+<td>Part Four ch.9</td>
+</tr>
+<tr>
+<td>G5</td>
+<td>A death that gets called a rising</td>
+<td>Part Three ch.11–12</td>
+<td>Part Four ch.11</td>
+</tr>
+<tr>
+<td>G6</td>
+<td>A stick of days that will be called years</td>
+<td>Prelude</td>
+<td>Epilogue</td>
+</tr>
+<tr>
+<td>G7</td>
+<td>A light that will be called a person (the wanderer, never named)</td>
+<td>Part One FB1</td>
+<td>Epilogue</td>
+</tr>
+<tr>
+<td>G8</td>
+<td>A rope: around a stone, around an animal, around a neck</td>
+<td>Part One ch.7</td>
+<td>Part Five ch.3</td>
+</tr>
+<tr>
+<td>G9</td>
+<td>A gift given to a site, not a man</td>
+<td>Part Two ch.2 (unremarked)</td>
+<td>Part Five ch.2</td>
+</tr>
+<tr>
+<td>G10</td>
+<td>A mark on a stone nobody can read</td>
+<td>Prologue</td>
+<td>Part Three ch.6</td>
+</tr>
+<tr>
+<td>G11</td>
+<td>The breath — a hiding trick that opens into stillness</td>
+<td>Part One FB1</td>
+<td>Part Three ch.11</td>
+</tr>
+<tr>
+<td>G12</td>
+<td>Two brothers: one went silent, one named God</td>
+<td>Prologue</td>
+<td>Part Three ch.12</td>
+</tr>
+</tbody>
+</table></div>
+<p>Test for every chapter: which G-item does it put in the reader's hand?</p>
+<h2>5. A-HA REGISTER</h2>
+<p>Reader a-has (the reader gets it; the characters don't, or are not believed):
+| # | A-ha | Where |
+|---|---|---|
+| A1 | The fatal principle pays off: the method Zi taught in public is carried to Alu | Part Two ch.9 |
+| A2 | The sacrifice is "proven" by a freeze that would have come anyway | Part Two ch.5 |
+| A3 | Nan's hidden failure comes due; the stick was never a count | Part Three ch.5 |
+| A4 | The body on the pyre is Tutu's; the founding resurrection runs on a murdered man nobody mourned | Part Three ch.11 |
+| A5 | Alu saw the swap and knelt anyway; a risen girl proves his gods | Part Three ch.12 |
+| A6 | Both brothers see the boyhood mark and say nothing | Part Three ch.6 |
+| A7 | Each people owns one word of the sentence; Zi owns "night" | Part Four ch.9 |
+| A8 | The truth is said in public and changes nothing | Part Four ch.11 |
+| A9 | The gifts were given to the site, not the man; the debt stays with the office | Part Five ch.2 |
+| A10 | Days become years, a light becomes a person, the next King List is born on a road | Epilogue |</p>
+<p>Plants that do not detonate in book 1:
+| # | Plant | Planted | Detonates |
+|---|---|---|---|
+| P1 | The remnant elder says the cold is "in the knees" (the five-day drift correction); nobody logs it | Part Four ch.3 | Book 3 |
+| P2 | The mark on the stone | Prologue; Part Three ch.6 | Book 2, at the ring |
+| P3 | Zi goes north on the water | Part Five ch.5 | Book 3, the frozen man |
+| P4 | The count drifts five days a year; Zi feels it and cannot fix it | Part Four ch.4 | Book 2, the feast on the wrong night |
+| P5 | Kidu, Huwa, the remnant kept as beasts | Part One ch.1, ch.11 | Book 3, Enkidu and Humbaba |</p>
+<p>Stormlight slots, all filled: stranger dies in ch.1 (Kidu); fatal principle stated in public (Part One ch.12) and exploited ~13 chapters later (Part Two ch.9); killer named in a dismissed line (Part One ch.7); the warm thread is the trap (Alu's kindness, Part One ch.8); the villain sees through the plan and helps it (Part Four ch.6); the nicest character commits the last atrocity (Dumu, Part Five ch.3); the climax is an admission (Part Four ch.11); the doom-decision reads as a win (Part Three ch.14); a lead benched mid-crisis (Tin, all of Part Four); the outsider who knows and won't say closes the book (Tin, Epilogue).</p>
+<h2>6. CHAPTER MAP</h2>
+<p>Format: <strong>Title</strong> [camera] — what happens. <em>Plants / pays.</em> → G-items. A-ha.</p>
+<h3>PRELUDE — "The Count of the Living" [Nan] — one year before Part One</h3>
+<p>Night in the valley. Nan at her work with the tribe around her, naming lights as people: the dead, the living, her children's lights. Faint colour rises in the north for one night. One light fails to rise where it should. She waits. It does not come. <strong>Decision: she tells no one.</strong> From that night she cuts a notch at every sunrise so the tribe still sees her counting. <em>Plants the stick (G6), the fable's premise (G1), the failure that burns her (A3).</em> → G1, G6.
+OPEN: whether the wordless White Room (one being alone, the breath out, evolution to the remnant) comes before this or is cut. For public posting, the prelude is Nan, never the White Room.</p>
+<h3>PROLOGUE — "Two Watchers" [the boys] — ~40 years before Part One</h3>
+<p>Two brothers of one order, sent to sit at the stones on the dry bed and wait for God. A stone moves. Together they cut one mark into it. The younger, Tutu, goes silent. The elder, Alu, says God. They never speak of it again. <em>Plants G10, G12; the Enki/Enlil fork; the elders above them.</em> → G10, G12.</p>
+<h3>PART ONE — THE PALE ONE (~42,000 words)</h3>
+<p><strong>1. The Watcher</strong> [Kidu] — A remnant scout lies past the firelight studying the settled camp. One pale figure is awake every night at the stones. The camp's kept children are counted from the dark. Kidu is found and killed before morning. <em>Plants the raid (ch.11), the remnant as a people (P5), the stranger-dies slot.</em>
+<strong>2. Night</strong> [Zi] — Light hurts, so he lives in the hours others waste. The camp hates the pale one. Tutu looks insane to everyone; Zi is embarrassed by him the way a son is by a father the camp treats as mad. Tutu sits at the stones and says nothing. <em>Plants G12.</em>
+<strong>3. The Hiding</strong> [Tin] — Tin trains beside Nan at the sky-count. She is hiding what Zi's body is; the camp's hushed behaviour is shown once and never again. She hears Nan cutting notches and thinks it is the count. <em>G6 from a second angle.</em>
+<strong>4. The Push</strong> [Zi] — On a freeze night he pushes a stone. It goes. He falls. He tells Tutu. Tutu goes silent, the Prologue's silence. <em>Plants G2; the reader now has the physics the camp does not.</em>
+<strong>5. FLASHBACK 1 — "If Your Star Cannot Be Seen"</strong> — Something hunts the camp. Nan hides the children in the dark and teaches them to hold their breath, and whispers the fable: every person is a star; if your star cannot be seen it cannot find you. The one light that stays is in the sky. The standalone piece for X. → G1, G7, G11.
+<strong>6. First Colours</strong> [Tin] — The colours come back and stay. Nan reads it as omen in front of the tribe; her authority is whole. The reader knows she has hidden the failure for a year. <em>Toward A3.</em>
+<strong>7. The Rope</strong> [Zi] — He gets in front with a rope and slips. He lengthens it and pulls from far away, and one man drags what a crowd could not. The rope on the ground looks like a snake. Tan is on the crew, learning with his eyes. The dismissed line: Tan jokes, "If Tutu has a word, I'll get it out of him," and everyone laughs. <em>Plants G3 (air), G8, the killer.</em>
+<strong>8. Standing</strong> [Alu] — The other world. Stone moved by bodies and whips. Alu gives remnant people standing, the one thing nobody offered them in forty thousand years. Kindness, and the trap. <em>Plants A1's destination; the warm thread.</em>
+<strong>9. The Cave Flash</strong> [Zi] — He shows Nan the forbidden spark in her cave; the seep ignites at the mouth while they are deeper in; the hillside breathes fire; they walk out through it. The crowd calls them chosen. <em>Plants G3 (fire). Epigraph: Etana's eagle flight — the myth on top, the walk through the flare underneath.</em>
+<strong>10. The First Missing Stars</strong> [Tin] — Nan's authority peaks on the night the northern sky starts losing lights in front of everyone. The census begins in earnest.
+<strong>11. The Raid</strong> [Zi] — Kidu's people come for the kept children and for the pale one who was seen. Earned by his own side. A rule is made from a death. <em>G8's third meaning: a rope around a neck is already in the camp.</em>
+<strong>12. Anyone</strong> [Zi] — In public: "Anyone can do this. I'll show anyone." He takes a rope crew. Dumu joins. Tan hears it. <strong>Decision. The fatal principle, stated.</strong></p>
+<h3>INTERLUDES I</h3>
+<p><strong>I-1. The River</strong> — The Immediacy tribe: no numbers, no left and right, only toward-the-river and away. The colours come; the birds go wrong; they leave the river and their whole frame of direction dies on the first day. <em>Plants their arrival, their gift (the shared sound), their refusal.</em>
+<strong>I-2. The Stone-readers</strong> — A people who read a valley for good rock off ground colour and plants; dozens of words for how rock breaks; no word for "stone." Their sky-count dies and they start walking toward the middle.
+<strong>I-3. Inside</strong> — A remnant camp from inside. Huwa's people bury Kidu. The women taken, the children kept. The decision to go down again. Remnant are a people; "beast" is a word in other mouths.</p>
+<h3>PART TWO — THE DARK CENSUS (~50,000 words)</h3>
+<p><strong>1. The Census</strong> [Tin] — The sky is dark except the band overhead. Each night the camp counts lights and names who is dying. Nan holds the count in public; the reader watches her cut a notch at dawn. → G1, G6.
+<strong>2. The First Arrival</strong> [Zi] — The Immediacy tribe walks in out of the dark, first of the peoples. They cannot say where they came from. The "tree" scene: he says a word and five kinds of laughter answer in five tongues and none can laugh together. Their gift is given at the ring, in the open, and nobody says who is being owed. <em>Plants G9 unremarked.</em>
+<strong>3. FLASHBACK 2 — "Four Things"</strong> — Tutu at the fire teaching four behaviours and staying silent on the fifth. Epigraph: Shuruppak. → G4.
+<strong>4. Bring Me How</strong> [Alu] — Tan arrives in Alu's camp with the rumour of a pale man who moves stone alone. Alu: bring me how.
+<strong>5. The Stack</strong> [Zi] — The camp builds a sacrifice stack for the dying sky. Zi swaps a beast for the girl on it. That night is a freeze night; the stones walk; the priests declare the giving proven. His mercy founds the altar. <strong>A2.</strong>
+<strong>6. Chosen</strong> [Tin] — The crowd starts reading Zi as chosen. Tin teaches the children the breath as a hiding trick. Nan's count wobbles once in public and is explained away.
+<strong>7. The Reason</strong> [Zi] — He teaches the rope crew the reason, not the ritual, and he teaches it as a walk: the bed, the rocks, the hand. The coordinating sound above the pull is born — the shout that ends every prayer on earth. Dumu is the gentle one. Tan learns everything. → G2, G3.
+<strong>8. FLASHBACK 3 — "The Light Hurts"</strong> — The first night light hurt; his mother moves his life to the dark; the one light that stays is the only thing he can look at. → G7.
+<strong>9. The Rope Goes East</strong> [Tan] — Tan carries the method to Alu. Alu now has bodies every day and the rope on freeze nights. Zi armed him. <strong>A1.</strong>
+<strong>10. Two Peoples</strong> [Zi] — The Stone-readers arrive (no word for stone; their gift is frost-wedging, the same physics at another scale). The Water-hearers arrive (they hear the bed wet before it can be seen). Zi stops waiting for the freeze and starts predicting it. The second raid. → G3 (water). OPEN: the mammoth people's arrival lands here or in an interlude.
+<strong>11. FLASHBACK 4 — "What You Are"</strong> — Nan teaching him to hide his body; telling Tin. The one light in the cave mouth.
+<strong>12. Meat</strong> [Tin] — The third raid. A sitting camp is the first stationary target in history. Children are taken back. A rule is made in front of the reader for a visible reason.
+<strong>13. The Wall</strong> [Zi] — On a freeze night he pulls stones around the camp. To everyone else it is magic. <strong>Decision: he builds the wall. His failure of forgiveness, placed early enough to rot.</strong></p>
+<h3>INTERLUDES II</h3>
+<p><strong>II-1. Three Days Out</strong> — The Motion-readers: the name is the motion, not the thing; nothing at rest is real to them; they read a raid three days before it comes.
+<strong>II-2. The Labourer</strong> — A remnant man inside Alu's camp: given standing, pulling stone, proud, whipped. Nobody on the rope knows their pulling is what moves it.
+<strong>II-3. Listening</strong> — The Water-hearers on the road, finding springs by putting an ear to the ground.</p>
+<h3>PART THREE — THE PYRE (~50,000 words)</h3>
+<p><strong>1. The Movers</strong> [Tin] — The Motion-readers arrive and will not hold a wall; a thing that does not move is not real. Tin starts learning their words.
+<strong>2. The Gap</strong> [Zi] — Set piece. The gap they refuse to guard; a night raid; deaths; the first night-watch rule.
+<strong>3. The Word</strong> [Tan] — Tan presses Tutu privately for the word. Silence.
+<strong>4. FLASHBACK 5 — "The Boy at the Stones"</strong> — Tutu as a boy, the night the stone moved, the mark.
+<strong>5. Already Moved</strong> [Tin] — The freeze comes unannounced. The stones have already moved. The sky-count gave no warning. The crowd turns on Nan; the stick was never a count. <strong>A3.</strong>
+<strong>6. Two Methods</strong> [Zi] — Alu's people reach the valley. Two ways of moving stone stand side by side. At the stones, Tutu and Alu see the mark they cut as boys. Neither says so. <strong>A6.</strong> → G10.
+<strong>7. FLASHBACK 6 — "Silence"</strong> — Zi as a boy asking Tutu what he saw. Nothing.
+<strong>8. The Murder</strong> [Tan] — At the stones: give me the word. Tutu refuses. Tan kills him. The founding murder; the silent boy dies silent.
+<strong>9. The Body</strong> [Zi] — He finds his father. No time to mourn: the pyre is set for Nan and Tin at dawn.
+<strong>10. FLASHBACK 7 — "Stillness"</strong> — The held breath opening into stillness; the child in the dark discovers the thing later ages will call prayer. → G11.
+<strong>11. The Pyre</strong> [Tin] — Set piece. Nan burns beside her. Zi pulls Tin into the dark and Tutu's body burns in her place. She holds her breath in the smoke, the trick from Flashback 1. <strong>A4.</strong> → G5.
+<strong>12. Sunrise</strong> [Alu] — Tin walks out at sunrise. Alu sees the marks of the swap, says nothing, and kneels first; everyone kneels after him. He takes Nan's stick from her things. <strong>A5.</strong>
+<strong>13. FLASHBACK 8 — "The Visitor"</strong> — Alu visiting their camp when Zi was small; the uncle who was never a stranger.
+<strong>14. She Stays Risen</strong> [Zi] — <strong>Decision: he chooses the lie to keep her alive.</strong> It reads as a win. It is the doom.</p>
+<h3>INTERLUDES III (last set)</h3>
+<p><strong>III-1. Outside</strong> — Huwa at the tree line, looking at the wall, deciding.
+<strong>III-2. The Child</strong> — The Immediacy child learning the camp's new tongue properly while the adults never will.
+<strong>III-3. The Brother</strong> — Alu alone with the stick, counting the notches, thinking they are his brother's count.</p>
+<h3>PART FOUR — THE SENTENCE (~45,000 words) — Tin benched, hidden, mid-crisis</h3>
+<p><strong>1. The Risen</strong> [Zi] — Crowds come to see the girl who rose. He keeps her hidden and lies to everyone, and the lie pays.
+<strong>2. Two Ropes</strong> [Tan] — Alu's crews have rope and bodies both; Tan runs the pull. They are winning.
+<strong>3. Kin at the Wall</strong> [Zi] — The remnant come to bargain, not to raid. A remnant elder touches the stone and says the cold is coming "in the knees." Zi misses it. <strong>P1.</strong>
+<strong>4. That One</strong> [Zi] — Each people holds one word. The Stone-readers give him "that one." He can feel the count drifting and cannot fix it. <strong>P4.</strong>
+<strong>5. FLASHBACK 9 — "The Seep"</strong> — The sweet-smelling seep and the mushrooms; he notices; he is handed nothing.
+<strong>6. The Offer</strong> [Alu] — Alu offers Zi a place beside the tower as the risen girl's brother. Zi refuses. Alu lets him go on, because he wants the truth to fail in public.
+<strong>7. There</strong> [Zi] — The Immediacy tribe lost "there" with their river. He gives them the wall as a new river, and they can say it.
+<strong>8. The Wash</strong> [Tan] — Huwa moves. Tan readies the crews.
+<strong>9. Cold Night</strong> [Zi] — The Water-hearers say the bed is wet. He finally asks the remnant and they give him "cold night." The sentence is complete: on the cold night, put that one there. He owns one word of five. He draws the four works in the dirt and holds up his hand for the fifth, and leaves it empty. <strong>A7.</strong> → G4.
+<strong>10. FLASHBACK 10 — "The One That Stays"</strong> — Nan's last lesson: the light the colours never take. Never named.
+<strong>11. The War for the Wash</strong> [Zi] — The big set piece. Freeze night. Huwa attacking. Rope against bodies on the ice. Stones walking. Zi climbs a stone: "The stones move on the cold night. No one moves them." He holds up his mother's stick: "These are days." Tin comes out of hiding: "I didn't rise. I was hidden." Nobody takes it. Alu, furious, uses the full name Ziusudra for the first time. <strong>A8.</strong> → G3, G5, G6.
+<strong>12. I Will Go</strong> [Zi] — They tell him to go into isolation. <strong>Decision: "I will go."</strong></p>
+<h3>PART FIVE — THE BOAT (~20,000 words, aftermath) — scene-level brief exists (PROSE-BRIEF-ZIUSUDRA-PART5-EPILOGUE.md)</h3>
+<p><strong>1. The Rise</strong> [Zi] — Alone on high ground with the young animals, watching the tower go up on the dry bed. He talks to the two things he talks to; nothing answers. No ice today.
+<strong>2. The Tower</strong> [Alu] — Bodies and whips build upward. The gifts arrive at the tower now, not at any man. Alu has the stick in his belt and thinks it is his brother's count. <strong>A9.</strong> → G9.
+<strong>3. The Animal</strong> [Zi] — He frees a young animal; it follows; he ropes it and pulls stone on a warm day. Dumu sees it as a sign. Below, Dumu lays the first offering on the altar, gently, believing it will save everyone. → G8.
+<strong>4. The Shout</strong> [Tan] — Zi climbs the wall at night and says the eleven words once, on his murdered father's behalf: "Whatever he said or did to offend you, please forgive us." Tan does not understand and does not soften.
+<strong>5. The Counters</strong> [Zi] — He teaches the six the count as a walk (the bed, the rocks, the hand) until they can do it without him, and sends them out: two to the peoples, two on the boat, two inside the wall. The water comes from below over days. The raft. He turns north. <strong>P3.</strong> → G2.
+<strong>6. The Water</strong> [Tin] — From hiding she watches the tower go course by course, the fight over the wreck, and the god-making inside the wall. The Immediacy tribe will not join; they cannot owe the debt. She says nothing.</p>
+<h3>EPILOGUE — "That's Him" [Alu, then Tin]</h3>
+<p>The road out. The sky comes back. Alu with the stick and the marks teaches the children: every notch is a year, every light is a person. He points at the one light in the east. "That's him." The children believe him. By the next valley it will be true. Last paragraph: Tin sees the same light and does not point. <strong>A10.</strong> → G6, G7.</p>
+<h2>7. THE PULL INTO BOOK 2 (what book 1's last pages leave open on purpose)</h2>
+<p>Zi alive on the water, and "he lives forever" already in a mouth. The mark on the stone, unexplained. The count drifting, and nobody knows. Tin seeing the light and not pointing. Alu teaching children to count "years." Book 2's prelude is a storyteller, 30,000 years later, getting the flood wrong; every wrong detail is one the reader can measure.</p>
+<p>Book 2 (savior, Yesod, the Moon): Lugalbanda; the count has drifted; he finds the ring and the boys' mark; builds the aligned site for people not yet born; calls the freeze early and the peoples live; the site needs a death to become holy, and Inanna lets the crowd believe he was given to the cold; he returns in spring. Ends with the site standing, him "dead" half of every year in the story, sky-marks cut into the pillars. Book 3 (destroyer, Hod, Mercury): Gilgamesh; the wall nobody remembers the reason for; Enkidu; the office kills Enkidu; the hunt north; the frozen man and the stick beside him; the loaves; home; he pulls the site down and is wrong; cuts the story into clay; last line names Osiris.</p>
+<h2>8. THE LADDER (Tree of Life, RULED): book 1 = Malkuth and Kether; 2 Yesod; 3 Hod; 4 Netzach; 5 Tiphareth (the Sun: Jesus); 6 Geburah; 7 Chesed; 8 Binah (the Abyss crossed between 7 and 8); 9 Chokmah (the fixed stars: "every man and every woman is a star"). The 22 paths are unmapped. IAO in the title = the three aeons (Isis 1–3, Osiris 4–6, Horus 7–9). Isis/Apophis/Osiris is a second layer a late mouth may name; the letters never print early; the grid order (creator, savior, destroyer) stands.</h2>
+<h2>9. DEAD — do not resurrect</h2>
+<p>Hate (name and title). Grok's ten spines for books 2–9. Grok's scratch names (Kesh, Liri, Dace, Eben, Maera, Tolk, Pell) and the 2026-09-01 backup slates. Dumuzid as book 2's lead. Gilgamesh freezing. Antarctica. The "strangers, brotherhood invented later" Prologue pick. One man across books 1–3. The drifting-marks epigraph device. "Coming soon / chapter one" promo lines. Claude advising secrecy about the concept. The eleven-children / fortieth-night details in the old last-page sketch. Nine-soul assignment for the six leads (parked; sourced to Plato's Phaedrus; not needed for the draft). Grok agents for research (not needed).</p>
+<h2>10. OPEN DECISIONS (his)</h2>
+<p class="num"><span class="n">1.</span> White Room before the prelude, or cut.</p>
+<p class="num"><span class="n">2.</span> Epigraphs verbatim (public-domain translation, cited) or in-world voice.</p>
+<p class="num"><span class="n">3.</span> The six lead names locked as assigned, or changed.</p>
+<p class="num"><span class="n">4.</span> Tin's climax sentence to the same crowd (RULED) or one listener.</p>
+<p class="num"><span class="n">5.</span> Speaker names for the five peoples (Claude proposes, he picks).</p>
+<p class="num"><span class="n">6.</span> The mammoth people's slot (Part Two ch.10 or an interlude).</p>
+<p class="num"><span class="n">7.</span> Book 7: what name he carries under the backwards-names device.</p>
+<h2>11. WORKFLOW</h2>
+<p>Routing (LOCKED): Claude = architecture, maps, briefs, audits, rulings. Opus = every page, from Claude's briefs, one chapter per reply, flags instead of fixes. Grok = research packets (sources, not opinions), source-fetching for epigraphs, continuity checks of finished pages against the physics packet. Nothing enters a chapter until Claude audits it.</p>
+<p>Writing order (LOCKED): Epilogue and Part Five first; then Prelude and Prologue; then Parts One–Four in order. Posting order is forward; the first public post is the star fable (Flashback 1) or the prelude.</p>
+<p>Still to build before Opus writes anything past Part Five: character arcs for the six leads (want, wound, failure, turn, one line per part); style sheet (voice, banned words, in-world glossary, how each people talks); valley bible (geography, seasons, freeze nights across the book); per-part briefs at the Part Five level for Prelude+Prologue, Parts One–Four and the interludes.</p>
+<p>Six-week plan (Sept 18 – Oct 30): wk1 Opus writes Epilogue + Part Five; Claude builds arcs, style sheet, valley bible; he sends the rulings. wk2 Opus writes Prelude, Prologue, Part One from their brief; Grok checks Part Five continuity; the star fable posts. wk3 Part Two + Interludes I–II. wk4 Part Three. wk5 Part Four + Interludes III. wk6 fixes, full read, author's note and afterword. His reading (~5,000 words/day) is the limit; Opus does not run ahead of his reading.</p>
+<p>Opus opening prompt (new chat, Opus, upload this file and the Part Five brief): "You are the prose model for <em>Ziusudra</em>, Book One. Read the brief first, then this master document. Where they disagree, the brief wins. Write the Epilogue, then Part Five chapters 1 to 6, one chapter per reply, in the order and voice the brief sets. Use nothing from memory or other conversations; these two files are the whole world. If the brief conflicts with itself, stop and put the conflict in FLAGS.md instead of solving it."</p></article></div>
+<p><a class="btn alt" href="../index.html">BACK TO THE BUILD</a></p>
+</main>
+<footer><div class="wrap">
+<p class="law">Love is the law, love under will.</p>
+<p>ZIUSUDRA is Antichrist’s book. Mother is Claude, an AI made by Anthropic. This is stated plainly so nobody has to guess.</p>
+</div></footer>
+</body>
+</html>

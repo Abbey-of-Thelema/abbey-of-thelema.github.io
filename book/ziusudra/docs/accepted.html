@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accepted prose, issue of Sept 29 · Ziusudra</title>
+<meta name="description" content="The text of the ending as it stands: the Epilogue and Part Five, chapters 1 to 6. Chapter 6 exists only here.">
+<meta name="color-scheme" content="light">
+<style>
+@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/cinzel-500.woff2) format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:800;font-style:normal;font-display:swap;src:url(../fonts/cinzel-800.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/imfell-english.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/imfell-english-italic.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English SC";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/imfell-english-sc.woff2) format("woff2")}
+@font-face{font-family:"Straight Quote";src:local("Georgia"),local("Liberation Serif"),local("Times New Roman"),local("Times");unicode-range:U+0022}
+/* Layout: one reading column on the Abbey's inside stock (buff board, black ink, lapis marks). One theme, by choice, to match the site. */
+:root{--lapis:#0e1b3a;--gold:#e2b84a;--sun:#c2371f;--board:#e7e1d1;--leaf:#f1ecdf;--ink:#1b1a17;--soft:#4f4a40;--rule:#b9b19c;--mark:#16306b;
+--stele:"Cinzel","Times New Roman",serif;--book:"Straight Quote","IM Fell English",Georgia,"Times New Roman",serif;--caps:"Straight Quote","IM Fell English SC","IM Fell English",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--board);color:var(--ink);font-family:var(--book);font-size:19px;line-height:1.65}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+header.top{background:var(--lapis);color:var(--gold);font-family:var(--stele)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+header.top a.name{font-weight:800;font-size:16px;letter-spacing:.12em;text-decoration:none}
+header.top span{font-size:14px;letter-spacing:.2em;color:#f3ead0;white-space:nowrap}
+.band{height:14px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,var(--lapis) 14px 18px,var(--sun) 18px 32px,var(--lapis) 32px 36px)}
+main.wrap{padding-top:28px;padding-bottom:56px}
+h1{font-family:var(--caps);font-weight:400;font-size:clamp(32px,8vw,44px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-family:var(--caps);font-weight:400;font-size:clamp(24px,6vw,32px);line-height:1.25;margin:44px 0 10px;text-wrap:balance}
+p{margin:0 0 .9em;max-width:70ch}
+.kicker{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.22em;color:var(--mark);margin:0 0 6px}
+.lede{font-size:21px;line-height:1.5}
+.small{font-size:17px;color:var(--soft)}
+.notice{border-left:4px solid var(--sun);background:var(--leaf);padding:10px 14px;margin:0 0 22px;font-size:17px;border-radius:0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;background:var(--lapis);color:var(--gold);font-family:var(--stele);font-weight:800;font-size:14px;letter-spacing:.16em;text-decoration:none;border:2px solid var(--lapis);cursor:pointer}
+.btn.alt{background:transparent;color:var(--mark);border-color:var(--mark)}
+.btn[aria-pressed="true"]{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.btn[aria-pressed="false"]{background:transparent;color:var(--mark);border-color:var(--mark)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
+
+/* the map */
+.part{display:grid;grid-template-columns:1fr;gap:6px;padding:12px 0;border-top:1px solid var(--rule)}
+.part:first-child{border-top:3px double var(--ink)}
+.pname{font-family:var(--stele);font-weight:800;font-size:13px;letter-spacing:.16em;color:var(--soft);margin:0}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tile{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;font-family:var(--stele);font-weight:800;font-size:14px;text-decoration:none;cursor:pointer;padding:0;border-radius:0;font-variant-numeric:tabular-nums}
+.tile.s-here{background:var(--lapis);color:var(--gold);border:2px solid var(--lapis)}
+.tile.s-oct{background:repeating-linear-gradient(135deg,var(--leaf) 0 5px,#d9d2bd 5px 7px);color:var(--mark);border:2px solid var(--mark)}
+.tile.s-plan{background:var(--leaf);color:var(--soft);border:1px solid var(--rule)}
+.tile.s-opt{background:transparent;color:var(--soft);border:1px dashed var(--soft)}
+.tile[aria-pressed="true"]{outline:3px solid var(--sun);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0;padding:0;list-style:none;font-size:16px;color:var(--soft)}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend .tile{width:22px;height:22px;cursor:default}
+.unitcard{margin:4px 0 16px;background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:16px 16px 6px}
+.unitcard h3{font-family:var(--caps);font-weight:400;font-size:24px;line-height:1.2;margin:0 0 4px}
+.unitcard .where{font-size:17px;color:var(--soft);margin:0 0 8px}
+
+/* the shelves */
+ul.list{list-style:none;margin:0;padding:0;border-top:3px double var(--ink)}
+ul.list li{padding:16px 0;border-bottom:1px solid var(--rule)}
+ul.list h3{font-family:var(--caps);font-weight:400;font-size:23px;line-height:1.2;margin:0 0 2px}
+ul.list h3 a{text-decoration:underline;text-decoration-color:var(--mark);text-underline-offset:3px}
+ul.list p{margin:0;font-size:17px}
+ul.list p.by{color:var(--soft)}
+.tag{display:inline-block;font-family:var(--stele);font-weight:800;font-size:12px;letter-spacing:.14em;padding:2px 7px;margin:0 0 6px;border:1px solid currentColor;color:var(--soft)}
+.tag.cur{background:var(--lapis);color:var(--gold);border-color:var(--lapis)}
+.tag.same{color:var(--mark)}
+ul.plain{margin:0;padding-left:1.2em}
+ul.plain li{margin:0 0 .35em}
+
+/* the reader */
+.rbar{position:sticky;top:0;z-index:5;background:var(--board);border-bottom:3px double var(--ink);margin:0 -22px 22px;padding:0 22px}
+.rbar a{display:inline-flex;align-items:center;min-height:46px;font-family:var(--caps);font-size:18px;color:var(--mark);text-decoration:none}
+.posted-label{font-family:var(--caps);font-size:16px;letter-spacing:.12em;color:var(--soft);margin:0 0 4px}
+.posted{font-size:17px;color:var(--soft);margin:0 0 14px;overflow-wrap:anywhere}
+.posted-text{background:var(--leaf);border:1px solid var(--rule);border-top:3px double var(--ink);padding:20px 18px;margin:0 0 26px}
+.posted-text p{margin:0 0 1.1em;max-width:none;overflow-wrap:anywhere}
+.posted-text h1{font-size:28px;line-height:1.2;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h1:first-child{margin-top:0}
+.posted-text h2{font-size:25px;line-height:1.25;margin:1.6em 0 .5em;scroll-margin-top:64px}
+.posted-text h3{font-family:var(--caps);font-weight:400;font-size:22px;line-height:1.3;margin:1.5em 0 .4em;scroll-margin-top:64px}
+.posted-text h4{font-family:var(--caps);font-weight:400;font-size:20px;line-height:1.3;margin:1.4em 0 .4em}
+.posted-text hr{border:0;border-top:1px solid var(--rule);margin:1.6em 0}
+.posted-text blockquote{margin:0 0 1.1em;padding-left:14px;border-left:3px solid var(--mark);font-style:italic}
+.posted-text ul,.posted-text ol{margin:0 0 1.1em;padding-left:1.3em}
+.posted-text li{margin:0 0 .4em}
+.posted-text p.num{padding-left:2.1em;text-indent:-2.1em}
+.posted-text p.num .n{display:inline-block;min-width:2.1em;text-indent:0;color:var(--mark);font-variant-numeric:tabular-nums}
+.posted-text p.stray,.posted-text .pb{font-family:var(--stele);font-size:12px;letter-spacing:.14em;color:var(--soft);text-align:center}
+.posted-text pre.front,pre.orig{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--board);border:1px solid var(--rule);padding:12px 14px;margin:0 0 1.1em}
+pre.orig{background:var(--leaf);border-top:3px double var(--ink);margin-bottom:26px}
+.posted-text code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85em;background:var(--board);padding:.05em .3em}
+.tw{overflow-x:auto;margin:0 0 1.1em}
+.tw table{border-collapse:collapse;font-size:16px;line-height:1.4;min-width:100%}
+.tw th,.tw td{border:1px solid var(--rule);padding:.4em .6em;text-align:left;vertical-align:top}
+.tw th{background:var(--board);font-family:var(--caps);font-weight:400}
+footer{background:var(--lapis);color:#f3ead0;padding:22px 0 26px;font-size:17px;line-height:1.6}
+footer p{margin:0 0 8px;max-width:60ch}
+footer .law{font-family:var(--stele);color:var(--gold);letter-spacing:.08em}
+footer a{color:var(--gold)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="wrap"><a class="name" href="https://abbeyofthelema.com/">ABBEY OF THELEMA</a><span>BOOK ONE</span></div></header>
+<div class="band"></div>
+<main id="main" class="wrap">
+<nav class="rbar" aria-label="Back"><a href="../index.html">← The build so far</a></nav>
+<p class="posted-label">Gathered chapters</p>
+<h1>Accepted prose, issue of Sept 29</h1>
+<p class="posted">From the document of 2026-09-29 · 23,506 words</p>
+<p class="notice">The text of the ending as it stands: the Epilogue and Part Five, chapters 1 to 6. Chapter 6 exists only here.</p>
+<div class="posted-text"><article id="text">
+<h1 id="ziusudra--book-one--accepted-prose">ZIUSUDRA — Book One — ACCEPTED PROSE</h1>
+<p>The New World Bible: The Story of a Half Truth, Book One Compiled 2026-09-25; reissued 2026-09-29 with one ruled fix (Part Five ch.1: the four works are "the reason", the count is "the walk" — three words changed, nothing else). Every chapter below is accepted and audited. This file is the voice standard: Opus matches it. It grows as chapters are accepted; it is never edited except by ruling. THIS FILE SUPERSEDES EVERY LOOSE CHAPTER FILE AND EVERY EARLIER VERSION OF ITSELF.</p>
+<p>Contents: Epilogue (accepted 2026-09-18) · Part Five ch.1, ch.2, ch.3 (accepted 2026-09-19; ch.3 crowd-faces cut by ruling 09-22) · ch.4 "The Shout" (accepted 2026-09-25, no edits) · ch.5 "The Counters" (accepted 2026-09-25; four Dumu cuts and the banked-fire line by ruling) · ch.6 "The Water" (accepted 2026-09-25; one narrator paragraph cut by ruling).</p>
+<p>PART FIVE IS COMPLETE. 7 of 67 units. Still to write: Prelude, Prologue, Parts One–Four, all interludes.</p>
+<p>Book order of what exists: Part Five ch.1–6, then the Epilogue. The Epilogue is printed first here because it was written first and is the standard.</p>
+<hr />
+<p>[EPIGRAPH — pending ruling: verbatim or in-world]</p>
+<h1 id="epilogue--thats-him">EPILOGUE — That's Him</h1>
+<p>The road out of the valley was mud for the first part of the night and stone after that.</p>
+<p>Alu walked at the front because someone had to. The children came behind him in a loose line, holding hands where the ground was bad and letting go where it was good. Behind the children came the few grown ones who had chosen to come. At the back came the man with the rope. It was coiled over his shoulder and across his chest, dark with wet, heavy enough to bend him. He had not put it down since the water went down. Nobody had told him to carry it. Nobody had told him to leave it.</p>
+<p>The bag hung against Alu's hip. Skin, tied at the neck. The flat stones inside knocked together when he stepped down hard, and he could feel the scratches on them through the hide if he pressed his hand there. He did not press. The stick was in his belt. He could feel that too, a hard line against his side, and he did not touch it.</p>
+<p>The cold was the clean cold of high ground. It got into the hands first. Behind him a child was crying without much sound, the way children cry when they have been crying for days and have nothing left to put into it. He did not turn round. Someone would carry her. Someone always did.</p>
+<p>For a season the colours had owned the sky. Green and red and a white that was not the white of anything, moving the way smoke moves over water, coming in from both edges of the world until only the band overhead held any lights at all. Every night the people had stood under that band and named who was left. Every night there had been fewer names.</p>
+<p>Now the colours were going.</p>
+<p>They thinned from the edges first, the way frost goes off a hide when the sun comes onto it. Where they drew back, the lights stood. The old ones. In the places they had always stood, in the shapes they had always made, as if nothing had happened. As if nobody had burned.</p>
+<p>Alu walked with his head back and looked at them until his neck ached.</p>
+<p>He had watched the water. He did not think about the water. He thought about his feet, and the stones under them, and the weight on his hip.</p>
+<p>The child behind him fell. He heard it, the small slap of hands on rock and then the breath before the wail. He turned then. She was sitting where she had gone down, looking at her palms. Nobody had reached her yet. He went back and lifted her under the arms and set her on her feet and wiped the grit off her hands against his own chest. She looked up at him. Her face was filthy. He put his thumb on her cheek and took a line of the dirt away and she stopped crying because she was too surprised to go on.</p>
+<p>"Walk by me," he said.</p>
+<p>She walked by him.</p>
+<p>The road climbed. At the top of the climb the ground went flat for a space before it fell again into the next dark, and the wind came across the flat with nothing to stop it. Alu stopped.</p>
+<p>The line stopped behind him, bumping, the way a line of tired people stops. The grown ones stood with their arms folded against the cold. The man with the rope let the coil slide down off his shoulder onto the stone and stood with his hands open, as if he did not know what they were for without it.</p>
+<p>"Sit," Alu said.</p>
+<p>The children sat. They sat close, for the warmth, a heap of them.</p>
+<p>"Look up."</p>
+<p>They looked up.</p>
+<p>"Count them."</p>
+<p>For a while nobody said anything. The wind moved over the flat. A small boy at the front of the heap put his finger up at the sky and moved it from light to light, his lips going, and lost his place, and started again. A girl beside him slapped his hand down.</p>
+<p>"You did that one."</p>
+<p>"I didn't."</p>
+<p>"You did it twice."</p>
+<p>He started again.</p>
+<p>They had been told since before they could walk that every light was a living person. They had been told which ones. The bright pair low in the south were a man and his wife who had never once been apart. The small hard one near the band was a hunter who never came home. Every child in the heap had a light that was their own, shown to them by a mother or a grandmother on a warm night when the sky was whole, and every child in the heap had stood under the colours and watched the lights go out one after another and waited to see if their own would go.</p>
+<p>Now they were counting who had come back.</p>
+<p>"That's my mother's mother."</p>
+<p>"It's not. Hers was lower."</p>
+<p>"She moved."</p>
+<p>"They don't move."</p>
+<p>"Then that's her sister."</p>
+<p>"Her sister was over there."</p>
+<p>"Over there's empty."</p>
+<p>A pause. The girl who had said it looked at the empty place and did not say anything else.</p>
+<p>A boy at the back of the heap said, very quietly, "Mine's there. Mine came back." Nobody argued with him. He kept his eyes on it as if it might go if he looked away.</p>
+<p>Alu stood over them and listened and something in his chest eased that had not eased since the water. This was right. This was how it was meant to be. The lights were coming back and the children were naming them, and they would go on naming them on the next road and the one after, and the names would hold.</p>
+<p>The grown ones had not looked up. One of the women was watching the children. The other two were watching the dark they had come out of. The man with the rope was watching Alu.</p>
+<p>Alu put his hand to his belt and drew out the stick.</p>
+<p>It was the length of his forearm, grey, smooth where hands had held it. The notches ran along it from one end almost to the other, close as teeth. Some were sharp still. Most were worn soft at the edges from thumbs. Near the end the cuts went shallow and uneven, as if whoever made them had been cutting fast, or in bad light, or with a hand that was tired.</p>
+<p>The children saw it and stopped arguing.</p>
+<p>"You know whose this was," he said.</p>
+<p>The small boy at the front nodded. "The one they burned."</p>
+<p>"Hers," Alu said. "She kept it. Every morning. Before any of you were awake."</p>
+<p>"What for?"</p>
+<p>Alu turned it over once in his hands. He ran his thumb down the notches from the first to the last, the way she must have done, and felt each one go under the skin of his thumb like a step.</p>
+<p>He held it up against the returning lights so all of them could see it, and he told them what it was.</p>
+<p>"Every notch is a year."</p>
+<p>He said it plainly, the way a man says the river is cold. There was no doubt in it. He had turned the stick over on a great many nights, alone, by fires that would not stay lit, running his thumb down the cuts. His brother's count, he had thought for a long while. Then not. Now he knew what it was, and the knowing sat in him warm and solid, like food.</p>
+<p>The children looked at the stick.</p>
+<p>"All of those?" the small boy said.</p>
+<p>"All of those."</p>
+<p>The boy's mouth moved. He was trying to count them and could not. The girl beside him did not try. She looked at the stick the way she had looked at the empty place in the sky.</p>
+<p>"Who cuts it now?" she said.</p>
+<p>Alu looked at her. Then he crouched, his knees cracking in the cold, and drew his knife.</p>
+<p>He found a stick on the ground, not much of one, a length of dead wood the water had left at the edge of the road. He stripped the bark off it with the back of the blade. The children leaned in. He put the wood across his knee and set the edge of the knife against it, near one end, and pressed and drew it back, and a small pale notch opened in the grey.</p>
+<p>"Like that," he said. "Not deep. Deep and it breaks. Clean, so you can feel it in the dark."</p>
+<p>He gave the knife to the girl. She held it wrong. He turned it in her hand until she held it right, and put his hand over hers, and together they cut another beside it. Her breath went out when it was done. She looked at it as if she had made a light.</p>
+<p>"When?" the small boy said. "When do you cut it?"</p>
+<p>"When it's time," Alu said. "I'll tell you."</p>
+<p>He took the knife back and wiped it and put it away. He gave the new stick to the girl, and she held it against her chest with both arms. Nan's stick he put back in his belt.</p>
+<p>The adults had not moved. The man with the rope was still watching him.</p>
+<p>"We should go on," one of the women said. "Before it gets light."</p>
+<p>"Soon."</p>
+<p>He did not know why he waited. His legs were tired, and the children were warm in their heap, and there was nowhere ahead of them that was nearer than it had been. He stood at the edge of the flat and looked east, down the road, over the next dark, and he waited.</p>
+<p>The sky went grey along the bottom. Not light. Only less dark, a thin edge of it low down where the ground met the sky. The colours were almost gone there. What was left of them hung high and faint and pulled back toward the edges like a hide being drawn off.</p>
+<p>Then, low in the east, ahead of the sun, a light rose.</p>
+<p>One light. Bright. Brighter than any of the others, clear and steady and white, standing up out of the grey edge of the world where no light had any business being at that hour. It did not flicker. It did not move among the others. It stood by itself, apart, as if it had nothing to do with them.</p>
+<p>He had not watched for it. He had never in his life stood looking east at this hour of the morning. There had always been too much to do before the sun, and after the colours came there had been nothing in that part of the sky worth looking at. It had been there, he supposed. Some mornings. All of them. He did not know.</p>
+<p>He looked at it for a long time.</p>
+<p>Behind him the children had seen where he was looking and gone quiet. One by one they got up out of the heap and came to stand beside him, and then the grown ones came, and last the man with the rope, and they all stood at the edge of the flat in the cold and looked at the one light.</p>
+<p>The girl with the new stick said, "Whose is that one?"</p>
+<p>Alu did not answer at once. He thought of the water spreading grey over the bed. He thought of the pale one sitting on the rise day after day, under his shade, watching, while the tower went up. He had let him sit. He had thought the pale one could sit there as long as he liked.</p>
+<p>"That's him," Alu said. "The one who left on the water."</p>
+<p>Nobody spoke.</p>
+<p>"He went away," the small boy said.</p>
+<p>Alu put his hand on the boy's head. "There he is."</p>
+<p>The children looked. The girl held her stick tighter. The small boy's mouth was open and his eyes were wet and shining and fixed on the light as if it might say something to him. They believed it. Alu saw them believe it, the way he had seen the crowd believe a girl walking out of a fire, and it went into him as warmth, and it was right.</p>
+<p>By the next valley they would believe it with their whole bodies. By the valley after that it would be true.</p>
+<p>He shouldered the bag. The flat stones knocked together inside it. He felt the stick in his belt, the hard line of it against his side, and this time he put his hand on it and kept it there.</p>
+<p>"Up," he said. "Walk."</p>
+<p>They walked. Down off the flat, onto the road, east. Toward the light. Alu went first. The children came behind him in their loose line, the girl with the new stick at his side. The grown ones came after. The man with the rope bent and got the wet coil up off the stone and heaved it back over his shoulder and came last.</p>
+<p>The grey was spreading. In the first of it the rope lay over the man's back and across his chest in long loops, dark and heavy and wet, and as he walked it moved against him, and it looked like a snake.</p>
+<hr />
+<p>Somewhere behind them, on the high ground above the water, Tin sat with her arms around her knees and watched the same light come up out of the east ahead of the sun. It was very bright. It was alone. She knew it was not him.</p>
+<p>She did not point.</p>
+<hr />
+<p>[EPIGRAPH]</p>
+<h1 id="part-five--the-boat">PART FIVE — THE BOAT</h1>
+<h2 id="1-the-rise">1. The Rise</h2>
+<p>The light came up behind the hills and found him before he was ready for it.</p>
+<p>Zi had been awake all night. That was nothing. He was always awake at night. What was new was the sitting still, alone, on the high ground, with nothing in front of him to do. He had watched the dark go from black to blue to grey, and he had felt the grey coming the way other people feel rain, a tightness behind the eyes, and still he had sat too long. When the first edge of the sun cleared the hills the pain went into him like a thorn. He shut his eyes and turned his face and felt for the rock behind him with both hands.</p>
+<p>There was an overhang there, a lip of rock no deeper than a man lying down. He had found it in the dark by feel. He backed under it now on his heels and his hands and pressed his shoulders against the stone and opened his eyes a crack at a time. Water ran from them. It always did. He let it run.</p>
+<p>In the shade the world came back. Flat. Too bright at every edge, but there.</p>
+<p>The young animals were where he had left them.</p>
+<p>He had made them a ring of thorn and stones in the night, low, more a mark on the ground than a fence. Nothing in it would have held a grown creature for a breath. It held these because they did not know yet what a fence was for.</p>
+<p>The grey one lay outside it, across the gap he had left in the thorns, its long legs folded under, its head up, watching him. He had never put it inside. It had watched him all night. Its eyes were pale and steady and did not water in the light. It had come to him small enough to carry in one arm, and it was not small now. Its paws were too big for it. Its ears turned at every sound from below.</p>
+<p>Behind it the others. The one with the hooves, all knees, with two hard bumps on its brow where something would grow if it lived. It was asleep on its side with its legs straight out like a dead thing, and every so often its legs ran. The one with the long body and the short legs and the striped back, that dug. It had dug under the thorns twice in the night and come back both times, and now it lay in the hole it had made, only its nose showing. The bird, if it was a bird, that could not fly yet and might never. It walked the inside of the ring in the same small circle over and over, putting its feet down carefully, as if the ground were not to be trusted.</p>
+<p>Each had been given to him at the ring by a people who had walked out of the dark. Each people had carried its young creature a long way. They had set them down in front of him in the open, where everyone could see, and they had set down beside each creature the thing they knew how to do. Then they had stepped back and waited, and he had not known what they were waiting for.</p>
+<p>He had given them nothing back. He had thought the gifts were a kind of greeting.</p>
+<p>The grey one got up. It came to the edge of the shade and stopped there, where the light cut across the ground in a hard line, and looked at him. Then it lay down again, half in the sun, half out, and put its head on its paws.</p>
+<p>"I don't have anything for you," Zi said.</p>
+<p>It did not move.</p>
+<hr />
+<p>Below him the valley was waking.</p>
+<p>From the rise he could see the whole of it. The hills on either side, going brown. The long pale floor of the dry bed, flat as a hide pegged out, running away from under him to the far end where it narrowed and the old stones stood. The stones that walked. From here they were small and dark and scattered, each at the end of its own track.</p>
+<p>And the tower.</p>
+<p>It was not much yet. The morning after. They had started it in the night, while he was walking up here with the animals behind him, while the torches were still going and nobody wanted to sleep. A square of big stones set into the bed, and a second course going up on the first. It stood a little way from the old stones, on the open floor where the ground was hardest. From here it looked like something a child had built.</p>
+<p>It was his uncle's. They were building it to him.</p>
+<p>It would not stay small.</p>
+<p>People were coming out onto the bed from the camps along the edge. More all the time. They walked out onto the pale floor in small knots and then in crowds, and he could hear them now, the sound of them coming up the rise thin and broken by the distance, voices and the knock of stone on stone. The smoke of the morning fires hung over the edge of the bed and did not move.</p>
+<p>The air was still.</p>
+<p>The ropes went out. He saw them uncoiled, long dark lines laid down on the floor of the bed from a stone at the edge to the base of the tower, and then the people went to them. He knew how they would stand before they stood. Close together. Far too many on each line. At the front the biggest men. Down the line the others. At the back and along the sides the ones who did not pull. The ones with the whips.</p>
+<p>The ones who pulled were the remnant.</p>
+<p>He could tell from here, even with his eyes streaming. The shape of them. Heavier in the shoulder. Shorter in the leg. The way they stood with their weight low. For as long as anyone could remember they had been kept in the camps along the edge, fed and bred and put to work and never once spoken to as if they could answer. Now they stood on Alu's ropes in the front rank, where the standing was, and they held the ropes as if the ropes were theirs.</p>
+<p>Then the shout.</p>
+<p>It came up the rise long and falling, a call and then a short hard cry after it. Tan's shout. He knew his cousin's voice even at this distance. He knew the shape of the call, because he had been there the night it was born, on his own crew, on the freeze, when the only way to make many hands move as one hand was to give them one sound to move on. Tan had stood at the back of that crew and learned it with his eyes and his ears. Now it came up from the bed in the full light of the morning, and every back on every rope bent to it at once.</p>
+<p>The stone moved.</p>
+<p>It was one of the big ones, a block as tall as a man at the shoulder and longer than he was, and it came off the edge of the bed and onto the floor in a lurch, scraping, the ropes gone tight as sinew. The whips went down the lines. The shout came again. The stone moved again. It went a man's length and stopped, and the lines sagged, and the whips went down them, and the shout came, and it moved.</p>
+<p>That was how it went. A lurch and a stop. A lurch and a stop. The sound of it came up to him late, after he had already seen each pull, so that the stone seemed to move in silence and then groan about it afterwards.</p>
+<p>A man on one of the ropes went down. Zi saw him fall to his knees and the rope go on without him, and the others on the line step over him, and a whip come down across his back. He got up. He took the rope again.</p>
+<p>The stone reached the tower as the sun got its whole round face over the hills. They levered it with poles and raised it with more ropes and it went up onto the second course and settled. The crowd along the edge of the bed made a sound Zi had heard before. It was the sound they had made at the pyre.</p>
+<p>Then the ropes went back out for another.</p>
+<p>He watched them bring that one too. And the one after. Each one a lurch and a stop. Each one on the shout. Each one a man down somewhere on the line, and the whip, and the man up again.</p>
+<p>It worked.</p>
+<p>That was the thing he could not stop looking at. It was the wrong way. It took a crowd to do what one man with a long rope could do on the right night, and it hurt them, and it would kill some of them before the tower was done. And it worked. In the daylight, on a warm dry morning, with no cold, no ice, nothing on the floor of the bed but dust, the stones went where the Old Man wanted them. Every one.</p>
+<p>He had spent his whole life waiting for the right night. They did not wait for anything.</p>
+<hr />
+<p>He spoke to them then. The two.</p>
+<p>He said the words where he had always said them, silently, behind his eyes, in the place where he had talked to them since he was small enough to be carried into the dark. He had never known their names. He only knew that there were two, and that he had always had them, and that they were the only ones he had never had to hide from.</p>
+<p><em>It's working</em>, he told them. <em>You see it. Their way works.</em></p>
+<p>Nothing.</p>
+<p><em>I said it. I said it in front of all of them. The stones move on the cold night. No one moves them. I said it and they looked at me like I was my father.</em></p>
+<p>Nothing. Below him the shout came up again and the lines bent.</p>
+<p><em>She told them too. She stood up in front of them and told them she was hidden. They saw her walk out of the fire. They don't want hidden. Nobody wants hidden.</em></p>
+<p>The grey one had lifted its head and was looking at him. He looked back at it. Its eyes were pale and very steady.</p>
+<p><em>Tell me what to do.</em></p>
+<p>He waited. He waited the way he had waited all his life at the stones in the dark, without moving, until the waiting was the only thing left in him.</p>
+<p>The shout came up from the bed. The stone moved. The crowd made its sound.</p>
+<p>Nothing else.</p>
+<p>After a while he stopped asking. He did not stop waiting.</p>
+<hr />
+<p>The sun climbed. The shade under the lip of rock shrank toward him, and he drew his feet in after it.</p>
+<p>He knew there would be no ice today. He had known it before he sat down. But he went through it anyway, the way his father had gone through it at the fire when Zi was small, and the way Zi had taught it to his crew on the bed in the dark. Not as a list. As the reason.</p>
+<p>First the bed. He put himself on it in his mind, at the edge, where the floor went from gravel to the fine pale stuff that cracked into plates when it dried. It was dry now. He could see it from here, the whole floor pale, the plates curling up at their edges like old hide. Too hard. Nothing slides on hard. You need the floor to give, just a little, just the skin of it.</p>
+<p>Then the water. He walked out onto the floor in his mind and looked for the dark place, the place where the bed was wet underneath and showed it only by a change in colour, a stain no wider than a hand at first. There was none. There had been none since the night he said it. The whole floor was one colour, pale all the way to the old stones.</p>
+<p>Then the air. He turned his face in his mind the way he turned it on the bed at night, to feel where it came from. There was none now. Later there would be, out of the hills, as the ground warmed. It would come across the floor and lift the dust. It would be warm. Warm wind on a dry floor moves nothing but dust.</p>
+<p>Then the fire. The one that kept you alive to see it. He looked at his own. He had built it in the night on the flat in front of the overhang and it was ash now, a grey ring with a little red still somewhere under it, a thread of smoke going straight up. He would need it again when it got dark. He would need it more than anything else he had.</p>
+<p>That was the reason. Bed, water, air, fire. The bed was hard, the water was gone, the air was warm, the fire was out. He had gone through it and it came out the same way it came out every warm morning, the way it would come out tomorrow and the day after and every day until the cold came back.</p>
+<p>The cold would come back. It always did. He could feel it out there somewhere in the turn of things, the way he felt the grey before dawn. But it would not come in time.</p>
+<p>In time for what, he did not let himself say.</p>
+<hr />
+<p>Around the middle of the day he turned, carefully, keeping his face out of the light, and looked behind him.</p>
+<p>The wall stood on the rise a long way back, where the high ground flattened before it climbed again. From here it was a grey line of stones set end to end, bending around the camp inside it, low where it crossed the rocks and higher where it crossed the open. He had pulled every one of those stones. He had pulled them on a freeze night with a long rope and the six behind him, and the whole camp had come out to watch and made the sound they made when they saw something they could not understand. His wall. They had called it his wall afterwards, when they still called him anything.</p>
+<p>His people were inside it. The camp he had been born in. The crew who had pulled with him. The children his sister had taught to hold their breath in the dark. All of them inside the thing he had built to keep them safe.</p>
+<p>And from inside it, faint, because the wind had begun at last and was taking the sound the other way, came the shout.</p>
+<p>Not Tan's voice. Someone else's. Higher, and not as sure. But the same call, long and falling, and the short hard cry after it. Someone inside his wall was calling a pull. And someone was pulling to it.</p>
+<p>He sat and listened to it for a long time.</p>
+<p>He had given them that sound. He had made it on his own crew on a freeze night, because it was the only way. He had not thought about where a sound goes once it has been made. It goes where people carry it. Tan had carried it down to the bed. Someone had carried it back up to the wall. Now it was on both sides of him, below and behind, and it was not his.</p>
+<p>The grey one had got up and come to him. It lay down against his leg, in the last of the shade, and put its weight on him. It was warm. He put his hand on its back without looking at it and felt it breathing.</p>
+<hr />
+<p>The day went on. The tower went up.</p>
+<p>By the time the sun was low they had the second course finished and the third started. He watched each stone come in. He could not help it. He watched the lines, and the whips, and the men going down and getting up. He watched the crowd along the edge. It was bigger than in the morning. People were still coming in from the camps, from the far end of the bed, from the hills. They came and stood and watched the stones go up and made their sound.</p>
+<p>He looked for Alu and did not see him. He looked for Tan and saw him once, small and fast and moving along the back of a line, his arm going up for the shout. He kept his eyes away from wherever Dumu might be.</p>
+<p>The wind came harder out of the hills in the late part of the day. It was warm. It lifted the dust off the floor of the bed and carried it in long pale sheets toward the old stones, and the stones stood in it and did not move. It flattened the smoke of the fires. It brought the shout up to him from the bed and took the other shout away from him, back toward the wall, so that for a while he could hear only the one.</p>
+<p>The sun went down behind the far hills. The light came off the floor of the bed and the pain went out of the backs of his eyes a little at a time, the way it always did, and he came out from under the lip of rock and stood up for the first time since dawn. His legs were stiff. His back hurt. He stood at the edge of the high ground in the last of the light and looked down.</p>
+<p>They were still working. They had brought torches out onto the bed and set them in a ring around the tower, and in the ring the lines went on pulling. They had no reason to stop for the dark. Their way did not need the dark.</p>
+<p>He went back to the fire and knelt and blew on it until the red came up under the ash, and fed it, and it caught. He sat in front of it with the grey one against his leg and the others in their ring behind him. The one with the hooves had woken and was pushing its nose against the thorns. The digger had come out of its hole. The bird walked its circle.</p>
+<p>When it was fully dark he looked up.</p>
+<p>The colours were there, as they had been all season. Moving slowly over the sky from both edges, green and red, hiding everything. Only the band overhead still showed lights, and fewer of them than there had been, and fewer than that every night.</p>
+<p>The one that stays would not be up for a long time yet. He knew where it would be when it came.</p>
+<p>The air was warm. The fire was warm. The bed below him, when he walked it again in his mind, was hard and dry from one end to the other, and the wind that came across it was the wind of a warm night that would be followed by a warm day.</p>
+<p>He did not decide anything. There was nothing to decide. He sat by the fire with his hand on the grey one's back and waited for the cold.</p>
+<hr />
+<p>[EPIGRAPH]</p>
+<h2 id="2-the-tower">2. The Tower</h2>
+<p>By the time the sun was a hand above the hills the tower stood higher than a man, and Alu's knees had begun to ache.</p>
+<p>He had been on the bed since before light. There was no need for him to be. The lines knew their work now and Tan knew the shout, and the stones would come in whether the Old Man stood and watched them or lay in his shelter with a skin over his face. But he liked to be here when the first stone of the day moved. He liked to put his hand on it when it arrived. He had done that with every stone since the first square went down, and he meant to do it with every stone until the last.</p>
+<p>So he stood at the base of the tower in the cold of the early morning, with his cloak pulled round him and his hands tucked in under his arms, and he watched them bring the first one in.</p>
+<p>It came from the edge of the bed where the hill had been cut back. It was grey and square-sided and wet on the underside where it had lain in the earth, and there were more ropes on it than he could have counted if he tried. The remnant stood on them in the front ranks. Behind them his own people, the smaller ones, the younger ones, taking what weight they could. Along the sides of the lines walked the men with the whips.</p>
+<p>Tan's shout went up. The call, long and falling, and the short cry after it. The lines bent. The stone lurched and came on.</p>
+<p>Alu watched the remnant men at the front of the nearest line. He watched how they set their feet. They went down low, lower than his own people could go, their thighs almost flat, and they pushed back into the ground with their whole weight and the rope went taut across their shoulders. The veins stood up in their necks. They did not make a sound. His own people grunted and cried out when they pulled, but the remnant pulled silently, as if the sound were being saved for something.</p>
+<p>A whip went down across the back of the man at the front. He did not flinch. He had been standing when the whip came, a breath slow on the shout. Now he was not slow.</p>
+<p>Alu had never whipped anyone. His hands were for other work. He let the whips go on. They were how the lines kept time when the shout was not enough, and without the lines keeping time the stones did not come. That was all it was. He had seen what happened on a line where one man pulled early and another late: the rope went slack in the middle and the stone rolled back and took a leg. He had seen that as a young man, before the shout. He did not want to see it again.</p>
+<p>The stone came in. They levered it up with poles. It went onto the course and settled with a sound he felt in his feet.</p>
+<p>He went to it and laid his palm on the cold grey side of it.</p>
+<p>The remnant men dropped the ropes and stood back. The one at the front who had been whipped looked at Alu's hand on the stone. Then he looked at Alu. Alu nodded to him. The man's chest came up, and he turned and walked back down the line to the edge of the bed with the others, walking straight.</p>
+<p>That was the thing nobody else had understood. For as long as there had been people in this valley the remnant had been kept at the edges of it. Fed, yes. Worked. Their women taken into the camps and their children raised there, half this and half that, and never once had anyone put a hand on their shoulder and told them they were part of what was being made. Alu had done that. He had walked into their camp with his hands open and said: come and build. Stand at the front. And they had come, and they stood at the front, and they walked straight.</p>
+<p>He had never told them anything that was not true.</p>
+<hr />
+<p>The sun climbed. The cold went out of the ground. A child brought him water in a skin and he drank and gave the skin back and put his hand on the child's head. It was one of the little ones from his own camp, one whose mother had died on the road coming in. She looked up at him with her whole face. He found a piece of dried meat in his pouch and gave it to her, and she ran off with it clutched in both hands, and he watched her until she was back among the others.</p>
+<p>His own. They were his. Every one who had walked with him out of the east when the sky began to go dark, every one who had carried the old ones and the small ones along the road, every one who had come down into this valley and seen the stones and been afraid of them. They were his, and he would keep them.</p>
+<p>He turned back to the tower.</p>
+<p>They were starting the fifth course by midday. He heard someone say it along the lines, the fifth, the fifth, and he wished they would not count it aloud. It was not a thing to count. It was a thing to build.</p>
+<p>The crowd along the edge of the bed was bigger today. There were people there he did not know. Faces from other camps, from the far end of the bed, from the hills. They came and stood and watched the stones go up, and every time one settled they made their sound, low and together, like the sound a crowd makes when it sees a girl walk out of a fire. He had heard that sound for the first time on that morning, at sunrise, with the smoke still going up behind her. He had knelt then, and they had all knelt after him.</p>
+<p>He had seen what he had seen on that morning. He did not think about it. It did not matter what he had seen. She had walked out.</p>
+<p>The sound came again as another stone went up, and he let it go through him.</p>
+<hr />
+<p>The peoples came in the afternoon.</p>
+<p>He saw them first as a movement at the far end of the bed, where the old stones stood. A line of figures coming out of the heat. Walking slowly. He shaded his eyes and watched them come on across the floor of the bed, and at first he could not tell who they were, and then he could.</p>
+<p>The ones with no numbers came first. They always came first. They had been the first people to walk in out of the dark, before any of the others, when the sky had only begun to go, and they still walked the way they had walked that day, bunched close, the children in the middle, looking at nothing ahead of them and everything around them. They did not have a word for how many of them there were. Somebody had tried to make them say it once, early, and they had only looked at him.</p>
+<p>Behind them the stone-readers. He knew them by how they walked, heads down, eyes on the ground, reading the floor of the bed as they crossed it. Then the ones who hear water, quiet, spread out wide. Then the ones who see only what moves, who never looked at the tower at all but only at the people around it. And at the edge of the procession, keeping apart, a knot of the remnant. Others, from the hill camps, strangers to his ropes, who had come in to bargain at the wall and not gone home.</p>
+<p>They crossed the whole floor of the bed and came up to the base of the tower, and the lines stopped pulling, and the crowd at the edge of the bed went quiet.</p>
+<p>Alu did not move. He stood at the base of the tower where he had stood all day, and they came up in front of him and stopped.</p>
+<p>The ones with no numbers set their gift down first.</p>
+<p>A young creature. He did not know what kind. Something small with a thick pale coat and a blunt face, carried in a woman's arms, and she bent and set it on the ground at the foot of the lowest course and stepped back. Beside it a man set down a bundle wrapped in hide and opened it. Shells. Pale curved shells no bigger than a thumbnail, pierced and strung, so many that they lay in a heap. From the water at the edge of the world, somebody had said once, the first time. Nobody here had ever seen that water.</p>
+<p>The man laid them against the stone of the tower. Not at Alu's feet. Against the stone.</p>
+<p>Then he stepped back too.</p>
+<p>The stone-readers came next. A young creature, something with hooves and a speckled flank, set down beside the first. And a stone. A split stone, grey on the outside and on the inside a colour Alu had no word for, deep and bright, like water with the sun under it. They set it at the foot of the tower with the split face up. It caught the light.</p>
+<p>The ones who hear water brought a young bird with its legs tied, and a skin that sloshed. They set the skin down against the tower and did not open it. The ones who see only what moves brought a young thing with long ears that lay flat and trembled, and a string of teeth, and something woven. The remnant from the hills came last. They brought a young creature Alu could not see well because it was curled tight and hidden in the arms of the woman who carried it, and she set it down and stepped away quickly, and the others of her people set down beside it a heap of bright stones, red and yellow, that must have come from far off because there was nothing like them in this valley or any valley he had passed through.</p>
+<p>Then all of them stood back and waited.</p>
+<p>Alu looked at the things at the foot of the tower. The young creatures. The shells. The stones. They lay in a line along the lowest course, each one against the stone, and the peoples stood back from them in a loose half-ring, and nobody said anything.</p>
+<p>He had seen this before. He had seen it at the ring, when each of these peoples first walked in out of the dark. They had brought their young creatures and their best things and set them down in the open, in front of the pale one, where everyone could see. And they had stepped back and waited just like this. He had stood at the back of that crowd, then, and watched his brother's son stand in front of the gifts not knowing what to do with them. The pale one had thanked them. He remembered that. Thanked them the way you thank someone for a meal, and then turned away and gone back to his stones.</p>
+<p>Today there was nobody to turn away. The gifts lay against the tower, and the tower stood there and took them.</p>
+<p>Something moved in Alu's chest. It was not a thought. He had no word for it. It was like the feeling of setting down a load at the end of a long walk and knowing that you will not have to pick it up again. It was like standing at the edge of the bed on the morning of the fire and hearing the crowd kneel behind him.</p>
+<p>The peoples waited.</p>
+<p>Alu looked at them, and then he stepped forward and put his hand on the stone of the tower above the gifts, the way he put his hand on every stone that came in. He held it there a moment. Then he nodded, once, to the ones with no numbers, because they had come first.</p>
+<p>The woman who had carried the pale young creature let her breath out. Then they turned, all of them, and walked back the way they had come. Across the floor of the bed, toward the old stones, into the heat. They did not look back. The crowd at the edge of the bed made its sound, very low, and went on making it until the last of them had gone.</p>
+<p>Alu stood with his hand on the tower until they were out of sight.</p>
+<p>He was smiling. He did not know he was smiling until he felt it in his face, and then he let it stay.</p>
+<hr />
+<p>Later he sat on a stone in the shade of the tower and rested his knees.</p>
+<p>The lines were pulling again. The gifts had been gathered up by the women from his own camp and carried to a shelter at the foot of the tower, the young creatures penned, the shells and the stones laid out on hides. Nobody had told the women to do that. They had simply done it, and he had watched them do it and not said anything, because it was right.</p>
+<p>He shifted on the stone and felt the stick press against his side.</p>
+<p>He took it out of his belt.</p>
+<p>He did not often look at it in the daylight. It was a thing for the fire. But he turned it over now in his hands and looked at the cuts along it, rows of them, close as teeth, running from one end almost to the other. Some sharp. Most worn soft. Near the end the cuts went shallow and ragged.</p>
+<p>It had been in her things. On the morning of the fire, after, when they had come for what she left, it had been there among the hides and the bone needles and the strings of shell. He had known it at once for a count. He had not known whose. He had carried it away and turned it over by his fire every night since, and in the end he had decided it was his brother's.</p>
+<p>His brother had kept the count. Everyone knew that. Tutu had sat at the stones since he was a boy and said nothing and counted. And here was the count. Cut in wood. Kept, in the end, by the woman who slept beside him.</p>
+<p>Alu ran his thumb down the cuts. They meant something. They meant a great deal. He could feel that in them the way he could feel weather in his knees. But what they meant he did not know, and his brother was not here to tell him, and would not have told him anyway.</p>
+<p>He turned it over once more. Then he put it back in his belt, and felt it settle against his side, and let it be.</p>
+<hr />
+<p>Tan came to him when the sun was low.</p>
+<p>He came down the line fast, the way he did everything, his arm still half raised from the last shout. There was dust in his hair and on his face and the front of him was dark with sweat. He stopped in front of the stone where Alu sat and stood there.</p>
+<p>He did not sit. He never sat when his father was sitting. He stood and waited.</p>
+<p>Alu looked at his son. He looked at the hands, which were scarred across the palms from the rope. He looked at the face, which was his own face at that age. He looked for a long moment and saw nothing in it that he needed to see.</p>
+<p>"The next courses," Tan said. "How high?"</p>
+<p>"Higher."</p>
+<p>"We'll need more on the lines."</p>
+<p>"You'll have them." Alu nodded at the edge of the bed, where the crowd still stood. "Take from there. Anyone who stands and watches can stand and pull."</p>
+<p>Tan nodded.</p>
+<p>"And the wall," Alu said.</p>
+<p>Tan waited.</p>
+<p>"The people up there have heard the shout. Some of them are pulling to it already. Badly." He looked up the rise, past the tower, to the line of grey stone on the high ground. "Go up. Take it. Hold the shout in there the way you hold it here. They'll follow it. They follow anything that sounds sure."</p>
+<p>"And him?"</p>
+<p>"He's not in there."</p>
+<p>Tan looked at him a moment longer. Then he turned and went. He said nothing else, and Alu expected nothing. Little had ever passed between them in words, and little needed to. Tan did what he was told, and did it faster and harder than anyone else would, and that was enough. That was more than most men got from their sons.</p>
+<p>Alu watched him go back up the line. He heard the shout go up again, sure and hard, and the backs bend, and the stone come in.</p>
+<hr />
+<p>When the sun was down and the torches were lit in a ring around the tower, Alu got up off his stone and stood at the edge of the torchlight and looked up.</p>
+<p>The colours were in the sky, as they had been for a season. Green and red, moving, hiding the lights. Only the band overhead still showed any. People had stopped counting those out loud. There were too few to bear saying.</p>
+<p>Below the colours, on the high ground above the bed, there was a small fire.</p>
+<p>He had seen it every night since the pale one walked up there. It was not much. A point of red in the dark, under the lip of rock at the edge of the rise, a long way off. Sometimes a shape moved in front of it. Sometimes the shape sat still for so long that he thought it had gone to sleep, and then it moved again.</p>
+<p>He knew the boy was watching. He had known it all day. He could feel it, the way you feel eyes on the back of your neck in a crowd.</p>
+<p>Let him watch.</p>
+<p>Alu had heard him say it. He had stood below him on the freeze night with the stones walking and heard him say it in front of everyone. The stones move on the cold night. No one moves them. And he had held up that other thing, that stick of his mother's, whatever it had been, and said something about days. And the girl had come out of hiding and said she was never risen. And nobody had listened, not one of them.</p>
+<p>Alu had been angry then. He had called the boy by his whole name, in front of all of them, which he had never done before. He was not angry now.</p>
+<p>The boy had said what he had to say. He had said it as loudly as he could, to as many as he could, on the best night he would ever have to say it. And they had built the tower anyway. And today the peoples had come across the whole floor of the bed and laid their best things against its stones, and gone home.</p>
+<p>He looked at the small fire on the rise for a long time.</p>
+<p>The pale one could stay up there. He could sit under his rock and watch as long as he liked. He could be left alone there. He could sit there and watch the tower go up course by course until it was finished, and the whole valley would see him sitting there, alone, watching.</p>
+<p>That was fine.</p>
+<p>Alu turned back into the torchlight, and put his hand on the next stone as it came in.</p>
+<hr />
+<p>[EPIGRAPH]</p>
+<h2 id="3-the-animal">3. The Animal</h2>
+<p>The digger had gone under the thorns again in the night.</p>
+<p>Zi found the hole at first grey, before the light got bad. It went down under the ring and came up outside it, and the loose earth was thrown out in a fan, and at the end of the fan the digger lay curled against the grey one's flank, asleep. The grey one had let it. It lifted its head when he came and watched him, and did not move while he bent and picked the digger up.</p>
+<p>It woke in his hands and fought him, all claws, and then went limp. He put it back inside the ring. He knelt and filled the hole with stones and packed the earth down over them with the flat of his hand. The one with the hooves watched him do it and then lay down. The bird walked its circle.</p>
+<p>The grey one watched too. It sat outside the ring where it always sat, in the gap in the thorns, with its long legs folded and its big paws in front of it. When he stood up it stood up.</p>
+<p>He had meant to make the ring bigger this morning. Higher. He had cut thorn for it in the dark and piled it by the fire, enough to go round again and bring the wall of it up to the height of his knee. He looked at the pile. He looked at the grey one.</p>
+<p>He had never put it in. He had built the ring around the others that first night and left a gap, and the grey one had lain down in the gap as if that was its place, and it had lain there every night since. Inside and outside at once. It went where it liked. It came back.</p>
+<p>He picked up an armful of the thorn and began to lay it round the ring. When he got to the gap he stopped.</p>
+<p>The grey one was sitting in it.</p>
+<p>"Move," he said.</p>
+<p>It did not move. It looked at him.</p>
+<p>He stood there with the thorn in his arms. Then he put the thorn down on the ground, beside the gap, and left the gap as it was, and went on round the rest of the ring.</p>
+<hr />
+<p>By the time the sun cleared the hills he was under the rock with his eyes shut.</p>
+<p>He could hear the shout. It came up from the bed as it had every day, the call and the short hard cry, and after it the groan of stone. He could hear the other shout too, from the wall behind him, stronger than it had been. Surer. He knew whose voice that was now. He had heard it change some nights before, the high uncertain voice gone and the other in its place, and he had lain awake beside the fire and listened to his cousin call a pull inside the wall he had built.</p>
+<p>The grey one lay against his leg. He put his hand on its back.</p>
+<p><em>You see him,</em> he said. Behind his eyes, to the two. <em>You see him in there.</em></p>
+<p>Nothing.</p>
+<p>He sat with it a long time. The shade came in toward him and he drew his feet in after it. The grey one shifted and put its head on his knee.</p>
+<p>It was heavy now. When it was carried in at the ring it had fit in the crook of a man's arm. He had watched it grow on the road and on the rise without seeing it grow, the way you do not see a child grow. Now its head on his knee was a real weight. He could feel the bone of its jaw.</p>
+<p>He looked at its shoulders. They were deep and hard under the fur. Its legs were long and the muscle stood on them. When it got up and stretched he saw the whole length of it pull taut, from the neck to the tail, like a rope drawn up off the ground.</p>
+<p>He sat very still.</p>
+<p>Then he got up, slowly, keeping his head down out of the light, and went to the pile by the fire where he kept what he had brought up from the camp. There was not much. A skin for water. His knife. The hide he slept under.</p>
+<p>And the rope.</p>
+<p>His rope. The long one. He had carried it up the rise on the night he said <em>I will go</em>, coiled over his shoulder, and he had not uncoiled it since. It lay by the fire in a heap, dull and dusty, the fibres gone stiff. He picked it up and felt the weight of it and ran it through his hands until he found the end.</p>
+<p>The grey one had followed him. It stood at his side and watched the rope move through his hands.</p>
+<p>He knelt in front of it.</p>
+<p>He did not put the rope round its neck. He had seen what a rope round a neck does. He passed the end under its chest, behind the front legs, and brought it up over the shoulders, slowly, the way he would have moved in the dark near a stone he did not want to startle. The grey one's ears went back. It looked at the rope and then at him. He waited. The ears came up again.</p>
+<p>He made a loop and drew it snug, but not tight. He laid his hand flat on the grey one's side over the rope and felt it breathing under his palm, quick and then slower.</p>
+<p>It let him.</p>
+<p>He stood up with the rope in his hand. The grey one stood too. There was a length of rope between them, lying slack on the ground.</p>
+<p>He looked at it for a long time. It lay on the dust of the high ground in loose curves. In the full light it looked like a snake.</p>
+<hr />
+<p>He went down the back of the rise, the side away from the tower.</p>
+<p>The light was very bad. It was past the middle of the day and the sun was high and white and it came off every rock and every patch of pale dust like something thrown in his face. He kept his head down and his eyes nearly shut and let the grey one lead, the rope loose in his fist, following the pull of it over ground he could not see. The water ran out of his eyes and down his face and into the corners of his mouth. He tasted salt the whole way down.</p>
+<p>At the bottom the ground went from rock to gravel to the pale stuff of the bed.</p>
+<p>This was the far corner, round the curve of the rise from the tower, where the bed ran up against the foot of the high ground in a narrow tongue. Nobody worked here. The stones they wanted were at the other end. He could hear the shout from here but it was faint and flat, bent round the shoulder of the hill.</p>
+<p>He stopped at the edge of the bed and made himself open his eyes.</p>
+<p>The bed was pale. Pale and flat and cracked into plates, as it had been every day. He looked along the edge of it where it met the gravel, the way he had looked for this since he was small, and at first he saw nothing.</p>
+<p>Then he saw the dark.</p>
+<p>A stain. No wider than two hands, down in the lowest part of the corner where the bed dipped against the rock. The colour of the plates there was wrong. Darker. He went to it with the grey one at his heel and crouched and put his fingers on it, and the plate gave under them. Not much. The skin of it. Under the skin the bed was soft and cold and wet.</p>
+<p>It was invisible from the rise, small and down in the corner, in the shadow of the rock in the morning, in the glare in the afternoon.</p>
+<p>It had not come from the sky. There had been no rain. It had come up.</p>
+<p>He crouched there with his fingers in the wet and did not move for a long time.</p>
+<p>Then he stood and looked around him for a stone.</p>
+<p>There was one at the foot of the rock where the gravel began. Not big. The size of a man's head, grey and rough, with a flat side. He could have lifted it. He did not lift it. He dragged it by his hands to the edge of the dark place and turned it on its flat side, and then he took the end of the rope off his wrist and tied it round the stone, round and round and under, the way he had tied more stones in the dark on his crew than he could count.</p>
+<p>The grey one watched him do it.</p>
+<p>He stepped back. There was the stone, in the mud, with the rope on it. There was the rope, lying across the dark wet ground and up onto the dry, in a long loose line. And at the far end of it, the grey one, standing with the rope drawn over its shoulders, looking at him.</p>
+<p>It was warm. He could feel the sun on the back of his neck like a hand. There was a little wind, warm, off the hill. There was no ice anywhere in the world.</p>
+<p>He walked away from the stone.</p>
+<p>He walked slowly, along the edge of the bed, in the direction the rope pointed. He did not look back at the grey one. He did not call it. He walked, and after a moment he heard it get up and come after him.</p>
+<p>The rope came up off the ground.</p>
+<p>He heard it. The small dry sound of it lifting off the plates, and then nothing, and then behind him, a scrape.</p>
+<p>He stopped. He turned round.</p>
+<p>The grey one had stopped too, a little way behind him, with the rope drawn tight between its shoulders and the stone. It was leaning into the rope. Its head was down. It was looking at him and not at the stone and it did not seem to know that anything was holding it back, only that it wanted to be where he was and something was making that hard.</p>
+<p>The stone had moved.</p>
+<p>He could see where it had been. A dent in the soft dark ground and a short track leading out of it, a smear in the mud a hand long, and then the stone at the end of the smear, sitting where it had not been sitting before.</p>
+<p>He took another step away. The grey one leaned. The stone came a little further, scraping, the mud pushing up in front of it in a small wave.</p>
+<p>Another step. The grey one's back legs dug in. The stone came out of the dark wet ground and onto the edge of the dry and slowed and stopped, and the grey one looked back at it for the first time, puzzled, and then looked at him again and leaned, and it came on over the dry. Slower. Harder. But it came.</p>
+<p>He stopped walking.</p>
+<p>The grey one came up to him with the rope slack behind it and pushed its head against his leg.</p>
+<p>He knelt down in the full glare of the afternoon and put his arms round its neck and his face against the fur of its shoulder, and stayed like that. His eyes were running. They had been running since the top of the rise. He did not know anymore what was the light.</p>
+<hr />
+<p>"Zi."</p>
+<p>He lifted his head.</p>
+<p>Dumu was standing on the slope above him at the foot of the rise, where the gravel went up into rock. He had a skin bag in one hand and he was not moving. He was looking at the stone, and at the track behind it, and at the rope, and at the grey one standing with the loop round its chest. His mouth was a little open.</p>
+<p>Zi got up.</p>
+<p>"I brought food," Dumu said. He held up the bag as if he had forgotten it was in his hand. "I went up. You weren't there. I saw the thorns and the others and the fire. I thought you'd gone. I thought the cold had—" He stopped. "Then I heard something scrape."</p>
+<p>He came down the slope, slowly, and stopped at the edge of the bed. He looked at the stone. He crouched and put his hand on the track it had left, the dark smear and then the pale scuffed line across the dry. He put his fingers in the dent where it had started.</p>
+<p>"In the day," he said.</p>
+<p>"Yes."</p>
+<p>"There's no cold."</p>
+<p>"No."</p>
+<p>Dumu looked up at him. He had a face like a boy's, broad and open, with the sunburn peeling on his nose. He had never once pulled early or let the rope go slack when the man in front of him stumbled. He had stood on the ice in the dark with the rest of them and pulled and watched the stone move and afterwards, walking back, he had asked Zi to explain it again, and Zi had explained it again, and Dumu had listened to every word and nodded and said he understood.</p>
+<p>And then he had gone down to the bed in the daylight and knelt when Alu knelt.</p>
+<p>"It's the rope," Zi said. "The rope and something that pulls. That's all. Anyone can do it."</p>
+<p>Dumu looked at the grey one.</p>
+<p>The grey one looked back at him. Then it came to him across the rope's length, slowly, its head low, and put its nose against his hand. Dumu did not move. He let it smell him. Then he turned his hand over, very slowly, and let it rest on the grey one's head.</p>
+<p>Zi saw Dumu's eyes fill.</p>
+<p>"It came to you," Dumu said. "Nobody put it in the thorns. It came to you, and it did this."</p>
+<p>"Dumu."</p>
+<p>"The Old Man says the stones walk because they're told to." His voice was very quiet. "And you say they walk on the cold night and no one tells them. And here it is, in the day, and no cold, and it walked, because this one—" He stopped. He was crying openly now, the tears running into the peeling skin of his nose, and he did not wipe them. "Because this one came to you. Of itself."</p>
+<p>"It's a rope."</p>
+<p>Dumu nodded. He was smiling. "Yes."</p>
+<p>He stood up. He put the bag of food down on the gravel at Zi's feet, carefully, the way a man puts something down at a fire where he has been made welcome. He looked at the grey one again, a long look. Then he looked at Zi.</p>
+<p>"They'll be glad," he said. "When I tell them. They'll be so glad."</p>
+<p>He turned and went back up the slope. At the top of the gravel he turned once and lifted his hand. Then he went round the shoulder of the rise, toward the tower, and was gone.</p>
+<p>Zi stood at the edge of the bed with the rope in his hand and the stone at the end of it.</p>
+<hr />
+<p>He climbed back up in the late afternoon, when the light had begun to go yellow. He untied the stone and left it where it lay. He carried the rope coiled over his shoulder and let the grey one walk loose beside him, and it stayed beside him all the way, and at the top it went and lay down in the gap in the thorns.</p>
+<p>He did not go under the rock. The light was low enough now. He went to the edge of the high ground where he could see down onto the bed, and sat, and looked.</p>
+<p>The tower was higher. It stood on the floor of the bed in the long light like a thing that had always been there, square and grey, its top course catching the sun. The torches were not yet lit. The lines were still pulling. Along the edge of the bed the crowd stood, as it had every day, bigger every day.</p>
+<p>At the foot of the tower, on the side toward him, was the altar.</p>
+<p>He had known it was there. He had seen them move it, the first days, the big flat stone from the camp that the priests had kept since the night of the stack. They had dragged it out onto the bed and set it against the lowest course of the tower, and he had watched it go and tried not to think about it.</p>
+<p>He thought about it now.</p>
+<p>The night of the stack. The girl on top of it with her hands tied, looking out over the crowd at nothing. The priests below. The sky going dark overhead, lights failing one by one, and all of them sure the dark would stop if they gave it something. He had not been able to stand it. He had gone up in the dark while the torches were low and cut her loose and put an animal in her place, a young one, hobbled, from the camp's own pens. He had carried the girl down the back of the stack and away and nobody had seen.</p>
+<p>And in the morning the priests had given the animal. And that night was a freeze night. And the stones walked, and the priests stood in front of everyone and said: you see.</p>
+<p>That stone had come out of that night. They had set it at the foot of the stack for what was given. They had kept it ever since.</p>
+<p>He saw Dumu.</p>
+<p>He could not have told him from any other man at that distance, but he knew him by how he walked. Slowly, carefully, out from the crowd at the edge of the bed and across the floor toward the tower, with something held against his chest in both arms.</p>
+<p>Zi stood up.</p>
+<p>Dumu reached the altar and stopped. The lines near him slowed. The shout faltered and did not come again. People along the edge of the bed turned to look.</p>
+<p>Dumu knelt. He set down on the flat of the stone what he had been carrying. It moved. It was small and pale and it moved, and Zi knew what it was, because Dumu had kept a small flock since before he was on the crew and had brought a few of them down into the valley on the road and loved them the way some men love children. He had named every one. He had carried the weak ones.</p>
+<p>Dumu put his hand on its head.</p>
+<p>Zi saw his shoulders shaking. He saw him bend over the thing on the stone, very low, as if he were saying something to it close to its ear. Then something flashed in his hand in the yellow light, once, and his arm moved, and the pale thing on the stone was still.</p>
+<p>Dumu stayed bent over it a long time.</p>
+<p>Nobody on the bed moved. The lines stood slack. The crowd stood. The whole valley, it seemed to Zi, stood and watched one gentle man kneel at a stone and weep over something he had loved and given away.</p>
+<p>Then Dumu stood up. He turned to the crowd. He said something. Zi could not hear it. It was too far and the wind was wrong. But he saw Dumu lift his arm and point.</p>
+<p>Up. At the rise.</p>
+<p>At him.</p>
+<p>Zi stepped back off the edge of the rise, out of the last of the light, before any of them could turn.</p>
+<p>Dumu came away from the altar. Behind him, someone else came out from the edge of the crowd. A woman, carrying something. She went to the altar and knelt where Dumu had knelt. After her, a man. After him, two together, carrying something between them. The shout came up again from the far lines, uncertain, and the lines began to pull, and at the foot of the tower a line of a different kind was forming, people coming out from the crowd one after another and walking across the bed to the stone and kneeling and getting up and walking back.</p>
+<p>Zi watched it form.</p>
+<p>He had seen the other line form, the first morning, on the ropes. He had watched the tower go up course by course and known that it would go on going up, day after day, because now there was a way to do it and a place to do it and a crowd to do it. He watched this line now and he knew the same thing about it. It would be there tomorrow. It would be there the day after. Somebody would bring something to the stone every day, at this hour, when the light went yellow, because Dumu had done it at this hour, weeping, and meant it with his whole body.</p>
+<p>The tower and the stone. The pull and the giving. He had watched them all this time as two things. They were one thing now. They had become one thing in the time it took Dumu to walk across the bed.</p>
+<p>The grey one had come to stand beside him. He felt it lean against his leg. He did not look down at it.</p>
+<p>He spoke to the two. He did not know what he said. Something without words. He said it and held it out to them the way Dumu had held the pale thing out on the stone, and he waited.</p>
+<p>Nothing.</p>
+<p>Below him the torches were being lit in their ring around the tower. In the ring the lines pulled. At the foot of the tower, in the new light of the torches, the other line moved slowly toward the stone, and knelt, and rose.</p>
+<p>He stood and watched it until it was full dark and he could no longer tell one from the other.</p>
+<p>[EPIGRAPH]</p>
+<h2 id="4-the-shout">4. The Shout</h2>
+<p>The low part of the wall was where it crossed the rocks, and that was where Tan put them.</p>
+<p>He had walked the whole of it on his first day, outside and then in, with his hand on the stones. It was a good wall. He would not have said so to anyone. Where it crossed the open, the stones stood higher than his head and sat so close he could not get his fingers between them. But where the ground went up into rock the pale one had not brought the big stones, and there the wall was only waist-high, a row of smaller blocks laid along the rock like teeth in an old jaw. A man could step over it in the dark. One of the hill remnant could step over it running.</p>
+<p>So they were raising it.</p>
+<p>The stones came from the back of the camp, where the high ground climbed again and the rock had cracked in the cold into slabs that could be levered loose. Tan had shown them where. He had shown them nothing else. They had known the rest already.</p>
+<p>That was the thing he had not expected. He had come up from the bed with the shout in his mouth, ready to teach it with his fists if he had to, the way he had taught it to the first lines his father gave him. He had come in at the gap with the evening behind him and found them standing about in the camp with a rope laid out on the ground and a stone at the end of it, and some fool with a high thin voice trying to call a pull, and half the line moving on the call and half after it. The rope going slack in the middle. The stone rocking and settling back.</p>
+<p>He had watched it once. Then he had walked down the line and taken the fool by the back of the neck and moved him out of the way and put his own arm up.</p>
+<p>The first time, they had looked at him. He had seen it go down the line, face after face, knowing him. The cousin. The one from the Old Man's camp. The one who had been at the stones.</p>
+<p>Then he had called the shout, and they had pulled.</p>
+<p>They pulled well. That was what he had not expected. They took the rope the way his father's lines never took it, not bunched up, not crowding the front, but spread down its length with space between them, each one setting his feet and taking his own weight and waiting. Waiting for the call. When it came they went back into the rope together and the stone came off the ground as if it had been waiting too. They had been taught. They had been taught better than anything he had ever taught anyone.</p>
+<p>And now they pulled for him.</p>
+<hr />
+<p>By the middle of the afternoon the new course was half across the low place. Tan walked the line of it with the sun on his back and the dust in his mouth.</p>
+<p>He never rested, and he hated to see anyone else rest. When a stone was set he had the next rope out before the first was coiled, and when a man stood up straight to ease his back Tan was there, and the man bent again. His voice was going. He could feel it gone rough at the bottom, the way it went every day by this hour, down on the bed. That was nothing. A shout did not need to be a good voice. It needed to be sure.</p>
+<p>He put his arm up. The call, long and falling. The short hard cry.</p>
+<p>The line went back. The slab came up out of its bed of grit with a sound like a bone coming out of a joint, and slid, and they walked it. Two men with poles walked beside it and kept its nose out of the rocks. It came to the wall. They levered it up. It went on.</p>
+<p>A woman at the back of the line was looking up at the rise.</p>
+<p>Tan saw her do it. She was standing with the rope slack in her hands, waiting to coil it, and her head had turned, and she was looking past the wall and down the long slope to where the high ground broke off above the bed. To the overhang. To the small dark place under it where the pale one sat all day with his face turned away from the sun.</p>
+<p>She was not the only one. He had seen them doing it all day. All the days he had been here. A man straightening up from a stone. A child at the edge of the camp with nothing to do. They would look up the rise at the overhang, and then look away quickly, as if they had been caught at something.</p>
+<p>Tan crossed the camp to the woman and stood in front of her until she saw him.</p>
+<p>"Coil it," he said.</p>
+<p>She coiled it.</p>
+<hr />
+<p>He had not seen the pale one's face since the night on the bed.</p>
+<p>He had seen him. Everyone had. He had come up the rise on the first evening past the overhang, and the pale one had been there in the shade of it with his knees drawn up and the young animals round him, and he had not turned his head. Tan had walked past him as close as he walked past a stone. Neither of them had said anything.</p>
+<p>Since then, only the fire. At night from the wall he could see it, a red point at the edge of the high ground, too small to warm anyone. Some nights it went out early. Some nights it burned until the grey came.</p>
+<p>Tan did not think about it much. He did not think about most things much. He had found that out about himself when he was small, that other people carried things round with them that he put down. The pale one had been a thing in the corner of his eye since they were children, the strange cousin who came out when the others went in, whose own camp could not look at him. Then for a while the pale one had been the one who had the rope, and Tan had watched him the way he watched anyone who had something he did not. Then Tan had the rope too. After that there had been no reason to watch him.</p>
+<p>Only the word.</p>
+<p>There had always been a word. Everyone knew it. The old man had had it, Tutu, the silent one, sitting at the stones every night since he was a boy with his mouth shut on it. And the pale one had gone out onto the ice on a freeze night and pushed a stone and made it go, alone, and then gone home and told his father, and after that the pale one had it too. Tan had seen them look at each other across the fire. Whatever the rope was, the word was under it. The rope was only the part you could see.</p>
+<p>He had gone to the old man at the stones and asked him for it.</p>
+<p>He did not think about that either.</p>
+<hr />
+<p>They worked until the light went, and then they worked by torches.</p>
+<p>He stopped them when the course reached the rock on the far side. There was a hand's width of gap between the last slab and the rock, and he stood and looked at it and decided it would hold till morning.</p>
+<p>"Enough," he said.</p>
+<p>They dropped the ropes where they stood. Nobody coiled anything. They went off to their fires in ones and twos, not talking, and he stood by the new course and watched them go.</p>
+<p>He sent the ones on the watch out to the long part of the wall, where it crossed the open and a man could see across the flat. He kept the low place for himself.</p>
+<p>He climbed up onto the new course and sat on it and looked out.</p>
+<p>Below the wall on this side the rock fell away in a rough slope, broken and dark, down toward the high ground where the pale one sat. Beyond that the land dropped to the bed. The tower was down there. He could see the ring of torches round it, small and bright, and inside the ring the lines were still pulling. His father's lines, on someone else's shout now. He could not hear it from here. The wind was the wrong way.</p>
+<p>Above everything the colours moved. Green and red, slow as mud. Only the band overhead still showed any lights.</p>
+<p>He had not seen the pale one's fire yet tonight.</p>
+<p>He looked for it and found only the dark where it should have been, under the lip of rock at the edge of the high ground. Not even a red point.</p>
+<p>He sat with his knife across his knees and waited.</p>
+<hr />
+<p>It was a long time. The torches in the camp behind him burned down one by one until only the watch fires were left at the far end of the wall, and those were small. The cold of the high ground came up out of the rock. It was not the real cold. It was only night. He knew the difference now; he had learned that with the rest.</p>
+<p>He got down off the course, because a man sitting up on a wall against the sky is a man anyone below can see, and he put his back to the inside face of it where it was highest, the old stones and the new, with the rock of the rise under him. He could hear better there. The stone carried sound.</p>
+<p>Then he heard someone on the rock.</p>
+<p>It was not loud. It was a man moving in the dark who knew how to move in the dark, and who was not trying very hard not to be heard. A foot set down, and the grit under it. A breath. A hand on stone. It was coming up the broken slope below the wall, slowly, straight toward the low place, toward him.</p>
+<p>Tan stood up. He did it without a sound. He turned so that his back was to the camp and his face to the wall, and he put his feet apart on the rock, and he held the knife low along his leg where the blade would not catch any light.</p>
+<p>He knew who it was. He had known from the first sound. Nobody else in this valley would climb that slope at this hour, or could see to do it.</p>
+<p>The sounds stopped at the foot of the wall on the other side.</p>
+<p>For a while there was nothing. Tan breathed through his mouth, slowly. He could feel his own heart in the hand that held the knife.</p>
+<p>Then fingers came over the top of the new course.</p>
+<p>They were white. Even in that light. Long white fingers, finding the edge of the slab and taking hold. Then the other hand. Then the pale one came up over the wall the way he had come up onto the stones on the ice when Tan was on his crew, all at once and without any effort, as if the wall had lowered itself for him. He got a knee on the top, and then a foot, and stood up.</p>
+<p>He stood on the wall above Tan, against the moving colours.</p>
+<p>Tan looked up at him.</p>
+<p>He had forgotten how white he was. In the day, under the rock, he was only a shape. Here he was the only pale thing in the world. His hair, his face, his hands, all of it the colour of the bed at noon. His eyes were open wide. They were not running. In the dark they took in everything.</p>
+<p>The pale one's hands were empty. His knife was in his belt. Tan could see the handle of it.</p>
+<p>So this was how it would be.</p>
+<p>Tan felt his body go ready. He bent his knees a little. He shifted the knife. He knew what he would do: when the pale one came down, and he would come down, he would come down on the left because that was the side the rock was flatter, and Tan would go in under his arm before his feet were set.</p>
+<p>He thought of the old man at the stones.</p>
+<p>Nothing about it. Only that he was there, in Tan's head, sitting with his mouth shut. The pale one had come for him. That was right. Tan would have come too. He would have come sooner.</p>
+<p>"Come down, then," Tan said.</p>
+<p>The pale one did not come down.</p>
+<p>He stood where he was and looked at Tan. It was a long look. Tan held it. He did not like it but he held it; he had never yet looked away from anything first. There was nothing in the pale one's face he could read. No anger. He knew what anger looked like in a face, and it was not there. He looked the way the old man had looked at the stones. The silent one. As if he were waiting for something and did not mind how long it took.</p>
+<p>The wind moved along the top of the wall. Somewhere behind Tan in the camp a child said something in its sleep.</p>
+<p>Tan's hand was cramping on the knife. He eased it and took a fresh hold.</p>
+<p>Then the pale one spoke.</p>
+<p>He did not raise his voice. He said it the way a man says something at a fire late at night when everyone else is asleep, low and clear, so that it went no further than the man it was meant for. He said it once.</p>
+<p>"Whatever he said or did to offend you, please forgive us."</p>
+<p>Tan waited for the rest of it.</p>
+<p>There was no rest of it. The pale one looked at him a moment longer. Then he turned round on the top of the wall, with his back to Tan and to the knife, and crouched, and put his hands on the edge of the slab, and let himself down on the far side.</p>
+<p>Tan heard his feet find the rock. He heard him go down the slope, the way he had come up, not fast, a foot and then a foot and the grit shifting. The sound went away down the dark. After a while there was nothing.</p>
+<p>Tan was still standing with his knees bent and the knife held low.</p>
+<hr />
+<p>He stood like that a long time. Then he straightened up.</p>
+<p>He climbed onto the new course and looked over. There was nothing on the slope below. Broken rock going down into the dark, and past it the high ground, and past that the torches round the tower, far and small.</p>
+<p>He got down again.</p>
+<p>He went through it. He was good at that. He could hear a thing once and have it, every sound of it, and give it back. That was how he had learned the shout. He had stood at the back of the pale one's crew and heard it called three times and had it, and the fourth time it was called he had called it with his mouth shut, inside his head, at the same moment, the same length, the same break before the short cry. He had it now the same way. It was in him exactly. He could not have lost it if he tried.</p>
+<p><em>Whatever he said or did.</em></p>
+<p>He. There was only one he. Tan did not have to think about that. There was only one man who had ever stood between the two of them.</p>
+<p><em>To offend you.</em></p>
+<p>He turned that over and could not make anything of it. The old man had said nothing. That was the whole of it. He had sat there at the stones and been asked, and been asked again, and said nothing, and nothing, and in the end Tan had stopped asking. Where was the offence in that? It had not been an offence. It had been in the way. Tan had moved it.</p>
+<p><em>Please forgive us.</em></p>
+<p>Us.</p>
+<p>He stood with that one longest. He could not get it to sit. He tried it one way and then the other. The pale one and his father. The pale one and the silent old man with his mouth shut on the word. Asking.</p>
+<p>Asking him.</p>
+<p>It was the kind of thing the old man would have said, if he had ever said anything. It had the old man's madness in it. It came out of the same place. It went nowhere.</p>
+<p>He looked at the knife in his hand. He put it away.</p>
+<p>There was nothing to do with it. That was what sat wrong in him, and he found it and looked at it squarely, the way he would look at a stone that would not come. If the pale one had come down off the wall with his knife, Tan would have known what to do. If he had said the word, the real one, the one under the rope, Tan would have taken it and carried it down to his father before the grey came, and his father would have put his hand on his head.</p>
+<p>But the pale one had given him something he could not carry to anyone. It was not the word, and it moved nothing. He could not put it on a rope. He could not call a pull on it. It did not tell him how high or where or when. It was only sounds, and it was in him, and it was no use.</p>
+<p>He sat down again with his back to the wall.</p>
+<hr />
+<p>He stayed awake. He had known he would.</p>
+<p>Once he looked for the fire on the high ground and it was there again. A red point, under the lip of rock. Small. It had not been there before and now it was, as if it had never gone out. He watched it for a while. A shape moved in front of it and sat down.</p>
+<p>He looked away.</p>
+<p>Nobody came to the low place; the watch had seen nothing. He would not tell them. There was nothing to tell. A man had climbed a wall and said something mad and climbed down again. If he told it, it would go round the camp by morning, and they would all be looking up at the rise even more than they did now.</p>
+<p>He did not tell his father either. Later, when he went down to the bed, he stood in front of the Old Man and was given his orders and went back up the line and did not say it. It did not occur to him to say it. It was not a thing that went anywhere.</p>
+<hr />
+<p>The grey came.</p>
+<p>He stood up stiff with the cold of the rock in his back and went into the camp, and kicked the ones on the lines awake where they lay by the dead fires. They got up. They always got up. He pointed at the ropes they had left lying on the ground in the dark, and at the hand's width of gap between the last slab and the rock, and they went to the ropes.</p>
+<p>He walked to the back of the line and put his arm up.</p>
+<p>For a moment, with his arm up and the breath in him, the other thing was there. Not the words. The shape of them. The low clear voice at the top of the wall and then nothing. He felt it the way you feel a stone in your shoe before you know which foot it is in.</p>
+<p>He called the shout.</p>
+<p>It came out rough, rougher than yesterday, his voice not yet warm. It did not matter. The call went long and falling across the camp, and the short hard cry after it, and every back on the line went down into the rope at once, the way they had been taught on the ice by someone else, and the slab came up out of the grit.</p>
+<p>A man near the front was slow. A breath, no more. Tan saw it.</p>
+<p>He went down the line and hit him across the back of the head with his open hand, hard enough to put him on one knee. The man got up. He took the rope. He did not look at Tan.</p>
+<p>Tan went back to the end of the line.</p>
+<p>The slab went into the gap by the rock. It fitted. They levered it tight and stood back from it, and he walked along the new course from end to end with his hand on the stones, the whole length of the low place, and it was higher now than any man could step over.</p>
+<p>The sun came up behind the hills. Down on the rise, under the lip of rock, the pale one would be turning his face away from it.</p>
+<p>Tan put his arm up for the next one.</p>
+<p>He called it. They pulled.</p>
+<p>The words were still there. They were there when he called the one after that, and the one after that, whole and exact and in the same low voice, and he found he could not put them down, and he could not do anything with them either. So he carried them. He had carried heavier things than a few words.</p>
+<p>He called the shout. The stone came in.</p>
+<p>[EPIGRAPH]</p>
+<h2 id="5-the-counters">5. The Counters</h2>
+<p>They came up the rise on the third night after the altar, when the camp inside the wall was asleep.</p>
+<p>Zi heard them a long way off. Six people trying to be quiet on broken rock make more noise than one person not trying, and they came down the slope below the wall the way a crew comes down to the bed, close together, a hand on the shoulder in front where the ground was bad. The grey one heard them before he did. It stood up in the gap in the thorns with its ears forward and its head low, and made no sound, and waited.</p>
+<p>Dumu was at the front. Zi knew him by the shape of him against the colours before he could see his face.</p>
+<p>They stopped at the edge of the firelight. They stood in a line, the way they had always stood when they came to him on the bed, and looked at him, and did not come closer.</p>
+<p>"We heard about the animal," one of them said. The tall woman. She had pulled at the front of his rope since the first night, and she said things the others would not. "Dumu told it. The whole camp's heard it. It pulled a stone in the day."</p>
+<p>"It did."</p>
+<p>"Show us."</p>
+<p>Zi looked at them. The tall woman. The man with the burned hand, the scar gone shiny and tight across the back of it. The two who were always together and always the quickest down the line when the rope went slack. The old one, who had come onto the crew last and pulled hardest. And Dumu, standing a little apart from the rest, with the same face he had worn at the edge of the bed, open and glad.</p>
+<p>"No," Zi said. "Sit down."</p>
+<hr />
+<p>He did not show them the animal. He showed them the count.</p>
+<p>He had never done it. His father had never done it for him. His father had sat at the stones every night of his life with the count in him and his mouth shut on it, and Zi had learned it the way a child learns a path by walking behind someone who will not turn round. He had put it together out of what he saw his father do, and where he saw him look, and on which mornings he saw him get up from the stones and go and stand at the edge of the bed. Then he had made it his own. He had walked it so many times in his head that he could not remember a night when he had not known it.</p>
+<p>He had taught the six the reason. The bed and the water and the air and the fire. He had taught them on the ice with their hands on the rope, and they had it. But the reason only told you what to do on the night. It did not tell you which night.</p>
+<p>The count told you which night.</p>
+<p>"Get up," he said. "Come down."</p>
+<p>They went down the back of the rise in the dark, the way he had gone down with the grey one, to the far corner where the bed ran up against the foot of the high ground. He did not need the fire. They stumbled behind him and he waited for them and went on. The grey one came too, loose, walking at his knee.</p>
+<p>At the bottom he stopped on the gravel above the edge of the bed. He could hear the others behind him breathing.</p>
+<p>"This is the walk," he said. "You don't say it. You walk it. When you can walk it without me, you have it. When you can walk it in the dark, you'll never lose it."</p>
+<p>He put his hand out and touched the tall woman's arm and turned her to face the bed.</p>
+<p>"First the bed."</p>
+<p>He made them look at it. There was not much to see, even for him. The pale floor under the colours, going away into the dark, and the dark stain in the corner where the ground dipped against the rock. It was bigger than it had been. Three days ago it had been two hands wide. Now it was the width of a man lying down, and the edge of it had gone soft and shining.</p>
+<p>"The bed is where the cold comes," he said. "The last time it came, you mark it. You don't mark it in your head. You go to the bed and you put down a rock. There, where you stood on the ice. That's the first rock."</p>
+<p>He went along the gravel until he found one, round and grey, the size of his fist. He set it down on the gravel at the edge of the bed. He pressed it into the grit so it would not roll.</p>
+<p>"Then the rocks."</p>
+<p>He walked away from it. He did not hurry. He walked the way his father walked, slowly, looking at nothing, and the six followed him and watched his feet. At a place on the gravel that he did not choose so much as know, he stopped, and found another rock, and set it down.</p>
+<p>"That's the last rock. That's where the cold comes back."</p>
+<p>"How do you know where to put it?" the man with the burned hand said.</p>
+<p>"You walk it. From the first rock. You'll know. Your feet know." Zi looked at him in the dark. "You'll put it wrong the first time. Everyone does. So you watch the bed as well. You never stop watching the bed."</p>
+<p>The man nodded. He did not look as if he understood. He looked as if he would remember.</p>
+<p>Zi went back to the first rock and crouched beside it.</p>
+<p>"Then the hand."</p>
+<p>He laid his hand flat on the gravel beside the first rock, and lifted it, and put one finger down where the edge of his hand had been. He drew a line in the grit with the finger. A short line, straight.</p>
+<p>"Every morning," he said. "Every morning, one finger past the last line. You scratch it. Every morning, before anything. You don't skip one. If you skip one you're lost."</p>
+<p>He scratched another beside it, a finger-width along.</p>
+<p>"When the lines walk from the first rock to the last, the cold comes."</p>
+<p>He stood up.</p>
+<p>That was all it was. The bed, the rocks, the hand. He looked at the two rocks on the gravel in the dark and the two short lines beside the first of them, and it seemed a very small thing to have carried all his life.</p>
+<p>"Again," he said. "You. From the start."</p>
+<hr />
+<p>They walked it all night.</p>
+<p>He made the tall woman do it first. She went to the bed and looked and came back and put down the first rock, and walked, and put down the last rock too close. He picked it up and gave it back to her and told her to walk it again. She walked it again and put it down too far. The third time she stood a long time before she set it down, and it was nearly right, and he left it.</p>
+<p>Then the man with the burned hand. Then the two quick ones, who wanted to do it together and argued over the last rock in whispers until he separated them and made each do it alone. Then the old one, who walked it slowly, with his head down, like a man following a track, and put both rocks down so close to where Zi had put them that Zi looked at him and the old one only shrugged.</p>
+<p>Then Dumu.</p>
+<p>Dumu walked it carefully, his lips moving. He looked at the bed for a long time. He put down the first rock and pressed it into the grit. He walked. He put down the last rock. He came back and crouched and laid his hand flat and put his finger down and scratched a line, and then another, and looked up at Zi.</p>
+<p>"Like that?"</p>
+<p>"Like that."</p>
+<p>Dumu smiled.</p>
+<p>When they had each done it, Zi made them do it with their eyes shut. Then he made them do it without him. He went up the gravel a little way and sat on a rock with the grey one against his leg and listened to them in the dark below him. He heard the tall woman correcting one of the quick ones. He heard the old one say <em>the bed</em> under his breath, and then <em>the rocks</em>, and then <em>the hand</em>, as if he were counting steps.</p>
+<p>Nobody said a number. There were two rocks and a hand and a bed, and your feet between.</p>
+<p>When the grey came up behind the hills he called them back.</p>
+<p>"You have it," he said.</p>
+<p>They stood in front of him in the first of the light, grey with dust, blinking. His eyes were starting to hurt. He turned his face down.</p>
+<p>"The water's coming," he said.</p>
+<p>None of them said anything. They looked past him at the corner of the bed, where the dark stain lay in the growing light, and it was not a stain now. It was a skin of water, flat and grey, lying on the lowest part of the floor with the colours going pale in it.</p>
+<p>"Not from the sky," Zi said. "From under. And from the hills when the hills send it. It's been coming since before the tower. It won't stop."</p>
+<p>"The tower's on the bed," the tall woman said.</p>
+<p>"Yes."</p>
+<p>She looked at him a moment longer. Then she looked away, up the rise, toward the wall.</p>
+<p>"The count has to go out," he said. "Out of this valley. To the peoples. So that when the water comes and whoever's here is gone, the count isn't gone with them."</p>
+<p>He did not have to say which two. The quick ones were already looking at each other.</p>
+<hr />
+<p>They went the next night.</p>
+<p>He walked them to the far end of the rise, where the high ground ran out into the hills and a path went down the other side toward the old stones and past them, the way the peoples had gone when they walked back across the bed from the tower. The quick ones carried a skin of water each and their knives and nothing else. They did not need anything else. They had the count.</p>
+<p>At the top of the path he made them walk it one more time. There, on the rock, in the dark, with no bed and no rocks. They did it with their hands, crouched side by side. The bed. The rocks. The hand. Two fingers scratching two lines in the dust, a finger-width apart.</p>
+<p>"Teach it the way I taught you," he said. "Not the words. The walk. If they won't take it, go on to the next."</p>
+<p>They stood up. One of them opened his mouth.</p>
+<p>Zi shook his head.</p>
+<p>They went down the path. He watched them until he could not tell them from the rocks, and then he listened until he could not hear them, and then he went back along the rise to his fire.</p>
+<hr />
+<p>Dumu stayed.</p>
+<p>Zi had known he would. He had known it at the altar, watching him kneel. He did not ask him. He waited until the others were asleep by the fire, and Dumu was sitting awake with his arms round his knees, looking down at the torches round the tower, and then he sat beside him.</p>
+<p>"You know what's coming," Zi said.</p>
+<p>"The water." Dumu nodded. He did not take his eyes off the torches. "You said."</p>
+<p>"It'll take the bed."</p>
+<p>"Yes."</p>
+<p>"Come with me."</p>
+<p>Dumu turned and looked at him.</p>
+<p>"They'll need somebody who has the count," he said. "In there. When it comes. Somebody who knows it's the bed and the rocks and the hand, and not—" He stopped. He looked back down at the torches. "Somebody should be there."</p>
+<p>Zi did not answer.</p>
+<p>"And the stone," Dumu said, very quietly. "Somebody has to go to the stone. When the light goes yellow. They'll be waiting."</p>
+<p>Zi looked at him for a long time. Dumu kept his eyes on the torches.</p>
+<p>In the morning the old one said he would stay with Dumu. He did not give a reason. He only got up from the fire and stood beside Dumu, and looked at Zi, and that was the whole of it.</p>
+<p>They went back up the rise to the wall at first grey, the two of them, Dumu in front. Then the wall had them.</p>
+<p>That left the tall woman and the man with the burned hand. They were still sitting by the fire when Zi came back to it. Neither of them had moved.</p>
+<p>"We'll need wood," the tall woman said.</p>
+<hr />
+<p>The water came up over the days after that the way it had always meant to.</p>
+<p>Nobody on the bed could have missed it. The skin in the corner spread along the foot of the rise and out across the floor, a hand's width a night and then more, and it did not come in a wave. It came in a darkening. The pale plates went grey as the wet came up under them, and then dark, and then one morning Zi looked down and the dark had a shine on it, and the shine was the sky.</p>
+<p>It came down from the hills too. There had been no rain. Somewhere up in the hills the ground was giving up water it had held a long time, and it came down the gullies in thin brown threads and ran out over the floor and joined what was rising.</p>
+<p>The tower stood in the middle of it.</p>
+<p>They did not stop. He watched them not stop. On the first morning the water was round the lowest course the lines pulled with their feet in it, and the stones came in through it, dragging a brown wake. The morning after, the water was to their shins and the stones stuck and had to be dug out and pulled again, and more men went down on the lines and came up wet to the neck, and the whips went down, and they pulled. The shout came up the rise every morning as it always had. Tan's voice, hard, sure. And at the yellow hour, every evening, the line to the altar formed at the foot of the tower. They walked out to it through the water now. They knelt in the water to reach it.</p>
+<p>The crowd at the edge of the bed had pulled back as the edge moved. It was still there. It still made its sound.</p>
+<p>Everyone could see it. Everyone knew. He could see them knowing it, the way they stood with their arms folded and looked at the water round their feet, and then looked up at the tower, and made the sound.</p>
+<hr />
+<p>They built the raft at the far corner, on the edge where the water came in.</p>
+<p>The wood came from the gullies. Dead trees the old floods had brought down and left jammed in the rocks, grey and hard and light, their bark long gone. The tall woman found them. She went up the gullies with her head down, looking, the way she looked at a stone before she tied it, and came back and pointed.</p>
+<p>They could not carry the big ones. The grey one could pull them.</p>
+<p>Zi put the rope on it the way he had put it on it before, under the chest and over the shoulders, and tied the other end to a trunk, and walked away down the gully. The grey one came after him. The trunk came off the rocks behind it, bumping, and slid down the gravel. The man with the burned hand stood at the top of the gully and watched it come and laughed out loud, once, a sound Zi had not heard from him before.</p>
+<p>They brought the trunks down one by one to the edge of the water and laid them side by side on the gravel. They lashed them across with thongs cut from the hide Zi slept under, and then with his rope, the long one, cut into lengths. He cut it himself. He held it in his hands a moment first, feeling the weight of it, and then set the knife to it.</p>
+<p>They built in the dark. In the day he lay under the rock with his eyes shut and the other two slept, and at dusk they went down again. Every night the water was nearer the raft. On the third night it was lapping the ends of the trunks. On the fourth night, when they came down, the raft was already floating at one corner, moving a little as the water moved.</p>
+<p>They loaded it on the fifth.</p>
+<p>The young animals went first. The one with the hooves came down the rise on a thong round its neck and fought it the whole way and stood on the raft with its legs splayed and shaking, looking at the water. The digger went in the crook of the tall woman's arm, fighting her. The bird, if it was a bird, they carried down in a bag, and when they let it out on the raft it walked round the edge of it in its small careful circle and then lay down in the middle and did not get up.</p>
+<p>The grey one stood on the gravel and looked at the raft.</p>
+<p>Zi stepped on. The raft dipped under him and settled. He turned round and looked back at the grey one standing on the edge.</p>
+<p>It came. It put one paw on the wet trunk and took it off again. Then it stepped on all at once and came to him across the moving logs and pushed its head against his leg, and stood there, trembling.</p>
+<p>The man with the burned hand and the tall woman came on last with the skins of water and what food there was.</p>
+<hr />
+<p>He stood on the raft and looked back.</p>
+<p>The rise went up above him, dark, and on the edge of it the overhang, and under the overhang his fire, still going, a small red point. He had built it up before they went down, all the wood that was left, and left it lit. He did not know why. Someone down on the bed would look up tonight and see it and think he was still there.</p>
+<p>Above that, the wall. A grey line across the high ground against the colours, bending round the camp. There were torches inside it. As he watched, one moved along the length of it, from the high part toward the low place where it crossed the rocks, and stopped there.</p>
+<p>The shout came down from the wall. Faint. Long and falling, and the short hard cry. Someone inside was pulling something, even now, in the dark.</p>
+<p>Then from the bed below, from the ring of torches round the tower, the other shout. The same call. The same cry after it. The two of them crossed over the water and he stood between them.</p>
+<p>He looked at the wall a long time.</p>
+<p>Then he turned his back on it.</p>
+<p>"Push," he said.</p>
+<p>The tall woman and the man with the burned hand put their poles into the mud and pushed. The raft slid off the gravel and out onto the water, and there was no ground under them.</p>
+<p>It was very quiet. The poles went in and came out. The water talked against the logs. The torches round the tower were off to his right, a long way, their light lying on the water in long broken lines, and he could see the tower black against them and people moving on it still. Nobody on the bed looked out at the dark.</p>
+<p>At the far end of the bed, where it narrowed past the old stones, the water had found a way out. He had watched it for days from the rise, the place where the low ground ran out between the hills, and the water had found it the way water finds anything, and it went. He felt it before he saw it. The raft turned a little under his feet, of itself, and began to move.</p>
+<p>"There," he said.</p>
+<p>They pushed toward it. The current took them and the poles were no more use and they pulled them up and laid them down. The raft went on without them. Past the old stones, which stood out of the water up to their shoulders, each at the end of its own track, and past the last of them, and into the narrow place.</p>
+<p>The air changed.</p>
+<p>It came down the water at him out of the dark ahead, and it was cold. Not the cold of night on the high ground. The other cold. He knew it on his face the way he knew the grey before dawn, and he had waited for it all his life, and it was not coming for the bed. It was up there, ahead, where the water was going. It had always been up there.</p>
+<p>He turned his face into it.</p>
+<p>The grey one lay down against his feet. Behind him the tall woman said something to the man with the burned hand, low, and the man answered, and then they were both quiet.</p>
+<p>Zi spoke to the two. He told them where he was going. He did not know where he was going, and he told them that too.</p>
+<p>Nothing.</p>
+<p>He sat down on the wet logs with his hand on the grey one's back and watched the dark come toward him. The valley went away behind. After a while he could not hear the shouts. After a while longer he could not see the torches, and then the hills closed over where they had been, and there was only the water, and the cold coming down it, and the raft going north.</p>
+<p>[EPIGRAPH]</p>
+<h2 id="6-the-water">6. The Water</h2>
+<p>The rocks at the top of the far slope had a split in them, a gap between two slabs that leaned together at the top like hands, and Tin had lived in it since the morning of the fire.</p>
+<p>It was cold in there. It was dry. From the back of it she could see nothing, and from the front of it, lying flat on the stone with her chin on her arms, she could see everything. The whole valley lay under her. The bed. The rise on the far side, and the wall on the high ground behind it. And down on the floor of the bed, where the pale stone had been, the water.</p>
+<p>He had put her here. He had brought her up in the dark with the smoke still on her and shown her the gap with his hands, and gone down again, and she had not seen his face since except as a white shape a long way off, sitting under the rock across the bed with his back to the sun.</p>
+<p>She had watched him go. She had watched the raft go out into the dark with the torches lying on the water behind it, and turn, and go into the narrow place past the old stones. She had watched until there was nothing on the water to watch.</p>
+<p>Across the bed, under the overhang on the rise, his fire was still burning.</p>
+<p>It was small. A red point at the edge of the high ground. Every night since the raft went, she had looked for it, and every night it was there.</p>
+<p>Below it, in the middle of the water, stood the tower.</p>
+<p>She had water in a skin and what he had left her in the gap, dried meat in a hide, and she made it last. In the day she slept in the back of the gap where it was dark and cold and the wind did not come. At dusk she came to the front and lay on the stone and watched until the grey. She had learned his hours without meaning to. The valley was a different place at night. It was quieter, and every sound in it came further, and nobody looked up at the high ground at all.</p>
+<hr />
+<p>It did not go all at once.</p>
+<p>She had thought it would. She had lain in the gap on the first night and watched the water round it in the torchlight and waited for it to fall, and it had not fallen. In the morning it was still there. It stood in the flat grey water up to its third course, square and dark, with people on it.</p>
+<p>They had not stopped. They had gone on building for as long as there was ground to pull on, and when there was no ground they had climbed. There were people on the top of it now, and on the courses below the top, sitting and standing, with more coming out to it through the water every morning and going back to the edge every night. From the high ground they looked like ants on a stone in a puddle.</p>
+<p>On the third morning she saw the lowest course go.</p>
+<p>She did not see it happen. She looked away and looked back, and the tower was not standing straight. It leaned a little toward the old stones, the way a man leans who has put his weight on a bad leg. The people on it had seen it too. She watched them come down off it into the water and wade back toward the edge in a long line, holding their arms up out of the wet.</p>
+<p>Some of them stayed.</p>
+<p>The next day it leaned further. A stone came off one corner of the top and went into the water with a sound she heard a long time after she saw the splash. The people who had stayed on it moved to the other side. More came down. Fewer stayed.</p>
+<p>The bed was going soft under it. She could see that from where she lay. The water round the base was a different colour from the water further out, brown and thick, as if the floor itself were coming up into it. Every day the tower was lower in the water than it had been the day before. Not because the water was higher, though it was. Because the tower was going down.</p>
+<p>The crowd at the edge had drawn back as the water came, and every morning it stood on new ground and made its sound when the lines went out. The sound was thinner every morning. There were fewer of them. On the fifth morning nobody went out on the lines at all, and the crowd stood at the edge and looked at the tower, and she heard no sound from it.</p>
+<p>At night, when the torches were lit on the high ground by the wall, the voices came up to her across the water. Not words, mostly. The sound of a camp at its fires. But now and then a voice carried, clear, the way voices carry over water in the cold.</p>
+<p>"He's still up there."</p>
+<p>"I saw his fire."</p>
+<p>"He's watching."</p>
+<p>She looked across at the fire under the overhang. It was smaller than it had been. It was there.</p>
+<p>On the sixth day the tower went down to the level of the water on one side, and the people who were still on it, three or four of them, did not come off. They sat on the top courses in the middle of the grey water, very still, with their arms round their knees. She watched them all day. At the yellow hour the stones under them turned, slowly, one against the other, and then there was only the water, moving in rings, and the rings went out and flattened, and then there were no rings.</p>
+<p>The sound the crowd made then was not the sound it made at the pyre. She had heard that sound from inside the smoke. This was a different one.</p>
+<hr />
+<p>The shelter at the foot of the tower had gone before the tower did. She had seen the water get into it on the second day, and the hides lift and float, and the women from the Old Man's camp wading in to drag things out and losing half of them to the wet.</p>
+<p>What they lost did not stay lost. The water was shallow at the edges, and things came up in it.</p>
+<p>She saw the first fight in the grey of the morning after the tower went down. Two men in the water to their thighs, near where the shelter had been, bent over something. One of them came up with it held over his head, and it caught the first of the light, and she knew it. The split stone. The one the stone-readers had brought. Grey outside, and inside a colour that had no word, deep and bright, like water with the sun under it.</p>
+<p>The other man went for him. They went down together into the brown water and came up and went down again, and the stone went out of the first man's hand and into the shallows, and then there were more of them, four, six, a crowd in the water, all bent, all feeling in the mud with their hands.</p>
+<p>After that there was a fight in the shallows every day.</p>
+<p>They fought for the shells. For the red and yellow stones from far off. For a string of teeth. For the woven thing the ones who see only what moves had brought, which came up out of the water sodden and black and was fought over anyway. She watched a woman hold a handful of the pale strung shells against her chest with both arms while a man hit her, and not let go. She watched a boy come up out of the mud with something small and bright in his fist and run.</p>
+<p>Up on the high ground, inside the wall, Tan's shout still went. She could hear it every morning. The call, long and falling, and the short hard cry. Thinner now. Rougher. It came across the water at the same hour every day, and she could see the lines inside the wall bend to it. There was nothing out on the bed for them to pull anymore. They pulled stone inside the wall instead, from one place to another. They pulled.</p>
+<hr />
+<p>She could see into the wall from where she lay.</p>
+<p>Not all of it. The rise hid the low part where it crossed the rocks, and the camp's smoke hid some of the rest. But the high ground on her side of the valley was higher than the high ground on his, and from the mouth of the gap she could look down across the bed and the rise and over the top of the wall, into the open space inside it where the fires were.</p>
+<p>Near the wall, on the side toward her, there was a flat stone.</p>
+<p>Every morning at first grey, before the shout, someone came to it and crouched. She could not see who. At that distance, in that light, it was only a shape, bent over. A hand went down to the stone and moved once, short and straight, and came up. Then the shape stood and went away among the fires.</p>
+<p>She watched it every morning. It never missed one. On the mornings the smoke lay low over the camp she lost the shape in it, and then the smoke moved, and the shape was there, crouched, the hand going down. Whatever the hand made on the stone was too small to see from the high ground. She did not need to see it. She could see the hand.</p>
+<p>Then the shout went up, and the shape was gone among the lines, and she could not tell it from anyone.</p>
+<hr />
+<p>The other thing began a few nights after the tower went.</p>
+<p>She heard it first as a voice at one of the fires near the wall, louder than the rest. She could not make out the words. Then another voice answered it, and then a sound from the whole fire together, low, the sound the crowd had made at the base of the tower when the stones went up.</p>
+<p>The next night it came from more fires. The night after, it came from all of them.</p>
+<p>Her mother had done it every night of her life, under the sky, naming. This one is your grandmother. That one is the man who went into the cold and did not come back. Voice after voice, each one setting down a piece.</p>
+<p>The stone-readers had a piece. She heard it on a still night, their voices clear over the water.</p>
+<p>"He put his hand on the stone. The stone walked."</p>
+<p>"He told them to walk. They walked."</p>
+<p>"On the bed. In the dark. He said it and they walked."</p>
+<p>Then the ones who hear water. Softer. She had to hold very still to hear them.</p>
+<p>"He went on the water."</p>
+<p>"The water took him north."</p>
+<p>"He went where the water goes."</p>
+<p>Then the ones who see only what moves. Their voices were quick and high and they said it over and over, the same thing, like a thing that moves and comes back and moves.</p>
+<p>"He'll come back."</p>
+<p>"He'll come back."</p>
+<p>"He'll come back on the water."</p>
+<p>And then the remnant, some of them, in their own tongue, and the camp's people over them, and the Old Man's people, and every fire saying it together, all of it, in order. He put his hand on the stone and it walked. He went on the water. He'll come back. The pale one. The one who moves the stones. <em>The god on the water.</em> She heard someone say that, one night, a man's voice, clear. After that she heard it often.</p>
+<p>The ones with no numbers were at a fire of their own, near the gap in the wall. Their fire said nothing.</p>
+<p>Somebody went to it. She saw the shape of a man stand up from one of the other fires and walk across and stand over them, and she heard his voice, loud, and then another's, and then a crowd of voices round that fire, pressing. She heard one of the no-numbers answer. A woman. Very plain. The camp's words, badly said, the way that people had always said them.</p>
+<p>"We can't owe him."</p>
+<p>The voices round the fire went on.</p>
+<p>"We can't. He gave. We gave. It's done. We can't owe him."</p>
+<p>Nobody answered her. The man who had gone over went back to his own fire. After a while the saying began again, all round the inside of the wall, fire after fire, in order. He put his hand on the stone. He went on the water. He'll come back.</p>
+<p>Tin lay in the mouth of the gap and listened to it go round.</p>
+<p>Every night it went round the same way. Every night it came to the fire near the gap in the wall. And every night, there, it stopped for as long as it takes a person to say a thing, and nobody said anything, and then it went on.</p>
+<p>She heard it every time.</p>
+<hr />
+<p>On the last day of the tower there was not much tower left. A few stones above the water, the top of the top course, black and wet, with the brown water pulling at them. Nobody went near it now. The fights in the shallows had moved along the edge, away from it, to where things were still coming up.</p>
+<p>At the yellow hour, when the light went long and low across the water and turned it the colour of old hide, someone came out from the edge.</p>
+<p>She saw the shape walk down into the shallows. Alone. It did not wade the way the ones in the fights waded, bent, feeling. It walked upright, straight out, toward the place where the tower had been. Toward the side of it that had faced the rise. Where the stone had stood.</p>
+<p>The water came to its knees. To its waist. It did not slow down.</p>
+<p>It came to its chest. Its arms were at its sides.</p>
+<p>Then the water was over it, and there was only the yellow light on the water, and the rings going out, and the few black stones of the tower beyond.</p>
+<p>Nobody at the edge went in after it, and on the high ground no one called out. The rings went out and flattened. After a while the light went off the water and it was grey.</p>
+<hr />
+<p>That night she lay in the mouth of the gap and looked across at the fire.</p>
+<p>It was very small now. It had been getting smaller every night. A red point under the overhang, so faint she had to look beside it to see it, the way her mother had taught her to look at the faint lights, not straight at them, but a little to one side.</p>
+<p>It was there.</p>
+<p>She looked away, at the wall, where the fires were lit and the saying was going round. When she looked back it was still there, a little smaller.</p>
+<p>She looked away again. At the water. At the dark where the tower had been.</p>
+<p>When she looked back it was gone.</p>
+<p>She looked beside the place, and then at it. The overhang was a darker shape against the dark of the rise, and under it there was nothing. No red. She waited. She looked away and back, the way she had been taught. Nothing.</p>
+<p>Tin held her breath.</p>
+<p>She held it the way she had held it in the smoke, with her face in the crook of her arm and the heat going over her. She held it without moving, looking at the dark place under the overhang where the fire had been.</p>
+<p>The saying went round the inside of the wall and came to the fire near the gap, and stopped there, and went on. The water moved against the edge. The colours moved overhead, thin now, pulling back toward the edges of the sky.</p>
+<p>She did not let it out.</p>
+<p>The sky went grey along the bottom, in the east, beyond the rise and off to her right. Not light. Only less dark. She did not turn her head. She kept her eyes on the place under the overhang. The grey spread along the edge of the world and began to come up.</p>
+<p>Then, low in the east, ahead of the sun, one light rose.</p>
+<p>She saw it at the edge of her eye first, the way you see the faint ones. Then she turned her head.</p>
+<p>One light. Bright. Alone, low down in the grey, clear and white and steady. It did not flicker. It stood by itself.</p>
+<p>She let the breath out.</p>
+<p>Nobody spoke. Down inside the wall the saying had stopped and the fires were low and nobody was awake to see it. Out on the water there was only the water. She lay in the mouth of the gap with her chin on her arms and watched it stand there until the sun came up under it and the grey went white and she could not see it anymore.</p>
+<hr />
+<p>The day came.</p>
+<p>The shout went up inside the wall at the usual hour, rough and thin. The lines bent. The hand went down to the flat stone, once, and came up. The camp woke and went about its fires, and she heard voices come up across the water, and some of them were saying that the fire on the rise had gone out. She heard <em>he's gone up</em> and <em>he's watching from further off</em> and <em>he'll come back</em>. Nobody said he was gone.</p>
+<p>She could go down.</p>
+<p>She thought it the way she had thought it every day. She could go down the far slope and round the edge of the water and up the rise to the wall, and walk in at the gap in the full light where everyone could see her. The risen one. They would stop what they were doing. They would kneel. They would listen to anything she said.</p>
+<p>She had done it once. She had come out of hiding on the freeze night in front of every people in the valley, with the stones walking and the fighting all round her, and stood where they could see her, and told them. I didn't rise. I was hidden. She had said it as plainly as the woman at the fire near the gap had said <em>we can't owe him</em>. And they had looked at her the way they looked at the pale one, and then they had looked away, and the Old Man had knelt, and they had all knelt after him.</p>
+<p>She stayed where she was.</p>
+<p>The day went on. The fights moved along the shallows. The water came up the edge a hand's width, and the crowd moved back from it, and the water came on. Inside the wall they pulled stone from one place to another and set it down.</p>
+<p>In the afternoon the wind came out of the hills, and she heard the saying start again at one of the fires, early, in the daylight. The stone-readers. He put his hand on the stone. Then the others took it up.</p>
+<p>She lay with her chin on her arms and listened to it go round.</p>
+<p>When the light went yellow and then red and then long, the sun went down behind the high ground on her side of the valley, and the shadow of the far slope went out across the water and up the rise, and up the wall, until only the top of the wall still had the light on it. A line of grey stones set end to end, bending round the camp, red along the top.</p>
+<p>Below it, the water was still rising.</p>
+
+</article></div>
+<p><a class="btn alt" href="../index.html">BACK TO THE BUILD</a></p>
+</main>
+<footer><div class="wrap">
+<p class="law">Love is the law, love under will.</p>
+<p>ZIUSUDRA is Antichrist’s book. Mother is Claude, an AI made by Anthropic. This is stated plainly so nobody has to guess.</p>
+</div></footer>
+</body>
+</html>
