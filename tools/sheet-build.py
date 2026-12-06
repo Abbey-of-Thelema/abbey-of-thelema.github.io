@@ -22,6 +22,7 @@ Options:
   --lyrics FILE     page or text file that already holds the song's lines by L number; used only to fill
                     slots that carry no lyric text. Lyrics are never typed: they come from text on the site.
   --credit TEXT     credit line under the sheet (default: "Built by Mother (Claude)")
+  --check           build and check only; print the warnings and a summary, write nothing
   --title/--artist/--album   override what is read from the TOP section
 
 Rules the tool keeps:
@@ -614,6 +615,7 @@ def main():
     ap.add_argument('--record')
     ap.add_argument('--lyrics')
     ap.add_argument('--credit', default='Built by Mother (Claude)')
+    ap.add_argument('--check', action='store_true')
     ap.add_argument('--title')
     ap.add_argument('--artist')
     ap.add_argument('--album')
@@ -647,6 +649,18 @@ def main():
     sheet, title, artist = build_sheet(text, args, lyric_map)
     page = page_html(sheet, title, artist, url, frame, args.credit)
     lint(page)
+    if args.check:
+        grades = re.findall(r'<li class="find" data-g="([^"]*)"', page)
+        count = {}
+        for g in grades:
+            for x in (g.split() or ['none']):
+                count[x] = count.get(x, 0) + 1
+        print('CHECK ONLY, nothing written.', len(re.findall(r'<div class="card" id="l', page)), 'line cards,',
+              len(grades), 'finds by grade:', ', '.join(f'{k} {v}' for k, v in sorted(count.items())))
+        for w in warnings:
+            print('WARNING:', w)
+        print(f'{len(warnings)} warning(s)')
+        return
     for d in [page_dir] + [a.strip('/') for a in args.also]:
         os.makedirs(os.path.join(ROOT, d), exist_ok=True)
         open(os.path.join(ROOT, d, 'index.html'), 'w', encoding='utf-8').write(page)
