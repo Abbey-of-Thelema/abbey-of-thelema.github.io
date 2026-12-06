@@ -593,7 +593,7 @@ def page_html(sheet, title, artist, url, frame, credit):
 LINT = [
     (r'\b\d{1,2}:\d{2}(?::\d{2})?\s*(?:AM|PM|a\.m\.|p\.m\.)', 'clock time'),
     (r'\bMT\b|\bMST\b|\bMDT\b', 'time zone'),
-    (r'\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}\b', 'date'),
+    (r'\b(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.?\s+\d{1,2}\b', 'date'),
     (r'\b[\w-]+\.(?:md|py|txt|json|pdf|csv|docx)\b', 'file name'),
     (r'\bORDER\s+\d|\bH0\d\d+\b', 'order number'),
     (r"\bEditor(?:'s|’s)?\s+(?:note|fix|check|pass)", 'Editor note'),
