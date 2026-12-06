@@ -22,13 +22,17 @@ Options:
   --lyrics FILE     page or text file that already holds the song's lines by L number; used only to fill
                     slots that carry no lyric text. Lyrics are never typed: they come from text on the site.
   --credit TEXT     credit line under the sheet (default: "Built by Mother (Claude)")
+  --cut             cut lyrics by the struck 7 + 3 rule (only for rebuilding the sheets made before Dec 6's ruling)
   --check           build and check only; print the warnings and a summary, write nothing
   --title/--artist/--album   override what is read from the TOP section
 
 Rules the tool keeps:
-  - Lyrics are cut: 11+ words show the first 7, "…", the last 3; 4 to 10 words show the first
-    (n/2 - 1) words (rounded down, at least 1), "…", the last word; 3 or fewer show the first word and "…".
-    A line already cut with "…" keeps at most 7 words before and 3 after. The key word goes in the "Line N" label.
+  - A lyric shows as the sheet's slot has it, whole or in part: whoever fills the slot decides how much of
+    the line goes in (Antichrist's ruling of Dec 6, order 2026-1206-805, which struck the 7 + 3 rule).
+    The key word goes in the "Line N" label. Lyrics are never typed: they come from text on the site.
+  - --cut applies the struck 7 + 3 rule, kept only so the sheets built under it can be rebuilt as they
+    stand: 11+ words show the first 7, "…", the last 3; 4 to 10 words show the first (n/2 - 1) words
+    (rounded down, at least 1), "…", the last word; 3 or fewer show the first word and "…".
   - Each find's grade sentence becomes a pill (A-HA first, then the grade, then "Tie: our reading"
     if the tie is our reading, then its kind). Members' names in brackets are set in .cred.
   - The public page is checked for clock times, dates, file names, order numbers, Editor notes and "Father";
@@ -179,6 +183,11 @@ def item(line):
 
 
 # ---------------------------------------------------------------- lyrics
+
+CUT = False   # set by --cut: the 7 + 3 rule, struck by Antichrist on Dec 6 (order 2026-1206-805)
+
+def show_lyric(line):
+    return cut_lyric(line) if CUT else ' '.join(line.split())
 
 def cut_lyric(line):
     line = ' '.join(line.split())
@@ -366,7 +375,7 @@ def entry_card(lines, lyric_map):
             if text is None and n in lyric_map:
                 text = lyric_map[n]
             if text:
-                out.append(f'<p class="lyric">"{esc(cut_lyric(text))}"</p>')
+                out.append(f'<p class="lyric">"{esc(show_lyric(text))}"</p>')
             else:
                 warn(f'{rng}: slot L{n} has no lyric text on the site to fill it')
     if note:
@@ -616,10 +625,13 @@ def main():
     ap.add_argument('--lyrics')
     ap.add_argument('--credit', default='Built by Mother (Claude)')
     ap.add_argument('--check', action='store_true')
+    ap.add_argument('--cut', action='store_true')
     ap.add_argument('--title')
     ap.add_argument('--artist')
     ap.add_argument('--album')
     args = ap.parse_args()
+    global CUT
+    CUT = args.cut
 
     if args.from_html:
         text = text_from_html(args.from_html)
