@@ -17,3 +17,8 @@ body:not([class]) footer{background:var(--leaf);border-top:1px solid var(--gold)
 body:not([class]) .rm-pic img,body:not([class]) .rm-vids img{border-color:rgba(226,184,74,.45)}
 
 body:not([class]) .skip:focus{color:#1b1a17}
+
+/* Long posted text reads as a cream sheet with dark ink on the dark sky (style.css .posted-text, Dec 6, 2026). The light palette is re-scoped inside the sheet so no ivory or gold text lands on cream. */
+body:not([class]) .posted-text{--leaf:#fbf7ec;--ink:#1f1a12;--soft:#5a4f3c;--rule:#e3d6b4;--mark:#12224a;color-scheme:light;background:#fbf7ec;color:#1f1a12;border:1px solid #e3d6b4;border-radius:10px}
+body:not([class]) .posted-text :is(h2,h3,h4){color:#12224a}
+body:not([class]) .posted-text a{color:#12224a}

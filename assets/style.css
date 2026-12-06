@@ -7,7 +7,7 @@
 @font-face{font-family:"IM Fell English SC";font-weight:400;font-style:normal;font-display:swap;src:url(/assets/fonts/imfell-english-sc.woff2) format("woff2")}
 @font-face{font-family:"Straight Quote";src:local("Georgia"),local("Liberation Serif"),local("Times New Roman"),local("Times");unicode-range:U+0022}
 :root{--lapis:#0e1b3a;--lapis2:#16285a;--gold:#e2b84a;--sun:#c2371f;--board:#e7e1d1;--leaf:#f1ecdf;--ink:#1b1a17;--soft:#4f4a40;--rule:#b9b19c;--mark:#16306b;
- --stele:"Cinzel","Times New Roman",serif;--book:"Straight Quote","IM Fell English",Georgia,"Times New Roman",serif;--caps:"Straight Quote","IM Fell English SC","IM Fell English",Georgia,serif;color-scheme:light;
+ --stele:"Cinzel","Times New Roman",serif;--book:"Straight Quote",Georgia,"Times New Roman",serif;--caps:"Straight Quote","IM Fell English SC","IM Fell English",Georgia,serif;color-scheme:light;
  --fs-body:19px;--fs-small:17px;--fs-label:13px;--fs-h1:clamp(32px,8vw,44px);--fs-h2:clamp(24px,6vw,32px);--fs-h3:22px;--lh-body:1.65}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -229,3 +229,10 @@ section.upcoming{margin:0 0 28px}
 .oath-lines p{margin:0 0 .45em;font-size:var(--fs-body);line-height:var(--lh-body)}
 .oath-lines p:last-child{margin-bottom:0}
 .oath-block .src{margin:14px 0 0}
+.posted-text{background:#fbf7ec;color:#1f1a12;border:1px solid #e3d6b4;border-radius:10px;font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.65}
+.posted-text blockquote{font-style:normal;border-left:3px solid #e2b84a;padding-left:14px;color:#2b2416}
+.posted-text em,.posted-text i,.posted-text cite{font-style:normal}
+.posted-text a{color:#12224a;text-decoration:underline}
+.posted-text h2,.posted-text h3,.posted-text h4{font-family:"Cinzel",Georgia,serif;color:#12224a}
+.posted-text code{font-family:Georgia,"Times New Roman",serif;background:none;color:inherit;font-size:inherit}
+.posted-text th,.posted-text td{border-color:#e3d6b4}
