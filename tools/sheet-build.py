@@ -518,18 +518,18 @@ def build_sheet(text, args, lyric_map):
     if secs['THE VOICE']:
         parts += ['<h2 class="sec">The voice</h2>', '<div class="card">']
         if intro['THE VOICE']:
-            parts.append(f'<p class="note">{para(intro["THE VOICE"])}</p>')
+            parts.append(f'<p class="note">{para(cap(intro["THE VOICE"]))}</p>')
         parts.append('<ul class="plain">' + ''.join(f'<li>{lead_bold(item(x))}</li>' for x in secs['THE VOICE']) + '</ul></div>')
     if secs['THE CLIMB']:
         parts += ['<h2 class="sec">The climb</h2>', '<div class="card">']
         if intro['THE CLIMB']:
-            parts.append(f'<p class="note">{para(intro["THE CLIMB"])}</p>')
+            parts.append(f'<p class="note">{para(cap(intro["THE CLIMB"]))}</p>')
         parts += [lab_para(item(x)) for x in secs['THE CLIMB']]
         parts.append('</div>')
     if secs['THE SCREEN'] or intro['THE SCREEN']:
         parts += ['<h2 class="sec">The video</h2>', '<div class="card">']
         if intro['THE SCREEN']:
-            parts.append(f'<p class="note">{para(intro["THE SCREEN"])}</p>')
+            parts.append(f'<p class="note">{para(cap(intro["THE SCREEN"]))}</p>')
         if secs['THE SCREEN']:
             parts.append('<ol class="finds">' + ''.join(find_li(item(x), 'THE SCREEN', kinds=False) for x in secs['THE SCREEN']) + '</ol>')
         parts.append('</div>')
@@ -538,7 +538,7 @@ def build_sheet(text, args, lyric_map):
     for name, summary in (('THE DROPPED LIST', 'Looked at and left out'), ('STILL UNKNOWN', 'Still unknown')):
         if secs[name]:
             lis = ''.join(f'<li>{para(item(x))}</li>' for x in secs[name])
-            note = f'<p class="note">{para(intro[name])}</p>' if intro[name] else ''
+            note = f'<p class="note">{para(cap(intro[name]))}</p>' if intro[name] else ''
             parts.append(f'<details><summary>{summary}</summary>{note}<ul class="plain">{lis}</ul></details>')
     links = []
     if args.answer:
