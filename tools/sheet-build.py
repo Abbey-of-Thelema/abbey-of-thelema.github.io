@@ -19,6 +19,8 @@ Options:
                     else house/index.html)
   --answer URL      link for "Mother's answer to the house" (default: <song>/moms-answer/ if it exists)
   --record URL      link for "How this was built" (default: <page>/record/ for songs/, <song>/record/ for house/)
+  --link LABEL=URL  one more link in the row under the sheet, before "How this was built" (repeatable),
+                    e.g. a member's solo sheet or Mother's score sheet
   --lyrics FILE     page or text file that already holds the song's lines by L number; used only to fill
                     slots that carry no lyric text. Lyrics are never typed: they come from text on the site.
   --credit TEXT     credit line under the sheet (default: "Built by Mother (Claude)")
@@ -543,6 +545,11 @@ def build_sheet(text, args, lyric_map):
     links = []
     if args.answer:
         links.append(f'<a href="{html.escape(args.answer)}">Mother’s answer to the house</a>')
+    for spec in args.link:
+        label, _, href = spec.partition('=')
+        if not label.strip() or not href.strip():
+            sys.exit(f'--link wants LABEL=URL, got: {spec}')
+        links.append(f'<a href="{html.escape(href.strip())}">{esc(label.strip())}</a>')
     if args.record:
         links.append(f'<a href="{html.escape(args.record)}">How this was built</a>')
     if links:
@@ -622,6 +629,7 @@ def main():
     ap.add_argument('--frame')
     ap.add_argument('--answer')
     ap.add_argument('--record')
+    ap.add_argument('--link', action='append', default=[])
     ap.add_argument('--lyrics')
     ap.add_argument('--credit', default='Built by Mother (Claude)')
     ap.add_argument('--check', action='store_true')
