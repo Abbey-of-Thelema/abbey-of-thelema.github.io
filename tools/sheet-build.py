@@ -269,7 +269,7 @@ def extract_grade(t, where):
 
 
 def find_li(t, where, kinds=True):
-    t = re.sub(r'^[a-z]\.\s+', '', t)
+    t = re.sub(r'^[a-z]{1,2}\.\s+', '', t)
     aha = False
     m = re.match(r'^A-HA\.\s*', t)
     if m:
@@ -383,7 +383,7 @@ def entry_card(lines, lyric_map):
     if note:
         out.append(f'<p class="note">{para(note)}</p>')
     who = [x for x in body if x.startswith('Who:')]
-    finds = [x for x in body if re.match(r'^[a-z]\.\s', x)]
+    finds = [x for x in body if re.match(r'^[a-z]{1,2}\.\s', x)]  # a. to z., then aa., ab. ...
     prof = [x for x in body if x.startswith('PROFANE:')]
     init = [x for x in body if x.startswith('INITIATE:')]
     other = [x for x in body if x not in who + finds + prof + init]
