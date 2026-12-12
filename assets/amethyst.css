@@ -69,3 +69,4 @@ blockquote.ww span{display:block;font-style:normal;font-family:var(--stele);font
 .libtool .libfree input{width:20px;height:20px;accent-color:#e2b84a}
 .libtool p{margin:0;font-size:16px;color:#cfc7b0}
 .shelf>li[hidden]{display:none!important}
+.climb .room li .note a{display:inline;padding:0;border:0}
