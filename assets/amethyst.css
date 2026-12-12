@@ -1,4 +1,4 @@
-/* Ring of Amethyst theme (preview 4). Loaded last on every page. Colours from the music video:
+/* Ring of Amethyst theme (preview 5). Loaded last on every page. Colours from the music video:
    night violet, amethyst, candle gold, ivory. Nothing on the page is removed or moved. */
 :root{--amethyst:#9a6bd0;--amethyst-soft:#c9a4f2;--violet-night:#120a22;--violet-deep:#1d0f36}
 .band{background:#120a22 repeating-linear-gradient(90deg,#e2b84a 0 15px,transparent 15px 20px,#8a5cc4 20px 35px,transparent 35px 40px)!important}
@@ -41,3 +41,31 @@ blockquote.ww span{display:block;font-style:normal;font-family:var(--stele);font
 .world .more{text-align:center;margin:16px auto 0}
 .world .more a{color:#e2b84a;text-underline-offset:3px}
 @media(prefers-reduced-motion:reduce){.houses a{transition:none}}
+
+/* Preview 5. No italics anywhere (his rule: italic is hard to read). Quotes keep a colour and a rule instead. */
+.house blockquote,.ww,.world figcaption blockquote,.hw span,.doorlist em,.item .by,.none,.hand p,
+.table button span small,footer p,.ringmv .cap,.posted-text blockquote{font-style:normal!important}
+.house blockquote{border-left:3px solid #9a6bd0;padding-left:12px}
+.doorlist em{color:#e2b84a}
+
+/* Room key: each room's 777 lines at a glance, with the column named */
+.roomkey{margin:0 0 26px;border:1px solid rgba(201,164,242,.45);background:#120a22;color:#f1ecdf;border-radius:14px;padding:16px 18px 14px;text-align:left}
+.roomkey h3{margin:0 0 6px;font-family:var(--stele);font-weight:800;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#e2b84a}
+.roomkey .rkl{margin:0 0 12px;font-size:17px;line-height:1.5;color:#d9cfb4}
+.roomkey dl{margin:0;display:grid;gap:0;grid-template-columns:minmax(0,1fr)}
+.roomkey dl>div{padding:9px 0;border-top:1px solid rgba(201,164,242,.2)}
+.roomkey dt{font-family:var(--stele);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#c9a4f2}
+.roomkey dd{margin:2px 0 0;font-size:19px;line-height:1.4;color:#f1ecdf}
+.roomkey dd small{display:block;font-size:13px;color:#a99fc0;margin-top:2px}
+@media(min-width:700px){.roomkey dl{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}}
+.roomkey .rkm{margin:12px 0 0;font-size:17px}
+.roomkey a{color:#e2b84a;text-underline-offset:3px}
+
+/* Library finder, on the Hod shelf */
+.libtool{margin:14px 0 18px;padding:14px 16px;border:1px solid rgba(226,184,74,.45);border-radius:12px;background:#140a24;display:grid;gap:8px;text-align:left}
+.libtool label{font-family:var(--stele);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#c9a4f2}
+.libtool input[type=search]{font:inherit;font-size:19px;padding:10px 12px;border-radius:8px;border:1px solid rgba(201,164,242,.5);background:#07040d;color:#f1ecdf;width:100%;box-sizing:border-box}
+.libtool .libfree{display:flex;gap:8px;align-items:center;font-family:var(--book);font-weight:400;font-size:17px;letter-spacing:0;text-transform:none;color:#f1ecdf}
+.libtool .libfree input{width:20px;height:20px;accent-color:#e2b84a}
+.libtool p{margin:0;font-size:16px;color:#cfc7b0}
+.shelf>li[hidden]{display:none!important}
