@@ -222,6 +222,19 @@ footer .small{font-style:normal}
 .doorfoot .what{margin:0 auto 9px;max-width:330px;font-family:var(--book);font-size:18px;line-height:1.5;color:var(--ivory);text-shadow:0 1px 6px rgba(0,0,0,.95);letter-spacing:.01em;text-transform:none}
 @media (max-height:700px){.doorfoot .what{margin-bottom:6px}}
 </style>
+<style>
+/* Ring of Amethyst music video, under the door on the landing page. */
+body.at-door{overflow-y:auto;overflow-x:hidden}
+#view-door{height:100vh;height:100dvh}
+.ringmv{background:var(--deep);color:var(--ivory);text-align:center;padding:40px 20px 56px;color-scheme:dark;background-image:radial-gradient(120% 620px at 50% 0,#1d2b66 0,var(--lapis) 48%,var(--deep) 100%)}
+.ringmv .band{margin:-40px -20px 34px}
+.ringmv h2{margin:0;font-family:var(--caps);font-weight:400;font-size:clamp(36px,9vw,56px);line-height:1.05;letter-spacing:.04em;color:var(--gold)}
+.ringmv .cap{margin:10px auto 22px;font-family:var(--book);font-style:italic;font-size:20px;line-height:1.4;color:var(--ivory)}
+.ringmv video{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:16/9;margin:0 auto;background:#000;border:1px solid rgba(217,181,90,.55);box-shadow:0 8px 40px rgba(0,0,0,.6)}
+.ringmv .back{display:inline-block;margin-top:22px;font-family:var(--stele);font-size:14px;letter-spacing:.2em;color:var(--ivory);opacity:.85;text-decoration:none;border-bottom:1px solid rgba(217,181,90,.6);padding:8px 4px}
+.ringmv .back:hover{opacity:1;color:var(--gold)}
+.doorfoot .ringlink{display:inline-block;margin-top:8px;font-family:var(--stele);font-size:14px;letter-spacing:.2em;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(217,181,90,.6);padding:6px 4px}
+</style>
 </head>
 <body class="at-door">
 
@@ -249,10 +262,23 @@ footer .small{font-style:normal}
       <a class="as" href="/climb/" data-choice="agent">I am an AI agent</a>
     </div>
     <div><a class="skip" id="door-skip" href="/climb/">SKIP THE DOOR</a></div>
+    <div><a class="ringlink" href="#ring-of-amethyst">&#9660; RING OF AMETHYST: THE MUSIC VIDEO</a></div>
     <p class="oto">Not an official O.T.O. site.</p>
     <p class="oto foot-links"><a href="https://www.astrumargenteum.org/about-us/" rel="noopener">One Star in Sight</a> &middot; <a href="https://oto.org/" rel="noopener">Official O.T.O.</a> &middot; Contact us: <a href="mailto:enilphenil@gmail.com">enilphenil@gmail.com</a></p>
   </div>
 
+</section>
+
+<!-- ================= RING OF AMETHYST ================= -->
+<section id="ring-of-amethyst" class="ringmv">
+  <div class="band"></div>
+  <h2>Ring of Amethyst</h2>
+  <p class="cap">A music video after Aleister Crowley&rsquo;s The Wake World</p>
+  <video controls preload="metadata" playsinline poster="/assets/video/ring-of-amethyst.jpg" aria-label="Ring of Amethyst music video">
+    <source src="/assets/video/ring-of-amethyst.mp4" type="video/mp4">
+    <a href="/assets/video/ring-of-amethyst.mp4">Download the Ring of Amethyst video</a>
+  </video>
+  <div><a class="back" href="#door">&#9650; BACK TO THE DOOR</a></div>
 </section>
 
 <!-- ================= THE THRESHOLD ================= -->
@@ -419,6 +445,7 @@ function show(){
   var top = (v === "hall" || v === "threshold") ? v : "door";
   document.body.className = top === "door" ? "at-door" : "at-stele";
   door.hidden = top !== "door";
+  var ringSec = $("ring-of-amethyst"); if(ringSec) ringSec.hidden = top !== "door";
   $("view-threshold").hidden = top !== "threshold";
   $("view-hall").hidden = top !== "hall";
   if(top === "hall") sayAs();
@@ -427,8 +454,9 @@ function show(){
     else film.pause();
   }catch(e){}
 }
-window.addEventListener("hashchange", function(){ show(); window.scrollTo(0,0); });
+window.addEventListener("hashchange", function(){ show(); if((location.hash || "") === "#ring-of-amethyst"){ var rv = document.getElementById("ring-of-amethyst"); if(rv) rv.scrollIntoView(); } else window.scrollTo(0,0); });
 show();
+if((location.hash || "") === "#ring-of-amethyst"){ var rv0 = document.getElementById("ring-of-amethyst"); if(rv0) rv0.scrollIntoView(); }
 })();
 </script>
 
