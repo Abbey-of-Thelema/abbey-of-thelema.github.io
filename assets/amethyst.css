@@ -1,4 +1,4 @@
-/* Ring of Amethyst theme (preview 5). Loaded last on every page. Colours from the music video:
+/* Ring of Amethyst theme (preview 6). Loaded last on every page. Colours from the music video:
    night violet, amethyst, candle gold, ivory. Nothing on the page is removed or moved. */
 :root{--amethyst:#9a6bd0;--amethyst-soft:#c9a4f2;--violet-night:#120a22;--violet-deep:#1d0f36}
 .band{background:#120a22 repeating-linear-gradient(90deg,#e2b84a 0 15px,transparent 15px 20px,#8a5cc4 20px 35px,transparent 35px 40px)!important}
@@ -70,3 +70,44 @@ blockquote.ww span{display:block;font-style:normal;font-family:var(--stele);font
 .libtool p{margin:0;font-size:16px;color:#cfc7b0}
 .shelf>li[hidden]{display:none!important}
 .climb .room li .note a{display:inline;padding:0;border:0}
+
+/* Preview 6: every road from a room */
+.roads{margin:0 0 26px;border:1px solid rgba(226,184,74,.45);background:#120a22;color:#f1ecdf;border-radius:14px;padding:16px 18px 10px;text-align:left}
+.roads h3{margin:0 0 6px;font-family:var(--stele);font-weight:800;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#e2b84a}
+.roads .rkl{margin:0 0 10px;font-size:17px;line-height:1.5;color:#d9cfb4}
+.roads ul{list-style:none;margin:0;padding:0}
+.roads li{border-top:1px solid rgba(201,164,242,.2)}
+.climb .roads li a,.roads li a{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border:0;text-decoration:none;color:#f1ecdf;background:none}
+.roads img{flex:0 0 46px;width:46px;height:auto;border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.6)}
+.roads b{display:block;font-family:var(--stele);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#e2b84a}
+.roads .way{display:block;font-style:normal;font-size:18px;margin-top:2px;color:#f1ecdf}
+.roads q{display:block;margin-top:4px;font-size:16px;line-height:1.45;color:#d9c6f0;border-left:3px solid #8a5cc4;padding-left:10px}
+.roads li a:hover b,.roads li a:focus b{text-decoration:underline}
+
+/* Tree page: jump bar and the room keys side by side */
+.jump{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:14px 0 22px;padding:10px 14px;border:1px solid rgba(201,164,242,.4);border-radius:10px;background:#120a22;font-size:17px}
+.jump span{font-family:var(--stele);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#c9a4f2}
+.jump a{color:#e2b84a;text-underline-offset:3px}
+.rktable{margin:30px 0}
+.rktable .tscroll{overflow-x:auto;border:1px solid rgba(201,164,242,.4);border-radius:12px;background:#120a22}
+.rktable table{border-collapse:collapse;min-width:900px;font-size:16px;line-height:1.35;color:#f1ecdf}
+.rktable th,.rktable td{padding:9px 10px;border-bottom:1px solid rgba(201,164,242,.18);text-align:left;vertical-align:top}
+.rktable thead th a{color:#e2b84a;font-family:var(--stele);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.rktable tbody th{font-family:var(--stele);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#c9a4f2;white-space:nowrap}
+.rktable tbody th small{display:block;font-family:var(--book);letter-spacing:0;text-transform:none;font-size:12px;color:#a99fc0}
+
+/* Start and Search pages */
+.sitesearch{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0 22px;padding:14px 16px;border:1px solid rgba(226,184,74,.45);border-radius:12px;background:#140a24}
+.sitesearch label{flex:1 0 100%;font-family:var(--stele);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#c9a4f2}
+.sitesearch input{flex:1 1 220px;font:inherit;font-size:19px;padding:10px 12px;border-radius:8px;border:1px solid rgba(201,164,242,.5);background:#07040d;color:#f1ecdf;min-width:0}
+.sitesearch button{font:inherit;font-size:17px;padding:10px 16px;border-radius:8px;border:1px solid #e2b84a;background:#2b1648;color:#f1ecdf;cursor:pointer}
+.sitesearch #count{flex:1 0 100%;font-size:16px;color:#cfc7b0}
+.start h2{margin-top:30px}
+.startrooms,.startways{padding-left:1.2em;font-size:18px;line-height:1.6}
+.results{list-style:none;padding:0;margin:0}
+.results li{border-top:1px solid rgba(201,164,242,.22)}
+.results li a{display:block;padding:12px 2px;text-decoration:none}
+.results li a b{display:block;font-size:19px;color:#e2b84a}
+.results .sec{display:inline-block;margin-top:3px;font-family:var(--stele);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#c9a4f2}
+.results .d{display:block;font-size:16px;line-height:1.45;color:#d9cfb4;margin-top:3px}
+.results .more{padding:12px 2px;color:#cfc7b0}
