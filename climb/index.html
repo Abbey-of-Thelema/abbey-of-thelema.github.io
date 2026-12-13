@@ -401,6 +401,8 @@ nav.main a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
   }
   function openFrom(btn){
     var key = btn.getAttribute('data-open');
+    var go1 = key.indexOf('sphere-') === 0 ? (data.spheres[key.slice(7)] || {}).enter : (key.indexOf('card-') === 0 ? (data.cards[key.slice(5)] || {}).walk_href : null);
+    if (go1){ location.assign(go1); return; }
     lastFocus = btn;
     sheet.hidden = false;
     if (key.indexOf('card-') === 0){
