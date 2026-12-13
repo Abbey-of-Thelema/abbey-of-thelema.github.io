@@ -344,7 +344,7 @@ nav.main a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
   function renderCard(c){
     var he = c.letter_he ? '<span lang="he">' + c.letter_he + '</span> ' : '';
     var walk = c.walk_label ? '<a class="btn fill" href="' + c.walk_href + '">' + c.walk_label + '</a>' : '';
-    sheet.innerHTML =
+    sheet.innerHTML = (walk ? acts(walk) : '') +
       '<div class="row">' + faceHTML(c.stem, c.title, c.medium[0], c.medium[1]) +
       '<div><p class="labline">' + c.eyebrow + '</p>' +
       '<h2 id="sheet-title" tabindex="-1">' + c.title + '</h2>' +
@@ -354,7 +354,7 @@ nav.main a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
       '<p>' + c.reading + '</p>' +
       '<p>Waite: ' + c.waite + '. Thoth: ' + c.thoth + '.</p>' +
       wakeCard(c.path) +
-      acts(walk);
+      acts('');
     applyRings(c.rings);
     setSlide(!!c.gate);
   }
@@ -367,7 +367,7 @@ nav.main a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
     }
     var enter = s.enter ? '<a class="btn fill" href="' + s.enter + '">ENTER</a>' : '';
     var stand = s.stand_here ? '<p>You stand here.</p>' : '';
-    sheet.innerHTML =
+    sheet.innerHTML = (enter ? acts(enter) : '') +
       '<p class="labline">' + s.eyebrow + '</p>' +
       '<h2 id="sheet-title" tabindex="-1">' + s.name + '</h2>' +
       '<p class="sub">Virtue: ' + s.virtue + '. Vision: ' + s.vision + '.</p>' +
@@ -377,7 +377,7 @@ nav.main a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
       '<p>' + s.room + '</p>' +
       '<p>' + s.fours + '</p>' +
       more(s.id) +
-      acts(enter);
+      acts('');
     applyRings(s.rings);
     setSlide(!!s.slide);
   }
@@ -401,8 +401,6 @@ nav.main a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
   }
   function openFrom(btn){
     var key = btn.getAttribute('data-open');
-    var go1 = key.indexOf('sphere-') === 0 ? (data.spheres[key.slice(7)] || {}).enter : (key.indexOf('card-') === 0 ? (data.cards[key.slice(5)] || {}).walk_href : null);
-    if (go1){ location.assign(go1); return; }
     lastFocus = btn;
     sheet.hidden = false;
     if (key.indexOf('card-') === 0){

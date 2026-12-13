@@ -111,3 +111,6 @@ blockquote.ww span{display:block;font-style:normal;font-family:var(--stele);font
 .results .sec{display:inline-block;margin-top:3px;font-family:var(--stele);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#c9a4f2}
 .results .d{display:block;font-size:16px;line-height:1.45;color:#d9cfb4;margin-top:3px}
 .results .more{padding:12px 2px;color:#cfc7b0}
+
+/* Dec 13: Enter / Walk sits at the top of the Tree pop-up */
+.sheet > .acts:first-child{margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid rgba(226,184,74,.35)}
