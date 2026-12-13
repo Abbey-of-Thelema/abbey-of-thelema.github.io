@@ -1,8 +1,8 @@
 /* The sphere pages under /climb/ in the new Tree look (Nov 29, 2026). Loaded after climb.css on the seven sphere pages only. Colours and type match the sheet on /climb/. */
 @font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url(/assets/fonts/cinzel-500.woff2) format("woff2")}
 @font-face{font-family:"Cinzel";font-weight:800;font-style:normal;font-display:swap;src:url(/assets/fonts/cinzel-800.woff2) format("woff2")}
-body.climb{--tgold:#e2b84a;--ttext:#f1ecdf;--tsheet:#0b1024;--tsky:#05060f;
- background:radial-gradient(1px 1px at 12% 18%,rgba(241,236,223,.7) 50%,transparent 51%),radial-gradient(1px 1px at 78% 9%,rgba(241,236,223,.6) 50%,transparent 51%),radial-gradient(1px 1px at 44% 31%,rgba(241,236,223,.5) 50%,transparent 51%),radial-gradient(1px 1px at 88% 42%,rgba(241,236,223,.5) 50%,transparent 51%),radial-gradient(1px 1px at 22% 63%,rgba(241,236,223,.4) 50%,transparent 51%),linear-gradient(180deg,#0b1024 0,var(--tsky) 420px) var(--tsky);color:var(--ttext)}
+body.climb{--tgold:#e2b84a;--ttext:#f1ecdf;--tsheet:#120a22;--tsky:#07040d;
+ background:radial-gradient(1px 1px at 12% 18%,rgba(241,236,223,.7) 50%,transparent 51%),radial-gradient(1px 1px at 78% 9%,rgba(241,236,223,.6) 50%,transparent 51%),radial-gradient(1px 1px at 44% 31%,rgba(241,236,223,.5) 50%,transparent 51%),radial-gradient(1px 1px at 88% 42%,rgba(241,236,223,.5) 50%,transparent 51%),radial-gradient(1px 1px at 22% 63%,rgba(241,236,223,.4) 50%,transparent 51%),linear-gradient(180deg,#120a22 0,var(--tsky) 420px) var(--tsky);color:var(--ttext)}
 .climb .cwrap{gap:16px}
 .climb h1{font-family:Cinzel,var(--stele),serif;color:var(--tgold)}
 .climb h1::before{content:"";display:block;width:46px;height:46px;margin:0 auto 12px;border-radius:50%;box-shadow:inset -2px -3px 6px rgba(0,0,0,.35),inset 2px 2px 5px rgba(255,255,255,.18),0 0 18px rgba(226,184,74,.25)}
