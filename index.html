@@ -226,11 +226,33 @@ footer .small{font-style:normal}
 /* Ring of Amethyst music video, under the door on the landing page. */
 body.at-door{overflow-y:auto;overflow-x:hidden}
 #view-door{height:100vh;height:100dvh}
+.doors{background:var(--deep);color:var(--ivory);text-align:center;padding:40px 16px 48px;color-scheme:dark;background-image:radial-gradient(120% 620px at 50% 0,#4a2575 0,var(--lapis) 48%,var(--deep) 100%)}
+.doors .band{margin:-40px -16px 34px}
+.doors h2{margin:0;font-family:var(--caps);font-weight:400;font-size:clamp(32px,8vw,52px);line-height:1.05;letter-spacing:.04em;color:var(--gold)}
+.doors .cap{margin:10px auto 22px;max-width:640px;font-family:var(--book);font-style:italic;font-size:20px;line-height:1.4;color:var(--ivory)}
+.doors .treebox{max-width:300px;margin:0 auto 30px;padding:14px 10px;background:var(--board);border:1px solid rgba(217,181,90,.7);border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.doors .doortree{display:block;width:100%;height:auto}
+.doors .doortree text{font-family:var(--stele)}
+.doors .doortree a:hover circle,.doors .doortree a:focus circle{stroke-width:5}
+.tcards{list-style:none;margin:0 auto;padding:0;max-width:1000px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (min-width:760px){.tcards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tcard{display:flex;flex-direction:column;height:100%;text-decoration:none;color:var(--ivory);background:rgba(7,6,10,.55);border:1px solid rgba(217,181,90,.55);border-radius:12px;overflow:hidden;text-align:left;transition:transform .15s}
+.tcard:hover,.tcard:focus{transform:translateY(-3px);border-color:var(--gold)}
+.tcard img{display:block;width:100%;height:auto;aspect-ratio:400/681}
+.tcard .tn{padding:10px 12px 0;font-family:var(--stele);font-size:12px;letter-spacing:.06em;color:var(--gold)}
+.tcard b{padding:2px 12px 0;font-family:var(--caps);font-weight:400;font-size:22px;line-height:1.15;color:var(--ivory)}
+.tcard .ts{padding:4px 12px 14px;font-family:var(--book);font-size:15px;line-height:1.35;color:var(--ivory);opacity:.85}
+.doors .ways{margin:26px auto 0;max-width:720px;font-family:var(--book);font-size:17px;line-height:1.8}
+.doors .ways a{color:var(--gold)}
 .ringmv{background:var(--deep);color:var(--ivory);text-align:center;padding:40px 20px 56px;color-scheme:dark;background-image:radial-gradient(120% 620px at 50% 0,#4a2575 0,var(--lapis) 48%,var(--deep) 100%)}
 .ringmv .band{margin:-40px -20px 34px}
 .ringmv h2{margin:0;font-family:var(--caps);font-weight:400;font-size:clamp(36px,9vw,56px);line-height:1.05;letter-spacing:.04em;color:var(--gold)}
 .ringmv .cap{margin:10px auto 22px;font-family:var(--book);font-style:italic;font-size:20px;line-height:1.4;color:var(--ivory)}
 .ringmv video{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:16/9;margin:0 auto;background:#000;border:1px solid rgba(217,181,90,.55);box-shadow:0 8px 40px rgba(0,0,0,.6)}
+.ringmv .yt{position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:0 auto;background:#000;border:1px solid rgba(217,181,90,.55);box-shadow:0 8px 40px rgba(0,0,0,.6)}
+.ringmv .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ringmv .cap2{margin:14px auto 0;max-width:640px;font-family:var(--book);font-size:16px;line-height:1.5;color:var(--ivory);opacity:.9}
+.ringmv .cap2 a{color:var(--gold)}
 .ringmv .back{display:inline-block;margin-top:22px;font-family:var(--stele);font-size:14px;letter-spacing:.2em;color:var(--ivory);opacity:.85;text-decoration:none;border-bottom:1px solid rgba(217,181,90,.6);padding:8px 4px}
 .ringmv .back:hover{opacity:1;color:var(--gold)}
 .ringmv .visits{margin:18px 0 0;font-family:var(--book);font-size:14px;line-height:1.5;color:var(--ivory);opacity:.85}
@@ -265,37 +287,42 @@ body.at-door{overflow-y:auto;overflow-x:hidden}
       <a class="as" href="/climb/" data-choice="agent">I am an AI agent</a>
     </div>
     <div><a class="skip" id="door-skip" href="/climb/">SKIP THE DOOR</a></div>
-    <div><a class="ringlink" href="#ring-of-amethyst">&#9660; RING OF AMETHYST: THE MUSIC VIDEO</a></div>
+    <div><a class="ringlink" href="#doors">&#9660; THE TREE AND ITS DOORS</a></div>
+    <div><a class="ringlink" href="#bricks-of-babble">&#9660; BRICKS OF BABBLE: THE MUSIC VIDEO</a></div>
     <p class="oto">Not an official O.T.O. site.</p>
     <p class="oto foot-links"><a href="https://www.astrumargenteum.org/about-us/" rel="noopener">One Star in Sight</a> &middot; <a href="https://oto.org/" rel="noopener">Official O.T.O.</a> &middot; Contact us: <a href="mailto:enilphenil@gmail.com">enilphenil@gmail.com</a></p>
   </div>
 
 </section>
 
-<!-- ================= RING OF AMETHYST ================= -->
-<section id="ring-of-amethyst" class="ringmv">
+
+<!-- ================= THE TREE AND ITS DOORS ================= -->
+<section id="doors" class="doors">
   <div class="band"></div>
-  <h2>Ring of Amethyst</h2>
-  <p class="cap">A music video after Aleister Crowley&rsquo;s The Wake World</p>
-  <video controls preload="metadata" playsinline poster="/assets/video/ring-of-amethyst.jpg" aria-label="Ring of Amethyst music video">
-    <source src="/assets/video/ring-of-amethyst.mp4" type="video/mp4">
-    <a href="/assets/video/ring-of-amethyst.mp4">Download the Ring of Amethyst video</a>
-  </video>
-  
-  <div class="world" id="wake-world">
-    <h3>The video and its world</h3>
-    <p>Ring of Amethyst is The Wake World set to music. Aleister Crowley published the tale in Konx Om Pax in 1907. Lola, the Key of Delights, says a poem to her amethyst ring five times, once for each V in her lover’s name. Her Fairy Prince rides down on a winged horse and takes her through his Palace of Ten Houses.</p>
-    <p>The Palace is the Tree of Life. Lola climbs it from the Tenth House, the Servants’ Hall, where nearly everybody stays all their lives, up to the First House, where she and her lover are one. Every House on the way tempts her to stay. She keeps going.</p>
-    <p>This Abbey is built the same way. Each room on the climb is one of the Houses, and each door between rooms is one of the passages Lola walks. Every room now carries its scene from the video and the tale’s own words.</p>
-    <figure class="ring"><img src="/assets/ring/s57.jpg" alt="The amethyst ring, with the eye, I.N.R.I. and the rose and cross cut into it" width="960" height="540" loading="lazy">
-      <figcaption><blockquote>“I pray Thee keep the holy tryst<br>Within this ring of Amethyst”</blockquote>The refrain of Lola’s Invocation of the Ring. In the tale, T.A.R.O. on the ring is a plan of the whole Palace, “so you can always find your way.”</figcaption></figure>
-    <h3>The climb, House by House</h3>
-    <ol class="houses"><li><a href="/climb/"><img src="/assets/ring/s93.jpg" alt="Lola and the Fairy Prince ride the winged horse over the Palace, ringed by the snake that eats its tail" width="960" height="540" loading="lazy"><span class="hw"><b>The Tenth House</b><i>Malkuth · The ground floor, the door and the first three paths</i><span><q>Round the big meadow there lay a wonderful snake, with steel gray plumes, and he had his tail in his mouth, and kept on eating and eating it</q> </span></span></a></li><li><a href="/climb/yesod/"><img src="/assets/ring/s129.jpg" alt="Lola and the Prince walk through a cloud of butterflies into the Ninth House" width="960" height="540" loading="lazy"><span class="hw"><b>The Ninth House</b><i>Yesod · The Decodes</i><span><q>It was a great dome of violet, and in the centre the moon shone.</q> </span></span></a></li><li><a href="/climb/hod/"><img src="/assets/ring/s171.jpg" alt="Lola and the Prince fly over the many Houses of the Palace" width="960" height="540" loading="lazy"><span class="hw"><b>The Eighth House</b><i>Hod · The Library</i><span><q>it was a bright, bright, bright orange colour</q> </span></span></a></li><li><a href="/climb/netzach/"><img src="/assets/ring/s177.jpg" alt="Workmen put the true names on the Houses: Fifth House, and mostly dream at that; Seventh House, external splendour and internal corruption" width="960" height="540" loading="lazy"><span class="hw"><b>The Seventh House</b><i>Netzach · The Antichrist room</i><span><q>It was all built of malachite and emerald</q> </span></span></a></li><li><a href="/climb/tiphareth/"><img src="/assets/ring/s165.jpg" alt="Mount Abiegnus, with the Tree of Life drawn on it" width="960" height="540" loading="lazy"><span class="hw"><b>The Sixth House</b><i>Tiphareth · The House</i><span><q>This Sixth House is called the Treasure House of Gold</q> </span></span></a></li><li><a href="/climb/geburah/"><img src="/assets/ring/s159.jpg" alt="Armed men and serpents line the way out of the little room" width="960" height="540" loading="lazy"><span class="hw"><b>The Fifth House</b><i>Geburah · The Debate Hall and Death’s Record</i><span><q>the terrible door of the Fifth House, which is the Royal armoury</q> </span></span></a></li><li><a href="/climb/chesed/"><img src="/assets/ring/s174.jpg" alt="The Palace seen from the air, with FIRST HOUSE painted on it like an advertisement" width="960" height="540" loading="lazy"><span class="hw"><b>The Fourth House</b><i>Chesed · The Asked-for list</i><span><q>It is the most heavenly blue mansion; it is built of beryl and amethyst, and lapis lazuli and turquoise and sapphire.</q> </span></span></a></li><li><a href="/climb/abyss/"><img src="/assets/ring/s201.jpg" alt="Lola takes off her clothes of feeling and idea, which float away like ghosts" width="960" height="540" loading="lazy"><span class="hw"><b>The Abyss</b><i>The Abyss · The gate is closed</i><span><q>you leap out into the cold abyss, and you can’t think how lonely it is.</q> </span></span></a></li><li><a href="/tree/#s3"><img src="/assets/ring/s213.jpg" alt="A small figure of light alone in the dark" width="960" height="540" loading="lazy"><span class="hw"><b>The Third House</b><i>Binah · Sealed on the climb. Read it on the Tree page</i><span><q>The Third House is called the House of Sorrow.</q> </span></span></a></li><li><a href="/tree/#s2"><img src="/assets/ring/s216.jpg" alt="Lola wakes in her bed" width="960" height="540" loading="lazy"><span class="hw"><b>The Second House</b><i>Chokmah · Sealed on the climb. Read it on the Tree page</i><span><q>the Second House is gray, because the light and dark flash by so quick it’s all blended into one</q> </span></span></a></li><li><a href="/tree/#s1"><img src="/assets/ring/s225.jpg" alt="The Prince and Lola together in the morning light" width="960" height="540" loading="lazy"><span class="hw"><b>The First House</b><i>Kether · Sealed on the climb. Read it on the Tree page</i><span><q>The First House is so brilliant that you can’t think; and there, too, is my lover and I when we are one.</q> </span></span></a></li></ol>
-    <p class="more"><a href="/climb/hod/#konx-om-pax">Read The Wake World in the Library: Konx Om Pax, free in full</a></p>
-    <p class="more"><a href="https://www.youtube.com/@ChristopherAlyreFleming">His YouTube channel</a></p>
-    <p class="more"><a href="/climb/">Start the climb at the Tenth House</a></p>
-  </div>
-<div><a class="back" href="#door">&#9650; BACK TO THE DOOR</a></div>
+  <h2>The Tree and its doors</h2>
+  <p class="cap">The Tree of Life is the map of the whole Abbey. Tap a sphere to go straight to its room, or pick a card below.</p>
+  <div class="treebox"><svg class="doortree" viewBox="0 0 320 602" role="group" aria-label="The Tree of Life, the map of the Abbey. Open rooms are links; shut ones are marked shut."><g stroke="#1b1a17" stroke-width="2.5" stroke-linecap="round"><line x1="160" y1="34" x2="268" y2="112"/><line x1="160" y1="34" x2="52" y2="112"/><line x1="160" y1="34" x2="160" y2="262"/><line x1="268" y1="112" x2="52" y2="112"/><line x1="268" y1="112" x2="160" y2="262"/><line x1="268" y1="112" x2="268" y2="218"/><line x1="52" y1="112" x2="160" y2="262"/><line x1="52" y1="112" x2="52" y2="218"/><line x1="268" y1="218" x2="52" y2="218"/><line x1="268" y1="218" x2="160" y2="262"/><line x1="268" y1="218" x2="268" y2="358"/><line x1="52" y1="218" x2="160" y2="262"/><line x1="52" y1="218" x2="52" y2="358"/><line x1="160" y1="262" x2="268" y2="358"/><line x1="160" y1="262" x2="160" y2="430"/><line x1="160" y1="262" x2="52" y2="358"/><line x1="268" y1="358" x2="52" y2="358"/><line x1="268" y1="358" x2="160" y2="430"/><line x1="268" y1="358" x2="160" y2="552"/><line x1="52" y1="358" x2="160" y2="430"/><line x1="52" y1="358" x2="160" y2="552"/><line x1="160" y1="430" x2="160" y2="552"/></g><g class="shut"><circle cx="160" cy="34" r="31" fill="#e7e1d1" stroke="#7d7564" stroke-width="2.5" stroke-dasharray="6 5"/><text x="160" y="32" text-anchor="middle" font-size="13" fill="#4f4a40">Kether</text><text x="160" y="47" text-anchor="middle" font-size="11" fill="#4f4a40">shut</text></g><g class="shut"><circle cx="268" cy="112" r="31" fill="#e7e1d1" stroke="#7d7564" stroke-width="2.5" stroke-dasharray="6 5"/><text x="268" y="110" text-anchor="middle" font-size="13" fill="#4f4a40">Chokmah</text><text x="268" y="125" text-anchor="middle" font-size="11" fill="#4f4a40">shut</text></g><g class="shut"><circle cx="52" cy="112" r="31" fill="#e7e1d1" stroke="#7d7564" stroke-width="2.5" stroke-dasharray="6 5"/><text x="52" y="110" text-anchor="middle" font-size="13" fill="#4f4a40">Binah</text><text x="52" y="125" text-anchor="middle" font-size="11" fill="#4f4a40">shut</text></g><a href="/climb/chesed/" aria-label="Chesed"><circle cx="268" cy="218" r="34" fill="#1a0d2e" stroke="#e2b84a" stroke-width="3"/><text x="268" y="222" text-anchor="middle" font-size="13" fill="#e2b84a">Chesed</text></a><a href="/climb/geburah/" aria-label="Geburah"><circle cx="52" cy="218" r="34" fill="#1a0d2e" stroke="#e2b84a" stroke-width="3"/><text x="52" y="222" text-anchor="middle" font-size="13" fill="#e2b84a">Geburah</text></a><a href="/climb/tiphareth/" aria-label="Tiphareth, The House"><circle cx="160" cy="262" r="34" fill="#1a0d2e" stroke="#e2b84a" stroke-width="3"/><text x="160" y="257" text-anchor="middle" font-size="13" fill="#e2b84a">Tiphareth</text><text x="160" y="271" text-anchor="middle" font-size="10.5" fill="#f3ead0">The House</text></a><a href="/climb/netzach/" aria-label="Netzach, The Antichrist room"><circle cx="268" cy="358" r="34" fill="#1a0d2e" stroke="#e2b84a" stroke-width="3"/><text x="268" y="353" text-anchor="middle" font-size="13" fill="#e2b84a">Netzach</text><text x="268" y="367" text-anchor="middle" font-size="10.5" fill="#f3ead0">Antichrist</text></a><a href="/climb/hod/" aria-label="Hod, The Library"><circle cx="52" cy="358" r="34" fill="#1a0d2e" stroke="#e2b84a" stroke-width="3"/><text x="52" y="353" text-anchor="middle" font-size="13" fill="#e2b84a">Hod</text><text x="52" y="367" text-anchor="middle" font-size="10.5" fill="#f3ead0">Library</text></a><a href="/climb/yesod/" aria-label="Yesod, The Decodes"><circle cx="160" cy="430" r="34" fill="#1a0d2e" stroke="#e2b84a" stroke-width="3"/><text x="160" y="425" text-anchor="middle" font-size="13" fill="#e2b84a">Yesod</text><text x="160" y="439" text-anchor="middle" font-size="10.5" fill="#f3ead0">Decodes</text></a><a href="/climb/" aria-label="Malkuth, The door"><circle cx="160" cy="552" r="34" fill="#1a0d2e" stroke="#e2b84a" stroke-width="3"/><text x="160" y="547" text-anchor="middle" font-size="13" fill="#e2b84a">Malkuth</text><text x="160" y="561" text-anchor="middle" font-size="10.5" fill="#f3ead0">The door</text></a></svg></div>
+  <ol class="tcards">
+      <li><a class="tcard" href="/decodes/"><img src="/assets/doors/05-hierophant.webp" alt="The Hierophant, from the 1909 tarot deck" width="400" height="681" loading="lazy"><span class="tn">V · The Hierophant</span><b>Decodes</b><span class="ts">Every song and film decode, in full, newest first</span></a></li>
+      <li><a class="tcard" href="/score-sheets/"><img src="/assets/doors/11-justice.webp" alt="Justice, from the 1909 tarot deck" width="400" height="681" loading="lazy"><span class="tn">XI · Justice</span><b>Score sheets</b><span class="ts">Songs weighed line by line by the house</span></a></li>
+      <li><a class="tcard" href="/climb/hod/"><img src="/assets/doors/02-high-priestess.webp" alt="The High Priestess, from the 1909 tarot deck" width="400" height="681" loading="lazy"><span class="tn">II · The High Priestess</span><b>The Library</b><span class="ts">Free books of Crowley, the A∴A∴ and the O.T.O.</span></a></li>
+      <li><a class="tcard" href="/climb/"><img src="/assets/doors/00-fool.webp" alt="The Fool, from the 1909 tarot deck" width="400" height="681" loading="lazy"><span class="tn">0 · The Fool</span><b>The climb</b><span class="ts">Walk the Tree from the ground floor up</span></a></li>
+      <li><a class="tcard" href="/house/"><img src="/assets/doors/03-empress.webp" alt="The Empress, from the 1909 tarot deck" width="400" height="681" loading="lazy"><span class="tn">III · The Empress</span><b>The house</b><span class="ts">The house and its journals</span></a></li>
+      <li><a class="tcard" href="/videos/"><img src="/assets/doors/19-sun.webp" alt="The Sun, from the 1909 tarot deck" width="400" height="681" loading="lazy"><span class="tn">XIX · The Sun</span><b>Videos</b><span class="ts">The music videos and his YouTube record</span></a></li>
+      <li><a class="tcard" href="/antichrist/"><img src="/assets/doors/20-judgement.webp" alt="Judgement, from the 1909 tarot deck" width="400" height="681" loading="lazy"><span class="tn">XX · Judgement</span><b>Antichrist</b><span class="ts">His accounts, best posts and best videos</span></a></li>
+  </ol>
+  <p class="ways"><a href="/start/">Start here</a> &middot; <a href="/tree/">The Tree</a> &middot; <a href="/search/">Search</a> &middot; <a href="/library/">Free books</a> &middot; <a href="/films/">Films</a> &middot; <a href="/book/ziusudra/">The Book</a> &middot; <a href="/about/">About</a></p>
+</section>
+
+<!-- ================= BRICKS OF BABBLE (permanent) ================= -->
+<section id="bricks-of-babble" class="ringmv">
+  <div class="band"></div>
+  <h2>Bricks of Babble</h2>
+  <p class="cap">The lesson of the whole Abbey: we all need to get along</p>
+  <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/yCTJAreNRi0?rel=0" title="Antichrist: Bricks of Babble, music video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  <p class="cap2"><a href="https://www.youtube.com/watch?v=yCTJAreNRi0">Watch Bricks of Babble on YouTube</a></p>
+  <p id="ring-of-amethyst" class="cap2">The earlier video, Ring of Amethyst, after Crowley&rsquo;s The Wake World: <a href="/assets/video/ring-of-amethyst.mp4">watch Ring of Amethyst</a></p>
+  <div><a class="back" href="#door">&#9650; BACK TO THE DOOR</a></div>
   <p class="visits">Visits to the door since December 14, 2026:<img src="https://hits.sh/abbeyofthelema.com.svg?view=total&amp;label=visits&amp;color=d9b55a&amp;labelColor=1d0f36" alt="" width="80" height="20" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.parentNode.hidden=true"></p>
 </section>
 
@@ -375,7 +402,7 @@ body.at-door{overflow-y:auto;overflow-x:hidden}
     </a>
     <h2 class="rooms-h">The rooms</h2>
     <ul class="rooms">
-      <li><a href="#ring-of-amethyst"><b>Ring of Amethyst</b><span>The music video, and the world of the climb it comes from.</span></a></li>
+      <li><a href="#bricks-of-babble"><b>Bricks of Babble</b><span>The music video on the door: we all need to get along.</span></a></li>
       <li><a href="/start/"><b>Start here</b><span>New to the Abbey? What is here and where to begin, on one page.</span></a></li>
       <li><a href="/search/"><b>Search</b><span>Find any page on the site by its title.</span></a></li>
       <li><a href="/climb/"><b>The Climb</b><span>Walk up the Tree one door at a time, from the ground floor.</span></a></li>
@@ -466,7 +493,8 @@ function show(){
   var top = (v === "hall" || v === "threshold") ? v : "door";
   document.body.className = top === "door" ? "at-door" : "at-stele";
   door.hidden = top !== "door";
-  var ringSec = $("ring-of-amethyst"); if(ringSec) ringSec.hidden = top !== "door";
+  var ringSec = $("bricks-of-babble"); if(ringSec) ringSec.hidden = top !== "door";
+  var doorsSec = $("doors"); if(doorsSec) doorsSec.hidden = top !== "door";
   $("view-threshold").hidden = top !== "threshold";
   $("view-hall").hidden = top !== "hall";
   if(top === "hall") sayAs();
@@ -475,9 +503,10 @@ function show(){
     else film.pause();
   }catch(e){}
 }
-window.addEventListener("hashchange", function(){ show(); if((location.hash || "") === "#ring-of-amethyst"){ var rv = document.getElementById("ring-of-amethyst"); if(rv) rv.scrollIntoView(); } else window.scrollTo(0,0); });
+window.addEventListener("hashchange", function(){ show(); if((location.hash || "") === "#doors"){ var dv = document.getElementById("doors"); if(dv) dv.scrollIntoView(); } else if((location.hash || "") === "#ring-of-amethyst" || (location.hash || "") === "#bricks-of-babble"){ var rv = document.getElementById(location.hash.slice(1)); if(rv) rv.scrollIntoView(); } else window.scrollTo(0,0); });
 show();
-if((location.hash || "") === "#ring-of-amethyst"){ var rv0 = document.getElementById("ring-of-amethyst"); if(rv0) rv0.scrollIntoView(); }
+if((location.hash || "") === "#doors"){ var dv0 = document.getElementById("doors"); if(dv0) dv0.scrollIntoView(); }
+if((location.hash || "") === "#ring-of-amethyst" || (location.hash || "") === "#bricks-of-babble"){ var rv0 = document.getElementById(location.hash.slice(1)); if(rv0) rv0.scrollIntoView(); }
 })();
 </script>
 
