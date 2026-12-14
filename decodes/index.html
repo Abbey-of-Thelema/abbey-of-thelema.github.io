@@ -24,6 +24,7 @@ main.wrap.dpage{max-width:1120px}
 .dpage .ctl .lbl{margin:0;font-family:var(--caps);font-size:16px;letter-spacing:.1em;color:var(--soft)}
 .dpage .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
 .dpage .chips.scroll{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+.dpage a.chip{display:inline-flex;align-items:center;text-decoration:none}
 .dpage .chip{flex:none;min-height:44px;padding:0 15px;font-family:var(--caps);font-size:17px;letter-spacing:.03em;white-space:nowrap;cursor:pointer;background:var(--leaf);color:var(--ink);border:1px solid var(--rule);border-radius:22px}
 .dpage .chip[aria-pressed="true"]{background:var(--gold);color:#120a22;border-color:var(--gold)}
 .dpage section.upcoming h2,.dpage section.all h2{font-family:var(--stele);font-weight:800;letter-spacing:.06em;font-size:clamp(22px,5.4vw,28px)}
@@ -86,10 +87,10 @@ main.wrap.dpage{max-width:1120px}
 <nav class="crumbs" aria-label="Breadcrumb"><span aria-current="page">The decodes</span></nav>
 <h1>Song &amp; Film Meanings</h1>
 <p class="lede">Antichrist&rsquo;s decodes come first, in full, newest first. The picture on each one is its climb: the paths the song walks on the Tree of Life, lit in gold.</p>
-<p class="place">Your place on the Tree: <a href="/climb/yesod/">Yesod</a>, the Decodes. <a href="/climb/tiphareth/">Up</a> to Tiphareth. <a href="/climb/">Down</a> to Malkuth, the door.</p><p class="hubs">Browse by <a href="/songs/">song meanings, artist by artist</a> or <a href="/films/">film meanings</a>.</p>
+<p class="place">Your place on the Tree: <a href="/climb/yesod/">Yesod</a>, the Decodes. <a href="/climb/tiphareth/">Up</a> to Tiphareth. <a href="/climb/">Down</a> to Malkuth, the door.</p><p class="hubs">Browse by <a href="/songs/">song meanings, artist by artist</a>, <a href="/films/">film meanings</a> or <a href="/score-sheets/">the house&rsquo;s 47 score sheets</a>.</p>
 <div class="find"><label for="q">Search a song, an artist or a card</label><input id="q" type="search" placeholder="Try Tower, or Taylor Swift" autocomplete="off"></div>
 <div class="ctl" id="ctl" hidden>
-<div class="chips" role="group" aria-label="Show"><button type="button" class="chip" data-type="all" aria-pressed="true">All · 51</button><button type="button" class="chip" data-type="song" aria-pressed="false">Songs · 39</button><button type="button" class="chip" data-type="film" aria-pressed="false">Films · 10</button><button type="button" class="chip" data-type="waiting" aria-pressed="false">Waiting · 7</button></div>
+<div class="chips" role="group" aria-label="Show"><button type="button" class="chip" data-type="all" aria-pressed="true">All · 51</button><button type="button" class="chip" data-type="song" aria-pressed="false">Songs · 39</button><button type="button" class="chip" data-type="film" aria-pressed="false">Films · 10</button><button type="button" class="chip" data-type="waiting" aria-pressed="false">Waiting · 7</button><a class="chip sschip" href="/score-sheets/">Score sheets · 47</a></div>
 <div class="chips" role="group" aria-label="Order"><button type="button" class="chip" data-sort="new" aria-pressed="true">Newest first</button><button type="button" class="chip" data-sort="az" aria-pressed="false">A to Z</button></div>
 </div>
 <p class="count" id="count" aria-live="polite">51 decodes, newest first</p>
