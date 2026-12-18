@@ -135,11 +135,14 @@ def build(S, root):
     # the Score Sheets room is linked once it exists
     room = os.path.exists(os.path.join(root, 'score-sheets', 'index.html'))
     home = '<a href="/score-sheets/">Score sheets</a>' if room else '<a href="/decodes/">The decodes</a>'
+    # a sheet that sits in another room (the House) may give its own breadcrumb and place line
+    crumbs = S.get('crumbs_html') or (f'{home} &gt; '
+             f'<span aria-current="page">{html.escape(S["title"])} (score sheet)</span>')
+    place = S.get('place_html') or ('Your place on the Tree: <a href="/climb/yesod/">Yesod</a>, the Decodes. '
+             '<a href="/climb/tiphareth/">Up</a> to Tiphareth. <a href="/climb/">Down</a> to Malkuth, the door.')
     M = ['<main id="main" class="wrap">',
-         f'<nav class="crumbs" aria-label="Breadcrumb">{home} &gt; '
-         f'<span aria-current="page">{html.escape(S["title"])} (score sheet)</span></nav>',
-         '<p class="place">Your place on the Tree: <a href="/climb/yesod/">Yesod</a>, the Decodes. '
-         '<a href="/climb/tiphareth/">Up</a> to Tiphareth. <a href="/climb/">Down</a> to Malkuth, the door.</p>',
+         f'<nav class="crumbs" aria-label="Breadcrumb">{crumbs}</nav>',
+         f'<p class="place">{place}</p>',
          '<article class="sheet">',
          '<p class="kicker">Score sheet</p>',
          f'<h1>{html.escape(S["title"])}: Meaning on the Tree of Life</h1>',
