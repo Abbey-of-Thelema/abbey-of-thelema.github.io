@@ -12,7 +12,7 @@
     '.sheet .key button.pill{border:0;margin:0;min-height:32px;cursor:pointer;-webkit-appearance:none;appearance:none}' +
     '.sheet .key button.pill[aria-pressed="true"]{box-shadow:0 0 0 2px #12224a}' +
     '.sheet .key.is-filtering button.pill[aria-pressed="false"]{opacity:.5}' +
-    '.sheet .key button.pill:disabled{opacity:.4;cursor:default}' +
+    '.sheet .key button.pill:disabled{opacity:.85;cursor:default}' +
     '.sheet .key button.pill:focus-visible{outline:3px solid #12224a;outline-offset:2px}' +
     '.sheet [data-filtered-out]{display:none!important}';
   document.head.appendChild(css);

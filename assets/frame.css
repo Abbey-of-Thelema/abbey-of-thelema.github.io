@@ -36,3 +36,11 @@ article p.desc{margin:-4px 0 14px;font-size:18px;line-height:1.5;color:var(--sof
 .roomlist b{display:block;font-weight:400;font-family:var(--caps);font-size:19px}
 .roomlist span{display:block;font-size:17px;line-height:1.4}
 .roomlist li.soon>a{border-style:dashed}
+
+/* Dec 22, 2026: easier reading. Small labels up to 14px or more. */
+.frame .tomalkuth,.frame .mtl{font-size:14px;letter-spacing:.05em}
+@media (max-width:360px){.frame .tomalkuth{font-size:14px;letter-spacing:.02em}}
+main p>em,main em>a,main p>i,main cite,main .cap{font-style:normal}
+main p>em{font-weight:600}
+body>p.pagevisits{font-size:15px!important;opacity:.85!important}
+body:not([class]) .tag.film,body:not([class]) li.film .num{color:#f28b6f}

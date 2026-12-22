@@ -72,7 +72,7 @@ svg.disk{display:block;width:min(100%,360px);height:auto}
 .bloom{position:absolute;left:50%;top:62%;width:30%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) scale(.2);background:radial-gradient(circle,#fff6dc 0,#f6d68a 35%,rgba(233,170,70,.55) 60%,rgba(233,170,70,0) 72%);opacity:0;pointer-events:none;transition:transform 1.4s cubic-bezier(.5,0,.9,.5),opacity .5s ease-in}
 #view-door.opening .stage{transform:translate(-50%,-50%) scale(3)}
 #view-door.opening .bloom{transform:translate(-50%,-50%) scale(12);opacity:1}
-#view-door::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;transition:opacity .6s ease;background:linear-gradient(180deg,rgba(4,4,8,.78) 0,rgba(4,4,8,0) 24%,rgba(4,4,8,0) 68%,rgba(4,4,8,.86) 100%)}
+#view-door::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;transition:opacity .6s ease;background:linear-gradient(180deg,rgba(4,4,8,.78) 0,rgba(4,4,8,0) 24%,rgba(4,4,8,0) 36%,rgba(4,4,8,.74) 54%,rgba(4,4,8,.94) 100%)}
 .doorhead,.doorfoot{position:absolute;z-index:2;left:0;right:0;text-align:center;transition:opacity .4s ease}
 #view-door.opening .doorhead,#view-door.opening .doorfoot,#view-door.opening::before{opacity:0}
 .doorhead{top:0;padding:24px 16px 0}
@@ -229,7 +229,7 @@ body.at-door{overflow-y:auto;overflow-x:hidden}
 .doors{background:var(--deep);color:var(--ivory);text-align:center;padding:40px 16px 48px;color-scheme:dark;background-image:radial-gradient(120% 620px at 50% 0,#4a2575 0,var(--lapis) 48%,var(--deep) 100%)}
 .doors .band{margin:-40px -16px 34px}
 .doors h2{margin:0;font-family:var(--caps);font-weight:400;font-size:clamp(32px,8vw,52px);line-height:1.05;letter-spacing:.04em;color:var(--gold)}
-.doors .cap{margin:10px auto 22px;max-width:640px;font-family:var(--book);font-style:italic;font-size:20px;line-height:1.4;color:var(--ivory)}
+.doors .cap{margin:10px auto 22px;max-width:640px;font-family:var(--book);font-style:normal;font-size:20px;line-height:1.4;color:var(--ivory)}
 .doors .treebox{max-width:300px;margin:0 auto 30px;padding:14px 10px;background:var(--board);border:1px solid rgba(217,181,90,.7);border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
 .doors .doortree{display:block;width:100%;height:auto}
 .doors .doortree text{font-family:var(--stele)}
@@ -239,7 +239,7 @@ body.at-door{overflow-y:auto;overflow-x:hidden}
 .tcard{display:flex;flex-direction:column;height:100%;text-decoration:none;color:var(--ivory);background:rgba(7,6,10,.55);border:1px solid rgba(217,181,90,.55);border-radius:12px;overflow:hidden;text-align:left;transition:transform .15s}
 .tcard:hover,.tcard:focus{transform:translateY(-3px);border-color:var(--gold)}
 .tcard img{display:block;width:100%;height:auto;aspect-ratio:400/681}
-.tcard .tn{padding:10px 12px 0;font-family:var(--stele);font-size:12px;letter-spacing:.06em;color:var(--gold)}
+.tcard .tn{padding:10px 12px 0;font-family:var(--stele);font-size:14px;letter-spacing:.02em;color:var(--gold)}
 .tcard b{padding:2px 12px 0;font-family:var(--caps);font-weight:400;font-size:22px;line-height:1.15;color:var(--ivory)}
 .tcard .ts{padding:4px 12px 14px;font-family:var(--book);font-size:15px;line-height:1.35;color:var(--ivory);opacity:.85}
 .doors .ways{margin:26px auto 0;max-width:720px;font-family:var(--book);font-size:17px;line-height:1.8}
@@ -247,7 +247,7 @@ body.at-door{overflow-y:auto;overflow-x:hidden}
 .ringmv{background:var(--deep);color:var(--ivory);text-align:center;padding:40px 20px 56px;color-scheme:dark;background-image:radial-gradient(120% 620px at 50% 0,#4a2575 0,var(--lapis) 48%,var(--deep) 100%)}
 .ringmv .band{margin:-40px -20px 34px}
 .ringmv h2{margin:0;font-family:var(--caps);font-weight:400;font-size:clamp(36px,9vw,56px);line-height:1.05;letter-spacing:.04em;color:var(--gold)}
-.ringmv .cap{margin:10px auto 22px;font-family:var(--book);font-style:italic;font-size:20px;line-height:1.4;color:var(--ivory)}
+.ringmv .cap{margin:10px auto 22px;font-family:var(--book);font-style:normal;font-size:20px;line-height:1.4;color:var(--ivory)}
 .ringmv video{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:16/9;margin:0 auto;background:#000;border:1px solid rgba(217,181,90,.55);box-shadow:0 8px 40px rgba(0,0,0,.6)}
 .ringmv .yt{position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:0 auto;background:#000;border:1px solid rgba(217,181,90,.55);box-shadow:0 8px 40px rgba(0,0,0,.6)}
 .ringmv .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}

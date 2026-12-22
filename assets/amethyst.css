@@ -114,3 +114,8 @@ blockquote.ww span{display:block;font-style:normal;font-family:var(--stele);font
 
 /* Dec 13: Enter / Walk sits at the top of the Tree pop-up */
 .sheet > .acts:first-child{margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid rgba(226,184,74,.35)}
+
+/* Dec 22, 2026: easier reading. Labels up from 11, 12 and 13px. */
+.house .hn,.libtool label,.sitesearch label{font-size:15px;letter-spacing:.08em}
+blockquote.ww span,.roomkey dt,.jump span,.results .sec,.rktable tbody th,.rktable thead th a{font-size:14px;letter-spacing:.06em}
+.roomkey dd small,.rktable tbody th small{font-size:15px;color:#c3b9d8}

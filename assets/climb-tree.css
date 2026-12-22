@@ -27,3 +27,10 @@ body.climb{--tgold:#e2b84a;--ttext:#f1ecdf;--tsheet:#120a22;--tsky:#07040d;
 .climb .further .tile{border-radius:10px;background:rgba(5,6,15,.7)}
 .climb .shelf li{border-bottom-color:rgba(226,184,74,.28)}
 .climb .law{font-family:Cinzel,var(--stele),serif;color:var(--tgold)}
+
+/* Dec 22, 2026: easier reading. Room labels were 12 and 13px. */
+.climb .doorlist .side,.climb .down b,.climb .shelf .n{font-size:14px;letter-spacing:.1em}
+.climb .room h2,.climb .station h2,.climb .further h2,.climb .oath-slot h2,.climb .gate h2{font-size:16px;letter-spacing:.12em}
+.climb .law{font-size:15px;letter-spacing:.08em}
+.climb .further .tile small{color:#cdbf95}
+.climb .room.rm2.rm2 .cards small{font-size:14px;letter-spacing:.06em}

@@ -43,3 +43,14 @@
 main .sheet .hero h1{color:#12224a;font-size:30px;margin:0 0 4px}
 main .sheet .hero p.lede{font-size:18px}
 main .sheet h2.sec{color:#e2b84a}
+
+/* Dec 22, 2026: easier reading. Sizes, contrast and typeface only; nothing moves and no words change. */
+.sheet .tag,.sheet .lab,.sheet .pill,.sheet .kind{font-size:14.5px;letter-spacing:.02em}
+.sheet .ln{font-size:15px;letter-spacing:.03em}
+.sheet .stop,.sheet .to{font-size:15px}
+.sheet .who,.sheet .cred{font-size:16px;color:#4b412f}
+.sheet .weak{color:#5a5242}
+.sheet code{font-family:inherit;font-size:inherit;color:inherit;background:none}
+.sheet>.note{color:#cfc7b0;font-size:17px}
+.sheet .hero h2:not(.sec){color:#12224a;text-shadow:none}
+.sheet summary{font-size:16px}
