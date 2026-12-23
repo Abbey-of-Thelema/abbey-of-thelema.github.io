@@ -1,0 +1,85 @@
+/* The Tree of Life, the same one on every page. Rooms light the sphere you stand in and its paths. */
+@font-face{font-family:"IM Fell English";font-weight:400;font-style:normal;font-display:swap;src:url(/assets/fonts/imfell-english.woff2) format("woff2")}
+@font-face{font-family:Cinzel;font-weight:500;font-display:swap;src:url(/assets/fonts/cinzel-500.woff2) format("woff2")}
+.ts{position:absolute;left:0;top:0;width:390px;height:844px;transform-origin:0 0;font-family:"IM Fell English",Georgia,serif;line-height:normal}
+.ts a,.ts a:hover{text-decoration:none;color:inherit}.ts .orb,.ts .floor-hit{display:block}.ts svg .q{display:inline}
+.ts .flash{stroke:#f6e7b8;stroke-width:2;filter:url(#tglow);opacity:0}
+@media(prefers-reduced-motion:no-preference){.ts .flash{stroke-dasharray:1400;stroke-dashoffset:1400;animation:bolt 1.8s ease-out .2s forwards}}
+@keyframes bolt{0%{stroke-dashoffset:1400;opacity:1}70%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.ts .under{position:absolute;inset:0;display:block}
+.ts .path{stroke:#e2b84a;stroke-width:1;stroke-opacity:.7}
+.ts .road{stroke:#e2b84a;stroke-width:3;stroke-opacity:.95;filter:url(#tglow)}
+.ts .pillar{fill:rgba(226,184,74,.06)}
+.ts .pillar.mid{fill:rgba(226,184,74,.08)}
+.ts .star{fill:#f1ecdf;opacity:.85}
+.ts .abyss{fill:rgba(210,205,230,.22)}
+.ts .abyss.ring{stroke:#e2b84a;stroke-width:2;fill:rgba(226,184,74,.2)}
+.ts .q.air{fill:#c8be3e}
+.ts .q.fire{fill:#8a3b1e}
+.ts .q.earth{fill:#15130f}
+.ts .q.water{fill:#6e7b2c}
+.ts .floor-edge{fill:none;stroke:#e2b84a;stroke-width:1.4}
+.ts .root{fill:none;stroke:#8a6a2a;stroke-width:1.3;opacity:.85}
+.ts .orb{position:absolute;border:0;padding:0;border-radius:50%;transform:translate(-50%,-50%);cursor:pointer;color:#f1ecdf;box-shadow:0 0 10px rgba(226,184,74,.22)}
+.ts .orb.sealed{opacity:.55}
+.ts .orb.kether{background:url(/assets/spheres/galaxy.webp) center/cover;opacity:.8}
+.ts .orb.chokmah{background:url(/assets/spheres/stars.webp) center/cover;opacity:1}
+.ts .orb.binah{background:none;box-shadow:none;opacity:.9}.ts .orb.binah::before{content:"";position:absolute;left:50%;top:50%;width:46px;height:21px;transform:translate(-50%,-50%);background:url(/assets/spheres/saturn.webp) center/contain no-repeat}
+.ts .orb.chesed{background:url(/assets/spheres/jupiter.webp) center/cover}
+.ts .orb.geburah{background:url(/assets/spheres/mars.webp) center/cover}
+.ts .orb.tiphareth{background:url(/assets/spheres/sun.webp) center/cover}
+.ts .orb.netzach{background:url(/assets/spheres/venus.webp) center/cover}
+.ts .orb.hod{background:url(/assets/spheres/mercury.webp) center/cover}
+.ts .orb.yesod{background:url(/assets/spheres/moon.webp) center/cover}
+.ts .orb.ring,.ts .floor-hit.ring{box-shadow:0 0 0 3px #e2b84a,0 0 14px rgba(226,184,74,.9)}
+.ts .glyph{display:none;position:absolute;left:50%;top:28%;transform:translate(-50%,-50%);font-size:13px;color:#f1ecdf;opacity:.9;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.ts .orb.yesod .glyph{top:32%;font-size:22px}
+.ts .orb.tiphareth .glyph{top:50%;font-size:16px;color:#3a2400}
+.ts .orb.hod .glyph,.ts .orb.netzach .glyph{top:50%;font-size:16px}
+.ts .on-orb{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);font-family:Cinzel,serif;font-weight:500;font-size:11px;letter-spacing:.22em;color:#fff;pointer-events:none;text-shadow:0 0 4px #000,0 0 8px #000,0 1px 2px #000}
+.ts .yesod-name{top:62%;text-align:center;display:flex;flex-direction:column;line-height:1.05}
+.ts .yesod-name .sub{font-family:"IM Fell English",serif;font-weight:400;letter-spacing:.02em;font-size:12px;text-transform:none}
+.ts .floor-hit{position:absolute;border:0;padding:0;background:transparent;cursor:pointer;transform:translate(-50%,-50%);border-radius:50%}
+.ts .hit{position:absolute;border:0;padding:0;background:transparent;cursor:pointer;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center}
+.ts .path-hit .spin{display:block;box-shadow:0 1px 3px rgba(0,0,0,.6)}
+.ts .path-hit .spin img{display:block;width:100%;height:100%;object-fit:fill}
+.ts .gate-hit img{display:block;width:68px;height:118px;object-fit:fill;box-shadow:0 2px 8px rgba(0,0,0,.55)}
+.ts .gate-hit[data-open="card-32"] img{width:60px;height:104px}
+.ts .gate-lab{position:absolute;z-index:6;text-align:center;pointer-events:none;width:96px;line-height:1.2}
+.ts .gate-lab.wide{width:116px}
+.ts .gate-lab.clear{padding:3px 0 4px;border-radius:9px;background:rgba(10,6,20,.94);box-shadow:0 0 6px 5px rgba(10,6,20,.94)}
+.ts .gate-lab .wn{font-family:Cinzel,serif;font-weight:500;font-size:11px;letter-spacing:.16em;color:#e2b84a}
+.ts .gate-lab .tn{font-family:"IM Fell English",serif;font-size:12px;white-space:nowrap;color:#f1ecdf;opacity:.9}
+.ts .lab{position:absolute;z-index:6;font-family:Cinzel,serif;font-weight:500;font-size:11px;letter-spacing:.22em;color:#e2b84a;transform:translate(-50%,-50%);pointer-events:none;white-space:nowrap;text-shadow:0 1px 3px rgba(0,0,0,.8)}
+.ts .lab.binah,.ts .lab.hod{transform:translate(0,-50%);text-align:left}
+.ts .lab.chokmah,.ts .lab.netzach{transform:translate(-100%,-50%);text-align:right}
+.ts .lab.sph{color:#f1ecdf}
+.ts .lab .mean{display:block;font-family:"IM Fell English",serif;font-weight:400;font-size:10px;letter-spacing:.04em;line-height:1;color:#f1ecdf;opacity:.72;text-transform:none;margin-top:1px}
+.ts .lab.kether,.ts .lab.geburah,.ts .lab.chesed,.ts .lab.tiphareth{text-align:center}
+.ts .lab .mean .also{display:block}
+.ts .yesod-name .mean{font-family:"IM Fell English",serif;font-weight:400;font-size:10px;letter-spacing:.04em;opacity:.75;margin:1px 0 2px}
+.ts .lab.chokmah{letter-spacing:.17em}
+.ts .lab.tiphareth{letter-spacing:.12em}
+.ts .lab.geburah,.ts .lab.chesed{letter-spacing:.18em}
+.ts .lab.netzach{letter-spacing:.18em}
+.ts .lab.abyss-lab{letter-spacing:.22em;opacity:.9;transform:translate(0,-50%);white-space:normal;width:min-content;line-height:1.15;text-align:left}
+.ts .lab.pill{letter-spacing:.22em;opacity:.85}
+.ts .lab.el-name{color:#f1ecdf;letter-spacing:.22em}
+.ts .lab.malk{color:#e2b84a;letter-spacing:.22em}
+.ts .lab.hint{font-family:"IM Fell English",serif;font-weight:400;letter-spacing:.02em;font-size:12px;color:#f1ecdf;opacity:.85}
+.tslot{position:relative;flex:none;width:390px;height:844px;margin:0 auto;overflow:hidden;background:linear-gradient(#3a2475,#170b33 42%,#07040d)}
+.ts .orb.here{z-index:4;box-shadow:0 0 0 3px #ffe9a8,0 0 22px 8px rgba(255,214,110,.75);opacity:1}
+.ts .path-hit.near{z-index:3}.ts .path-hit.near .spin{box-shadow:0 0 0 1.5px #ffe9a8,0 0 9px rgba(255,214,110,.8)}
+.ts .path-hit.far .spin,.ts .gate-hit.far picture{opacity:.42}
+.ts .orb.off{opacity:.75}.ts .gate-lab.far{opacity:.55}
+.ts .lab.at{z-index:6}
+.ts .lab.at,.ts .lab.at .mean{color:#ffe9a8;opacity:1}
+.ts .lab.at b{display:block;font:400 12px/1.25 "IM Fell English",Georgia,serif;letter-spacing:.02em;color:#fff;text-transform:none}
+@media(prefers-reduced-motion:no-preference){.ts .orb.here{animation:lit 3.2s ease-in-out infinite}}
+@keyframes lit{50%{box-shadow:0 0 0 3px #fff3c4,0 0 34px 14px rgba(255,214,110,.6)}}
+.climb .cwrap>.tslot{margin:0 -18px}
+.ts .lab .mean .also{display:block;position:static;font:inherit;line-height:1;letter-spacing:inherit;color:inherit;opacity:1;margin:0;padding:0}
+.ts .sub,.ts .mean{margin-top:1px;margin-bottom:0;padding:0}
+.ts img.face{border:0;padding:0;margin:0;border-radius:0;background:none;max-width:none}
+.night{background:linear-gradient(#3a2475,#170b33 42%,#07040d);padding:0}
+.night .tslot{background:none}

@@ -58,23 +58,23 @@ html,body{margin:0;background:var(--sky2);color:var(--text);font-family:"IM Fell
 .chrome a,.chrome button{pointer-events:auto}
 .site-name{position:absolute;left:10px;top:14px;font-family:Cinzel,serif;font-weight:800;font-size:13px;letter-spacing:.08em;color:var(--gold);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;max-width:160px;line-height:1.15}
 .hobt{position:absolute;right:10px;top:10px;font-family:Cinzel,serif;font-weight:800;font-size:13px;letter-spacing:.06em;line-height:1.15;color:var(--gold);background:rgba(18,10,34,.7);border:1.5px solid var(--gold);border-radius:8px;min-height:44px;padding:6px 10px;cursor:pointer}
-.orb{position:absolute;border:0;padding:0;border-radius:50%;transform:translate(-50%,-50%);cursor:pointer;color:var(--text);box-shadow:inset -2px -3px 6px rgba(0,0,0,.35),inset 2px 2px 5px rgba(255,255,255,.18)}
+.orb{position:absolute;border:0;padding:0;border-radius:50%;transform:translate(-50%,-50%);cursor:pointer;color:var(--text);box-shadow:0 0 10px rgba(226,184,74,.22)}
 .orb.sealed{opacity:.55}
-.orb.kether{background:radial-gradient(circle at 35% 30%,#fff,#cfcfcf 55%,#8a8a8a);opacity:.5}
-.orb.chokmah{background:radial-gradient(circle at 35% 30%,#d0d0d0,#8a8a8a 55%,#3a3a3a);opacity:.55}
-.orb.binah{background:radial-gradient(circle at 35% 30%,#2a2a2a,#111 55%,#000);box-shadow:0 0 0 1px rgba(226,184,74,.35),inset 1px 1px 3px rgba(255,255,255,.08);opacity:.7}
-.orb.chesed{background:radial-gradient(circle at 35% 30%,#9dbdff,#2f5db3 55%,#142a5c)}
-.orb.geburah{background:radial-gradient(circle at 35% 30%,#ff9a86,#c92a2a 55%,#5e0f12)}
-.orb.tiphareth{background:radial-gradient(circle at 35% 30%,#fff6c2,#e8b923 55%,#8a5a06)}
-.orb.netzach{background:radial-gradient(circle at 35% 30%,#9be3b6,#157a45 55%,#06351c)}
-.orb.hod{background:radial-gradient(circle at 35% 30%,#ffd9a3,#e8791a 55%,#7a3406)}
-.orb.yesod{background:radial-gradient(circle at 35% 30%,#e3c9ff,#7b3fb0 55%,#2c0f4d)}
+.orb.kether{background:url(/assets/spheres/galaxy.webp) center/cover;opacity:.8}
+.orb.chokmah{background:url(/assets/spheres/stars.webp) center/cover;opacity:1}
+.orb.binah{background:none;box-shadow:none;opacity:.9}.orb.binah::before{content:"";position:absolute;left:50%;top:50%;width:46px;height:21px;transform:translate(-50%,-50%);background:url(/assets/spheres/saturn.webp) center/contain no-repeat}
+.orb.chesed{background:url(/assets/spheres/jupiter.webp) center/cover}
+.orb.geburah{background:url(/assets/spheres/mars.webp) center/cover}
+.orb.tiphareth{background:url(/assets/spheres/sun.webp) center/cover}
+.orb.netzach{background:url(/assets/spheres/venus.webp) center/cover}
+.orb.hod{background:url(/assets/spheres/mercury.webp) center/cover}
+.orb.yesod{background:url(/assets/spheres/moon.webp) center/cover}
 .orb.ring,.floor-hit.ring{box-shadow:0 0 0 3px #e2b84a,0 0 14px rgba(226,184,74,.9)}
-.glyph{position:absolute;left:50%;top:28%;transform:translate(-50%,-50%);font-size:13px;color:#f1ecdf;opacity:.9;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.glyph{display:none;position:absolute;left:50%;top:28%;transform:translate(-50%,-50%);font-size:13px;color:#f1ecdf;opacity:.9;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.5)}
 .orb.yesod .glyph{top:32%;font-size:22px}
 .orb.tiphareth .glyph{top:50%;font-size:16px;color:#3a2400}
 .orb.hod .glyph,.orb.netzach .glyph{top:50%;font-size:16px}
-.on-orb{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);font-family:Cinzel,serif;font-weight:500;font-size:11px;letter-spacing:.22em;color:#f1ecdf;pointer-events:none;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.on-orb{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);font-family:Cinzel,serif;font-weight:500;font-size:11px;letter-spacing:.22em;color:#fff;pointer-events:none;text-shadow:0 0 4px #000,0 0 8px #000,0 1px 2px #000}
 .yesod-name{top:62%;text-align:center;display:flex;flex-direction:column;line-height:1.05}
 .yesod-name .sub{font-family:"IM Fell English",serif;font-weight:400;letter-spacing:.02em;font-size:12px;text-transform:none}
 .floor-hit{position:absolute;border:0;padding:0;background:transparent;cursor:pointer;transform:translate(-50%,-50%);border-radius:50%}

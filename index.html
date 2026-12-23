@@ -82,23 +82,23 @@ label{display:block;font-weight:700;margin-bottom:8px}
 .ts .q.water{fill:#6e7b2c}
 .ts .floor-edge{fill:none;stroke:#e2b84a;stroke-width:1.4}
 .ts .root{fill:none;stroke:#8a6a2a;stroke-width:1.3;opacity:.85}
-.ts .orb{position:absolute;border:0;padding:0;border-radius:50%;transform:translate(-50%,-50%);cursor:pointer;color:#f1ecdf;box-shadow:inset -2px -3px 6px rgba(0,0,0,.35),inset 2px 2px 5px rgba(255,255,255,.18)}
+.ts .orb{position:absolute;border:0;padding:0;border-radius:50%;transform:translate(-50%,-50%);cursor:pointer;color:#f1ecdf;box-shadow:0 0 10px rgba(226,184,74,.22)}
 .ts .orb.sealed{opacity:.55}
-.ts .orb.kether{background:radial-gradient(circle at 35% 30%,#fff,#cfcfcf 55%,#8a8a8a);opacity:.5}
-.ts .orb.chokmah{background:radial-gradient(circle at 35% 30%,#d0d0d0,#8a8a8a 55%,#3a3a3a);opacity:.55}
-.ts .orb.binah{background:radial-gradient(circle at 35% 30%,#2a2a2a,#111 55%,#000);box-shadow:0 0 0 1px rgba(226,184,74,.35),inset 1px 1px 3px rgba(255,255,255,.08);opacity:.7}
-.ts .orb.chesed{background:radial-gradient(circle at 35% 30%,#9dbdff,#2f5db3 55%,#142a5c)}
-.ts .orb.geburah{background:radial-gradient(circle at 35% 30%,#ff9a86,#c92a2a 55%,#5e0f12)}
-.ts .orb.tiphareth{background:radial-gradient(circle at 35% 30%,#fff6c2,#e8b923 55%,#8a5a06)}
-.ts .orb.netzach{background:radial-gradient(circle at 35% 30%,#9be3b6,#157a45 55%,#06351c)}
-.ts .orb.hod{background:radial-gradient(circle at 35% 30%,#ffd9a3,#e8791a 55%,#7a3406)}
-.ts .orb.yesod{background:radial-gradient(circle at 35% 30%,#e3c9ff,#7b3fb0 55%,#2c0f4d)}
+.ts .orb.kether{background:url(/assets/spheres/galaxy.webp) center/cover;opacity:.8}
+.ts .orb.chokmah{background:url(/assets/spheres/stars.webp) center/cover;opacity:1}
+.ts .orb.binah{background:none;box-shadow:none;opacity:.9}.ts .orb.binah::before{content:"";position:absolute;left:50%;top:50%;width:46px;height:21px;transform:translate(-50%,-50%);background:url(/assets/spheres/saturn.webp) center/contain no-repeat}
+.ts .orb.chesed{background:url(/assets/spheres/jupiter.webp) center/cover}
+.ts .orb.geburah{background:url(/assets/spheres/mars.webp) center/cover}
+.ts .orb.tiphareth{background:url(/assets/spheres/sun.webp) center/cover}
+.ts .orb.netzach{background:url(/assets/spheres/venus.webp) center/cover}
+.ts .orb.hod{background:url(/assets/spheres/mercury.webp) center/cover}
+.ts .orb.yesod{background:url(/assets/spheres/moon.webp) center/cover}
 .ts .orb.ring,.ts .floor-hit.ring{box-shadow:0 0 0 3px #e2b84a,0 0 14px rgba(226,184,74,.9)}
-.ts .glyph{position:absolute;left:50%;top:28%;transform:translate(-50%,-50%);font-size:13px;color:#f1ecdf;opacity:.9;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.ts .glyph{display:none;position:absolute;left:50%;top:28%;transform:translate(-50%,-50%);font-size:13px;color:#f1ecdf;opacity:.9;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.5)}
 .ts .orb.yesod .glyph{top:32%;font-size:22px}
 .ts .orb.tiphareth .glyph{top:50%;font-size:16px;color:#3a2400}
 .ts .orb.hod .glyph,.ts .orb.netzach .glyph{top:50%;font-size:16px}
-.ts .on-orb{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);font-family:Cinzel,serif;font-weight:500;font-size:11px;letter-spacing:.22em;color:#f1ecdf;pointer-events:none;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.ts .on-orb{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);font-family:Cinzel,serif;font-weight:500;font-size:11px;letter-spacing:.22em;color:#fff;pointer-events:none;text-shadow:0 0 4px #000,0 0 8px #000,0 1px 2px #000}
 .ts .yesod-name{top:62%;text-align:center;display:flex;flex-direction:column;line-height:1.05}
 .ts .yesod-name .sub{font-family:"IM Fell English",serif;font-weight:400;letter-spacing:.02em;font-size:12px;text-transform:none}
 .ts .floor-hit{position:absolute;border:0;padding:0;background:transparent;cursor:pointer;transform:translate(-50%,-50%);border-radius:50%}
