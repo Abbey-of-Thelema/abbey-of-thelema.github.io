@@ -1,4 +1,4 @@
-/* Waiting-list thumbs. ORDER 2026-1124-004 C.
+/* Waiting-list thumbs.
    ENDPOINT is empty until a vote-count Worker is deployed. That deploy uses the
    same Cloudflare Workers token as the door-button counter, never the DNS token.
    Spend nothing and do not deploy from this file.

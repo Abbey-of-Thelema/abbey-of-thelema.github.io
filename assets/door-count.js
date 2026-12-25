@@ -1,4 +1,4 @@
-/* Door-button counter client. ORDER 2026-1124-003 A2.
+/* Door-button counter client.
    Counts a first press of each door button (seeker / initiate / agent).
    ENDPOINT is empty until the Worker is deployed; then set it to the Worker URL.
    While the Worker is absent, or if a request fails, this does nothing: the door

@@ -1,4 +1,4 @@
-/* The climb (ORDER 2026-1122-016 / 017). One picture, three-doors.jpg, cropped by CSS; the labels are real text laid over it. */
+/* The climb. One picture, three-doors.jpg, cropped by CSS; the labels are real text laid over it. */
 body.climb{margin:0;background:#07060a;color:#efe6cc;font-family:var(--book);text-align:center;color-scheme:dark;
  background:linear-gradient(180deg,#2e1752 0,#150a2a 140px,#07060a 520px) #07060a}
 .climb .cwrap{max-width:560px;margin:0 auto;padding:22px 18px 34px;display:flex;flex-direction:column;align-items:center;gap:18px}
@@ -33,7 +33,7 @@ body.climb{margin:0;background:#07060a;color:#efe6cc;font-family:var(--book);tex
 .vest.dimmed .vdoor>span{top:50%;transform:translate(-50%,-50%);margin:0;width:96%;color:#d8cba0;text-shadow:0 1px 3px #000;font-size:clamp(11px,3.8cqw,17px)}
 .vest.dimmed .vdoor.c>span{font-size:clamp(12px,4.4cqw,20px)}
 .vest.dimmed .vdoor small{display:block;margin-top:.5em;font-size:.72em;letter-spacing:.14em;color:#a89d78;font-weight:500}
-/* Shut doors on Hod and Netzach (ORDER 2026-1123-020): same overlay and type as Tiphareth's shut side doors, on a picture that stays bright. */
+/* Shut doors on Hod and Netzach: same overlay and type as Tiphareth's shut side doors, on a picture that stays bright. */
 .vdoor.shut{background:rgba(3,3,6,.82);pointer-events:none}
 .vdoor.shut>span{top:50%;transform:translate(-50%,-50%);margin:0;width:96%;color:#d8cba0;text-shadow:0 1px 3px #000;font-size:clamp(11px,3.8cqw,17px)}
 .vdoor.shut small{display:block;margin-top:.5em;font-size:.72em;letter-spacing:.14em;color:#a89d78;font-weight:500}
@@ -93,7 +93,7 @@ body.climb{margin:0;background:#07060a;color:#efe6cc;font-family:var(--book);tex
 .oath-slot h2,.gate h2{margin:0 0 8px;font-family:var(--stele);font-weight:700;font-size:12px;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
 .oath-slot p,.gate p{margin:0;overflow-wrap:anywhere}
 
-/* ORDER 2026-1123-034 item 1: links look like links, the way "Read the station on the Tree page" does. */
+/* links look like links, the way "Read the station on the Tree page" does. */
 .climb .room li a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 .climb :where(main p,main li)>a:where(:not([class])){color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 .climb .room p.src{font-size:16px;color:#c4b48a}
