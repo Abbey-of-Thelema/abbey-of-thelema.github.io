@@ -10,7 +10,8 @@
 2. A Library book named by a song decode, a film decode or a score sheet gets that page in its
    "Decodes that cite this book" list (made just above "More free books" where a book has none).
 
-A book counts as named only when the page's own text names it (see BOOKS below). Nothing is removed,
+A book counts as named only when the page's own text names it (see BOOKS below); on a score sheet
+the name must also be followed by a quotation or a place in the book, so a "Books opened" line does not count. Nothing is removed,
 no wording of a page is touched, and link text is the book's own name or the page's own heading.
 First written Dec 25, 2026; the two blocks themselves date from Dec 19, 2026.
 """
@@ -31,7 +32,7 @@ BOOKS = {
     'book-of-lies-1913': [r'Book of Lies'],
     'goetia-1904': [r'Goetia'],
     'rites-of-eleusis-1911': [r'Rites? of Eleusis', r'Rite of (?:Saturn|Jupiter|Mars|Sol|Venus|Mercury|Luna)\b'],
-    'the-pictorial-key-to-the-tarot': [r'Pictorial Key'],
+    'the-pictorial-key-to-the-tarot': [r'Pictorial Key', r"\bWaite(?:’s|'s)?,? (?:[XIV]+|0)\b"],
     'transcendental-magic': [r'Transcendental Magic', r'Dogme et Rituel'],
     'collected-works-ii-1906': [r'Sword of Song'],
     'liber-lxv-1909': [r'Liber LXV\b', r'Cordis Cincti'],
@@ -89,13 +90,35 @@ BOOKS = {
 }
 # A book that a page names only to say it was searched and gave nothing, or was not opened, is not cited there.
 NEG = re.compile(r"nothing|not opened|was opened|were opened|neither was|not consulted|would add|left out|"
-                 r"not checked|not read|unread|could not open|couldn.t open|no \w+ text|not in (?:our|the) Library", re.I)
+                 r"not checked|not read|unread|could not open|couldn.t open|no \w+ text|not in (?:our|the) (?:house )?[Ll]ibrary|"
+                 r"dropped|no (?:concrete |matching )?sentence|no match|too generic|\(cut\b|unverified", re.I)
+# In a score sheet's "Books opened: a, b, c" line the books are only listed, not quoted.
+LISTED = re.compile(r"[Bb]ooks? (?:opened|read|searched|consulted)|opened:|read whole|Prior sheets|sheets read|[Tt]exts? (?:opened|read)")
+# On a score sheet a book counts as cited only where a quotation or a place in the book follows its name.
+PLACE = re.compile(r"\bll?\.\s?\d|\b[Cc]h(?:\.|apter)\s?[\dIVXLC]|\b[Cc]ol(?:\.|umn)\b|\b[Rr]ow\b|\bpp?\.\s?\d|\b[Ss]ayings?\b|\bvv?\.\s?\d|"
+                   r"\bverse\b|\b[IVXLC]+[:.]\s?\d|\b\d+[:.]\d|\bPrinciple\b|\bnote\b|\bBook [IVX]+\b|\bAethyr\b|\bhexagram\b|"
+                   r"\bact \d|\bscene \d|\bSura\b|\[Q\d+\]")
+ABBR = re.compile(r"\b(Ch|ch|ll?|pp?|vv?|Col|col|No|Vol|St)\. ")
 
 
-def named(pat, t):
+def evidence(t, end):
+    """True where a quotation or a place in the book follows the book's name, in the same clause."""
+    tail = ABBR.sub(lambda m: m.group(1) + '.', t[end:end + 120])
+    tail = re.split(r'\. |;', tail, maxsplit=1)[0]
+    return bool(re.match(r"(?:’s|'s)?,?\s\d{1,3}\b", tail) or PLACE.search(tail[:48]) or re.search(r'["“]', tail[:32])
+                or re.match(r'[^:]{0,75}:\s*["“]', tail))
+
+
+def named(pat, t, strict=False):
     for m in re.finditer(pat, t):
-        if not NEG.search(t[max(0, m.start() - 60):m.end() + 140]):
-            return True
+        if NEG.search(t[max(0, m.start() - 60):m.end() + 140]):
+            continue
+        sentence = t[max(0, m.start() - 250):m.start()].rsplit('. ', 1)[-1]
+        if LISTED.search(sentence):
+            continue
+        if strict and not evidence(t, m.end()):
+            continue
+        return True
     return False
 
 
@@ -164,10 +187,11 @@ def main():
         if not FWD.match(u) or u in HOUSE_SKIP or '</main>' not in s:
             continue
         t = text_of(s)
-        found = [slug for slug, pats in BOOKS.items() if slug in names and any(named(p, t) for p in pats)]
+        strict = bool(re.search(r'-score-sheet/$', u) or u.startswith('/house/'))
+        found = [slug for slug, pats in BOOKS.items() if slug in names and any(named(p, t, strict) for p in pats)]
         for m in EQ.finditer(t):
             sl = eqslug.get((m.group(1), m.group(2)))
-            if NEG.search(t[max(0, m.start() - 60):m.end() + 140]):
+            if not named(re.escape(m.group(0)), t, strict):
                 continue
             if sl and sl not in found:
                 found.append(sl)
