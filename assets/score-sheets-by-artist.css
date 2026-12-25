@@ -1,0 +1,35 @@
+/* Score sheets by artist (Mother, Dec 25, 2026). Same colours, fonts and cards as the flat list on this page. */
+.dpage .bya[hidden],.dpage ul.sslist[hidden]{display:none!important}
+.dpage .bya{border-top:1px solid var(--gold);padding-top:12px}
+.dpage .bya-az{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.dpage .bya-az a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 8px;font-family:var(--stele);font-weight:800;font-size:17px;color:var(--gold);text-decoration:none;border:1px solid var(--rule);border-radius:10px;background:var(--leaf)}
+.dpage .bya-az a:hover,.dpage .bya-az a:focus-visible{background:var(--gold);color:#120a22}
+.dpage .bya-all{margin:0 0 12px}
+.dpage .bya-all button{min-height:44px;padding:0 16px;font-family:var(--caps);font-size:17px;letter-spacing:.03em;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:22px;cursor:pointer}
+.dpage details.bya-l{margin:0 0 10px;border:1px solid var(--rule);border-radius:14px;background:rgba(18,10,34,.55);scroll-margin-top:12px}
+.dpage details.bya-l>summary{display:flex;align-items:center;gap:12px;min-height:60px;padding:8px 14px;cursor:pointer;list-style:none}
+.dpage details.bya-l>summary::-webkit-details-marker{display:none}
+.dpage details.bya-l>summary b{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 6px;font-family:var(--stele);font-weight:800;font-size:22px;line-height:1;color:#120a22;background:var(--gold);border-radius:10px}
+.dpage .bya-names{flex:1;min-width:0;font-size:18px;line-height:1.35;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dpage .bya-n{flex:none;min-width:1.6em;text-align:right;font-size:16px;color:var(--soft)}
+.dpage details.bya-l>summary::after{content:"+";flex:none;width:18px;text-align:center;font-family:var(--stele);font-weight:800;font-size:22px;line-height:1;color:var(--gold)}
+.dpage details.bya-l[open]>summary::after{content:"\2212"}
+.dpage details.bya-l[open]>summary{border-bottom:1px solid var(--rule)}
+.dpage ul.bya-arts{list-style:none;margin:0;padding:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.dpage li.bya-a{min-width:0;padding:12px 14px;background:var(--leaf);border:1px solid var(--rule);border-left:4px solid var(--gold);border-radius:12px}
+.dpage li.bya-a h3{margin:0 0 10px;font-family:var(--caps);font-weight:400;font-size:21px;line-height:1.2;color:var(--gold)}
+.dpage li.bya-a h3 a{color:inherit;text-decoration:none}
+.dpage li.bya-a h3 a:hover{text-decoration:underline}
+.dpage ul.bya-songs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.dpage li.bya-s{display:flex;gap:12px;align-items:flex-start;min-width:0}
+.dpage .bya-cv{flex:none;width:72px;height:72px;border-radius:8px;border:1px solid var(--rule);overflow:hidden;background:radial-gradient(circle,#e2b84a 0 10%,#120a22 10.5% 14%,#2b1648 14.5% 30%,#1d0f36 30.5% 32%,#2b1648 32.5% 46%,#1d0f36 46.5% 48%,#2b1648 48.5% 64%,#07040d 64.5%)}
+.dpage .bya-cv.has{background:#07040d}
+.dpage .bya-cv img{display:block;width:100%;height:100%;object-fit:cover}
+.dpage .bya-b{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.dpage .bya-h{font-size:20px;line-height:1.25}
+.dpage .bya-t{font-family:var(--caps);font-size:20px;color:var(--ink);text-decoration:none}
+.dpage .bya-t:hover{text-decoration:underline}
+.dpage .bya-y{font-size:16px;color:var(--soft);white-space:nowrap}
+.dpage .bya-m{font-size:15px;line-height:1.35;color:var(--soft);letter-spacing:.02em}
+.dpage .bya-x{display:flex;flex-wrap:wrap;gap:0 16px;font-size:16px;line-height:1.3}
+.dpage .bya-x a{display:inline-flex;align-items:center;min-height:32px;color:var(--gold);text-decoration:underline;text-underline-offset:3px}

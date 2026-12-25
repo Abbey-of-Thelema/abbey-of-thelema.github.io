@@ -1,0 +1,64 @@
+Song covers for /score-sheets/. One square picture per song, 600 x 600, JPEG, under 80 KB.
+Name each file exactly as below and put it in this folder, then run: python3 tools/score-sheets/by_artist.py
+A line marked HERE already has its picture.
+
+the-5th-dimension-aquarius-let-the-sunshine-in.jpg	Aquarius/Let the Sunshine In	The 5th Dimension	needed
+adele-set-fire-to-the-rain.jpg	Set Fire to the Rain	Adele	needed
+alannah-myles-black-velvet.jpg	Black Velvet	Alannah Myles	needed
+the-beatles-eleanor-rigby.jpg	Eleanor Rigby	The Beatles	needed
+the-beatles-strawberry-fields-forever.jpg	Strawberry Fields Forever	The Beatles	needed
+belinda-carlisle-heaven-is-a-place-on-earth.jpg	Heaven Is a Place on Earth	Belinda Carlisle	needed
+blondie-call-me.jpg	Call Me	Blondie	needed
+blue-oyster-cult-dont-fear-the-reaper.jpg	(Don't Fear) The Reaper	Blue Öyster Cult	needed
+bob-dylan-knockin-on-heavens-door.jpg	Knockin' on Heaven's Door	Bob Dylan	needed
+bobby-lewis-tossin-and-turnin.jpg	Tossin' and Turnin'	Bobby Lewis	needed
+bonnie-tyler-total-eclipse-of-the-heart.jpg	Total Eclipse of the Heart	Bonnie Tyler	needed
+the-byrds-mr-tambourine-man.jpg	Mr. Tambourine Man	The Byrds	needed
+the-byrds-turn-turn-turn.jpg	Turn! Turn! Turn! (To Everything There Is a Season)	The Byrds	needed
+the-carpenters-close-to-you.jpg	(They Long to Be) Close to You	The Carpenters	needed
+coolio-gangstas-paradise.jpg	Gangsta's Paradise	Coolio featuring L.V.	needed
+creedence-clearwater-revival-bad-moon-rising.jpg	Bad Moon Rising	Creedence Clearwater Revival	needed
+cyndi-lauper-time-after-time.jpg	Time After Time	Cyndi Lauper	needed
+david-bowie-space-oddity.jpg	Space Oddity	David Bowie	needed
+depeche-mode-personal-jesus.jpg	Personal Jesus	Depeche Mode	needed
+don-mclean-american-pie.jpg	American Pie	Don McLean	needed
+eagles-hotel-california.jpg	Hotel California	Eagles	needed
+echo-and-the-bunnymen-the-killing-moon.jpg	The Killing Moon	Echo & the Bunnymen	needed
+eric-clapton-tears-in-heaven.jpg	Tears in Heaven	Eric Clapton	needed
+eurythmics-sweet-dreams.jpg	Sweet Dreams (Are Made of This)	Eurythmics	needed
+fleetwood-mac-rhiannon.jpg	Rhiannon	Fleetwood Mac	needed
+gary-wright-dream-weaver.jpg	Dream Weaver	Gary Wright	needed
+george-harrison-my-sweet-lord.jpg	My Sweet Lord	George Harrison	needed
+george-michael-faith.jpg	Faith	George Michael	needed
+jimi-hendrix-all-along-the-watchtower.jpg	All Along the Watchtower	The Jimi Hendrix Experience	needed
+joan-osborne-one-of-us.jpg	One of Us	Joan Osborne	needed
+journey-dont-stop-believin.jpg	Don't Stop Believin'	Journey	needed
+kansas-carry-on-wayward-son.jpg	Carry On Wayward Son	Kansas	needed
+linkin-park-up-from-the-bottom.jpg	Up From the Bottom	Linkin Park	needed
+madonna-like-a-prayer.jpg	Like a Prayer	Madonna	needed
+the-marcels-blue-moon.jpg	Blue Moon	The Marcels	needed
+marvin-gaye-i-heard-it-through-the-grapevine.jpg	I Heard It Through the Grapevine	Marvin Gaye	needed
+norman-greenbaum-spirit-in-the-sky.jpg	Spirit in the Sky	Norman Greenbaum	needed
+oasis-wonderwall.jpg	Wonderwall	Oasis	needed
+peter-gabriel-sledgehammer.jpg	Sledgehammer	Peter Gabriel	needed
+phil-collins-in-the-air-tonight.jpg	In the Air Tonight	Phil Collins	needed
+pink-floyd-another-brick-in-the-wall-part-ii.jpg	Another Brick in the Wall, Part II	Pink Floyd	needed
+pink-floyd-time.jpg	Time	Pink Floyd	needed
+the-police-every-breath-you-take.jpg	Every Breath You Take	The Police	needed
+prince-and-the-revolution-purple-rain.jpg	Purple Rain	Prince and the Revolution	needed
+procol-harum-a-whiter-shade-of-pale.jpg	A Whiter Shade of Pale	Procol Harum	needed
+queen-bohemian-rhapsody.jpg	Bohemian Rhapsody	Queen	needed
+r-e-m-losing-my-religion.jpg	Losing My Religion	R.E.M.	needed
+red-hot-chili-peppers-under-the-bridge.jpg	Under the Bridge	Red Hot Chili Peppers	needed
+rod-stewart-maggie-may.jpg	Maggie May	Rod Stewart	needed
+the-rolling-stones-paint-it-black.jpg	Paint It Black	The Rolling Stones	needed
+the-rolling-stones-sympathy-for-the-devil.jpg	Sympathy for the Devil	The Rolling Stones	needed
+shocking-blue-venus.jpg	Venus	Shocking Blue	needed
+simon-and-garfunkel-the-sound-of-silence.jpg	The Sound of Silence	Simon & Garfunkel	needed
+survivor-eye-of-the-tiger.jpg	Eye of the Tiger	Survivor	needed
+tlc-waterfalls.jpg	Waterfalls	TLC	needed
+toto-africa.jpg	Africa	Toto	needed
+the-waterboys-the-whole-of-the-moon.jpg	The Whole of the Moon	The Waterboys	needed
+the-weeknd-blinding-lights.jpg	Blinding Lights	The Weeknd	needed
+wilson-phillips-hold-on.jpg	Hold On	Wilson Phillips	needed
+zager-and-evans-in-the-year-2525.jpg	In the Year 2525 (Exordium & Terminus)	Zager & Evans	needed
