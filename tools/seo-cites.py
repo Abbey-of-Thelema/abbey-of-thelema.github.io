@@ -146,7 +146,7 @@ def text_of(s):
 
 def h1_of(s):
     m = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S)
-    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', m.group(1))).strip() if m else ''
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', m.group(1)))).strip() if m else ''
 
 
 def page_label(u, s):
