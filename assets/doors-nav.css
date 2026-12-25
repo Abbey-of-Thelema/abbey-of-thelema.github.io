@@ -1,0 +1,57 @@
+/* The seven doors on every page (Mother, Dec 25, 2026). The front page's tarot directory, small.
+   Linked from the body beside each block, so no page head is touched. Colours and fonts are the site's own. */
+.dnav{font-family:"Straight Quote",Georgia,"Times New Roman",serif;font-style:normal;line-height:1.35;text-align:left}
+.dnav *,.dnav *::before,.dnav *::after{box-sizing:border-box}
+.dnav ol{list-style:none;margin:0;padding:0}
+.dnav .dn-seven{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.dnav .dn-seven li{margin:0;padding:0;min-width:0}
+.dnav .dn-seven a{display:flex;align-items:center;gap:12px;min-height:76px;padding:8px 12px 8px 8px;text-decoration:none;border:1px solid;border-radius:10px}
+.dnav .dn-seven img{flex:none;display:block;width:40px;height:68px;max-width:none;object-fit:cover;border:1px solid}
+.dnav .dn-tx{display:flex;flex-direction:column;min-width:0}
+.dnav .dn-seven .t{font-size:15px;letter-spacing:.02em}
+.dnav .dn-seven b{font-family:"Cinzel","Times New Roman",serif;font-weight:800;font-size:19px;line-height:1.2;letter-spacing:.03em}
+.dnav .dn-seven .d{font-size:16px;line-height:1.3}
+.dnav .dn-here{align-self:flex-start;margin-top:4px;padding:1px 9px;font-size:14px;letter-spacing:.04em;border-radius:10px}
+.dnav .dn-more{margin:14px 0 0;max-width:none;font-size:17px;line-height:1.3;display:flex;flex-wrap:wrap;gap:0 18px;align-items:center}
+.dnav .dn-more a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px}
+@media (min-width:600px){.dnav .dn-seven{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){
+ .dnav .dn-seven{grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
+ .dnav .dn-seven a{flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;height:100%;padding:12px 8px;gap:8px}
+ .dnav .dn-seven img{width:66px;height:112px}
+ .dnav .dn-tx{align-items:center}
+ .dnav .dn-here{align-self:center}
+ .dnav .dn-seven b{font-size:17px}
+ .dnav .dn-seven .d{font-size:15px}
+}
+/* top: cream, like the room bar it sits under */
+details.dnav-top{display:block;margin:0;background:#e7e1d1;color:#1b1a17;border-bottom:1px solid #b9b19c}
+details.dnav-top>summary{display:flex;align-items:center;justify-content:center;gap:12px;min-height:50px;margin:0;padding:6px 14px;cursor:pointer;list-style:none;font-family:"Straight Quote","IM Fell English SC","IM Fell English",Georgia,serif;font-weight:400;font-size:18px;letter-spacing:.04em;text-transform:none;color:#1b1a17}
+details.dnav-top>summary::-webkit-details-marker{display:none}
+details.dnav-top>summary .dn-fan{display:block;flex:none;width:158px;height:34px;max-width:none}
+details.dnav-top>summary::after{content:"";flex:none;width:10px;height:10px;margin-top:-5px;border-right:2px solid #4b2a7d;border-bottom:2px solid #4b2a7d;transform:rotate(45deg)}
+details.dnav-top[open]>summary::after{margin-top:5px;transform:rotate(-135deg)}
+details.dnav-top>summary:focus-visible{outline:3px solid #4b2a7d;outline-offset:-3px}
+details.dnav-top .dn-in{display:block;max-width:1120px;margin:0 auto;padding:4px 14px 16px}
+details.dnav-top .dn-seven a{color:#1b1a17;background:#f1ecdf;border-color:#b9b19c}
+details.dnav-top .dn-seven a:hover{border-color:#4b2a7d}
+details.dnav-top .dn-seven img{border-color:#1b1a17}
+details.dnav-top .dn-seven .t,details.dnav-top .dn-seven .d{color:#4f4a40}
+details.dnav-top .dn-seven a[aria-current]{border-color:#4b2a7d;box-shadow:inset 0 0 0 2px #4b2a7d}
+details.dnav-top .dn-here{background:#4b2a7d;color:#fff}
+details.dnav-top .dn-more{color:#4f4a40}
+details.dnav-top .dn-more a{color:#4b2a7d}
+@media (max-width:359px){details.dnav-top>summary .dn-fan{width:112px;height:24px}}
+/* foot: the night sky, like the page */
+nav.dnav-foot{display:block;margin:44px 0 0;padding:26px 0 30px;border-top:1px solid rgba(226,184,74,.35);color:#f1ecdf;background:#07040d}
+nav.dnav-foot .dn-in{display:block;max-width:1120px;margin:0 auto;padding:0 22px}
+nav.dnav-foot h2{margin:0 0 4px;font-family:"Cinzel","Times New Roman",serif;font-weight:800;font-size:clamp(22px,5.4vw,28px);line-height:1.2;letter-spacing:.06em;text-transform:none;color:#e2b84a}
+nav.dnav-foot .dn-lede{margin:0 0 16px;max-width:none;font-size:18px;color:#cfc7b0}
+nav.dnav-foot .dn-seven a{color:#f1ecdf;background:#120a22;border-color:rgba(226,184,74,.35)}
+nav.dnav-foot .dn-seven a:hover{border-color:#e2b84a}
+nav.dnav-foot .dn-seven img{border-color:rgba(226,184,74,.6)}
+nav.dnav-foot .dn-seven .t,nav.dnav-foot .dn-seven .d{color:#cfc7b0}
+nav.dnav-foot .dn-seven a[aria-current]{border-color:#e2b84a;box-shadow:inset 0 0 0 1px #e2b84a}
+nav.dnav-foot .dn-here{background:#e2b84a;color:#120a22}
+nav.dnav-foot .dn-more{color:#cfc7b0}
+nav.dnav-foot .dn-more a{color:#e2b84a}
