@@ -12,6 +12,7 @@ What it adds, and only inside <head>:
   - the site icon links
   - structured data (JSON-LD) on pages that had none, built from the page's own title,
     description and breadcrumb line
+  - breadcrumb data on pages that show a breadcrumb line but had none in their data
 
 It never touches <body>, never removes a line, and skips pages that only redirect,
 the 404 page and the design board (which is marked noindex).
@@ -177,6 +178,12 @@ def patch(rel):
         ld = structured(s, h, url, title, desc)
         new_h = new_h.rstrip('\n') + '\n' + '\n'.join(ld) + '\n'
         notes.append('structured data')
+    elif '"BreadcrumbList"' not in s and title and '%s%s"' % (S, url) in (re.search(r'<link rel="canonical"[^>]*>', new_h) or [''])[0]:
+        # a page that shows a breadcrumb line but had no breadcrumb data: build it from that line
+        b = crumbs(s, url, short_title(title))
+        if b:
+            new_h = new_h.rstrip('\n') + '\n<script type="application/ld+json">' + json.dumps(b, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
+            notes.append('breadcrumb data')
     if not notes:
         return []
     if not CHECK:
