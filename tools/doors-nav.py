@@ -19,7 +19,7 @@ import glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOP = ('<!-- doors-nav:top -->', '<!-- /doors-nav:top -->')
 FOOT = ('<!-- doors-nav:foot -->', '<!-- /doors-nav:foot -->')
-CSS = '<link rel="stylesheet" href="/assets/doors-nav.css">'
+CSS = '<link rel="stylesheet" href="/assets/doors-nav.css?v=2">'
 SKIP = {'index.html', 'climb/index.html', 'climb/chesed/index.html', 'climb/geburah/index.html',
         'book/ziusudra/index.html'}
 SKIP_DIRS = ('design-board/',)
