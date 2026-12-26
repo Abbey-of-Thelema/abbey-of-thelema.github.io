@@ -34,7 +34,8 @@ DOORS = [  # key, card file, numeral and card, label, one line, address (the fro
     ('antichrist', '20-judgement', 'XX, Judgement', 'Antichrist', 'His accounts, best posts and best videos', '/antichrist/'),
 ]
 MORE = [('Start here', '/start/'), ('Search', '/search/'), ('The Tree', '/tree/'), ('Journals', '/house/journals/'),
-        ('The Book', '/book/ziusudra/'), ('Films', '/films/'), ('About the Abbey', '/about/'), ('The front door', '/')]
+        ('The Book', '/book/ziusudra/'), ('Films', '/films/'), ('The workshop', '/workshop/'), ('About the Abbey', '/about/'),
+        ('The front door', '/')]
 HOUSE_OWN = {'journals', 'now', 'conquest', 'war', 'famine', 'death', 'editor', 'corrections', 'debate-hall', 'waiting-list'}
 
 
@@ -49,7 +50,7 @@ def where(rel):
     if p.startswith('/journals/'):
         return 'house'
     for key, pre in (('decodes', ('/decodes/', '/songs/', '/films/')), ('library', ('/library/',)),
-                     ('climb', ('/climb/', '/tree/')), ('videos', ('/videos/', '/tiktok/')), ('antichrist', ('/antichrist/',))):
+                     ('climb', ('/climb/', '/tree/')), ('videos', ('/videos/', '/tiktok/', '/workshop/')), ('antichrist', ('/antichrist/',))):
         if p.startswith(pre):
             return key
     return ''

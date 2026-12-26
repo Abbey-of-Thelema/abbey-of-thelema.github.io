@@ -1,0 +1,758 @@
+{
+ "about": "The workshop list. Read by tools/workshop.py, which writes /workshop/index.html. Times are US Central.",
+ "repo": "Abbey-of-Thelema/abbey-of-thelema.github.io",
+ "tag_pattern": "workshop-YYYY-MM",
+ "days": [
+  {
+   "date": "2026-12-15",
+   "summary": "Twenty-Two Sigils, Video 2, and The Alphabet Was Always a Knife with a second ending.",
+   "items": [
+    {
+     "time": "06:59",
+     "title": "Twenty-Two Sigils, Video 2",
+     "note": "Full master.",
+     "kind": "full",
+     "state": "wait",
+     "file": "twenty-two-sigils-video-2.mp4",
+     "mib": 322.4,
+     "asset": "2026-12-15_0659_twenty-two-sigils-video-2.mp4"
+    },
+    {
+     "time": "15:19",
+     "title": "The Alphabet Was Always a Knife",
+     "note": "Full master.",
+     "kind": "full",
+     "state": "wait",
+     "file": "the-alphabet-was-always-a-knife.mp4",
+     "mib": 673.2,
+     "seconds": 330,
+     "asset": "2026-12-15_1519_the-alphabet-was-always-a-knife.mp4"
+    },
+    {
+     "time": "17:02",
+     "title": "The Alphabet Was Always a Knife, new ending",
+     "note": "Full master with a second ending.",
+     "kind": "full",
+     "state": "wait",
+     "file": "the-alphabet-was-always-a-knife-new-ending.mp4",
+     "mib": 586.8,
+     "asset": "2026-12-15_1702_the-alphabet-was-always-a-knife-new-ending.mp4"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "summary": "Twenty-Two Doors, final cut.",
+   "items": [
+    {
+     "time": "07:41",
+     "title": "Twenty-Two Doors, final",
+     "note": "Final cut, full quality.",
+     "kind": "full",
+     "state": "wait",
+     "file": "twenty-two-doors-final.mp4",
+     "mib": 417.7,
+     "seconds": 321,
+     "asset": "2026-12-16_0741_twenty-two-doors-final.mp4"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "summary": "Talk to the Stars, a music video, in two masters.",
+   "items": [
+    {
+     "time": "15:34",
+     "title": "Talk to the Stars, music video",
+     "note": "First master.",
+     "kind": "full",
+     "state": "wait",
+     "file": "talk-to-the-stars-master.mp4",
+     "mib": 184.7,
+     "asset": "2026-12-19_1534_talk-to-the-stars-master.mp4"
+    },
+    {
+     "time": "16:25",
+     "title": "Talk to the Stars, music video, version 2",
+     "note": "Second master.",
+     "kind": "full",
+     "state": "wait",
+     "file": "talk-to-the-stars-master-v2.mp4",
+     "mib": 476.6,
+     "asset": "2026-12-19_1625_talk-to-the-stars-master-v2.mp4"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "summary": "The first long cuts of the Path 32 video, Saturn’s Gate: the 267-song cut, a blended cut and a 7-minute cut.",
+   "items": [
+    {
+     "time": "09:22",
+     "title": "Path 32, Saturn’s Gate: the 267-song cut",
+     "note": "Every song on the list, 22 minutes.",
+     "kind": "full",
+     "state": "wait",
+     "file": "gate32-path32-part25-267songs.mp4",
+     "mib": 329.7,
+     "seconds": 1340,
+     "asset": "2026-12-22_0922_gate32-path32-part25-267songs.mp4",
+     "still": "2026-12-22_0922_gate32-path32-part25-267songs.jpg"
+    },
+    {
+     "time": "16:12",
+     "title": "Path 32: the shorter cut, sped up",
+     "note": "Small checking copy. The full file was not sent to the room.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "part2-125x-proxy-under9mb.mp4",
+     "mib": 7.7,
+     "bytes": 8064038,
+     "seconds": 221,
+     "still": "2026-12-22_1612_part2-125x-proxy-under9mb.jpg"
+    },
+    {
+     "time": "16:13",
+     "title": "Path 32: the 267-song cut, small copy",
+     "note": "Small checking copy of the 9:22 AM master.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "part25-267songs-proxy-under9mb.mp4",
+     "mib": 7.4,
+     "bytes": 7728366,
+     "seconds": 1340,
+     "still": "2026-12-22_1613_part25-267songs-proxy-under9mb.jpg"
+    },
+    {
+     "time": "17:19",
+     "title": "Path 32, Saturn’s Gate: blended cut, 54 songs",
+     "note": "The shorter cut with the best of the 267-song cut added.",
+     "kind": "full",
+     "state": "wait",
+     "file": "gate32-path32-blended-master.mp4",
+     "mib": 178.5,
+     "seconds": 549,
+     "asset": "2026-12-22_1719_gate32-path32-blended-master.mp4"
+    },
+    {
+     "time": "19:46",
+     "title": "Path 32, Saturn’s Gate: 7-minute cut, 37 songs",
+     "note": "The tightest of the day’s three cuts.",
+     "kind": "full",
+     "state": "wait",
+     "file": "gate32-path32-final-master.mp4",
+     "mib": 127.6,
+     "seconds": 425,
+     "asset": "2026-12-22_1946_gate32-path32-final-master.mp4"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "summary": "Three tries at the opening of the Path 32 video.",
+   "items": [
+    {
+     "time": "13:39",
+     "title": "Path 32 opening, first try",
+     "note": "Antichrist turned this opening down. Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "seg_01_opening_30s_proxy.mp4",
+     "mib": 3.8,
+     "bytes": 4000774,
+     "seconds": 33,
+     "still": "2026-12-23_1339_seg_01_opening_30s_proxy.jpg"
+    },
+    {
+     "time": "18:02",
+     "title": "Path 32 opening, sixth version",
+     "note": "Small checking copy, the one Antichrist watched.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-opening-v6-slack.mp4",
+     "mib": 6.5,
+     "bytes": 6814494,
+     "seconds": 148,
+     "still": "2026-12-23_1802_path32-opening-v6-slack.jpg"
+    },
+    {
+     "time": "20:17",
+     "title": "Path 32 opening, seventh version",
+     "note": "Small checking copy, a minute shorter.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-opening-v7-slack.mp4",
+     "mib": 4.3,
+     "bytes": 4490474,
+     "seconds": 87,
+     "still": "2026-12-23_2017_path32-opening-v7-slack.jpg"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "summary": "Part 1.1 finished. Part 1.2, The Box, built in five sections and joined into a 21-minute master. Late that night, first passes of Parts 1.3 to 1.7.",
+   "items": [
+    {
+     "time": "07:38",
+     "title": "Part 1.1: the first 90 seconds",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.1-first-90s-slack.mp4",
+     "mib": 6.3,
+     "bytes": 6569604,
+     "seconds": 89,
+     "still": "2026-12-24_0738_path32-1.1-first-90s-slack.jpg"
+    },
+    {
+     "time": "07:48",
+     "title": "Part 1.1: whole part, first version",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.1-whole-slack.mp4",
+     "mib": 7.8,
+     "bytes": 8178830,
+     "seconds": 504,
+     "still": "2026-12-24_0748_path32-1.1-whole-slack.jpg"
+    },
+    {
+     "time": "08:21",
+     "title": "Part 1.1: third version",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.1-v3-slack.mp4",
+     "mib": 7.6,
+     "bytes": 7959566,
+     "seconds": 553,
+     "still": "2026-12-24_0821_path32-1.1-v3-slack.jpg"
+    },
+    {
+     "time": "10:22",
+     "title": "Part 1.1: final, with the lead-in to The Box",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.1-final-slack.mp4",
+     "mib": 7.6,
+     "bytes": 7970295,
+     "seconds": 557,
+     "still": "2026-12-24_1022_path32-1.1-final-slack.jpg"
+    },
+    {
+     "time": "10:46",
+     "title": "Part 1.1: final, last card fixed",
+     "note": "Small checking copy. The full master of Part 1.1 was not sent to the room.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.1-final-slack.mp4",
+     "mib": 7.6,
+     "bytes": 7973361,
+     "seconds": 557,
+     "still": "2026-12-24_1046_path32-1.1-final-slack.jpg"
+    },
+    {
+     "time": "11:03",
+     "title": "Part 1.2, section 2: Another Brick in the Wall",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "sec2-another-brick-slack.mp4",
+     "mib": 7.1,
+     "bytes": 7484039,
+     "seconds": 170,
+     "still": "2026-12-24_1103_sec2-another-brick-slack.jpg"
+    },
+    {
+     "time": "12:22",
+     "title": "Part 1.2, section 1: Four Walls and Saturn",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "sec1-four-walls-slack.mp4",
+     "mib": 6.8,
+     "bytes": 7178460,
+     "seconds": 259,
+     "still": "2026-12-24_1222_sec1-four-walls-slack.jpg"
+    },
+    {
+     "time": "12:22",
+     "title": "Part 1.2, section 2: Another Brick in the Wall, polished",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "sec2-another-brick-056-slack.mp4",
+     "mib": 6.9,
+     "bytes": 7231025,
+     "seconds": 170,
+     "still": "2026-12-24_1222_sec2-another-brick-056-slack.jpg"
+    },
+    {
+     "time": "13:23",
+     "title": "Part 1.2, opening hook and recap of Part 1.1",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "hook-050-slack.mp4",
+     "mib": 6.2,
+     "bytes": 6519633,
+     "seconds": 22,
+     "still": "2026-12-24_1323_hook-050-slack.jpg"
+    },
+    {
+     "time": "13:24",
+     "title": "Part 1.2, section 4: Who Built It, the walls come down",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "sec4-who-built-it-slack.mp4",
+     "mib": 7.7,
+     "bytes": 8055808,
+     "seconds": 522,
+     "still": "2026-12-24_1324_sec4-who-built-it-slack.jpg"
+    },
+    {
+     "time": "13:26",
+     "title": "Part 1.2, section 3: Locked Up",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "sec3-locked-up-slack.mp4",
+     "mib": 6.9,
+     "bytes": 7276080,
+     "seconds": 313,
+     "still": "2026-12-24_1326_sec3-locked-up-slack.jpg"
+    },
+    {
+     "time": "13:40",
+     "title": "Path 32, Part 1.2: The Box",
+     "note": "Full master, all five sections joined.",
+     "kind": "full",
+     "state": "wait",
+     "file": "path32-1.2-final.mp4",
+     "mib": 739.9,
+     "seconds": 1286,
+     "asset": "2026-12-24_1340_path32-1.2-final.mp4",
+     "still": "2026-12-24_1340_path32-1.2-final.jpg"
+    },
+    {
+     "time": "15:46",
+     "title": "Path 32, Part 1.2: The Box, second sound mix",
+     "note": "Same picture. The long music beds are swapped for the Twenty-Two Sigils tracks.",
+     "kind": "full",
+     "state": "wait",
+     "file": "path32-1.2-tiktok-clean.mp4",
+     "mib": 739.7,
+     "seconds": 1286,
+     "asset": "2026-12-24_1546_path32-1.2-tiktok-clean.mp4",
+     "still": "2026-12-24_1546_path32-1.2-tiktok-clean.jpg"
+    },
+    {
+     "time": "20:37",
+     "title": "Path 32, Part 1.3: The Door, first pass",
+     "note": "The house’s first pass, made overnight. Rebuilt the next day.",
+     "kind": "full",
+     "state": "check",
+     "file": "path32-1.3-final.mp4",
+     "mib": 185.7,
+     "asset": "2026-12-24_2037_path32-1.3-final.mp4",
+     "still": "2026-12-24_2037_path32-1.3-final.jpg"
+    },
+    {
+     "time": "20:43",
+     "title": "Path 32, Part 1.4: The Ring, first pass",
+     "note": "The house’s first pass, made overnight.",
+     "kind": "full",
+     "state": "check",
+     "file": "path32-1.4-final.mp4",
+     "mib": 82.3,
+     "asset": "2026-12-24_2043_path32-1.4-final.mp4"
+    },
+    {
+     "time": "21:16",
+     "title": "Path 32, Part 1.5: The World, first pass",
+     "note": "The house’s first pass, made overnight.",
+     "kind": "full",
+     "state": "check",
+     "file": "path32-1.5-final.mp4",
+     "mib": 281.3,
+     "asset": "2026-12-24_2116_path32-1.5-final.mp4"
+    },
+    {
+     "time": "21:19",
+     "title": "Path 32, Part 1.7: Binah, Saturn full circle, first pass",
+     "note": "The house’s first pass, made overnight.",
+     "kind": "full",
+     "state": "check",
+     "file": "path32-1.7-final.mp4",
+     "mib": 151.1,
+     "asset": "2026-12-24_2119_path32-1.7-final.mp4"
+    },
+    {
+     "time": "21:22",
+     "title": "Path 32, Part 1.6: The End, first pass",
+     "note": "The house’s first pass, made overnight.",
+     "kind": "full",
+     "state": "check",
+     "file": "path32-1.6-final.mp4",
+     "mib": 266.6,
+     "asset": "2026-12-24_2122_path32-1.6-final.mp4"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "summary": "Part 1.3, The Door, built again piece by piece: openers, six chapters and their fixes, then the joined master and its second version.",
+   "items": [
+    {
+     "time": "09:26",
+     "title": "Part 1.3, first pass: checking copy, first half",
+     "note": "Small checking copy of the overnight first pass.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-check-part1.mp4",
+     "mib": 7.6,
+     "bytes": 7972030,
+     "seconds": 241,
+     "still": "2026-12-25_0926_path32-1.3-check-part1.jpg"
+    },
+    {
+     "time": "09:26",
+     "title": "Part 1.3, first pass: checking copy, second half",
+     "note": "Small checking copy of the overnight first pass.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-check-part2.mp4",
+     "mib": 8.0,
+     "bytes": 8382472,
+     "seconds": 277,
+     "still": "2026-12-25_0926_path32-1.3-check-part2.jpg"
+    },
+    {
+     "time": "09:51",
+     "title": "Part 1.3: the 12-second opener",
+     "note": "The opener that won. Full quality.",
+     "kind": "full",
+     "state": "wait",
+     "file": "path32-1.3-hook-c-10s-v2.mp4",
+     "mib": 7.4,
+     "bytes": 7811393,
+     "seconds": 12,
+     "asset": "2026-12-25_0951_path32-1.3-hook-c-10s-v2.mp4",
+     "still": "2026-12-25_0951_path32-1.3-hook-c-10s-v2.jpg"
+    },
+    {
+     "time": "09:51",
+     "title": "Part 1.3: first 90 seconds, opener A",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-90s-hook-a-check.mp4",
+     "mib": 7.2,
+     "bytes": 7599967,
+     "seconds": 90,
+     "still": "2026-12-25_0951_path32-1.3-90s-hook-a-check.jpg"
+    },
+    {
+     "time": "09:51",
+     "title": "Part 1.3: first 90 seconds, opener C",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-90s-hook-c-check.mp4",
+     "mib": 7.3,
+     "bytes": 7604773,
+     "seconds": 90,
+     "still": "2026-12-25_0951_path32-1.3-90s-hook-c-check.jpg"
+    },
+    {
+     "time": "09:51",
+     "title": "Part 1.3: first 90 seconds, proof",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-90s-proof-check.mp4",
+     "mib": 7.2,
+     "bytes": 7562266,
+     "seconds": 96,
+     "still": "2026-12-25_0951_path32-1.3-90s-proof-check.jpg"
+    },
+    {
+     "time": "12:09",
+     "title": "Part 1.3: the 12-song opener",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-hook-order023-12songs-check.mp4",
+     "mib": 6.7,
+     "bytes": 7073977,
+     "seconds": 36,
+     "still": "2026-12-25_1209_path32-1.3-hook-order023-12songs-check.jpg"
+    },
+    {
+     "time": "12:49",
+     "title": "Part 1.3: the opening",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-opening-b1-19-check.mp4",
+     "mib": 7.3,
+     "bytes": 7619296,
+     "seconds": 161,
+     "still": "2026-12-25_1249_path32-1.3-opening-b1-19-check.jpg"
+    },
+    {
+     "time": "13:28",
+     "title": "Part 1.3, chapter 1: Knock",
+     "note": "This small copy arrived broken and will not open. The house sent a clean one at 2:45 PM.",
+     "kind": "copy",
+     "state": "broken",
+     "file": "ch1-knock-check.mp4",
+     "mib": 7.3,
+     "bytes": 7602224
+    },
+    {
+     "time": "13:39",
+     "title": "Part 1.3, chapter 5: The Turn",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "ch5-the-turn-check.mp4",
+     "mib": 7.4,
+     "bytes": 7730336,
+     "seconds": 307,
+     "still": "2026-12-25_1339_ch5-the-turn-check.jpg"
+    },
+    {
+     "time": "13:47",
+     "title": "Part 1.3, chapter 6: Through It",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "ch6-through-it-check.mp4",
+     "mib": 6.6,
+     "bytes": 6886454,
+     "seconds": 236,
+     "still": "2026-12-25_1347_ch6-through-it-check.jpg"
+    },
+    {
+     "time": "13:57",
+     "title": "Part 1.3, chapter 2: Who Has the Key",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "ch2-the-key-check.mp4",
+     "mib": 7.9,
+     "bytes": 8332814,
+     "seconds": 431,
+     "still": "2026-12-25_1357_ch2-the-key-check.jpg"
+    },
+    {
+     "time": "13:57",
+     "title": "Part 1.3, chapter 3: The Dark Room",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "ch3-dark-room-check.mp4",
+     "mib": 8.0,
+     "bytes": 8397824,
+     "seconds": 323,
+     "still": "2026-12-25_1357_ch3-dark-room-check.jpg"
+    },
+    {
+     "time": "14:07",
+     "title": "Part 1.3, chapter 4: The Word",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "ch4-the-word-check.mp4",
+     "mib": 7.8,
+     "bytes": 8172359,
+     "seconds": 348,
+     "still": "2026-12-25_1407_ch4-the-word-check.jpg"
+    },
+    {
+     "time": "14:13",
+     "title": "Part 1.3, chapter 5: The Turn, version 2",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "ch5-the-turn-v2-check.mp4",
+     "mib": 7.3,
+     "bytes": 7605898,
+     "seconds": 306,
+     "still": "2026-12-25_1413_ch5-the-turn-v2-check.jpg"
+    },
+    {
+     "time": "14:31",
+     "title": "Part 1.3, chapter 2: Who Has the Key, version 2",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "ch2-the-key-v2-check.mp4",
+     "mib": 7.8,
+     "bytes": 8191247,
+     "seconds": 424,
+     "still": "2026-12-25_1431_ch2-the-key-v2-check.jpg"
+    },
+    {
+     "time": "14:33",
+     "title": "Part 1.3, chapter 3: The Dark Room, version 3",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "ch3-dark-room-v3-check.mp4",
+     "mib": 7.8,
+     "bytes": 8168080,
+     "seconds": 314,
+     "still": "2026-12-25_1433_ch3-dark-room-v3-check.jpg"
+    },
+    {
+     "time": "14:40",
+     "title": "Part 1.3, chapter 6: Through It, version 2",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "ch6-through-it-v2-check.mp4",
+     "mib": 6.4,
+     "bytes": 6733814,
+     "seconds": 227,
+     "still": "2026-12-25_1440_ch6-through-it-v2-check.jpg"
+    },
+    {
+     "time": "14:45",
+     "title": "Part 1.3, chapter 1: Knock, clean copy",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "ch1-knock-v2-check.mp4",
+     "mib": 8.1,
+     "bytes": 8469047,
+     "seconds": 175,
+     "still": "2026-12-25_1445_ch1-knock-v2-check.jpg"
+    },
+    {
+     "time": "14:57",
+     "title": "Part 1.3, chapter 4: The Word, version 3",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "ch4-the-word-v3-check.mp4",
+     "mib": 7.8,
+     "bytes": 8134140,
+     "seconds": 342,
+     "still": "2026-12-25_1457_ch4-the-word-v3-check.jpg"
+    },
+    {
+     "time": "15:09",
+     "title": "Part 1.3: the opening, version 2",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-opening-b1-19-v2-check.mp4",
+     "mib": 7.0,
+     "bytes": 7335067,
+     "seconds": 161,
+     "still": "2026-12-25_1509_path32-1.3-opening-b1-19-v2-check.jpg"
+    },
+    {
+     "time": "15:23",
+     "title": "Path 32, Part 1.3: The Door, first joined master",
+     "note": "Held. This cut carries one picture Antichrist ruled out. Version 2 replaces it.",
+     "kind": "full",
+     "state": "held",
+     "file": "path32-1.3-the-door-master-1080p.mp4",
+     "mib": 901.6,
+     "seconds": 1950,
+     "asset": "2026-12-25_1523_path32-1.3-the-door-master-1080p.mp4"
+    },
+    {
+     "time": "15:28",
+     "title": "Part 1.3, first joined master: checking copy 1 of 4",
+     "note": "Small checking copy of the held cut.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-master-check-part1of4.mp4",
+     "mib": 7.9,
+     "bytes": 8275166,
+     "seconds": 488,
+     "still": "2026-12-25_1528_path32-1.3-master-check-part1of4.jpg"
+    },
+    {
+     "time": "15:28",
+     "title": "Part 1.3, first joined master: checking copy 2 of 4",
+     "note": "Small checking copy of the held cut.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-master-check-part2of4.mp4",
+     "mib": 7.9,
+     "bytes": 8253863,
+     "seconds": 488,
+     "still": "2026-12-25_1528_path32-1.3-master-check-part2of4.jpg"
+    },
+    {
+     "time": "15:28",
+     "title": "Part 1.3, first joined master: checking copy 3 of 4",
+     "note": "Small checking copy of the held cut.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-master-check-part3of4.mp4",
+     "mib": 7.9,
+     "bytes": 8239103,
+     "seconds": 488,
+     "still": "2026-12-25_1528_path32-1.3-master-check-part3of4.jpg"
+    },
+    {
+     "time": "15:28",
+     "title": "Part 1.3, first joined master: checking copy 4 of 4",
+     "note": "Small checking copy of the held cut.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-master-check-part4of4.mp4",
+     "mib": 7.8,
+     "bytes": 8227315,
+     "seconds": 488,
+     "still": "2026-12-25_1528_path32-1.3-master-check-part4of4.jpg"
+    },
+    {
+     "time": "18:13",
+     "title": "Part 1.3, version 2: checking copy 1 of 4",
+     "note": "Small checking copy.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-master-v2-check-part1of4.mp4",
+     "mib": 7.9,
+     "bytes": 8277907,
+     "seconds": 488,
+     "still": "2026-12-25_1813_path32-1.3-master-v2-check-part1of4.jpg"
+    },
+    {
+     "time": "18:13",
+     "title": "Part 1.3, version 2: checking copy 3 of 4",
+     "note": "Small checking copy. Copies 2 and 4 were not sent to the room.",
+     "kind": "copy",
+     "state": "copy",
+     "file": "path32-1.3-master-v2-check-part3of4.mp4",
+     "mib": 7.9,
+     "bytes": 8238115,
+     "seconds": 488,
+     "still": "2026-12-25_1813_path32-1.3-master-v2-check-part3of4.jpg"
+    },
+    {
+     "time": "18:18",
+     "title": "Path 32, Part 1.3: The Door, version 2",
+     "note": "The finished cut of Part 1.3. Full master.",
+     "kind": "full",
+     "state": "wait",
+     "file": "path32-1.3-the-door-master-v2-1080p.mp4",
+     "mib": 901.7,
+     "seconds": 1951,
+     "asset": "2026-12-25_1818_path32-1.3-the-door-master-v2-1080p.mp4",
+     "still": "2026-12-25_1818_path32-1.3-the-door-master-v2-1080p.jpg"
+    }
+   ]
+  }
+ ]
+}
