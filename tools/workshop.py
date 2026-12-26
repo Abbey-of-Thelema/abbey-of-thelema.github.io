@@ -47,10 +47,7 @@ CSS = """
 .ws-day .ws-sum{margin:0 0 4px}
 .ws-list{list-style:none;margin:14px 0 0;padding:0}
 .ws-it{display:grid;grid-template-columns:132px 1fr;gap:14px;padding:14px 0;border-top:1px solid rgba(226,184,74,.28)}
-.ws-it.full{grid-template-columns:1fr}
 .ws-pic img,.ws-pic .ws-none{display:block;width:132px;height:74px;border-radius:6px;object-fit:cover;background:#140a24}
-.ws-it.full .ws-pic img{width:100%;max-width:560px;height:auto;aspect-ratio:16/9}
-.ws-it.full .ws-pic .ws-none{display:none}
 .ws-tx p{margin:0}
 .ws-t{font-size:var(--fs-body);line-height:1.35}
 .ws-time{display:inline-block;min-width:4.6em;font-size:var(--fs-small);opacity:.8}
@@ -59,7 +56,7 @@ CSS = """
 .ws-s{font-size:var(--fs-small);margin-top:6px!important;padding:6px 10px;border-left:3px solid var(--gold);background:rgba(226,184,74,.08)}
 .ws-s.held{border-left-color:#c2371f;background:rgba(194,55,31,.10)}
 .ws-tag{display:inline-block;font-size:var(--fs-label);letter-spacing:.08em;text-transform:uppercase;border:1px solid currentColor;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:middle;opacity:.85}
-.ws-play{margin-top:8px}
+.ws-play{grid-column:1/-1}
 .ws-play video{display:block;width:100%;max-width:720px;height:auto;aspect-ratio:16/9;background:#000;border-radius:8px}
 .ws-play p{margin:6px 0 0;font-size:var(--fs-small)}
 @media(max-width:520px){.ws-it{grid-template-columns:96px 1fr;gap:10px}.ws-pic img,.ws-pic .ws-none{width:96px;height:54px}}
@@ -71,14 +68,13 @@ JS = r"""
   var els=document.querySelectorAll('[data-asset]');
   for(var i=0;i<els.length;i++){var a=els[i].getAttribute('data-asset');want[a]=els[i];tags['workshop-'+a.slice(0,7)]=1;}
   function show(e,url){
-    var li=e.parentNode,still=li.parentNode.querySelector('.ws-pic img'),mb=e.getAttribute('data-mib');
+    var tx=e.parentNode,li=tx.parentNode,mb=e.getAttribute('data-mib');
     var d=document.createElement('div');d.className='ws-play';
-    var v=document.createElement('video');v.controls=true;v.preload='none';v.setAttribute('playsinline','');
-    if(still){v.poster=still.getAttribute('src');still.parentNode.style.display='none';}
+    var v=document.createElement('video');v.controls=true;v.preload='metadata';v.setAttribute('playsinline','');
     var s=document.createElement('source');s.src=url;s.type='video/mp4';v.appendChild(s);d.appendChild(v);
     var p=document.createElement('p'),l=document.createElement('a');l.href=url;l.textContent='Open the full file';
     p.appendChild(l);p.appendChild(document.createTextNode(' ('+mb+' MB, full quality).'));d.appendChild(p);
-    li.replaceChild(d,e);n++;var c=document.getElementById('ws-now');if(c)c.textContent=String(n+%(baked)d);
+    tx.removeChild(e);li.appendChild(d);n++;var c=document.getElementById('ws-now');if(c)c.textContent=String(n+%(baked)d);
   }
   if(!window.fetch)return;
   Object.keys(tags).forEach(function(tag){
@@ -137,7 +133,8 @@ def frame():
 def item_html(day, it):
     kind, state = it['kind'], it['state']
     live = bool(it.get('url'))
-    cls = 'ws-it ' + ('full' if (kind == 'full' and state == 'wait') else 'row')
+    cls = 'ws-it'
+    play = ''
     still = it.get('still')
     pic = ('<img src="/workshop/stills/%s" alt="" width="384" height="216" loading="lazy" decoding="async">' % esc(still)
            if still else '<span class="ws-none"></span>')
@@ -154,9 +151,8 @@ def item_html(day, it):
         out.append('<p class="ws-n">%s</p>' % esc(note))
     if kind == 'full':
         if state == 'wait' and live:
-            poster = (' poster="/workshop/stills/%s"' % esc(still)) if still else ''
-            out.append('<div class="ws-play"><video controls preload="none" playsinline%s><source src="%s" type="video/mp4"></video>'
-                       '<p><a href="%s">Open the full file</a> (%s MB, full quality).</p></div>' % (poster, esc(it['url']), esc(it['url']), it['mib']))
+            play = ('<div class="ws-play"><video controls preload="metadata" playsinline><source src="%s" type="video/mp4"></video>'
+                    '<p><a href="%s">Open the full file</a> (%s MB, full quality).</p></div>' % (esc(it['url']), esc(it['url']), it['mib']))
         elif state == 'wait':
             out.append('<p class="ws-s" data-asset="%s" data-mib="%s">Full file: waiting to be moved onto the Abbey&rsquo;s storage. It plays here, in full quality, as soon as it lands.</p>'
                        % (esc(it['asset']), it['mib']))
@@ -164,7 +160,7 @@ def item_html(day, it):
             out.append('<p class="ws-s held">Not shown yet. Nobody outside the house has opened this file, so it waits for a look first.</p>')
         elif state == 'held':
             out.append('<p class="ws-s held">Kept off the site on purpose.</p>')
-    out.append('</div></li>')
+    out.append('</div>' + play + '</li>')
     return '\n'.join(out)
 
 
