@@ -16,9 +16,12 @@ What it does, and nothing else:
 It never uploads a line whose state is "held" or "check", never renders, never copies a file on disk,
 and never deletes anything, here or on GitHub.
 
-Needs the gh command, signed in to GitHub with rights to push to this repo.
+Needs ONE of these, with rights to write to this repo:
+  - the gh command, signed in to GitHub, or
+  - a GitHub token in the environment as GH_TOKEN or GITHUB_TOKEN (then it uses curl).
+If neither is there it says so and stops. It never prints a token.
 """
-import json, os, subprocess, sys
+import json, os, shutil, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOL = 0.1
@@ -28,8 +31,28 @@ NOTES = ("Drafts and early cuts from the Abbey of Thelema's video work, in full 
          "The dated list is at https://abbeyofthelema.com/workshop/")
 
 
-def gh(*args, **kw):
-    return subprocess.run(['gh'] + list(args), capture_output=True, text=True, **kw)
+TOKEN = os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN') or ''
+HAVE_GH = shutil.which('gh') is not None
+
+
+def call(method, url, fields=None, upload=None):
+    """One GitHub call. Returns (worked, text). Uses gh when it is there, else curl with the token."""
+    if HAVE_GH:
+        a = ['gh', 'api', '-X', method, url]
+        for k, v in (fields or {}).items():
+            a += ['-f', '%s=%s' % (k, v)]
+        if upload:
+            a += ['-H', 'Content-Type: video/mp4', '--input', upload]
+        r = subprocess.run(a, capture_output=True, text=True)
+        return r.returncode == 0, (r.stdout if r.returncode == 0 else r.stderr)
+    full = url if url.startswith('https://') else 'https://api.github.com/' + url
+    a = ['curl', '-sS', '--fail-with-body', '-K', '-', '-X', method, '-H', 'Accept: application/vnd.github+json']
+    if fields:
+        a += ['-H', 'Content-Type: application/json', '--data', json.dumps(fields)]
+    if upload:
+        a += ['-H', 'Content-Type: video/mp4', '-T', upload]
+    r = subprocess.run(a + [full], input='header = "Authorization: Bearer %s"\n' % TOKEN, capture_output=True, text=True)
+    return r.returncode == 0, (r.stdout if r.returncode == 0 else (r.stdout + r.stderr))
 
 
 def main():
@@ -69,25 +92,27 @@ def main():
         print('  ' + m)
     if not go:
         print('\nLook only. Run again with --go to upload.'); return
+    if not HAVE_GH and not TOKEN:
+        print('\nSTOPPED: no gh command and no GH_TOKEN or GITHUB_TOKEN here. Nothing was uploaded.'); sys.exit(2)
     shelf = {}
     for date, i, p in todo:
         tag = 'workshop-' + date[:7]
         if tag not in shelf:
-            r = gh('api', 'repos/%s/releases/tags/%s' % (repo, tag))
-            if r.returncode != 0:
+            ok, out = call('GET', 'repos/%s/releases/tags/%s' % (repo, tag))
+            if not ok:
                 y, m = date[:4], int(date[5:7])
-                r = gh('api', '-X', 'POST', 'repos/%s/releases' % repo, '-f', 'tag_name=' + tag, '-f', 'target_commitish=main',
-                       '-f', 'name=Workshop \u00b7 %s %s' % (MONTHS[m - 1], y), '-f', 'body=' + NOTES)
-                if r.returncode != 0:
-                    print('COULD NOT MAKE THE RELEASE %s: %s' % (tag, r.stderr.strip())); sys.exit(2)
-            shelf[tag] = json.loads(r.stdout)
+                ok, out = call('POST', 'repos/%s/releases' % repo, fields={
+                    'tag_name': tag, 'target_commitish': 'main', 'name': 'Workshop \u00b7 %s %s' % (MONTHS[m - 1], y), 'body': NOTES})
+                if not ok:
+                    print('COULD NOT MAKE THE RELEASE %s: %s' % (tag, out.strip()[:300])); sys.exit(2)
+            shelf[tag] = json.loads(out)
         rel = shelf[tag]
         if any(a['name'] == i['asset'] and a.get('state') == 'uploaded' for a in rel.get('assets', [])):
             print('already on the shelf: ' + i['asset']); continue
         url = 'https://uploads.github.com/repos/%s/releases/%s/assets?name=%s' % (repo, rel['id'], i['asset'])
         print('uploading %s (%.1f MB) ...' % (i['asset'], os.path.getsize(p) / 1048576), flush=True)
-        r = gh('api', '-X', 'POST', url, '-H', 'Content-Type: video/mp4', '--input', p)
-        print('  done' if r.returncode == 0 else '  FAILED: ' + r.stderr.strip()[:300])
+        ok, out = call('POST', url, upload=p)
+        print('  done' if ok else '  FAILED: ' + out.strip()[:300])
     print('\nFinished. The workshop page shows each file by itself within a minute or two. Nothing was deleted.')
 
 
