@@ -1,0 +1,68 @@
+/* Song index (Mother, Dec 26, 2026). A new section, so a new file: it only adds.
+   Same sky, gold, fonts and cards as the score sheets. No italics. Smallest text is 14px. */
+.si-g{display:inline-block;text-align:center;min-width:2.2em;padding:1px 9px;font-family:var(--stele);font-weight:800;font-size:14px;line-height:1.5;letter-spacing:.04em;border:2px solid currentColor;border-radius:999px;white-space:nowrap;vertical-align:baseline}
+.si-g.g-a{background:var(--gold);color:#0b1024;border-color:var(--gold)}
+.si-g.g-b{color:var(--gold)}
+.si-g.g-c{color:#f1ecdf;border-color:rgba(241,236,223,.65)}
+.si-g.g-d{color:var(--soft);border-style:dashed}
+.si-g.g-n{color:var(--soft);border-width:1px;border-style:dotted}
+.si-e{display:inline-block;font-family:var(--stele);font-weight:800;font-size:14px;letter-spacing:.05em;padding:1px 9px;border:2px solid currentColor;border-radius:999px;margin-right:6px;line-height:1.5;white-space:nowrap}
+.si-e.e-easy{background:var(--gold);color:#0b1024;border-color:var(--gold)}
+.si-e.e-fair{color:var(--gold)}
+.si-e.e-hard{color:var(--soft);border-style:dashed}
+.si .glance dd.si-gr,.si p.si-gr{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.si p.si-gr{font-size:16px;color:var(--soft);margin:.2em 0 .6em}
+.si-gr span{white-space:nowrap}
+/* one gate */
+.si-gate{border-top:1px solid var(--rule);padding:18px 0 4px}
+.si-gate:first-of-type{border-top:0;padding-top:4px}
+.si-gate .where{margin-bottom:.45em}
+.si-gate.g-n .where,.si-gate.g-d .where{font-size:19px;color:var(--soft)}
+/* the number */
+.si-num{display:flex;align-items:baseline;gap:10px;font-family:var(--caps);font-size:21px;margin:0 0 .35em}
+.si-num b{font-family:var(--stele);font-weight:800;font-size:46px;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.si-meter{display:flex;gap:4px;max-width:320px;margin:0 0 14px}
+.si-meter i{flex:1;height:10px;border-radius:3px;border:1px solid var(--rule)}
+.si-meter i.on{background:var(--gold);border-color:var(--gold)}
+/* the year page */
+.si .lede{margin:0 0 18px}
+.si-scroll{overflow-x:auto;margin:0 0 14px}
+table.si-count{border-collapse:collapse;min-width:100%;font-size:17px;font-variant-numeric:tabular-nums}
+table.si-count th,table.si-count td{padding:9px 6px;border-bottom:1px solid var(--rule);text-align:center;white-space:nowrap}
+table.si-count th[scope=row],table.si-count thead th:first-child{text-align:left}
+table.si-count thead th{font-family:var(--stele);font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--gold)}
+table.si-count th[scope=row]{font-family:var(--caps);font-weight:400;font-size:19px}
+.si-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.si-ctl[hidden]{display:none}
+.si-ctl button{min-height:44px;padding:0 16px;font-family:var(--caps);font-size:17px;letter-spacing:.03em;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:22px;cursor:pointer}
+.si-ctl button[aria-pressed=true]{background:var(--gold);color:#120a22;border-color:var(--gold)}
+ul.si-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+ul.si-list>li{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:0 12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--rule)}
+ul.si-list>li[hidden]{display:none}
+.si-rk{font-family:var(--stele);font-weight:800;font-size:20px;line-height:1.3;color:var(--gold);text-align:center;font-variant-numeric:tabular-nums}
+.sheet a.si-t{display:block;font-family:var(--caps);font-size:22px;line-height:1.2;color:var(--ink);text-decoration:none}
+.sheet a.si-t:hover{text-decoration:underline}
+.si-by{display:block;font-size:16px;color:var(--soft)}
+.si-d{grid-column:2 / -1;min-width:0}
+.si-k{font-size:17px;line-height:1.4;margin:.25em 0 0!important}
+.si-list .si-gr{margin:.35em 0 0!important}
+.si-n{display:flex;flex-direction:column;align-items:center;min-width:52px;padding:4px 6px;border:1px solid var(--rule);border-radius:10px;background:var(--leaf)}
+.si-n b{font-family:var(--stele);font-weight:800;font-size:24px;line-height:1.1;color:var(--gold);font-variant-numeric:tabular-nums}
+.si-n small{font-size:14px;line-height:1.2;color:var(--soft)}
+ul.si-years{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+ul.si-years li{display:flex;flex-direction:column;min-width:120px;padding:12px 16px;background:var(--leaf);border:1px solid var(--gold);border-radius:14px}
+.sheet ul.si-years a{font-family:var(--stele);font-weight:800;font-size:26px;text-decoration:none}
+ul.si-years span{font-size:16px;color:var(--soft)}
+/* how to read a sheet */
+.si-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:0 0 18px}
+.si-cards figure{margin:0;display:flex;gap:12px;align-items:flex-start}
+.si-cards img{flex:none;width:90px;height:auto;border:1px solid var(--gold);border-radius:6px}
+.si-cards figcaption{font-size:16px;line-height:1.4;color:var(--soft)}
+.si-cards figcaption b{display:block;font-family:var(--stele);font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+ul.si-key{list-style:none;margin:0 0 1em;padding:0}
+ul.si-key li{margin:0 0 .6em}
+ul.si-scale li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:10px}
+ul.si-scale b{font-family:var(--stele);font-weight:800;color:var(--gold)}
+.si h3{color:var(--gold);margin:30px 0 8px}
+.si nav.toc a{white-space:nowrap}
+.si section[id]{scroll-margin-top:150px}
