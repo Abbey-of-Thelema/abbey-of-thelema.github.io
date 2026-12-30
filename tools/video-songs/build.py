@@ -75,8 +75,8 @@ head = head.replace('<link rel="stylesheet" href="/assets/song-index.css">', '<l
 main = f'''<main id="main" class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> &gt; <span aria-current="page">Path 32, Part {v["n"]}</span></nav>
 <article class="sheet vs">
-<p class="kicker">Path 32 · Part {v["n"]}</p>
-<h1>Every song in {e(v["name"])}</h1>
+<p class="kicker">Path 32 · the video series</p>
+<h1>Every song in Part {v["n"]}, {e(v["name"])}</h1>
 <p class="lede">{e(v["lede"].format(n=N))}</p>
 <div class="vs-find"><label for="vq">Find a song</label><input id="vq" type="search" placeholder="A song or an artist" autocomplete="off"><p class="vs-say" id="vsay" aria-live="polite">{N} songs</p></div>
 <details class="vs-toc"><summary>The chapters</summary><ol>{"".join(toc)}</ol></details>
@@ -90,7 +90,7 @@ main = f'''<main id="main" class="wrap">
 js = '''<script>
 (function(){
 var q=document.getElementById('vq'),say=document.getElementById('vsay'),none=document.getElementById('vnone');if(!q)return;
-var li=[].slice.call(document.querySelectorAll('.vs-list>li')),ch=[].slice.call(document.querySelectorAll('.vs-ch')),rest=[].slice.call(document.querySelectorAll('.vs-toc,.vs-have'));
+var li=[].slice.call(document.querySelectorAll('.vs-list>li')),ch=[].slice.call(document.querySelectorAll('.vs-ch')),rest=[].slice.call(document.querySelectorAll('.vs-toc,.vs-have,.vs-l'));
 function plain(s){s=s.toLowerCase().replace(/[\\u2018\\u2019]/g,"'");return (s.normalize?s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,''):s).replace(/['.,!?()]/g,'').replace(/\\s+/g,' ').trim()}
 var hay=li.map(function(x){return plain(x.getAttribute('data-hay'))});
 function go(){var s=plain(q.value),w=s.split(' '),n=0;

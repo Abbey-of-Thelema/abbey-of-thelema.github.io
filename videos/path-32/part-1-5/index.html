@@ -38,8 +38,8 @@
 <main id="main" class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> &gt; <span aria-current="page">Path 32, Part 1.5</span></nav>
 <article class="sheet vs">
-<p class="kicker">Path 32 · Part 1.5</p>
-<h1>Every song in The World</h1>
+<p class="kicker">Path 32 · the video series</p>
+<h1>Every song in Part 1.5, The World</h1>
 <p class="lede">Heard a song in the video? Find it here. These are all 207 songs, in the order they come in, each with its time and one plain line on what it says about the world.</p>
 <div class="vs-find"><label for="vq">Find a song</label><input id="vq" type="search" placeholder="A song or an artist" autocomplete="off"><p class="vs-say" id="vsay" aria-live="polite">207 songs</p></div>
 <details class="vs-toc"><summary>The chapters</summary><ol><li><a href="#c-the-opening">The opening</a> <span>0:00</span></li><li><a href="#c-chapter-1-welcome-to-your-life">Chapter 1: Welcome to your life</a> <span>3:33</span></li><li><a href="#c-chapter-2-the-turning-of-the-world">Chapter 2: The turning of the world</a> <span>7:26</span></li><li><a href="#c-chapter-3-two-worlds-apart">Chapter 3: Two worlds apart</a> <span>10:45</span></li><li><a href="#c-britney-and-the-backstreet-boys">Britney and the Backstreet Boys</a> <span>14:39</span></li><li><a href="#c-chapter-4-set-the-world-on-fire">Chapter 4: Set the world on fire</a> <span>16:13</span></li><li><a href="#c-chapter-5-she-expected-the-world">Chapter 5: She expected the world</a> <span>18:36</span></li><li><a href="#c-chapter-6-off-my-shoulders">Chapter 6: Off my shoulders</a> <span>23:37</span></li><li><a href="#c-the-stage">The stage</a> <span>27:30</span></li><li><a href="#c-chapter-7-waiting-on-the-world-to-change">Chapter 7: Waiting on the world to change</a> <span>31:08</span></li><li><a href="#c-chapter-8-forget-the-world">Chapter 8: Forget the world</a> <span>34:29</span></li><li><a href="#c-chapter-9-another-world-inside-of-me">Chapter 9: Another world inside of me</a> <span>40:04</span></li><li><a href="#c-chapter-10-if-the-world-was-ending">Chapter 10: If the world was ending</a> <span>45:02</span></li><li><a href="#c-the-payoff-who-is-the-you">The payoff: who is the “you”?</a> <span>52:26</span></li></ol></details>
@@ -310,7 +310,7 @@
 <script>
 (function(){
 var q=document.getElementById('vq'),say=document.getElementById('vsay'),none=document.getElementById('vnone');if(!q)return;
-var li=[].slice.call(document.querySelectorAll('.vs-list>li')),ch=[].slice.call(document.querySelectorAll('.vs-ch')),rest=[].slice.call(document.querySelectorAll('.vs-toc,.vs-have'));
+var li=[].slice.call(document.querySelectorAll('.vs-list>li')),ch=[].slice.call(document.querySelectorAll('.vs-ch')),rest=[].slice.call(document.querySelectorAll('.vs-toc,.vs-have,.vs-l'));
 function plain(s){s=s.toLowerCase().replace(/[\u2018\u2019]/g,"'");return (s.normalize?s.normalize('NFD').replace(/[\u0300-\u036f]/g,''):s).replace(/['.,!?()]/g,'').replace(/\s+/g,' ').trim()}
 var hay=li.map(function(x){return plain(x.getAttribute('data-hay'))});
 function go(){var s=plain(q.value),w=s.split(' '),n=0;
