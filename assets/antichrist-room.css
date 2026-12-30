@@ -71,3 +71,11 @@ body:not([class]) main .ar-bible .ar-answer a{color:#e2b84a}
 .ar-row span{background:var(--gold);color:#1a0d2e}
 .ar-row a:hover,.ar-row a:focus-visible{background:#2b1648}
 @media(max-width:619px){.ar-head{gap:4px 16px;margin-bottom:12px}.ar-head h1{font-size:clamp(27px,7vw,34px)}.ar-say{margin-bottom:4px}}
+
+/* Dec 29, 2026: Path 32, newest videos, music, working on now */
+.ar .ar-line{display:block;margin:6px 0 0;font-size:18px;line-height:1.45}
+.ar .ar-line a,.ar-songs a{color:var(--gold)}
+.ar .rm-list .actions{display:flex;flex-wrap:wrap;gap:8px}
+.ar .rm-vids.ar-wide img{aspect-ratio:16/9}
+.ar .rm-vids.ar-wide b{overflow-wrap:anywhere}
+.ar-songs li a{display:inline-block;padding:8px 2px}
