@@ -17,4 +17,4 @@
 :is(.ts,.tree) .orb.yesod .yesod-name{top:calc(100% + 3px);transform:translateX(-50%);padding:2px 9px 3px;border-radius:9px;white-space:nowrap;background:rgba(24,12,52,.9);box-shadow:0 0 6px 4px rgba(24,12,52,.9)}
 :is(.ts,.tree) .orb.ring{box-shadow:0 0 0 3px #e2b84a,0 0 14px rgba(226,184,74,.9)}
 :is(.ts,.tree) .orb.here{box-shadow:0 0 0 3px #ffe9a8,0 0 22px 8px rgba(255,214,110,.75)}
-:is(.ts,.tree) .orb.yesod.here .yesod-name{top:calc(100% + 9px)}
+:is(.ts,.tree) .orb.yesod.here .yesod-name{top:calc(100% + 5px);padding-top:0;padding-bottom:0}
