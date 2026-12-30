@@ -165,7 +165,7 @@ def build(path):
            {'@type': 'ListItem', 'position': 2, 'name': 'Score sheets', 'item': SITE + '/score-sheets/'},
            {'@type': 'ListItem', 'position': 3, 'name': f'{song} score sheet', 'item': full}]}]
     page = re.sub(r'(<script type="application/ld\+json">.*?</script>\s*)+', lambda m: ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld), page, count=1, flags=re.S)
-    page = page.replace('<link rel="stylesheet" href="/assets/sheet.css">', '<link rel="stylesheet" href="/assets/sheet.css">\n<link rel="stylesheet" href="/assets/final-sheet.css?v=2">')
+    page = page.replace('<link rel="stylesheet" href="/assets/sheet.css">', '<link rel="stylesheet" href="/assets/sheet.css">\n<link rel="stylesheet" href="/assets/final-sheet.css?v=3">')
     page = page.replace('/songs/queen/bohemian-rhapsody-score-sheet.svg', url.rstrip('/') + '.svg').replace('Visits to this page since December 19, 2026', 'Visits to this page since December 29, 2026')
     left = [m for m in re.findall(r'bohemian-rhapsody-score-sheet[^"]*', page.replace(main, ''))]
     assert not left, left

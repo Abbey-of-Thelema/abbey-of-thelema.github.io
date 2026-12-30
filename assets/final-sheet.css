@@ -1,5 +1,5 @@
 /* Final score sheets (one per song, by Mother). Sits on top of sheet.css; adds only. */
-.sheet .state{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:#12224a;color:#f6e7b8;border-radius:8px;padding:12px 14px;margin:0 0 14px;font-size:17px;line-height:1.45}
+.sheet .state{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:#12224a;color:#f6e7b8;border-radius:8px;padding:12px 14px;margin:0 0 14px;max-width:none;font-size:17px;line-height:1.45}
 .sheet .state b{color:#ffe08a}
 .sheet .state a{color:#ffe08a;font-weight:700}
 .sheet .glancebox{display:flex;gap:16px;align-items:flex-start}
