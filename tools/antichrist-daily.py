@@ -45,7 +45,7 @@ def put(f, name, body):
 
 def item(x):
     if 'house' in x:
-        return f'<li class="dr-h"><b>At the house</b> {x["house"]}</li>'
+        return f'<li class="dr-h"><b>At the house:</b> {x["house"]}</li>'
     if 'video' in x:
         v = V[x['video']]
         ln = f' <span class="small">{v["len"]}</span>' if v['len'] else ''

@@ -78,4 +78,6 @@ body:not([class]) main .ar-bible .ar-answer a{color:#e2b84a}
 .ar .rm-list .actions{display:flex;flex-wrap:wrap;gap:8px}
 .ar .rm-vids.ar-wide img{aspect-ratio:16/9}
 .ar .rm-vids.ar-wide b{overflow-wrap:anywhere}
-.ar-songs li a{display:inline-block;padding:8px 2px}
+.ar-songs li{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;padding:4px 0}
+.ar-songs li .small{display:inline;margin:0}
+.ar-songs li a{display:inline-block;padding:9px 2px}
