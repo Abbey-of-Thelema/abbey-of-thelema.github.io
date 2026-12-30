@@ -103,7 +103,7 @@ def line(url, p):
 
 
 def is_sheet(url, p):
-    return bool(re.search(r'-score-sheet/$', url) or re.search(r'^/house/[^/]+/score-sheet/$', url)
+    return bool(re.search(r'-score-sheet/$|^/songs/[^/]+/[^/]+/score-sheet/$', url) or re.search(r'^/house/[^/]+/score-sheet/$', url)
                 or (url.startswith('/house/') and 'Score Sheet' in p['title'] and url.count('/') == 3))
 
 
