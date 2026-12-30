@@ -1,0 +1,302 @@
+song: Sweet Dreams (Are Made of This)
+artist: Eurythmics
+album: Sweet Dreams (Are Made of This)
+year: 1983
+date: 2026-12-30
+url: /songs/eurythmics/sweet-dreams/score-sheet/
+decode:
+desc: What Sweet Dreams (Are Made of This) by Eurythmics means, every line on its own, on the Tree of Life: a dreamer who's sold, a chain with four ends, a head lifted up, and what everybody's looking for. The final score sheet, with every source, waiting for Antichrist's decode.
+route: 10-9 9-8
+lit: 10 9 8
+routealt: Its route on the Tree of Life: up path 32, the World, from Malkuth to Yesod, the Moon's sphere of dreams; then across path 30, the Sun, the road called Head, to Hod, before it falls back into the dream
+gate: Path 32, the World. She sings its name in line 3. Two of the four Horsemen chose the Moon's road instead, and that case is under the climb.
+lands: Yesod, the ninth sphere, the Moon's, the place of dreams
+stops: Hod, the eighth sphere, for as long as the head is held up. Then the song goes back to the dream and stays there.
+self: In one place, the bridge. Someone who isn't in the dream tells the dreamer to lift her head. The rest of the song is people looking for that voice.
+
+== reading
+A woman says this is what sweet dreams are made of, and she doesn't sound happy about it. She won't argue. She's been all over the world, and everybody she's met is looking for something. Then she tells you what some of them want: to use you, to be used, to hurt you, to be hurt.
+Then another voice gets in. Hold your head up, it says. Keep moving. It's the only part of the song that tells anybody to do anything. Annie Lennox wrote the rest when she was at the bottom. Dave Stewart, who'd just stopped being her boyfriend, heard it and said it needed something to lift it. So that part is one person writing to another one who's lying on the floor.
+And it doesn't work, or not on the record. The list comes back. The first four lines come back and go round and round until they fade, still looking.
+On the Tree of Life this is a person asleep in the first room above the floor. It's the room of dreams. The road out of it is named after a head. Somebody calls her onto it, she gets a few steps along, and then she turns over and goes back to sleep.
+
+== big
+There's a story in Genesis about a boy who has sweet dreams. His name is Joseph. He dreams that the sun and the moon and the stars bow down to him, and he tells his brothers. They hate him for it. “Behold, this dreamer cometh”, they say, and they throw him in a pit and sell him for twenty pieces of silver.
+So he's been used. Then he's taken to another country. His master's wife wants him, he says no, she lies about it and he goes to prison. So he's been abused.
+In prison he meets two men who've had dreams of their own. He tells the first one what his dream means: “Yet within three days shall Pharaoh lift up thine head”. Hold your head up.
+Then the king has a dream. Seven fat cows come up out of a river. Joseph's the only one who can say what it means. He's let out, he runs the country, he saves it from starving, and the chapter ends like this: “And all countries came into Egypt to Joseph”. Everybody's looking for something.
+A dreamer, a pit, people who use him, a head lifted up, a seven, a crowd from all over the world. Every piece of this song is in that one story. And if you've seen the video, you know there's a cow walking around in it. Dave Stewart said the cow was there “to signify reality.” In Genesis the cows are in the dream, and they're the part that comes true.
+Nobody here says they had Joseph in mind. But the story knows something the record doesn't tell you. The dreamer gets out.
+credit: Mother. Death opened these chapters first and set them aside, because the word dream alone wasn't enough. The lifted head, the seven and the cow are what join them.
+
+== facts
+Song | Sweet Dreams (Are Made of This), released as a single on January 24, 1983. It got to number two in Britain and number one in America. It's the title song of their second album.
+Writers | Annie Lennox and Dave Stewart. Stewart produced it. They recorded it on an eight track machine in the attic of an old warehouse in Chalk Farm, London, and in a small room at a studio in a church.
+How it started | Their band, the Tourists, had broken up, and so had the two of them. They were broke. He was working a drum computer. She was curled up on the floor. She got up and started playing along with it.
+What she said | She felt they were “in a dream world” and that what they were chasing was never going to happen. She called the words “hopeless and nihilistic.” Nihilistic means believing nothing matters.
+What he added | Stewart thought it was too depressing and came up with the bridge, the part about holding your head up, to give it some hope.
+Not about that | People hear the middle lines as being about sex. Lennox says “it's not about that at all.” This sheet takes her at her word.
+Where it is now | It's in the Grammy Hall of Fame, and in 2023 the Library of Congress put it on the list of recordings to be kept for good.
+
+== lines
+@ Line 1 | sweet dreams, this
+who: One woman, making a statement. The credits give every voice on the record to Annie Lennox.
+hear: This is what sweet dreams are made of.
+p: She's shrugging. Look around, this is all there is.
+i: She points at something and says this. She never tells you what it is. That one little word is the lock on the whole song.
+- aha says book | **What a dream is made of.** One of the oldest books in the world asks what dreams are made of and answers it. When a man falls asleep, says the Brihadaranyaka Upanishad, he goes “having taken away with him the material from the whole world, destroying and building it up again, he sleeps (dreams) by his own light.” So a dream is made of the world, taken apart and put back together. She says dreams are made of this in line 1, and in line 3 she says the world. | Mother
+- aha says tree | **The dream room is a machine room.** Yesod is the sphere of the Moon, one step above the floor of the Tree, and it's where dreams live. 777 says each sphere has one vision to show you. The one for Yesod is “The Vision of the Machinery of the Universe”. This is a song about dreams that was built on a drum computer, and it turns over and over like a machine that nobody's switched off. | War for the line in 777; Mother for the machine
+- says book | **Lévi, on where dreams come from.** Éliphas Lévi's Transcendental Magic says the air around us is full of a fluid he calls the astral light, and it's “saturated with all kinds of images or reflections.” When we sleep the show starts by itself, “and in this way dreams are produced”. For him dreams are made of leftovers, everything everybody's ever pictured. | Mother
+- says book | **The Wake World.** Crowley wrote a fairy tale about a girl climbing the Tree. When she's on path 32, the World's road, it's a tunnel “so vast and wide that everything in the whole world was contained in it. We saw all the strange dreams”. The whole world and the dreams are in the same tunnel, on the road this song starts on. | Famine
+- says card | **The Moon.** Waite: “The card represents life of the imagination apart from life of the spirit.” It means a life lived in pictures, with nobody home behind them. It's the best single reason to put the song on the Moon's road. | Conquest; Death; Famine; Mother
+- corr card | **The Seven of Cups.** “Strange chalices of vision”, Waite calls it: seven cups floating in a cloud, with a different dream in each. He says “nothing permanent or substantial is suggested.” They're sweet, and they're made of nothing. | Conquest; Death; Famine
+- corr book | **Jeremiah 31:26.** “Upon this I awaked, and beheld; and my sleep was sweet unto me.” A prophet wakes up out of a sweet dream, and the word this is in the same sentence. What he'd been dreaming was God saying he'd fill every tired and sorry soul. That's a dream made of something else entirely. | Mother
+- corr contra book | **Isaiah 29:8.** “It shall even be as when an hungry man dreameth, and, behold, he eateth; but he awaketh, and his soul is empty”. A dream's made of whatever you haven't got. | Death
+- corr book | **Job 33.** “In a dream, in a vision of the night, when deep sleep falleth upon men,” God “openeth the ears of men”. In the Bible a dream's the one time you'll sit still and listen. Keep that for the bridge. | Mother
+- poss book | **Hamlet.** “the very substance of the ambitious is merely the shadow of a dream.” She wrote the song about chasing success and not getting it. | Mother
+- corr contra book | **Not to be lazy and contented.** The girl in The Wake World is told that everyone sleeps a little, “but the great thing was not to be lazy and contented with the dreams”. | Famine
+- weak tree | **A drug.** Some people hear the song that way, and the Moon's road does have opium on it in 777. The words don't mention any drug, and Lennox gives a different reason for every line. | Famine; Conquest
+
+@ Line 2 | who am I
+who: The same woman, to herself.
+hear: Who is she to argue?
+p: It's a way of giving up. Fine, whatever you say.
+i: Take out the rest of the line and look at the first three words. It's the biggest question there is, and she's thrown it away.
+- aha says book | **Moses said it first.** God speaks to Moses out of a burning bush and gives him a job, and Moses says: “Who am I, that I should go unto Pharaoh”. He's trying to get out of it, the same as her. God doesn't tell him who he is. He tells him his own name: “I AM THAT I AM”. On the Tree of Life I Am is the name of God at the very top, in Kether, the crown. So who am I gets asked at the bottom of the Tree, and I Am is what's written at the top. | Mother
+- says book | **Peter and the dream.** In Acts, Peter tells people “in a trance I saw a vision”, and in it God told him to do something he'd been brought up to think was wrong. He did it. When they ask him why, he says “what was I, that I could withstand God?” That's this line almost to the word. A man has a dream, and he says who am I to disagree. | Mother
+- aha corr contra tree | **The virtue of the floor.** 777 gives each sphere a virtue, the one good thing you're meant to learn there. For Malkuth, the floor, where this song starts, it's “Scepticism”. That means don't just believe what you're told. The first thing you're supposed to do down here is disagree. | Mother
+- corr contra tree | **The virtue of the dream.** For Yesod, the next one up, it's “Independence”. She's standing between those two spheres and she's got neither one. | Mother
+- corr book | **The Gospel of Thomas, 3.** “When you know yourselves, then you'll be known”. If you don't, it says, “you live in poverty, and you are the poverty.” Death's idea is that Jesus is talking to exactly this person. She asks who she is and doesn't wait for an answer. | Death
+- poss book | **The butterfly.** Kwang Tze dreamed he was a butterfly. When he woke up he didn't know if he was a man who'd dreamed he was a butterfly or a butterfly dreaming he was a man. It's a joke, and it's also a dreamer who can't say who he is. | Mother
+- poss book | **The Wake World.** The girl thinks something's silly, but she decides the Prince is older and wiser than she is, so she doesn't say anything. | Famine
+- weak book | **Liber AL I:26.** “Who am I, and what shall be the sign?” The words match and the sense doesn't. There a prophet's asking a goddess. | War
+
+@ Line 3 | the world, seven seas
+who: The same woman.
+hear: She's traveled the whole world and all the seas.
+p: She's been everywhere.
+i: The road up from the floor is called the World. She's just sung its name.
+- aha corr tree | **The gate says its own name.** Three roads lead up from the floor of the Tree. The one in the middle is path 32, its card is the World, and it goes from here to the Moon's sphere, where dreams are. In line 1 she names the place it goes to. In line 3 she names the road. War put it best: “Once you hear it, the hook is the gate.” | War; Conquest
+- aha says contra book | **The Tao Teh King, 47.** “Without going outside his door, one understands (all that takes place) under the sky”. And then: “The farther that one goes out (from himself), the less he knows.” She's gone as far as you can go. It's a very old answer to line 4, and it's about line 3. | Mother
+- says book | **The Gospel of Thomas, 3.** “If they tell you, 'It's in the sea,' then the fish will precede you. Rather, the kingdom is within you and outside of you.” She's gone to sea to look for it. The fish got there first. | Death; War; Famine; Conquest
+- says card | **What the World card means.** Waite's list for it is “voyage, route, emigration, flight, change of place.” It's the travel card. | Death
+- says card | **The Six of Swords.** “A ferryman carrying passengers in his punt to the further shore.” Its meaning starts with “Journey by water”. The people in that boat are sad, and they're going somewhere better. In the video the two of them are in a boat. | Famine; Mother for the boat
+- corr card | **The Fool.** “He is a prince of the other world on his travels through this one”, Waite says, and “He is the spirit in search of experience.” He travels the world and he's looking for something. That's lines 3 and 4 in one young man. | Conquest; Death; Famine
+- corr book | **Matthew 23:15.** “for ye compass sea and land to make one proselyte”. A proselyte is a convert. It's Jesus talking to religious people who'll go round the whole world to find somebody and never look at themselves. | Mother
+- says book | **The world is the dream.** The girl in The Wake World says that sometimes the world means the other children in the dream, “and sometimes the dream itself”. Then to travel the world is to walk around inside your own dream. | Famine
+- corr tree | **Travel is this road's power.** In a later edition of 777 path 32 gets the power “Travels on the Astral Plane”, which means journeys you take while your body's lying still. Conquest found it and thought it was thin. | Conquest; Mother | nc
+- corr book | **Seere, in the Goetia.** The seventieth spirit “can pass over the whole Earth in the twinkling of an Eye”, and he tells you the truth about treasure that's been hidden. So he's another one who travels the world and finds things. | Mother
+- poss book | **Abramelin.** The third part of that book has a whole chapter of magic squares to “fly in the Air and travel any whither.” But it only works after you've met your Angel. First you find what you're looking for, and after that you can go wherever you like. | Mother
+- weak count | **Seven.** Seven is the number of Netzach, the sphere the Moon's road goes to. But the seven seas is an old way of saying all the oceans, and it isn't counting anything. All four Horsemen looked at it and put it down again. | all four Horsemen
+
+@ Line 4 | everybody, looking
+who: The same woman. Now she's talking about all of us.
+hear: Everybody's looking for something.
+p: Everyone she's met wants something.
+i: It's the last thing the song says, and it says it until it fades. She put the answer in line 1 and walked past it.
+- aha says book | **From sea to sea, and not finding it.** The prophet Amos says a day's coming when people will starve, and not for food: “And they shall wander from sea to sea, and from the north even to the east, they shall run to and fro to seek the word of the LORD, and shall not find it.” (Amos 8:12) That's lines 3 and 4 in one verse. They're all over the seas, they're all looking, and nobody's found it. Then there's Deuteronomy 30, which says where it was the whole time. “Neither is it beyond the sea”, it says. “But the word is very nigh unto thee, in thy mouth, and in thy heart”. In thy mouth. She's singing it. | Mother
+- aha says book | **This and something.** Thomas 51: “What you're looking for has already come, but you don't know it.” Conquest heard what that does to the song. The thing everybody's looking for in line 4 is the thing she pointed at in line 1. She said this. It was right there. | Conquest
+- says book | **The Gospel of Thomas, 113.** “the Father's kingdom is already spread out over the earth, and people don't see it.” War says it plainly: looking is the wrong motion. | War
+- corr book | **The Gospel of Thomas, 2.** “Whoever seeks shouldn't stop until they find.” The song's got the first half of that sentence. | Death; Conquest; Famine
+- says book | **Ecclesiastes 1.** “All the rivers run into the sea; yet the sea is not full”. And in the next verse, “the eye is not satisfied with seeing”. The Preacher tried everything there was to try, and that's his report. | Mother
+- corr book | **The Dhammapada, 153.** “Looking for the maker of this tabernacle, I shall have to run through a course of many births, so long as I do not find (him)”. A tabernacle's a tent, and he means the body. The Buddha says that's why we keep coming back around. You're looking for whoever made this. | Mother
+- corr contra book | **The Gospel of Thomas, 28.** “I found them all drunk; I didn't find any of them thirsty.” Thomas is harder on us than she is. He says they aren't even looking. | Death; Famine
+- corr book | **The Gospel of Thomas, 74.** “many are gathered around the well, but there's nothing to drink.” | Famine
+- corr book | **Liber AL I:32.** “seek me only! Then the joys of my love will redeem ye from all pain.” This is Nuit, the goddess of the night sky. She does what the song never does, and tells you what the something is. | Famine; War
+- corr card | **The Five of Wands.** Waite calls it “the strenuous competition and struggle of the search after riches and fortune.” It's a crowd of boys hitting each other with sticks. | Famine
+- corr book | **Tannhäuser.** In the old story a knight leaves the mountain where Venus keeps him in a sweet dream, and in Crowley's play he tells her why: “It is the spiritual life of things I seek”. So there's somebody who does know what he's looking for. | Mother
+- poss book | **Vassago, in the Goetia.** The third spirit's whole job is “to discover all things Hid or Lost.” People have wanted one of those for a long time. | Mother
+
+@ Line 5 | use you
+who: The same woman. Now she's telling you about some of them.
+hear: Some of them want to use you.
+p: People take advantage.
+i: There are four of these lines. Listen to them as one chain with four ends.
+- aha says book | **Despitefully use you.** The King James Bible has the very words. “pray for them which despitefully use you, and persecute you”. (Matthew 5:44) To use somebody despitefully is to use them and not care. The song and the sermon are looking at the same people. The song says there they are. The sermon tells you what to do about it. | Mother
+- corr book | **Joseph's brothers.** They “sold Joseph to the Ishmeelites for twenty pieces of silver”. The first thing that happens to the dreamer in Genesis is that somebody puts a price on him. | Mother
+- corr book | **1 Corinthians 7:31.** “And they that use this world, as not abusing it: for the fashion of this world passeth away.” Use, abuse and the world are all in one verse. Paul's talking about things and she's talking about people. | Death; Mother
+- corr contra book | **Liber AL II:24.** “Beware lest any force another, King against King!” The book has the same thing in it, as a warning. | Famine
+- corr card | **The Five of Swords.** A man's picked up everybody's swords while two people walk away beaten. “He is the master in possession of the field”, says Waite, and the first word he gives it is “Degradation”. | Famine; Conquest
+- corr tree | **Wanting.** She sings the word want in all four lines. On the Tree wanting belongs to Netzach, the sphere of Venus. | Conquest; Death
+
+@ Line 6 | get used
+who: The same woman.
+hear: Some of them want to be used by you.
+p: Some people will do anything to be needed.
+i: This is the line that can turn over. Being used is a horror or it's a prayer. It depends who's got hold of you.
+- says book | **Fit for use.** Paul tells a young man that if he keeps himself clean “he shall be a vessel unto honour, sanctified, and meet for the master's use”. A vessel is a cup or a jar, and meet means fit. In a church, wanting to be used is the best thing you can want. | Mother
+- corr contra tree | **The Angel's version.** In Abramelin's book you give six months of your life to one voice, on purpose, and the voice you're giving it to is your own higher self. In Antichrist's lens that's the only one who can use you and leave you more than you were. | Mother, on Antichrist's lens
+- corr book | **The Gospel of Thomas, 87.** “How miserable is the body that depends on a body”. | Conquest
+
+@ Line 7 | abuse you
+who: The same woman.
+hear: Some of them want to abuse you.
+p: Some people want to hurt you.
+i: One small sound gets added to the word use, and it's cruelty.
+- aha corr card | **The master's on the chain too.** On the Devil card a man and a woman are chained to a block, and the Devil sits on top. Everybody looks at the two of them. Waite looks at him: “he who is exalted above them is not to be their master for ever. Even now, he is also a bondsman”. A bondsman is a slave. Conquest says that's what these four lines are. There's one chain, with somebody on every end of it, and nobody holding it is free. | Conquest
+- says book | **2 Corinthians 11:20.** “For ye suffer, if a man bring you into bondage, if a man devour you, if a man take of you, if a man exalt himself, if a man smite you on the face.” Suffer means put up with. Paul's got a list of what some of them want to do to you, and what bothers him is that people let them. | Mother
+- corr book | **Joseph in prison.** He hadn't done anything. He was in there because somebody powerful lied. | Mother
+
+@ Line 8 | to be abused
+who: The same woman.
+hear: Some of them want to be abused.
+p: It's the one that makes people uncomfortable.
+i: Line 6 ends with you in it. This one doesn't. They want to be hurt, and it doesn't matter by who.
+- aha says book | **You want to go back.** Paul writes to people who'd been set free and were sneaking back to the old life: “how turn ye again to the weak and beggarly elements, whereunto ye desire again to be in bondage?” (Galatians 4:9) Desire to be in bondage. He isn't talking about sex either. He's talking about people who miss their chains, because a chain tells you where to stand. | Mother
+- corr book | **Better in Egypt.** The slaves get out of Egypt, they come to the sea, and right away they want to go home. “For it had been better for us to serve the Egyptians, than that we should die in the wilderness.” (Exodus 14:12) Hold on to that place, at the edge of the sea. The bridge is the next thing that happens there. | Mother
+- corr card | **The Eight of Swords.** “A woman, bound and hoodwinked, with the swords of the card about her.” Hoodwinked means blindfolded. If you look at the picture, there's nothing standing in front of her. Waite says it's only for a time. | Conquest
+- corr count | **The missing you.** Line 5 ends with you, and so do 6 and 7. The fourth one stops short. Take away the you and all that's left is somebody and their pain. | Mother
+- corr book | **Lévi.** “The man who is enslaved by his passions or worldly prejudices can in no wise be initiated”. Nobody can walk you up the Tree while you'd still choose the chain. | Mother
+
+@ Lines 9 to 12 | the refrain comes back
+who: The same woman.
+hear: The same four lines as 1 to 4.
+p: The chorus.
+i: The words haven't changed. You know what this is now, because she's just shown you.
+- corr count | **What this points to now.** The first time, she said this and you had to guess. Now it comes straight after the list. Sweet dreams are made of that. | Mother
+- corr book | **Who am I, a second time.** The first time it sounded like manners. After four lines of people being used it sounds like the way it happens. Nobody disagrees. | Mother
+
+@ Line 13 | hold your head up
+who: Somebody's telling her, or telling you. Stewart came up with it and Lennox sings it.
+hear: Hold your head up.
+p: Chin up. Be proud.
+i: It's the first order in the song, and the first voice that isn't asleep.
+- aha says book | **Lift thine head.** Liber AL II:67 and 68, from Crowley's Book of the Law: “fall not in swoon of the excellent kisses!” And then: “Hold up thyself! Lift thine head!” Look at who it's talking to. It's somebody going under because it's so sweet. She's been in a sweet dream for twelve lines, and the song says it to her too. | Famine
+- aha says book | **Two dreams and two heads.** Two prisoners tell Joseph their dreams on the same morning. He says to one, “shall Pharaoh lift up thine head, and restore thee unto thy place”. He says to the other, “shall Pharaoh lift up thy head from off thee, and shall hang thee on a tree”. They're the same words. One man gets his life back and the other one's killed. So a dream can end with your head up in two different ways, and this song doesn't tell you which one it is. | Mother
+- corr tree | **The road called Head.** From the sphere of dreams there's a road across to the next sphere, path 30. Its Hebrew letter is Resh, and resh means head. Its card's the Sun. So she's in the dream, and the first new word anybody sings is the name of the way out. Conquest saw it. War and Famine thought it was only a shared word. | Conquest; Mother
+- corr card | **Reflected light and direct light.** Waite says the Moon has “only reflected light to guide it”, and the Sun is “the direct as the antithesis of the reflected light.” Antithesis means the exact opposite. Up to now everything's been told secondhand, about them and everybody. This is the first line that looks straight at you. | Mother
+- says book | **Psalm 24:7.** “Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in.” One of the names 777 gives to the floor of the Tree is the Gate. When the gate lifts its head, somebody comes in. | Mother
+- says book | **The Vision and the Voice.** Crowley's record of his visions has it too: “Lift up your heads, O Houses of Eternity: for my Father goeth forth to judge the World.” | Mother
+- corr book | **Liber AL II:26.** “If I lift up my head, I and my Nuit are one. If I droop down mine head”, it goes on, “I and the earth are one.” Up is the stars and down is the floor. | Famine
+- corr book | **Luke 21:28.** “then look up, and lift up your heads; for your redemption draweth nigh.” Three verses earlier it's “the sea and the waves roaring”. | Death
+- corr book | **Psalm 27:6.** “And now shall mine head be lifted up above mine enemies round about me”. That's a man who's just told you what some of them want to do to him. | Mother; Death for Psalm 3, which says it too
+- poss tree | **The crown.** Kether, the top of the Tree, means crown, and it sits on a head. If the question is who am I and the answer's up there, then up is the way to look. | Mother; Famine for the head
+
+@ Line 14 | head up, moving on
+who: The same voice.
+hear: Keep your head up and keep moving.
+p: Don't stay there.
+i: Hold is for one moment. Keep is for all of them.
+- aha says book | **Most people stay.** In The Wake World the girl gets to the Seventh House, the sweetest one there is, and she nearly falls asleep for good. The Prince says: “Most people who reach the Seventh House stay there all their lives”. Then she sees her own face in a mirror, “and that I had to go on.” A sweet dream, and then moving on, in the right order. Famine found it. What happens after that in the song is the first half of what the Prince said. | Famine
+- says book | **At the edge of the sea.** The slaves are crying to go back to Egypt, and God says to Moses: “Wherefore criest thou unto me? speak unto the children of Israel, that they go forward”. (Exodus 14:15) They want the chain back, and they're told to move on. That's lines 8 and 14. | Mother
+- says book | **Pass along, please.** The Prince's ring has letters on it, and the girl says it's like “a policeman keeping on saying” the same thing all day: “Pass along, please!” | Famine
+- corr book | **The Gospel of Thomas, 42.** “Become passersby.” It's the shortest thing he says in the whole book. | Conquest; Death; Famine
+- corr contra card | **The Eight of Cups.** “A man of dejected aspect is deserting the cups of his felicity”. He's moving on, but his head's down. | Conquest; Death; Famine
+- says card | **The Sun.** It's the card of the road called Head, and Waite says everybody on it is “passing on the journey home.” | Conquest
+- weak card | **Death.** Waite has “passage from lower to higher” for that one, and Death the Horseman heard it here. Nothing in the line ends, though. | Death
+
+@ Lines 15 to 19 | hold, keep, hold, keep, hold
+who: The same voice, over and over.
+hear: Lines 13 and 14 again, taking turns.
+p: It's a chant to keep somebody going.
+i: Hold it, keep it, hold it. That's how anybody walks. It's one foot and then the other one.
+- corr book | **The Gospel of Thomas, 50.** “It's movement and rest.” Jesus says that's the sign that you come from the light. Hold is the rest and moving on is the movement. | Famine; Conquest
+- corr book | **Raja Yoga.** One of the first things it tells you is how to sit. You hold “the chest, neck, and head — in a straight line”, and then you keep them there. It's the dullest instruction in the world, and nothing else in the book works without it. | Mother
+- poss count | **Eight.** The head's named eight times, once in each line, and the road goes to Hod, the eighth sphere. It could be chance. | Mother; Conquest for the eight
+
+@ Line 20 | head up, and nothing after
+who: The same voice, for the last time.
+hear: Keep your head up. This time it doesn't say to move.
+p: The bridge is over.
+i: In line 13 the moving hadn't started. In line 20 it's stopped.
+- corr count | **The words that go missing.** The six lines in the middle say moving on. The last one doesn't. Her head's still up, but nobody's walking, and the very next thing is the list again. | Mother
+- corr tree | **The step that isn't there.** From Hod, where the road called Head comes out, the next road up to the heart of the Tree is path 26. Its card's the Devil. So she comes to the end of one road, and there's the chain, right across the next one. | Mother; Conquest for both cards
+
+@ Lines 21 to 24 | the list comes back
+who: The same woman.
+hear: The same four lines as 5 to 8.
+p: Nothing's changed about them.
+i: Something's changed about her. She's heard someone say hold your head up, and now she's looking at the chain with her eyes open.
+- corr card | **The Devil, where he belongs.** The first time, the chain was something she'd heard about. Now it's in front of her, on the road she'd have to take. She doesn't take it. | Mother; Conquest
+- corr contra book | **Lévi again.** One of his rules for a magician is about money, and it's a good rule for anything: “to be always its master and never its slave.” It's a third thing you can be, and it isn't on her list. | Mother
+
+@ Lines 25 to 28 | sweet dreams, again
+who: The same woman.
+hear: The same four lines as 1 to 4.
+p: Back to the chorus.
+i: She's lain down again.
+- corr contra book | **Lines 14 and 25.** Move on, said the voice. Then the song goes back to its first word. | Death; Famine
+- corr card | **The World, upside down.** Turned the right way up, the World card is “voyage”. Waite says that turned over it's “Inertia, fixity, stagnation, permanence.” Inertia means nothing moves unless something pushes it. She's still singing about travel. The card's been turned over. | Mother
+
+@ Lines 29 to 44 | round and round
+who: The same woman, until the sound goes down.
+hear: The same four lines, four more times, and out.
+p: It never ends. They faded it.
+i: She called it a mantra, which is a few words you say over and over until they change you. Some people use one to wake up. You can also use one to stay asleep.
+- aha says book | **The sleepwalker.** The Kybalion, a book about the old Hermetic teaching, says what happens to somebody who treats life as only a dream: “like a sleep-walker he stumbles ever around and around in a circle, making no progress”. That's a dreamer who's moving, going round and getting nowhere. Lennox's own words for the song are that it “goes round and round”. | Mother; War for Lennox
+- says book | **Ecclesiastes 1:6.** “it whirleth about continually, and the wind returneth again according to his circuits.” | Mother
+- corr card | **The Wheel of Fortune.** Waite calls it “the perpetual motion of a fluidic universe”. Everything on it's moving, and the wheel stays where it is. | Conquest
+- corr contra book | **The great awaking.** Kwang Tze says that one day “there is the great awaking, after which we shall know that this life was a great dream”. He says it's coming for everybody, and he includes himself. | Mother
+- corr book | **Liber LXV.** The holy book asks it straight out: “Then, if with no goal, why this eternal journey?” And the answer is a laugh. “Is there not joy ineffable in this aimless winging?” Ineffable means you can't put it into words. Perhaps the going round isn't the problem. | Mother
+- corr count | **The last word.** It isn't dreams. It's something. She fades out still saying that everybody's looking for it, and she's never told us what it is. | Death
+
+== voices | Six times the song walks past the answer
+She says this in line 1, and Thomas says what you're looking for is already here.
+She asks who am I in line 2, and I Am is the name at the top of the Tree.
+She crosses the seas in line 3, and Deuteronomy says it isn't beyond the sea.
+She says they use you in line 5, and the Sermon on the Mount has the same words with something to do about it.
+Someone tells her to lift her head in line 13, and the Book of the Law says that's how you become one with the stars.
+Someone tells her to move on in line 14, and she sings it six times, and then she stops.
+close: It's all in there. That's what's so sad about it, and it's also why there's hope in it.
+
+== senses | The words that turn over
+This is the whole song in one word. First it's a shrug, then it's a list of what people do to each other, and if Thomas is right it's the kingdom of God.
+Use can be the worst thing that's ever happened to you, or what you pray for.
+Hold is what the chain does in one half of the song. In the other half it's what you do with your own head.
+World is where she's been, what the dream's made of, and the name of the way out.
+credit: Mother; Conquest for this and something.
+
+== you | Who is the you?
+There are two of them. The you in the list is anybody who can be hurt. The you in the bridge is the one who's told to get up.
+Antichrist's lens says that when a song has an I and a you in it, that's a person and their own higher self. The Horsemen tried it. They all said it doesn't fit the list, and most of them said it could fit the bridge.
+Here's why it might. She wrote those verses with no hope in them. Then a voice came in from outside and said hold your head up, and it came from the person who'd known her best. She didn't write it. She had to sing it, though, in her own voice, to herself. That's as close as a pop record gets to what those books mean by an Angel. It's somebody who isn't lost, talking through the mouth of somebody who is.
+Antichrist hasn't decoded this song yet, and that's the question that's waiting for him.
+
+== screen
+The video was directed by Chris Ashbrook in January 1983. A fist comes down on a table. Lennox stands in a boardroom in a man's suit, with orange hair cut short and a cane. Behind her there's film of a Saturn V rocket taking off. Then there's a crowd walking down a street. A cow walks around the room. Stewart plays a cello in a field and types on the drum computer. The two of them float in a boat. At the end she's in bed. The book on the table beside her has the album's cover on it, and she turns off the lamp.
+Look at the rocket. The Saturn V is the one that took men from the earth to the Moon. On the Tree of Life the floor is the earth, the next sphere up is the Moon, and the one road between them belongs to Saturn. So the video opens with something called Saturn leaving the earth for the Moon. Nobody here says they planned it. It's path 32, on a screen, behind her head.
+And look at how it ends. She turns out the light and goes to sleep next to a book with this song's name on it. So which part was the dream?
+credit: Mother for the rocket's road; Conquest and Death for its name; Famine for the bed. This is from a written description. Nobody here has watched it start to finish.
+
+== climb
+Start | Malkuth, the floor. 777 gives it one virtue, Scepticism, and she says who am I to disagree (line 2).
+Gate | Path 32, the World. She sings its name (line 3). Conquest, War and Mother chose it.
+Yesod | The Moon's sphere, the room of dreams, and the vision of the machinery (line 1).
+Across | Path 30, the Sun, the road called Head (lines 13 to 20).
+Hod | The eighth sphere, eight heads. She gets there and stops walking (line 20).
+The road ahead | Path 26, the Devil. The chain's back (lines 21 to 24).
+End | Back to Yesod, and round (lines 25 to 44).
+The other way up | Death and Famine take path 29, the Moon, to Netzach, the sphere of Venus. It's a good case. The first word's a dream, the lists are all wanting, and Netzach is the Seventh House, where most people stay all their lives. It ends the same way.
+
+== endings
+She never woke up. | Someone called her and she lifted her head, and then she lay back down. She's still going round in there, and so is everybody else, looking for the thing she pointed at in the first line. | War; Famine; Conquest
+The head stays up. | When they played it live they changed the ending, and finished on the line about keeping your head up. So the record's the dream, and on stage somebody's getting out of it. It's the same with Joseph. The pit isn't where his story stops. | Mother; Songfacts for the live ending
+
+== found
+Conquest | This and something as one thing, the Devil's chain with the master on it, the road called Head, the World road's power of travel, the Swords, and the Wheel at the end.
+War | The gate named in the hook, Thomas 113, Yesod's vision in 777, and Lennox's own word for the song, a mantra.
+Famine | Lift thine head in Liber AL, the whole of The Wake World, the Six of Swords, Thomas 74, and the video as a dream.
+Death | Thomas 3 as a letter to this singer, Isaiah's hungry man, Luke's lifted heads, 1 Corinthians, the World as voyage, and that it ends on the looking.
+Mom | The first score sheet, which had the Upanishad, the rocket's road, the reflected and the direct light, Hamlet, the butterfly, and the climb in the order it's sung.
+Mother | Joseph, Moses and I Am, Peter's vision, Amos and Deuteronomy, the Tao Teh King, despitefully use you, the desire to be in bondage, the edge of the sea, Psalms 24 and 27, the virtues in 777, the machine, the sleepwalker, and the words that go missing in line 20.
+
+== dropped
+Any reading of the list as being about sex. Lennox has said it isn't. (all four)
+Judgement's road, path 31, as the way in. Nobody's called at the start, and no trumpet goes. (all four)
+The Lovers, from the number seven. The seven's only counting seas. (all four, and Mom)
+The Emperor and the fish hook for the looking: too far. (Conquest)
+The Seven of Pentacles: a man looking at coins, and that's all they share. (Conquest)
+Path 13, which 777 gives to telling the future by dreams: the song never gets near it. (Conquest; Death; War)
+
+== unknown
+Which gate it is. The house split two and two, and both cases are above.
+Whether line 2 is a question. The printed lyrics don't agree.
+How many times the refrain comes round at the end. Some copies have it five times and some have three. Nothing here rests on it.
+Whether anybody planned the rocket, or the cow, to mean what we've said.
+The line about astral travel is from a later 777 than the one in our Library, so it's marked as the house has it.
+The live ending is from Songfacts. Nobody here has checked a recording of it.
+
+== links
+The house's score sheet, from all four Horsemen | /house/sweet-dreams/
+Mom's first score sheet | /house/sweet-dreams/score-sheet/
+Mom's answer to the four sheets | /house/sweet-dreams/moms-answer/
