@@ -2,7 +2,7 @@
    Photographs: NASA. Mercury MESSENGER PIA15162; Venus Mariner 10 PIA23791; Mars Viking PIA00407; Jupiter and Saturn Hubble 2019;
    the Sun Solar Dynamics Observatory, visible light; the Moon Clementine. Size order follows the sky: the Sun, Jupiter, Saturn, Venus, Mars, Mercury, the Moon. */
 :is(.ts,.tree) .orb.chesed{background:url(/assets/spheres/jupiter-real.webp) center/100% 100% no-repeat}
-:is(.ts,.tree) .orb.geburah{background:url(/assets/spheres/mars-real.webp) center/100% 100% no-repeat}
+:is(.ts,.tree) .orb.geburah{background:url(/assets/spheres/mars-real.webp?2) center/100% 100% no-repeat}
 :is(.ts,.tree) .orb.tiphareth{background:url(/assets/spheres/sun-real.webp) center/100% 100% no-repeat;box-shadow:0 0 12px 2px rgba(255,206,110,.6),0 0 34px 8px rgba(255,176,60,.3)}
 :is(.ts,.tree) .orb.netzach{background:url(/assets/spheres/venus-real.webp) center/100% 100% no-repeat}
 :is(.ts,.tree) .orb.hod{background:url(/assets/spheres/mercury-real.webp) center/100% 100% no-repeat}
