@@ -15,7 +15,7 @@ stops: Netzach, to the last line. The door up from there is a death, and he won'
 self: Yes, and that's what makes it so strange. Nearly every line is something God or an Angel says in one of the holy books. The song puts those words in the mouth of a man.
 
 == reading
-A man's been left. He tells the woman who left him that he's going to watch everything she does: every breath, every step, every word, every night. He says she belongs to him. Then for one verse the mask slips, and he's cold and crying and he can't sleep. After that he goes right back to watching. People play it at weddings. The man who wrote it says it's sinister.
+A man's been left. He tells the woman who left him that he's going to watch everything she does: every breath, every step, every word, every night. He says she belongs to him. Then for one verse the mask slips, and he's cold and crying and dreaming about her. After that he goes right back to watching. People play it at weddings. The man who wrote it says it's sinister.
 Now hear it the other way. Leave the words alone and change who's singing. Who knows every breath you take? Who counts your steps, hears every word, sits up with you through the night, and says you're mine? In the Bible and the Koran that's God. In the book of Abramelin it's your Holy Guardian Angel. Said by a man, it's a threat. Said by the thing that made you, it's the oldest promise there is.
 On the Tree the song climbs one road, the Moon's, where you can't trust what you see. It gets to Venus, the sphere of wanting. The next step is letting go, and he can't take it. So the song goes round and round, watching.
 
@@ -42,7 +42,7 @@ p: He's watching her breathe.
 i: The breath is the first thing you were ever given, and somebody gave it.
 - aha says book | **Whose breath is it?** Genesis 2:7: God made a man out of dust “and breathed into his nostrils the breath of life; and man became a living soul.” So the first breath anybody took was somebody else's. Then in Daniel 5:23 a king who's forgotten that is told about “the God in whose hand thy breath is, and whose are all thy ways”. The song claims her breath in line 1 and her ways in lines 2 to 4. | Death for Daniel; Mother for Genesis
 - aha corr tree | **Ruach.** That's the Hebrew word for breath, and it's the same word for wind and for spirit. The Kabbalah uses it for the whole middle of a person, the thinking and feeling part, that sits around the heart of the Tree. If somebody's got every breath, he's got all of that. | all four Horsemen for the word; Mother
-- corr book | **The Hatha Yoga Pradipika.** “So long as the (breathing) air stays in the body, it is called life.” Yogis do nothing else for hours but watch every breath they take. It's the oldest practice there is. The difference is whose breath you're watching. | Mother
+- corr book | **The Hatha Yoga Pradipika.** “So long as the (breathing) air stays in the body, it is called life.” Yogis do nothing else for hours but watch every breath they take. It's one of the oldest practices there is. The difference is whose breath you're watching. | Mother
 - corr contra book | **The Moon has no air.** The Book of Thoth says it of the card on this song's road. So he's counting breaths in a place where you can't breathe. | Famine | nc
 
 @ Line 2 | every move
@@ -117,7 +117,7 @@ hear: Every night she stays.
 p: He wants to know where she's sleeping.
 i: The night's when you can't hide, because it doesn't work on the one who's looking.
 - aha says book | **Psalm 139:12.** “Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.” | Famine; Death
-- aha says book | **Psalm 121:4.** “Behold, he that keepeth Israel shall neither slumber nor sleep.” The one who's got you doesn't sleep. The man in this song can't sleep, and at line 21 he'll tell you. Those are two different things. | Mother
+- aha says book | **Psalm 121:4.** “Behold, he that keepeth Israel shall neither slumber nor sleep.” The one who's got you doesn't sleep. The man in this song does. At line 21 he's asleep and dreaming, so he can't keep the promise he makes at the end of every verse. Only one watcher can. | Mother
 - corr card | **The Moon.** Conquest, Famine and Death all heard it: this card is the middle of the night. Waite's meanings for it are “Hidden enemies, danger, calumny, darkness, terror, deception”. | Conquest; Famine; Death
 
 @ Line 10 | watching you
@@ -152,7 +152,7 @@ i: This is the line that decides who's singing. In one mouth it's a lie. In the 
 who: The same man.
 hear: His poor heart hurts.
 p: He feels sorry for himself.
-i: We've been told where this song lives, and it isn't the heart. This is the only time he says the word.
+i: We've been told where this song lives, and it isn't the heart. This is the only line where he says the word.
 - aha says book | **Genesis 6:6.** “and it grieved him at his heart.” That's God, looking down at the people he made, before the flood. So in the Bible God's got a heart and we can hurt it. The first sheet on this song said an angel couldn't be the one who's aching. The sixth chapter of the Bible says God can. | Mother
 - aha says book | **Hosea 11:8.** “How shall I give thee up, Ephraim?” And then: “mine heart is turned within me”. It's God talking about his people like a man who can't sign the divorce papers. | Mother
 - aha says book | **Tannhäuser.** The song's reached Venus, so here's Venus. In Crowley's play she's watching a man asleep who's about to leave her: “new pangs consume” the place, she says, “where my heart once was.” Then, “I will have this man”. Then, “Watch ; he moves again”. She's got the ache, the claim, the watching, and even the word move. | War
