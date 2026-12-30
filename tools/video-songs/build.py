@@ -11,7 +11,7 @@ After it: seo-sitemap.py, and the page's own line in search/index.html."""
 import os, re, sys, json, html
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + '/'
 T = R + 'tools/video-songs/'
-P = {'1-5': dict(n='1.5', name='The World', length='56 minutes', made='Dec 29, 2026',
+P = {'1-5': dict(n='1.5', name='The World', length='56 minutes', made='Dec 29, 2026', post='https://x.com/IAO_AntiChrist/status/2137431323883000311',
     lede='Heard a song in the video? Find it here. These are all {n} songs, in the order they come in, each with its time and one plain line on what it says about the world.')}
 key = sys.argv[1]; v = P[key]
 e = lambda s: html.escape(s, quote=False)
@@ -72,13 +72,14 @@ ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListEle
 head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', '', head, flags=re.S)
 head = head.replace('</head>', ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld) + '</head>')
 head = head.replace('<link rel="stylesheet" href="/assets/song-index.css">', '<link rel="stylesheet" href="/assets/video-songs.css">')
+watch = f'<p class="vs-go" style="margin:0 0 18px"><a href="{v["post"]}" target="_blank" rel="noopener">Watch Part {v["n"]} on X</a></p>\n' if v.get('post') else ''
 main = f'''<main id="main" class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> &gt; <span aria-current="page">Path 32, Part {v["n"]}</span></nav>
 <article class="sheet vs">
 <p class="kicker">Path 32 · the video series</p>
 <h1>Every song in Part {v["n"]}, {e(v["name"])}</h1>
 <p class="lede">{e(v["lede"].format(n=N))}</p>
-<div class="vs-find"><label for="vq">Find a song</label><input id="vq" type="search" placeholder="A song or an artist" autocomplete="off"><p class="vs-say" id="vsay" aria-live="polite">{N} songs</p></div>
+{watch}<div class="vs-find"><label for="vq">Find a song</label><input id="vq" type="search" placeholder="A song or an artist" autocomplete="off"><p class="vs-say" id="vsay" aria-live="polite">{N} songs</p></div>
 <details class="vs-toc"><summary>The chapters</summary><ol>{"".join(toc)}</ol></details>
 <section class="vs-have"><h2>Songs with their own page</h2><p>{len(have)} of the {N} have a decode or a score sheet you can read now. The rest are waiting for theirs.</p><ul>{hv}</ul></section>
 {chr(10).join(sec)}
