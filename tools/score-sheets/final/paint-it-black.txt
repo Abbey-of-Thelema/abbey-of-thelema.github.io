@@ -1,0 +1,356 @@
+song: Paint It Black
+artist: The Rolling Stones
+album: Aftermath, US edition
+year: 1966
+date: 2026-12-30
+url: /songs/the-rolling-stones/paint-it-black/score-sheet/
+decode: /songs/the-rolling-stones/paint-it-black/
+desc: What Paint It Black by The Rolling Stones means, every line on its own, on the Tree of Life: a funeral, a red door and a black one, a heart gone dark, and a man staring into the setting sun. The final score sheet, with every source, under Antichrist's decode.
+route: 10-9 9-6
+lit: 10 9 6
+routealt: Its route on the Tree of Life: up path 32, the World, from Malkuth to Yesod; then up path 25, the arrow, toward Tiphareth, the sun, which he finds dark
+gate: Path 32, the World, the black door out of the floor
+lands: Yesod, the Moon's sphere, where a man turns inward and looks at himself
+stops: Tiphareth, the heart, the sun of the Tree. He looks into it and it's black.
+self: Yes, as the one he lost. The you comes once, at line 14. One line after that he goes looking for them in the setting sun.
+
+== reading
+Someone he loves has died. He sees the black cars and the flowers. People look at him and quickly look away. After that he can't stand anything bright. He wants the red door black. He wants the summer dresses black. He looks inside himself and his own heart is black. By the end he wants the sun put out.
+Listen to the order of it. It starts with one door. Then it's the girls, then the cars, then his heart, then the whole world, then the sun. The black starts outside him, goes in, and comes back out bigger. He isn't painting the world. He's trying to make the outside match the inside.
+On the Tree this is a climb made in the dark. He starts on the floor, where the dead are carried out. He turns inward. Then he aims his eyes at the sun, which is the heart of the Tree, because he thinks the one he lost is in there. Antichrist's decode says that sun isn't gone. It's being buried so it can rise.
+
+== big
+The Tree of Life has a floor, called Malkuth, the world we live in. Three doors lead up out of it. In 777, his book of tables, Crowley gives every road on the Tree a color, four times over. One of those four lists is called the Queen scale. Here's what it gives the three doors.
+The Moon's road is “Buff, flecked silver-white”. Judgement's road is “Vermilion”, which is bright red. The World's road is “Black”.
+So a man standing on the floor of the Tree is looking at a red door and a black door, side by side. In this song he sees the red one, and he wants it to be the black one.
+The red door is Judgement, the trumpet that raises the dead. The black door is the World, and it belongs to Saturn, who rules time, endings and graves. A man whose love has just been buried doesn't want to hear a trumpet. He wants the door to be a grave.
+Antichrist's decode puts him on the World's road and has him waiting on Judgement's trumpet at the end. He found both doors before anyone checked the paint.
+credit: Antichrist's decode for the two roads. War and Famine for path 32 as the gate. Mother for the two colors in 777.
+
+== facts
+Song | Paint It Black, released as a single in May 1966. It was number one in America for two weeks and in Britain for one. It opens the American version of Aftermath.
+Writers | Mick Jagger and Keith Richards. Produced by Andrew Loog Oldham. Recorded at RCA Studios in Hollywood in March 1966.
+The sound | Brian Jones plays the sitar, an Indian string instrument. It's known as the first number one hit with a sitar on it. Bill Wyman adds deep organ notes on the pedals.
+What they said | Jagger joked that an early slow version sounded like “songs for Jewish weddings”, and later called it “this kind of Turkish song”.
+The comma | The record company printed the title as Paint It, Black. The band has said the comma was the company's mistake, and it made people think the song was about race.
+Vietnam | People tie this song to the Vietnam War because of films and TV shows that used it years later. Nothing in the words is about a war.
+
+== lines
+@ Line 1 | red door, black
+who: One man, talking to himself. No one else is ever heard in this song.
+hear: He sees a red door and wants it painted black.
+p: The color of the door bothers him.
+i: Two doors lead out of the floor, a red one and a black one. He's choosing the black.
+- aha says tree | **The red door and the black door.** In 777's Queen scale the road of Judgement is “Vermilion” and the road of the World is “Black”. Both roads start on the floor of the Tree. He's looking at the red one, where the dead are called up, and he wants it to be the black one, where they stay. | Mother
+- aha ours tree | **The door is the setting sun.** Antichrist's decode reads the red door as the sun going down in the west, with path 32 as the way through it. Hold that until line 15, when the setting sun walks into the song by name. He never tells you the door and the sun are the same thing. He just wants both of them black. | Antichrist's decode
+- aha says book | **The door with blood on it.** On Passover night each family put blood on the door frame. “the LORD will pass over the door, and will not suffer the destroyer to come in unto your houses to smite you.” (Exodus 12:23) Red on a door is the sign that keeps death out. He wants it covered. Death has already been in his house, so what is the red for? | Death for the door; Mother for what the paint does
+- corr tree | **The other door on the Tree.** The Hebrew letter Daleth means door, and 777 gives it to the Empress and to Venus, the planet of love. A red door is love's door. He's closing it. | Mother
+- corr book | **The crystal and the red flower.** Raja Yoga says to put a red flower next to a clear crystal: “the crystal appears to be red, so all these appearances of happiness or unhappiness are but reflections”. The book is saying a clear thing takes on the color of whatever is beside it. That's this whole song. His grief is beside everything. | Mother
+- corr book | **The Gospel of Thomas, 75.** “Many are waiting at the door, but those who are one will enter the bridal chamber.” He was one of two. Now he's outside. | Death
+- weak card | **Mars.** Red is the color of Mars, and of war and blood. That's true of every red thing, so it doesn't prove much here. | War
+
+@ Line 2 | no colors
+who: The same man.
+hear: No more colors. Everything should turn black.
+p: He wants the whole world to be in mourning with him.
+i: Black isn't the opposite of color. It's what you get when something takes in all the light and gives none back.
+- aha says book | **Liber LXV, and why a thing is black.** In this holy book of the A∴A∴ the voice of the Angel explains it: “One absorbs little, and is called white and glistening; one absorbs all and is called black.” Then it says: “Therefore, O my darling, art thou black.” In that book black is the color of the one who took everything in, and it's said with love. He took in all of it too. | Mother
+- aha says book | **The Tao Teh King, 12.** “Colour's five hues from th' eyes their sight will take”. The old teacher says colors wear out your eyes, and the wise man stops chasing them. This man gives them up as well, for the opposite reason. He's not tired of wanting. He wants one thing and can't have it. | Conquest
+- says contra book | **The Gospel of Philip.** “God is a dyer.” In one story Jesus walks into a dye shop, throws “seventy-two colors” in the vat, “brought all of them out white”. One man paints everything black and the other brings everything out white. They're both doing the same job, turning many into one. | Mother
+- says tree | **Malkuth, where the colors are.** 777 has a line for the floor of the Tree: “The Light reflecting all colours”. This world is where light gets broken up into reds and greens and blues. He's asking it to stop. | War
+- corr book | **Hamlet.** After his father dies Hamlet won't stop wearing black, and his mother begs him: “cast thy nighted colour off”. It's the oldest version of this line, from the other side of the room. | Mother
+- corr book | **William James.** He wrote down how the world looks to people in deep sadness: “The world now looks remote, strange, sinister, uncanny. Its color is gone, its breath is cold”. The color really does go. It isn't only a way of talking. | Mother
+
+@ Line 3 | girls, summer clothes
+who: The same man, watching.
+hear: Girls walk past in their bright summer clothes.
+p: Life is going on without him.
+i: Summer walks by on the day of the funeral. There's an old village custom where that's exactly what happens.
+- aha says book | **Death buried at sunset, then the girls bring Summer.** The Golden Bough describes a spring custom: “In some parts of Bohemia the effigy of Death is buried at sunset ; then the girls go out into the wood”. They come home with a green tree dressed in ribbons, singing “We carried Death out of the village, We are carrying Summer into the village.” This song has the burial, the sunset, the girls and the summer. In the village it's a party. He only got the first half. | Mother
+- corr tree | **Summer is the sun's season.** Antichrist's decode hears Tiphareth here, the sun and the heart of the Tree. The girls are dressed in its light. It's the same light he'll be staring into at line 15. | Antichrist's decode
+- corr book | **Jeremiah 8:20.** “The harvest is past, the summer is ended, and we are not saved.” One verse later the prophet says “I am black”. Summer goes and the black comes, in the same order as this song. | Mother
+- poss tree | **Netzach.** 777 calls this sphere's vision “The Vision of Beauty Triumphant.” It belongs to Venus, and it's the sphere at the end of the Moon's road, the third door out of the floor. Beauty is walking right past him. He doesn't take that door. | Mother
+
+@ Line 4 | turn my head, darkness
+who: The same man.
+hear: He has to turn his head away until his own darkness goes.
+p: He can't look at anything pretty right now.
+i: He turns from the outside world to the inside. That turn is the first real step of the climb.
+- aha corr book | **Job made a deal with his eyes.** Job is the Bible's man who lost everyone. He says: “I made a covenant with mine eyes; why then should I think upon a maid?” (Job 31:1) A grieving man, girls going by, and he won't let himself look. | Mother
+- aha says book | **Darkness you can feel.** The ninth plague of Egypt was “even darkness which may be felt.” (Exodus 10:21) 777 has a column that hands the ten plagues out to the ten spheres, and it gives “Darkness” to Binah, the third sphere. Binah is Saturn's sphere, and her vision in 777 is “The Vision of Sorrow”. So on the Tree sorrow and that darkness live at the same address. | Mother; War and Famine for Binah
+- corr tree | **Yesod, the turn inward.** Antichrist's decode puts the turning of the head at Yesod, the first sphere above the floor. It's the Moon's place, where you stop looking at the world and look at your own mind. | Antichrist's decode
+- corr card | **The Five of Cups.** Waite: “A dark, cloaked figure, looking sideways at three prone cups; two others stand upright behind him”. The figure's head is turned to what got spilled. Waite's meaning is “It is a card of loss, but something remains over”. There are still two cups standing. He'd have to turn his head the other way to see them. | Mother
+- corr book | **The Gospel of Thomas, 24.** “If they don't shine, there's darkness.” The saying is about a light inside a person. He says my darkness, not the darkness. He already knows where it's coming from. | War
+
+@ Line 5 | line of cars
+who: The same man, still watching.
+hear: He sees a line of cars, and every one of them is black.
+p: It's a funeral procession.
+i: For the first time something is already black before he asks. The world has started to agree with him.
+- aha corr book | **Ecclesiastes.** “because man goeth to his long home, and the mourners go about the streets” (Ecclesiastes 12:5). It's the Bible's own line of cars. A few verses earlier the same chapter has the sun and the light going dark, which is where this song ends up at line 23. | Death
+- corr says tree | **What this road is for.** 777 gives each road a kind of power. The World's road, path 32, gets “Works of Malediction and Death”. Its title there is “The Great One of the Night of Time.” If you wanted to put a funeral somewhere on the Tree, it would go here. | War; Mother for the title
+- says tree | **The Gates of Death.** 777 lists the floor's other names, and the first ones are “Gates of Death. Shadow of Death. Tears.” The cars are at the gate, in the shadow, and line 8 will bring the crying. | Famine
+- corr card | **Death.** Waite: “The mysterious horseman moves slowly, bearing a black banner emblazoned with the Mystic Rose, which signifies life.” A slow black procession with a flower on it. Now look at what comes in line 6. | War
+- weak book | **The Goetia.** Bune is a spirit who “changeth the Place of the Dead”, which means moving bodies from one grave to another. He's a duke with his own procession behind him. It's only a shared picture. | Mother
+
+@ Line 6 | flowers, my love
+who: The same man. This is the only line that says who died.
+hear: There are flowers, and there's his love, and neither one is ever coming back.
+p: He's lost the person he loved.
+i: The word love turns up in the middle of all the black, and everything else in the song is about it.
+- aha says card | **The rose on the black banner.** The rider on Waite's Death card carries a black flag with one flower on it, and Waite says that flower “signifies life.” Behind him, “on the verge of the horizon there shines the sun of immortality.” So that one card holds the black, the flower and the sun on the horizon. This man has seen the first two. He gets to the sun at line 15. | War for the card; Mother for the order
+- aha says book | **David and his child.** When King David's baby died he got up off the floor and said: “can I bring him back again? I shall go to him, but he shall not return to me.” (2 Samuel 12:23) It's the same sentence as this line, never coming back. But David says the other half too: I'll go to him. Line 15 is this man trying to go. | Mother
+- corr book | **Isaiah 40:8.** “The grass withereth, the flower fadeth”. Funeral flowers are cut already. They're for one day. | Mother
+- corr book | **The Dhammapada, 47.** “Death carries off a man who is gathering flowers”. In the Buddha's verse the flowers are everything pretty we chase, and death comes in the middle of it like a flood. | Mother
+- corr card | **The Three of Swords.** Waite: “Three swords piercing a heart; cloud and rain behind.” Its meanings are absence, separation and rupture. | Mother
+- poss tree | **Binah, the widow.** The house hears the Great Mother in her mourning here. She's the third sphere, she wears black, and one of her names is Marah, which means bitter. In the Bible Naomi buries her husband and her sons and says: “call me Mara: for the Almighty hath dealt very bitterly with me.” (Ruth 1:20) | War; Famine; Mother for Ruth
+
+@ Line 7 | people, look away
+who: The same man, looking at everyone else.
+hear: People turn their heads and quickly look somewhere else.
+p: Nobody knows what to say to him.
+i: He turned his head at line 4. Now everybody is turning theirs. The outside is copying the inside.
+- aha says book | **A man of sorrows.** Isaiah 53:3 says: “a man of sorrows, and acquainted with grief: and we hid as it were our faces from him”. Those words and this line show the same thing. People see grief coming and turn their faces. Christians read that verse as Jesus on the way to the cross, and the cross belongs to Tiphareth, the heart of the Tree. | Mother
+- aha says book | **The same dark plague.** In the three days of darkness in Egypt, “They saw not one another, neither rose any from his place for three days” (Exodus 10:23). It's a crowd of people who can't look at each other. | Mother
+- aha says book | **Psalm 88.** This is the saddest psalm in the Bible, and it's the one that never cheers up. Its last words are: “Lover and friend hast thou put far from me, and mine acquaintance into darkness.” First his love was gone, at line 6. Now it's everyone else. | Mother
+- corr count | **Two heads turning.** He turns his head from the girls at line 4, and the crowd turns its head from him at line 7. Everyone in this song is looking away from something. The only thing anyone ever looks straight at is the sun. | Voice; Mother
+- corr book | **The Gospel of Thomas, 28.** Jesus says of the crowd: “they were blind in their hearts and couldn't see.” | Death
+
+@ Line 8 | newborn baby
+who: The same man, saying what people say.
+hear: It happens every day, just like a baby being born.
+p: Death is ordinary. That doesn't help.
+i: He says the cure out loud and doesn't hear it. In one breath he puts death and birth side by side.
+- aha says book | **The Bhagavad Gita.** “For to one that is born, death is certain ; and to one that dies, birth is certain”. Krishna tells this to a man who's sick with grief, and says it's the reason not to grieve. The song has both halves, a death and a newborn. He just takes it as bad news. | Mother
+- aha says book | **The Gospel of Thomas, 4.** Jesus says an old man should “ask a little seven-day-old child about the place of life, and they'll live”. At a funeral, in a song about death, the only one who shows up with an answer is a newborn. | Mother
+- corr book | **Hamlet again.** His mother says: “Thou know'st 'tis common; all that lives must die”. He says yes, it's common, and he keeps his black clothes on. This man does the same. | Mother
+- corr book | **Kwang Tze at his wife's funeral.** A friend finds the old Taoist drumming and singing next to her body, and he's shocked. Kwang Tze says he cried at first like anyone. Then he saw that birth and death go round “like the procession of the four seasons, spring, autumn, winter, and summer.” He's the man on the far side of this song. | Mother
+- corr book | **Ecclesiastes 1:4.** “One generation passeth away, and another generation cometh: but the earth abideth for ever.” The very next verse is about the sun going down and coming up again. | Mother
+- says tree | **777, the top of the plague column.** The same column that gave Binah the darkness gives “Death of First-born” to the crown, the very top of the Tree. A birth and a death in one box, like this line. | Mother
+
+@ Line 9 | inside, heart
+who: The same man. This is the only line where he looks at himself.
+hear: He looks inside and finds that his heart is black.
+p: The dark is in him.
+i: This is the center of the song and the center of the Tree. The heart is where the sun should be.
+- aha ours tree | **The black sun.** Antichrist's decode stops here longest. The heart on the Tree is Tiphareth, and Tiphareth is the sun. A black heart is a black sun. The old alchemists had a name for it, sol niger, and for them it wasn't the end. It was the first stage, when the metal rots before it turns to gold. | Antichrist's decode
+- says book | **From the black, the gold.** Magick in Theory and Practice tells it the way the alchemists did: after passing through various stages, “the ‘black dragon’ appeared; but from this arose the pure and perfect gold.” | Mother, on Antichrist's black sun
+- aha says book | **Matthew 6:23.** “If therefore the light that is in thee be darkness, how great is that darkness!” Jesus is talking about the eye, and how it lights the whole body or darkens it. This man has spent eight lines telling us what his eyes see. Now we find out why it all looks that way. | Mother
+- aha says book | **Job 30.** “I went mourning without the sun”, and two verses later, “My skin is black upon me”. One man's grief, with no sun, turned black. And the verse after that says “My harp also is turned to mourning”. That's a stringed instrument in a sad song. The Stones used a sitar. | Mother; Death for Job
+- corr contra book | **Raja Yoga.** “the soul itself has no sort of colouring.” He looks in and sees black. The yogi would say he's looked in a little way and stopped at the mind. Under that there isn't any color at all. | Mother
+- corr book | **Lamentations 5:17.** “For this our heart is faint; for these things our eyes are dim.” The heart goes first and the eyes follow. | Mother
+
+@ Line 10 | my red door
+who: The same man.
+hear: It's his door this time, and the black isn't a wish anymore. It's a must.
+p: He's decided.
+i: The first time it was a red door, any door. After he looks in his heart he knows whose it is.
+- aha ours count | **From a to my.** At line 1 it's a red door. At line 10 it's my red door. One small word changes, and the only thing that happens in between is a funeral and a look inside. The door was his own heart the whole time. | Mother
+- aha says book | **Abramelin's morning.** Abramelin's book teaches a man to meet his Holy Guardian Angel after months of prayer. On the last morning he's told to “take a Robe of Mourning”, put ashes on his head, light the lamp, “return unto the door” and lie down with his face on the ground. Then a great light fills the room. So the man who's about to meet his Angel is dressed in black, grieving, at a door. If you read this song through Antichrist's lens, that's exactly where he's standing. | Mother; Antichrist's lens
+- corr tree | **Closing the red road.** Painting the red door black takes away Judgement's road and leaves only Saturn's. He's telling the trumpet not to blow. | Mother
+- corr book | **Revelation 3:20.** “Behold, I stand at the door, and knock”. Christian painters loved this picture, a man with a lamp outside a shut door. Nobody answers in this song either. | Mother
+
+@ Line 11 | fade away, facts
+who: The same man.
+hear: Maybe then he'll fade away and won't have to face the facts.
+p: He'd like to disappear.
+i: He wants to be gone. The mystics want that too, and it's worth hearing how differently they say it.
+- aha says book | **The boy under the black shadow.** In Liber LXV a pale sad boy lies weeping with his lute beside him. An eagle comes over him: “So black was the shadow that he was no more visible.” That's fading away into black. But the next verse says “But I heard the lute lively discoursing through the blue still air.” The boy is gone and the music got better. Then: “Thy name is Death, it may be, or Shame, or Love.” He can't tell yet which one has come. | Mother
+- corr contra book | **The Book of Lies.** A lover talks to the night: “Dark night, sweet night, so warm and yet so fresh”, and then, “Let me be no more !” It's the same wish as this line, and he's happy. He wants to vanish into someone. The man in the song wants to vanish away from something. | Mother
+- corr book | **Hamlet.** “O! that this too too solid flesh would melt, Thaw and resolve itself into a dew”. | Mother
+- corr contra book | **The Gospel of Thomas, 5.** “Know what's in front of your face, and what's hidden from you will be revealed to you”. The facts are in front of his face and he won't look. So the hidden part stays hidden. | Mother
+- corr card | **The World.** Path 32 is the road of plain facts, the solid world as it is. Its letter, Tau, is a cross. Facing up is the toll on this road, and he's trying to get through without paying it. | War; Mother
+
+@ Line 12 | not easy, whole world
+who: The same man.
+hear: It isn't easy to face up when your whole world is black.
+p: He admits it's hard. He's stopped acting tough.
+i: He says the name of the card he's standing on.
+- aha says card | **The whole world.** The card on this road is called the World, and here's the word itself, with whole in front of it. Waite says the card is “the rapture of the universe when it understands itself in God.” Nothing in this song is a rapture. It's the World card turned over, and for that Waite has: “Inertia, fixity, stagnation, permanence.” | War and Famine for the card; Mother for whole and for the meanings
+- aha says book | **Without his beloved.** The Hatha Yoga Pradipika's introduction describes a true lover: “The whole of the world, with all its beauties, is a dreary waste in his eyes, without his beloved.” The whole world, gone gray, because of one person. The next lines say a student who longs for God that hard “is sure to find a teacher”. The yogis think this kind of pain is what opens the way. | Mother
+- corr tree | **Malkuth in the Queen scale.** 777 paints the floor in four colors: “Citrine, olive, russet, and black”. Three of those are earth colors. He's down to the fourth. | Mother
+- corr book | **Isaiah 50:10.** The prophet asks who “walketh in darkness, and hath no light”, and tells him to keep trusting anyway. It's kindly said, to a person in just this place. | Mother
+
+@ Line 13 | green sea, deeper blue
+who: The same man, turning to water.
+hear: His green sea won't turn a deeper blue anymore.
+p: Something inside him used to get deeper, and it's stopped.
+i: Green to deep blue is the exact pair of colors on the Water road.
+- aha says tree | **Path 23, Water.** This road belongs to the Hanged Man and to the element of water. 777 gives it two main colors. The King scale has “Deep blue”. The Queen scale has “Sea green”. A green sea and a deeper blue, in one line, and the book has both of them on the one road that is water. | Mother
+- aha says card | **The Hanged Man.** He's the card on that road, and Waite says he shows “life in suspension, but life and not death.” He's hung upside down and nothing moves. A sea that won't turn is a life on hold. | Mother
+- corr book | **Raja Yoga's lake.** The mind is a lake, and at the bottom of it is your real self. “If the water is muddy, the bottom will not be seen”. His water has stopped changing color, and he can't see down. | Conquest
+- corr book | **Konx Om Pax.** In Crowley's fairy tale of the Tree, the third house is “the House of Sorrow.” It's “a House of utmost Darkness”, and in it “There is a pool of black solemn water”. The house of grief has a dark sea in it. That's Binah again. The Kabbalah calls her the great sea. | Mother; Famine for Binah
+- corr book | **Psalm 42:7.** “Deep calleth unto deep at the noise of thy waterspouts: all thy waves and thy billows are gone over me.” The singer of that psalm is also asking where his God went. | Mother
+- weak book | **Green eyes.** Some people hear the green sea as the eyes of the one who died. It could be. Nothing else in the song says so. | Mother
+
+@ Line 14 | foresee, you
+who: The same man. For the first and only time he says you and means the one he lost.
+hear: He couldn't have seen this coming, this thing that happened to you.
+p: Nobody warned him.
+i: Thirteen lines about what he sees. Now there's the one thing he didn't see.
+- aha ours count | **The one you.** Everything before this is I, them, people. He finally turns and talks straight to the person who's gone. The very next line is the only line in the song with any hope in it. | Voice; Mother
+- aha corr count | **Foresee.** The song is built out of seeing. He tells us I see over and over. The one time he uses the word for seeing ahead, it has a not in front of it. | Mother; Voice for the count
+- says book | **Ecclesiastes 9:12.** “For man also knoweth not his time”. It goes on to birds caught in a snare, and an evil time that “falleth suddenly upon them.” | Mother
+- poss tree | **The Angel who left.** Antichrist's lens says that when a song talks to a you like this, the you can be the Holy Guardian Angel, your own higher self. Then it isn't only a person who died. It's the part of him that was in touch with the light, and it's gone quiet. The house thinks the funeral is a real funeral. Both can be true at once. | Antichrist's lens
+
+@ Line 15 | setting sun
+who: The same man, staring west.
+hear: If he looks hard enough into the setting sun...
+p: He's looking for the person he lost.
+i: He's the arrow now. He aims his eyes at the heart of the Tree.
+- aha ours tree | **The arrow at the sun.** Antichrist's decode hears path 25 here. It's the road straight up the middle from the Moon to the Sun, from Yesod to Tiphareth, and its sign is the Archer. The gaze is the arrow. And it's aimed at the same thing he was looking at in line 1, the red door in the west. | Antichrist's decode
+- aha says tree | **What 777 calls that road.** “The Daughter of the Reconcilers, the Bringer-forth of Life.” On the World's road the title was the Night of Time. One road later it's a bringer of life. He's gone the right way, and he may not know it. | Mother
+- aha says book | **Hail unto Thee at sunset.** Liber Resh is the A∴A∴'s four short prayers to the sun. You say the third one facing west as the sun goes down: “Hail unto Thee, who art Tum in Thy setting, even unto Thee who art Tum in Thy joy”. So people really do stand and look into the setting sun, every evening, on purpose. And the word waiting for them there is joy. | Mother
+- corr book | **The Book of Lies, chapters 44 and 62.** Chapter 44 is a ritual that opens by hailing the sun on its way down into “the Caverns of the Dark !” Chapter 62 says when to do it: “at Sunset, when Earth-life fades.” It's called the Mass of the Phoenix, after the bird that burns up and comes back. | Mother
+- corr book | **Holding the sun in place.** The Golden Bough tells of a traveler who doesn't want the sun to go down before he gets home. He wedges a piece of earth in a tree, “exactly facing the setting sun.” It's the same wish: look at it hard enough and maybe it'll stay. | Mother
+- corr contra book | **The Vision and the Voice.** “I am afraid of sunset, for Tum is more terrible than Ra”. That's from the Abyss, the place where a man falls to pieces. This man isn't afraid. He walks toward it. | Mother
+- corr book | **Tannhäuser.** Crowley's knight is hunting for God and asks: “What is that burning heart of blood to spend Caught in a sunset with the night behind, The Grail of God ?” The heart, the red, the sunset and the dark, all in one breath. | Mother
+- weak book | **Job 31:26.** “If I beheld the sun when it shined”, Job says, and his heart was “secretly enticed”. He's swearing he never prayed to the sun. This man comes close to it. | Mother
+
+@ Line 16 | laugh with me, morning
+who: The same man, about the one he lost.
+hear: ...his love will laugh with him before the morning comes.
+p: He's dreaming about having them back for one night.
+i: It's the only laugh in the song and the only morning. He finds them both by looking into the light, not by painting over it.
+- aha says book | **Psalm 30:5.** “weeping may endure for a night, but joy cometh in the morning.” It's got the crying, the night, the joy and the morning. Six verses on, the psalm says “Thou hast turned for me my mourning into dancing”. For one line, this song believes it. | Mother
+- aha ours tree | **He got there.** On the Tree the sun is Tiphareth, and Tiphareth is where a man meets his Holy Guardian Angel. He looks into the sun and the one he loves is there, laughing. In Antichrist's reading that's the meeting. He had it, for one line, and then he let go of it. | Antichrist's lens; Mother
+- corr contra book | **The Dhammapada, 146.** “How is there laughter, how is there joy, as this world is always burning ? Why do you not seek a light, ye who are surrounded by darkness ?” The Buddha asks him the exact question. For these two lines he does seek a light. | Conquest
+- corr card | **The Sun.** Waite says the card means going “from the manifest light of this world, represented by the glorious sun of earth, to the light of the world to come”. That's what he's hoping is behind the sunset. | War
+- corr book | **The Koran, Sura 93.** “By the noon-day BRIGHTNESS, And by the night when it darkeneth ! Thy Lord hath not forsaken thee”. It was given, the story goes, to a man who'd stopped hearing from God and thought he'd been left. | Mother
+- corr book | **Liber Resh, at midnight.** The last of the four prayers is said in the dark. It hails the sun “in Thy hiding”, still traveling, at “the Midnight Hour of the Sun.” The sun doesn't stop when you can't see it. | Mother
+
+@ Line 17 | red door again
+who: The same man, back at the start.
+hear: The same words as line 1.
+p: He's stuck.
+i: Same words, different man. He's looked into the sun since then, and he's come back to the door.
+- aha says book | **Going in circles.** Molinos wrote for people whose prayers had gone dark and dry. He says that the ones who won't trust the dark “only make circles”. This verse is the circle. The song goes back to line 1 as if nothing had happened. | Death | nc
+- corr tree | **Down the pillar.** He was up at the sun on line 16. Line 17 has him on the floor of the Tree again, at the same two doors. See line 1 for both of them. | Mother
+- corr book | **Ecclesiastes 1:5.** “The sun also ariseth, and the sun goeth down, and hasteth to his place where he arose.” The sun goes in circles too. Its circle has a morning in it. | Mother
+
+@ Line 18 | no colors again
+who: The same man.
+hear: The same words as line 2.
+p: He still can't stand color.
+i: The layers under line 2 all come back here. One thing is new.
+- corr count | **What he's giving up now.** The first time he said it, all we'd seen was a door. Now he's seen summer dresses, funeral flowers, a green sea and a red sunset. This time he knows what the colors are. | Mother
+- corr book | **Liber AL I:60.** “My colour is black to the blind, but the blue & gold are seen of the seeing.” Nuit, the goddess of the night sky, is speaking. She says black is only what she looks like to people who can't see yet. The song has just shown us the blue at line 13 and the gold at line 15. | War; Mother for the two lines
+
+@ Line 19 | girls again
+who: The same man.
+hear: The same words as line 3.
+p: The girls are still walking by.
+i: Nobody in the street has noticed that he's been anywhere.
+- corr book | **The Gospel of Thomas, 52.** Jesus tells his students: “You've ignored the Living One right in front of you, and you've talked about those who are dead.” Summer has walked past him twice now. | War
+- corr book | **Lamentations 5:15.** “The joy of our heart is ceased; our dance is turned into mourning.” It's Psalm 30 turned backwards. He had the psalm at line 16, and he's here three lines later. | Mother
+
+@ Line 20 | turn my head again
+who: The same man.
+hear: The same words as line 4.
+p: He's waiting for it to pass.
+i: Remember this one. It's the last time in the song that he wants the darkness to go.
+- aha corr count | **The switch.** At lines 4 and 20 he's waiting for the darkness to go. One line later he's asking for more of it. The whole song tips over between line 20 and line 21. | Voice; Mother
+- corr book | **John 12:35.** “Walk while ye have the light, lest darkness come upon you: for he that walketh in darkness knoweth not whither he goeth.” | Mother
+
+@ Line 21 | black as night
+who: The same man, and now he's shouting.
+hear: He wants to see it painted, black as night.
+p: He wants all of it dark.
+i: Night is Saturn's color on this road, and the night has a queen.
+- corr says tree | **The Night of Time.** 777's title for the World's road is “The Great One of the Night of Time.” Black and night and time, all three on one road, and he's just asked for two of them. | Mother; War for the road
+- corr book | **Nuit.** In The Book of the Law the night sky is a goddess, and she isn't cruel. She says: “I love you! I yearn to you!” If he could really see the night, there'd be somebody in it. | War; Mother for the verse
+- corr says book | **Liber AL II:9.** “existence is pure joy; that all the sorrows are but as shadows; they pass & are done; but there is that which remains.” It doesn't say there are no shadows. It says they pass. | War
+- corr book | **Job's curse.** Job curses the day he was born: “Let that day be darkness” and “let it look for light, but have none” (Job 3:4 and 3:9). This is a curse too. At line 8 he brought up a birth. | Death
+
+@ Line 22 | black as coal
+who: The same man, louder.
+hear: Black as coal.
+p: It's as black as black gets.
+i: Coal is a black stone with the sun shut up inside it.
+- aha says book | **Lamentations 4:8.** It's a book of songs for a dead city, and it has this line almost word for word: “Their visage is blacker than a coal; they are not known in the streets”. It's grief, with the word coal, and people in the street who won't know you. That last part was line 7. | Death; Mother for the street
+- aha ours tree | **What coal is.** Coal is old forest. It took in sunlight for years, got buried, and turned black under the ground. Light it and the sun comes back out as fire. He's picked the one black thing in the world that's full of light. It fits what Antichrist said about this song: he didn't lose the light, he planted it. | Mother, on Antichrist's decode
+- corr contra book | **John 12:24.** “Except a corn of wheat fall into the ground and die, it abideth alone”, but if it dies, “it bringeth forth much fruit.” This is the Bible's way of saying what coal says. | Mother
+- weak tree | **Fire under the ground.** Coal points to fire, and fire is the element of Judgement's road, the red door. War had the idea and the house dropped it because it's thin. It's better now that we've got the two doors, but it's still thin. | War; Mother
+
+@ Line 23 | sun, blotted out
+who: The same man.
+hear: He wants the sun wiped out of the sky.
+p: If they're gone, the sun has no right to shine.
+i: He's asking for the end of the world. Book after book has this picture, and in most of them something comes after it.
+- aha says book | **Revelation 6:12.** The sixth seal is opened, “and the sun became black as sackcloth of hair”. Sackcloth is the rough black cloth people wore for the dead. So in the last book of the Bible, the sun itself puts on mourning. | Death
+- aha says book | **Amos 8:9.** “I will cause the sun to go down at noon”. The next verse is “I will turn your feasts into mourning, and all your songs into lamentation”. It's the sun, the mourning, and a song turned into a lament. | Mother
+- aha says tree | **Dark at the cross.** While Jesus is on the cross “there was darkness over all the land unto the ninth hour.” (Matthew 27:45) 777 gives Tiphareth, the sun sphere, “The Vision of the Harmony of Things”, and adds in brackets “the Mysteries of the Crucifixion”. So the sun going dark in the middle of the day already belongs to the heart of the Tree. It's what the heart looks like while it's dying, and the story isn't over. | Mother
+- aha says book | **The black stone that was the sun.** Lévi, in Transcendental Magic, says the ancients “adored the Sun under the figure of a black stone, which they named Elagabalus, or Heliogabalus.” Some people have already painted the sun black, and they did it to worship it. | Mother, on Antichrist's black sun
+- corr book | **The Book of Lies, chapter 37.** “Samadhi is the shadow of the eclipse of Sol.” Samadhi is the yogi's word for the highest state, when the self drops away. “Both eclipses are darkness ; both are exceeding rare ; the Universe itself is Light.” It means the sun is only ever covered. It doesn't go out. | Mother
+- corr book | **The Yi King, hexagram 36.** In the Chinese book of changes, this one shows the sun shut under the earth. Its last line is about one who “had at first ascended to (the top of) the sky; his future shall be to go into the earth.” 777 lists it too, and calls it “Intelligence, wounded”. | Mother
+- corr book | **Isaiah 50:3.** “I clothe the heavens with blackness, and I make sackcloth their covering.” It's God talking, and he can take the clothes off again. | Death
+- corr book | **The Koran, Sura 81.** “When the sun shall be FOLDED UP”. You fold a thing up to put it away for later. | Mother
+
+@ Line 24 | painted black, humming
+who: The same man, until the words run out.
+hear: He says it over and over, and then there's only humming.
+p: He's worn out, and there's nothing left to say.
+i: The words stop before the music does. What's left is a voice with no names for anything.
+- aha ours tree | **One breath before the trumpet.** Antichrist's decode ends here. The summit is Judgement, with the angel and the trumpet, and the song stops just short of it. Everything is dark, everything is buried, and nobody has blown the horn yet. | Antichrist's decode
+- corr contra book | **The humming.** The Siva Samhita says that when a yogi stops up his ears and listens inside, he starts to hear sounds, and the first is like the hum of a bee. That's where the inner music begins. The words have gone, and here's a hum. | Mother
+- corr book | **The Tao Teh King.** The one who knows the Tao “will attemper his brightness, and bring himself into agreement with the obscurity (of others).” Turning the light down isn't always giving up. Sometimes it's how you get quiet. | Mother
+- corr book | **The Vision of Sorrow.** That's 777's name for what a person sees at Binah, and it's a vision, not a punishment. Every climber has to have it. You don't get past her without wearing black. | War; Famine; Mother
+
+== voices | Six proofs that it's all happening inside him
+There's one voice. Nobody answers him in the whole song.
+He keeps saying I see. The house counted seven times. There's nothing to touch, taste or smell, and nothing he hears. He has only his eyes, and he wants to put out the light they work by.
+A red door at line 1 is my red door at line 10. In between he looked at his own heart.
+He turns his head at line 4, and everyone turns theirs at line 7.
+At line 5 the cars are already black. He didn't have to ask. By then the world he sees has taken on his color.
+It gets bigger every time: a door, dresses, cars, a heart, the whole world, the sun.
+close: The paint only ever comes from one place.
+
+== senses | The words that change
+Want turns into must. It's want at line 1 and must at line 10. By line 21 it's a shout.
+Darkness is something he waits out at line 4. By line 23 he's ordering it.
+Black is paint at line 1, cars at line 5, a heart at line 9, a world at line 12, and coal and night by the end. It never means bad. It means gone.
+Sun is where his love laughs with him at line 15. Eight lines later he wants it out of the sky.
+credit: Voice for the turn from waiting to commanding. Mother.
+
+== you | Who is the you?
+There's only one you in the song that he's really talking to, at line 14, and it's the one who died. The house thinks it's a real death and a real person, and so do we.
+Antichrist's lens says there's a second way to hear it. The you is the Holy Guardian Angel, the higher self, and this is a man who's lost touch with it. That fits what he does next. He goes looking for the you inside the sun, and that's where the Tree says the Angel is met. And the book that teaches that meeting puts the man in mourning clothes first.
+
+== climb
+Start | Malkuth, the floor. The Gates of Death, the Shadow of Death and Tears (lines 5 to 8).
+The doors | Judgement's road is red and the World's road is black (line 1). He wants the black one.
+Gate | Path 32, the World. The funeral, the plain facts and the whole world (lines 5, 11 and 12). War and Famine chose it, and Antichrist's decode does too.
+Yesod | The Moon's sphere. He turns his head (line 4) and looks inside (line 9).
+On the side | Path 23, Water, for the green sea and the deep blue (line 13). Binah, the dark mother, over everything.
+The road up | Path 25, the arrow. He stares into the sun (line 15).
+Tiphareth | The heart and the sun. The laugh is there (line 16). So is the black heart (line 9), and at line 23 he wants the whole thing put out.
+End | Back at the door (line 17), then the dark, one breath short of the trumpet (line 24).
+
+== endings
+He blotted it out. | He had the light in front of him and he went back to the paint. The song walks in a circle, from the door to the sun to the door, and the last thing he asks for is no sun at all. | Death, for the circle; Mother
+He planted it. | The sun goes into the ground in the west because that's how it gets to the east. The black heart is the first stage, before the gold. In Antichrist's words, “He didn’t lose the light. He planted it.” | Antichrist's decode
+
+== found
+Antichrist | The red door as the setting sun, the climb up the Middle Pillar at dusk, the arrow on path 25, the black sun in the heart, and the trumpet that hasn't sounded.
+War | The World as the gate, The Light reflecting all colours, the rose on Death's black banner, Liber AL I:60 and II:9, Thomas 24 and 52, the widow in Binah.
+Famine | The Gates of Death on the floor, Binah and her bitter sea, and the catch that sight is his only sense.
+Death | The Passover door, Lamentations and the coal, Ecclesiastes and the mourners, Revelation's black sun, Job's curse, Thomas 28 and 75, and Molinos on circles.
+Conquest | The Tao's five colors, the lake of the mind, and the Dhammapada's question about laughter.
+Voice | The count of I see, and the turn from waiting out the dark to commanding it.
+Mother | The red road and the black road in 777, the two colors of the Water road, the burial at sunset and the girls in The Golden Bough, Abramelin's robe of mourning, a red door turning into my red door, Job 30 and 31, Psalms 30 and 88, Liber LXV, and the coal.
+
+== dropped
+Red as Mars, for the door: every red thing is Mars. It's kept at line 1, marked weak. (War)
+Vietnam: it came later, from the films. (the house)
+Race, from the comma in the title: the comma was the record company's. (Mother)
+Drugs, for the wish to fade away: people say it about every song from 1966, and there's nothing here to hold it. (Mother)
+Naming who died: he never says a name or how it happened, so we don't either. (Mother)
+
+== unknown
+Line 10 is printed two ways on lyric sites. In one he must have the door painted, and in the other it's been painted already. My red door is in both.
+Molinos isn't in our Library, so that quote is marked as the house has it.
+We haven't watched the 1966 television performances, so there's no part here about what's on screen.
+What Jagger and Richards meant. They've talked about the sound much more than the words, and this sheet doesn't claim to know.
+
+== links
+The house's merged sheet, from all four Horsemen | /house/paint-it-black/

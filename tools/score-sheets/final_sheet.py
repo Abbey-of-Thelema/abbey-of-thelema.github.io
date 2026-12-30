@@ -42,6 +42,9 @@ def rich(s):
 def paras(ls): return ''.join(f'<p>{rich(x)}</p>\n' for x in ls)
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
+def since(d):
+    import datetime; x = datetime.date.fromisoformat(d); return f'{x:%B} {x.day}, {x.year}'
+
 def parse(path):
     head, secs, cur = {}, [], None
     for raw in path.read_text().splitlines():
@@ -166,7 +169,7 @@ def build(path):
            {'@type': 'ListItem', 'position': 3, 'name': f'{song} score sheet', 'item': full}]}]
     page = re.sub(r'(<script type="application/ld\+json">.*?</script>\s*)+', lambda m: ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld), page, count=1, flags=re.S)
     page = page.replace('<link rel="stylesheet" href="/assets/sheet.css">', '<link rel="stylesheet" href="/assets/sheet.css">\n<link rel="stylesheet" href="/assets/final-sheet.css?v=3">')
-    page = page.replace('/songs/queen/bohemian-rhapsody-score-sheet.svg', url.rstrip('/') + '.svg').replace('Visits to this page since December 19, 2026', 'Visits to this page since December 29, 2026')
+    page = page.replace('/songs/queen/bohemian-rhapsody-score-sheet.svg', url.rstrip('/') + '.svg').replace('Visits to this page since December 19, 2026', 'Visits to this page since ' + since(h.get('date', '2026-12-29')))
     left = [m for m in re.findall(r'bohemian-rhapsody-score-sheet[^"]*', page.replace(main, ''))]
     assert not left, left
     out = ROOT / url.strip('/') / 'index.html'; out.parent.mkdir(parents=True, exist_ok=True); out.write_text(page)
