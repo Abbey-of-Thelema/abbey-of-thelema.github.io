@@ -1,0 +1,888 @@
+song: American Pie
+artist: Don McLean
+album: American Pie
+year: 1971
+date: 2026-12-30
+url: /songs/don-mclean/american-pie/score-sheet/
+decode: /songs/don-mclean/american-pie/
+desc: What American Pie by Don McLean means, every line on its own, on the Tree of Life: the day the music died, a dry levee, a stolen crown, a night of fire that turns Pentecost inside out, and three who leave for the sea. The final score sheet, with every source, under Antichrist's decode.
+route: 10-9 9-8 8-6
+lit: 10 9 8
+routealt: Its route on the Tree of Life: up path 32, the World, from Malkuth to Yesod; across path 30, the Sun, to Hod; then out onto path 26, the Devil, toward Tiphareth, before it falls back to the floor
+gate: Path 32, the World, Saturn's road of time. It starts a long time ago and it runs out of time.
+lands: Yesod, the dance in the gym, then Hod, the eighth sphere, eight miles high
+stops: On the Devil's road, path 26, watching the fire. The light of Tiphareth is at the end of that road, and everybody is looking at the stage.
+self: Antichrist's decode says yes: the lonely man in the dark is meeting his Angel. The house hears a man mourning a voice that went quiet. The two readings meet in one word, music.
+
+== reading
+A boy who loves music is delivering newspapers one cold morning. The paper says his favorite singers died in a plane crash. He grows up. He loses a girl at a dance. He watches ten years go by, and every year the thing he loved gets louder, meaner and further away from what it was. There's a trial with no verdict. There's a crowd that wants to dance and isn't allowed to. There's a night of fire where somebody dies and the devil laughs. At the end the shops won't play the old songs, the church bells are broken, and even God gets on a train and leaves town.
+All the way through it, people keep driving to the water, and there's no water.
+On the Tree of Life this is a whole country that lost its hearing. Music is how the Spirit gets into this song. When it dies, everything after that is people looking for something to put in its place: a book, a girl, a crown, a drink, a fire. Antichrist's decode says the death is what makes the climb possible. The old form has to die so that something new can take the throne.
+
+== big
+Fifty days after Easter, in the second chapter of Acts, the church is born. The Bible tells it like this. “they were all with one accord in one place.” Then there's “a sound from heaven as of a rushing mighty wind”. Then come “cloven tongues like as of fire”, and the fire “sat upon each of them.” Everyone is filled with the Holy Ghost. People in the street think they've been drinking: “These men are full of new wine.” That day is called Pentecost.
+Now listen to verse five. The whole generation is there, all in one place. A man sits on a candlestick, on the fire. The fire is the devil's friend. There's a crowd, a stage and a rite. And right through the song there are boys drinking by the water.
+It's the same scene with every piece still in it, turned inside out. In Acts the fire sits on the people, and nobody is hurt. In the song a man sits on the fire, and somebody dies.
+Then comes the last verse, and the proof. Who gets on the last train out of town? The Father, the Son and the Holy Ghost. At Pentecost the Holy Ghost arrives. In American Pie it leaves.
+credit: Mother. Death and Famine heard the three leaving. Conquest and War heard the dark turn at the fire.
+
+== facts
+Song | American Pie, from the album American Pie, released in October 1971. It runs more than eight minutes. It was number one in America for four weeks in January and February 1972, and reached number two in Britain.
+Writer | Don McLean. Produced by Ed Freeman. Recorded at the Record Plant in New York in May 1971.
+The day | On February 3, 1959, a small plane went down in Iowa with Buddy Holly, Ritchie Valens and the Big Bopper on board. McLean was thirteen and had a paper route in New Rochelle, New York. He read it on the front page when he cut open his bundle of papers.
+What he said | He sold the handwritten lyrics in 2015 for $1.2 million. His notes for the sale say that things are “heading in the wrong direction”. He called it “a morality song in a sense.” Another time he said the lyrics are “beyond analysis. They're poetry.” And when somebody asked what it meant, he joked that it meant he never had to work again.
+Dylan and Elvis | People say the jester is Bob Dylan and the king is Elvis. In a 2022 film McLean said no: he'd have used their names, like he used James Dean's. So this sheet doesn't use them either.
+Words from elsewhere | A levee is a bank built to hold back a river. A dirge is a song for a funeral. Helter skelter means in a wild rush, and in Britain it's also a spiral slide at a fair. Buddy Holly's hit That'll Be the Day took its title from something John Wayne says in a western.
+
+== lines
+@ Line 1 | long time ago
+who: One man, telling a story. He's the only voice in the song until the end of verse five.
+hear: This happened a long, long time ago.
+p: It's how a story starts.
+i: The first word is time. Time is Saturn, and Saturn keeps the first gate.
+- aha corr card | **The World, the gate.** Path 32 is the first road up from the floor of the Tree. Its card is the World and its planet is Saturn, old Father Time. Waite says of this card: “it is perhaps more especially a story of the past”. That's a tarot book describing the first line of this song. | Famine; Death
+- aha says card | **The Six of Cups.** Waite: “A card of the past and of memories, looking back, as—for example—on childhood; happiness, enjoyment, but coming rather from the past; things that have vanished.” That's the whole first verse on one small card. | Mother
+- says tree | **The Night of Time.** 777 gives path 32 the title “The Great One of the Night of Time.” Hold on to the word time. It runs out at line 78. | Mother
+- corr book | **The Kybalion.** “everything has its tides; all things rise and fall; the pendulum-swing manifests in everything”. He's about to tell you about the high side of the swing, and then the low side. | Conquest
+
+@ Line 2 | remember, music, smile
+who: The same man.
+hear: He still remembers how that music made him smile.
+p: He loved those songs.
+i: Memory is a way up. What you remember with joy, you've already been given.
+- aha says book | **The morning stars.** Right after Waite calls the World card a story of the past, he says what the story is: the day “when the morning stars sang together”. He's quoting God in the book of Job. “When the morning stars sang together, and all the sons of God shouted for joy?” (Job 38:7) So the very oldest memory in the Bible is a song, and everyone is happy. | Famine for the card; Mother for Job
+- aha says tree | **Hearing belongs to Spirit.** 777 matches the five senses to the five elements. Fire gets sight, water gets taste, air gets smell, earth gets touch. The last one is “Spirit, Hearing”. In this song music isn't a hobby. It's the only way the Spirit gets in. | Famine
+- corr book | **Meno.** Plato has Socrates say that “all enquiry and all learning is but recollection.” Your soul already knows, and you're only being reminded. A tune does that faster than anything. | Mother
+- corr book | **William James.** He was looking for what carries the mystics' message and decided it was “not conceptual speech, but music rather”, and that music is “the element through which we are best spoken to by mystical truth.” | Mother
+
+@ Line 3 | my chance
+who: The same man, thinking back to what he wanted.
+hear: If he got his chance, he knew what he'd do with it.
+p: He wanted to be a musician.
+i: He already knew his will. He was only waiting for the turn.
+- corr book | **True Will.** The Book of the Law's one rule is do what you will, and it means find out what you're here to do and do that. Here's a thirteen year old who knows. | Mother
+- corr card | **The Fool.** Waite: “He is the spirit in search of experience.” He's got a pack on his shoulder and hasn't gone anywhere yet. | Mother
+- weak card | **The Wheel of Fortune.** A chance is a turn of the wheel. Any song with luck in it can claim that one. It's here because the luck runs out at line 31. | Mother
+
+@ Line 4 | make people dance
+who: The same man.
+hear: He could get those people dancing.
+p: He wanted to play for a crowd.
+i: That's his whole idea of holy work: get them on their feet. Watch what happens to the dancing.
+- aha says book | **A time to dance.** Ecclesiastes 3:4: “A time to weep, and a time to laugh; a time to mourn, and a time to dance”. The song has all four. It starts with the dance and it ends with the mourning. | Famine; Death
+- corr book | **King David.** “And David danced before the LORD with all his might” (2 Samuel 6:14). In the Bible the best king is a songwriter who dances in church. | Mother
+- corr count | **The dance keeps getting smaller.** He could make them dance at line 4. He asks to be taught at line 24. He watches two other people do it at line 26. They all get up to dance at line 65 and at line 66 they can't. After that nobody dances again. | Mother
+
+@ Line 5 | happy for a while
+who: The same man.
+hear: Maybe they'd be happy for a little while.
+p: He just wanted to cheer people up.
+i: For a while. He's put the end inside the wish.
+- corr tree | **Saturn's small print.** On path 32 everything has a time limit on it, even joy. He says long time at line 1 and a while at line 5. He's measuring already. | Famine; Mother
+- corr contra book | **Liber AL II:9.** “existence is pure joy; that all the sorrows are but as shadows; they pass & are done”. The Book of the Law turns his line around. It says joy is what stays and sorrow is what's only here for a while. | Mother
+
+@ Line 6 | February shiver
+who: The same man. Now he's thirteen again.
+hear: February made him cold.
+p: It was winter.
+i: The cold comes before the news does.
+- corr tree | **The floor.** We've come down to Malkuth, the tenth sphere, the ordinary world. It's early morning, it's freezing, and a kid is working. Everything that happens in this verse happens on the ground. | Famine; Death; Conquest; War
+- corr card | **The Five of Pentacles.** Waite: “Two mendicants in a snow-storm pass a lighted casement.” It's poor people out in the cold walking past a warm window. A paperboy in February sees a lot of those. | Mother
+- poss book | **The month of cleaning.** February gets its name from an old Roman feast of purification. It's when you washed off the old year. In Antichrist's decode that's what this death is for. | Mother
+
+@ Line 7 | every paper
+who: The boy.
+hear: Every paper he delivered made it worse.
+p: He had to hand the bad news to everybody.
+i: He's the messenger. The message is a death, and he has to carry it to each house himself.
+- aha says book | **Job's messengers.** Job loses his children in one morning, and he finds out from a line of runners, one after another. “there came a great wind from the wilderness, and smote the four corners of the house, and it fell upon the young men, and they are dead; and I only am escaped alone to tell thee.” (Job 1:19) A great wind, young men dead, and a boy who has to go and say it. | Mother
+- corr tree | **Mercury.** The messenger of the gods carries the words and never gets to choose them. His sphere is Hod, the eighth, and the song gets there at line 59. | Mother
+
+@ Line 8 | doorstep
+who: The boy.
+hear: Bad news was lying on the doorstep.
+p: The papers.
+i: A doorstep is a threshold. He's standing at the gate of the Tree and there's a death on it.
+- aha says tree | **The Gate.** 777 has a list of names for the floor of the Tree. The very first one is “The Gate”. Then “Gates of Death. Shadow of Death. Tears.” And after those, “The Bride”. Read lines 8 to 13 with that list in your hand: a doorstep, a boy who can't tell if he cried, a widowed bride, and a death. The house found this one, and all four Horsemen signed it. | Famine; Death; Conquest; War
+- corr card | **The Dweller on the Threshold.** Waite says that's what his Devil card really shows: “the Dweller on the Threshold”. It's the fear that meets you at the door before you're allowed in. The Devil himself doesn't turn up until line 81. | Mother
+
+@ Line 9 | one more step
+who: The boy.
+hear: He couldn't take another step.
+p: He froze.
+i: The climb stops before it starts.
+- corr card | **The Fool at the edge.** Waite: “his act of eager walking is still indicated, though he is stationary at the given moment”. He's caught in the middle of a step, at the top of a cliff. For the Fool the next step is a leap. For the boy there isn't one. | Famine; Mother for Waite
+- corr book | **Konx Om Pax.** In Crowley's fairy tale of the Tree a girl walks through the dark with her Fairy Prince, and he tells her: “Every step you take is only possible when you say that.” What she has to say is kiss me. It means you only move because of love. The boy's love just died, so he can't move. | Mother
+
+@ Line 10 | if I cried
+who: The man again, trying to remember.
+hear: He can't remember if he cried.
+p: He was in shock.
+i: He remembers how the music made him smile, and he's lost the tears.
+- says tree | **Tears.** It's on the list of the floor's names, right after the Shadow of Death. The song is standing on that exact square, and he can't say if he paid what it costs. | Famine
+- corr count | **The one hole in his memory.** He remembers the month, the papers, the doorstep and the bride. He'll go on to remember a flower and a pickup truck. The only thing he's lost is whether he grieved. The next eight minutes are him finding out. | Mother
+
+@ Line 11 | widowed bride
+who: The boy, reading.
+hear: He read about the dead man's wife, a bride who was suddenly a widow.
+p: Buddy Holly had been married six months.
+i: The Bride is the oldest name for this world. She's lost her husband.
+- aha says tree | **The Bride.** 777 gives the floor of the Tree that name. The Kabbalah Unveiled says it longer: Malkuth is “the Kingdom, and also the Queen”, and “the Bride of Microprosopus”. Microprosopus is the King, the sun at the heart of the Tree. The old Jewish teachers said the whole world is a bride, and all of history is her waiting for her husband to come back. At line 11 he dies. | Famine for the Bride; Mother for the King
+- aha says book | **Lamentations 1:1.** “how is she become as a widow! she that was great among the nations”. The prophet is looking at a ruined city and he calls it a widow. This song does the same thing with a whole country, and it starts by looking at one real woman. | Mother
+- corr book | **Isis.** In the Egyptian story she's married to Osiris, he's killed, and she goes up and down the land in mourning looking for him. Every mystery school since has had a widow in it. The Freemasons still call themselves the widow's sons. | Mother
+
+@ Line 12 | deep inside
+who: The boy.
+hear: Something touched him deep down inside.
+p: It hit him hard.
+i: Something. He doesn't say sadness. He says he was touched.
+- ours tree | **The touch.** Antichrist's decode says these moments when he's alone are where contact happens. Tiphareth is the heart of the Tree, and it's where a person meets their Holy Guardian Angel, their own higher self. The boy can't move and he can't cry, and right then something touches him, in the deepest place he has. | Antichrist's decode; Mother for the line
+- corr book | **The Gospel of Thomas, 24.** “Light exists within a person of light, and they light up the whole world.” It's inside. That's where he felt it. | Mother
+
+@ Line 13 | music died
+who: The man, giving that day its name.
+hear: He calls it the day the music died.
+p: Three singers were killed.
+i: The Spirit's own sense, hearing, goes dead. This is the wound the whole song is about.
+- aha says book | **Revelation 18:22.** Babylon falls, and the angel lists what's gone for good. The first thing on the list is music: “And the voice of harpers, and musicians, and of pipers, and trumpeters, shall be heard no more at all in thee”. The next verse says “the voice of the bridegroom and of the bride shall be heard no more at all in thee”. The musicians and the bride, together, in the Bible's own song about a country that died. | Death; Mother for the bride
+- says book | **Ecclesiastes 12:4.** “all the daughters of musick shall be brought low”. That chapter is about getting old and dying, and the music goes quiet first. | Death
+- says tree | **The Gates of Death.** It's the last of the floor's names in this verse. | Famine
+- ours tree | **What dies so something can rise.** Antichrist's decode hears this line as a seal. The old age is being closed so that the sun inside can come up. He calls it the end of the Old Aeon, which means the long age when people were taught that God is somewhere else and has to die for them. | Antichrist's decode
+- corr book | **The Siva Samhita.** “The quality of ether is sound”. Ether is the fifth element, the space all the others happen in, and sound is what it's made of. If sound dies it isn't one sense that goes. It's the room. | Mother
+
+@ Line 14 | bye, Miss American Pie
+who: The man, and later on everyone.
+hear: Goodbye to Miss American Pie.
+p: Goodbye to the country he grew up in.
+i: She's the Bride again with a new name on. This time he's the one saying goodbye.
+- corr tree | **The Queen of the Kingdom.** A Miss America wears a crown and a sash with a country's name on it. The Kabbalah's word for the floor of the Tree is “the Kingdom, and also the Queen”. The house dropped this at first for being a stretch. With the widowed bride three lines back, it isn't much of one. | Mother
+- corr book | **Jeremiah 2:2.** God talks to his people like a husband whose wife has left: “I remember thee, the kindness of thy youth, the love of thine espousals”. Keep a finger on that chapter. Eleven verses later it says what's in line 15. | Mother
+- weak book | **The apple.** The American pie is an apple pie, and the apple is what got Adam and Eve sent out of the garden. It's a shared fruit and that's all it is. | Mother
+
+@ Line 15 | Chevy, levee, dry
+who: The man.
+hear: He drove to the levee and there wasn't any water in it.
+p: The good place wasn't good anymore.
+i: He goes looking for the living water. The channel is there. The water's gone.
+- aha says book | **Jeremiah 2:13.** “they have forsaken me the fountain of living waters, and hewed them out cisterns, broken cisterns, that can hold no water.” A cistern is a tank people build to keep water in. A levee is a wall people build to keep water in. The prophet and the song are both standing next to a big thing somebody built, and it's empty. | Mother
+- aha says book | **The Gospel of Thomas, 74.** “Lord, many are gathered around the well, but there's nothing to drink.” | Famine
+- aha ours tree | **The land and the water.** Antichrist's decode follows the water through this whole song. He says the drive to the dry levee is a journey from land to water, and that the great basin of the temple, the Molten Sea, has been drained. Yesod, the next sphere up, is the Moon's, and it's the water under everything. The boy gets to the bank and can't cross. | Antichrist's decode
+- corr tree | **Path 23.** Water's own road on the Tree is path 23. It's far up on the other side from here. He's got a car, and you can't drive there. | Famine
+- corr card | **The Chariot.** A man in charge of a fine machine who thinks it'll take him anywhere. | Mother
+- poss book | **2 Peter 2:17.** Death heard “wells without water” here too. | Death | nc
+
+@ Line 16 | good old boys, whiskey
+who: The man, watching them.
+hear: Some old friends were drinking whiskey and rye.
+p: They were getting drunk.
+i: There's no water, so they drink fire. They've picked spirits because the Spirit's gone.
+- aha says book | **The Gospel of Thomas, 28.** Jesus says: “I found them all drunk; I didn't find any of them thirsty.” That's hard to beat. They're at a dry river, they're drinking, and nobody there is thirsty for what's missing. It goes on: “When they shake off their wine, then they'll change.” | War
+- aha says book | **Isaiah 24.** A whole land is in mourning. “the joy of the harp ceaseth. They shall not drink wine with a song; strong drink shall be bitter to them that drink it.” The music stops and there's nothing left but the drinking. | Mother
+- aha says book | **The burial of the Fool.** The Golden Bough tells how old villages buried Carnival at the end of the party season. In one place in Germany a man “is laid on a baking- trough and carried with dirges to a grave ; but in the grave, in- stead of the man, a glass of brandy is placed”. A funeral, a dirge, and liquor in the hole where the man should be. And next year they dig the brandy up and drink it, and say it “has come to life again”. Remember that at line 50. | Mother
+- corr contra book | **Liber AL II:22.** “To worship me take wine and strange drugs whereof I will tell my prophet, & be drunk thereof!” The Book of the Law isn't against the drink. It asks what you're drinking to. These boys are drinking to their own deaths. | Mother
+
+@ Line 17 | the day I die
+who: The boys at the levee, singing.
+hear: They sing that this will be the day they die.
+p: It's a tough guy's joke and a line from Buddy Holly's hit.
+i: He sang it, and then he died. Now they're singing it about themselves.
+- corr count | **Whose words these are.** Buddy Holly's hit says that'll be the day. The boys say this'll be. One small word brings his death from far away to right now. | Mother
+- aha says book | **1 Corinthians 15:32.** “let us eat and drink; for to morrow we die.” Paul says that's how you'll live if you think the dead stay dead. The line before it is “I die daily”. That's what a mystic means by dying: you do it on purpose, every day, to whatever isn't you. The same words get two meanings one verse apart. | Mother
+- says contra book | **Liber AL II:21.** “Think not, o king, upon that lie: That Thou Must Die: verily thou shalt not die, but live.” War set this against the king and the crown. It answers the boys too. | War
+
+@ Line 18 | the day I die, again
+who: The boys.
+hear: They sing it a second time.
+p: It's the hook.
+i: Said once, it's a joke. Said over and over, it's a spell.
+- ours tree | **The refrain as a mantra.** Antichrist's decode calls this chorus a sealing mantra. A mantra is a line you repeat until it does its work on you. It comes back at the end of every verse, and each time somebody new is singing it. Watch who. | Antichrist's decode
+- corr count | **Dying isn't scary here.** Not one person in the chorus sounds afraid. They sound like they're at a party. | Mother
+@ Line 19 | book of love
+who: The man, a few years on. He's talking to a girl. This is the first you in the song.
+hear: He asks if she's the one who wrote the Book of Love.
+p: There was a hit called Book of Love in the fifties. It asked the same thing.
+i: He's asking who wrote the holy book, and he's asking the right person.
+- aha ours book | **There is one.** The Abbey's whole Library is built around a book that says “Love is the law, love under will.” It was written down in Cairo in 1904, by a man who said he only took the dictation. The voice that spoke it was a messenger, and he came to call that messenger his Holy Guardian Angel. So when a man asks somebody he loves, did you write the book of love, that's the question we'd ask the Angel. | Mother; Antichrist's lens
+- corr book | **The Song of Solomon.** The Bible has a book of love too. It's in the very middle, it's all love poems, and it hardly mentions God at all. | Mother
+- poss book | **The book of life.** Philippians has names “in the book of life”. War and Death hear the hit song and the holy book folded together. | Death | nc
+
+@ Line 20 | faith in God above
+who: The man, to the girl.
+hear: He asks if she has faith in a God up there.
+p: Do you believe?
+i: Above is the word to look at. He's been taught that God is up and he's down.
+- aha says book | **The Gospel of Thomas, 3.** “If your leaders tell you, 'Look, the kingdom is in heaven,' then the birds of heaven will precede you.” That's a joke, and Jesus is the one telling it. If God's up there, the birds win. “Rather, the kingdom is within you and outside of you.” Hold on to the birds until line 58. | Famine; Mother for the birds
+- says book | **The Gospel of Philip.** “Faith receives; love gives.” It goes on to say that you can't receive anything without faith, “and no one will be able to give without love.” He asks about love at line 19 and faith at line 20. Philip puts the two of them in one sentence and says you can't do anything without both. | Mother
+- corr contra book | **Liber AL I:58.** The goddess of the night sky says she gives “certainty, not faith, while in life, upon death”. She isn't asking anybody to believe. | Mother
+
+@ Line 21 | the Bible says
+who: The man, to the girl.
+hear: He asks if she only believes because the Bible says to.
+p: Is it really yours or did somebody hand it to you?
+i: Antichrist's decode stops right here. This is the inherited faith, and it's on trial.
+- ours tree | **The hand-me-down.** Antichrist's decode says the song starts among old forms people took from their parents without asking. If the Bible tells you so is the oldest of them. It's a line out of a children's hymn. He isn't laughing at it. He's asking if it's holding any water. | Antichrist's decode
+- aha says book | **The wheelwright.** In the Kwang Tze a duke is reading a book of the old sages. An old man who makes wheels asks him if those sages are alive. The duke says no, they're dead. The old man says: “what you, my Ruler, are reading are only the dregs and sediments of those old men.” He says he can't teach his own son to make a wheel by telling him. You have to feel it in your hands. | Mother
+
+@ Line 22 | rock and roll
+who: The man, to the girl.
+hear: Then does she believe in rock and roll?
+p: He's asking for her real religion.
+i: He says believe, the church word, and he puts it on the music.
+- corr book | **William James.** He quotes a professor who said that any “habitual and regulated admiration” is “worthy to be called a religion”, and that our music is one of them. | Mother
+- aha ours book | **The rock that rolled.** The most famous rock in the New Testament is the one that rolled. On Easter morning “the angel of the Lord descended from heaven, and came and rolled back the stone from the door, and sat upon it.” (Matthew 28:2) The question do you believe in it has been asked about that rock for two thousand years. It's a pun, and we'd leave it at that, except that at line 39 the song goes and gets the stone. | Mother
+
+@ Line 23 | music, mortal soul
+who: The man, to the girl.
+hear: Can music save your soul?
+p: He means it.
+i: This is the question the whole song is asking. The Bible has already said yes once.
+- aha says book | **David and Saul.** King Saul has an evil spirit on him and nobody can help. They bring in a boy who plays. “David took an harp, and played with his hand: so Saul was refreshed, and was well, and the evil spirit departed from him.” (1 Samuel 16:23) It's there in plain words. Music saves a man. It's the job this boy wanted at line 4. | Mother
+- corr book | **The Hatha Yoga Pradipika.** The yogis have a practice called Nada, which means listening. You stop your ears and follow the sound inside. The book says there's no way of losing yourself in God that's equal to it. So for them it isn't a question. | Mother
+- corr count | **Mortal.** He puts mortal next to soul. Everybody's taught that the soul is the part that doesn't die. If yours can, you'd better find out what keeps it alive. | Mother
+- says tree | **Spirit, Hearing.** See line 2. 777 says the ear is the Spirit's own door. | Famine
+
+@ Line 24 | teach me, dance slow
+who: The man, to the girl.
+hear: Will she teach him how to dance real slow?
+p: He's asking her to dance.
+i: After four questions about God he asks for a body to do it with.
+- corr tree | **Netzach and Yesod.** Netzach is Venus, wanting somebody. Yesod is the Moon, close and slow and half in the dark. A slow dance at a school is where those two meet. | Famine
+- corr book | **The Song of Solomon 7:1.** “How beautiful are thy feet with shoes, O prince's daughter!” It's a love poem to a girl who's dancing, and he starts at the shoes. The song gets to the shoes in three lines. | Mother
+- corr count | **Teacher and student.** He asks to be taught only once in the whole song, and he asks her. She never answers. | Mother
+
+@ Line 25 | in love with him
+who: The man, to the girl.
+hear: He knows she's in love with somebody else.
+p: He's too late.
+i: He asked the right questions and she belongs to someone else.
+- corr card | **The Lovers turned over.** For the card upside down Waite gives “Failure, foolish designs.” There are three people in this scene and two of them are dancing. | Mother
+- poss tree | **Antichrist's lens.** If the you is his Angel, then this is a man who thinks his Angel loves other people and not him. Everybody on this road thinks that at some point. | Antichrist's lens; Mother
+
+@ Line 26 | dancing in the gym
+who: The man, to the girl.
+hear: He saw the two of them dancing in the school gym.
+p: He was watching from the wall.
+i: It's the threshold of Yesod, and he's on the wrong side of it.
+- ours tree | **The gym floor.** Antichrist's decode puts Yesod here. A gym is a piece of ground with walls around it, marked out with lines and set apart. For one night it's a temple. He sees the rite through the door. | Antichrist's decode
+- corr count | **I saw you.** The first time anyone in the song dances, he isn't one of them. He'll be watching again at line 82, and that time it's the devil. | Mother
+
+@ Line 27 | shoes off
+who: The man, to the girl.
+hear: They'd both kicked off their shoes.
+p: It was a sock hop. You couldn't wear shoes on the gym floor.
+i: They're standing on holy ground. He's still got his shoes on.
+- aha says book | **Moses at the burning bush.** “put off thy shoes from off thy feet, for the place whereon thou standest is holy ground.” (Exodus 3:5) Antichrist's decode says the shoes coming off mark the threshold. This is the verse that says so. Moses does it in front of a fire that doesn't burn anything up. At line 86 there's going to be another fire. | Antichrist's decode; Mother for the verse
+- aha says book | **Ruth 4:7.** This one's stranger. In old Israel when a man gave up his right to marry a woman, he took his shoe off. “a man plucked off his shoe, and gave it to his neighbour: and this was a testimony in Israel.” The shoe comes off and that settles whose bride she is. He sees the shoes, and he knows. | Mother
+- corr book | **The Golden Bough.** In one village they hold a trial for Carnival and hang him. The charge is that he'd done them harm “by wearing out their shoes and making them tired and sleepy.” They mean the dancing. | Mother
+
+@ Line 28 | rhythm and blues
+who: The man, being cool about it.
+hear: He says he loves that kind of music.
+p: He changes the subject.
+i: He's losing the girl and he's still listening to the band.
+- corr book | **The Kybalion.** Rhythm is one of its seven laws: “rhythm compensates.” It means that for every swing one way there's a swing back. Rhythm and blues is that law said by musicians. | Mother
+- corr count | **What he's true to.** The girl's with someone else, and in the same breath he says what he digs is the music. The you in this song was always going to be the music. | Mother
+
+@ Line 29 | lonely, broncing
+who: The man, about himself at that age.
+hear: He was a lonely teenage kid, full of kick.
+p: He was a wild young thing with nobody to go with.
+i: He's got plenty of horse and no rider.
+- corr book | **The Dhammapada, 222.** “He who holds back rising anger like a rolling chariot, him I call a real driver ; other people are but holding the reins.” The wild horse is the oldest picture there is of a mind nobody's trained. | Mother
+- corr card | **The Hermit.** Waite puts “the mysteries of solitude” with this card. Antichrist's decode takes his being alone seriously. It says that's when the Angel can get near. | Mother; Antichrist's decode
+
+@ Line 30 | pink carnation, pickup
+who: The man, about himself.
+hear: He had a pink carnation and a pickup truck.
+p: He was dressed for the dance.
+i: He's got the color of the heart pinned right over his heart.
+- aha says tree | **Clear pink rose.** 777 gives each sphere a color in the King scale, the highest of the four sets. For Tiphareth, the sun, the heart of the Tree, it's “Clear pink rose”. He's wearing a pink flower on his chest. It's the one thing in the verse that says where he could have gone. The house dropped this flower because one flower doesn't prove a thing. The color does better. | Mother
+- corr count | **The word carnation.** Nobody's sure where the flower got its name. Some dictionaries say it's from the word for flesh, the way God is made flesh in incarnation. Others say it comes from coronation, a crowning. This song has a crown in it at line 45. | Mother
+- corr count | **Marty Robbins.** He had a hit in 1957 about a boy in a white coat with a pink carnation who gets turned down for the dance. McLean's kid is wearing somebody else's sad song. | the house
+
+@ Line 31 | out of luck
+who: The man.
+hear: He knew his luck had run out.
+p: No girl, no chance.
+i: The wheel has turned.
+- corr card | **The Wheel of Fortune.** At line 3 he was waiting for his chance. This is the same wheel, going down. Waite says it stands “for the perpetual motion of a fluidic universe and for the flux of human life.” | Mother
+- ours tree | **Out of luck and into it.** Antichrist's decode picks this line for Tiphareth. When your luck's gone and nobody's coming, there's only you and what's inside you. That's the meeting. | Antichrist's decode
+
+@ Line 32 | music died, again
+who: The man.
+hear: It's the day the music died.
+p: Losing her and losing them feel like one day.
+i: See line 13. The first time it was three singers. Now it's a girl.
+- corr count | **What dies each time.** The line closes five verses, and it's never the same death. First it's the singers, then his first love, then justice at line 51, the dancing at line 70, and the last bit of innocence at line 89. | Mother
+
+@ Lines 33 to 37 | the chorus comes back
+who: The man. He says he started singing it.
+hear: Every word is a repeat of lines 14 to 18. The layers are there.
+p: The chorus.
+i: What's new is one word before it. He says I.
+- corr count | **Who's singing, part one.** At line 17 the boys were singing and he was listening. Now he starts. The song about dying has got into him. Keep count, because it spreads: I at line 33, we at line 52, we again at line 71, he at line 90, and they at the end. | Mother; Famine for hearing each voice
+
+@ Line 38 | ten years alone
+who: The man, and now he says we.
+hear: It's been ten years, and we've been on our own.
+p: It's 1969.
+i: Ten is the number of the floor. We never left it.
+- corr tree | **Ten.** Malkuth is the tenth sphere. Ten years on our own is ten years down here with no word from upstairs. | Famine
+- corr card | **The Wheel of Fortune.** Its number is ten too. The luck that ran out at line 31 has had a full turn, and it hasn't come back up. | Mother
+- corr contra book | **The Gospel of Thomas, 49.** “Blessed are those who are one – those who are chosen, because you'll find the kingdom.” Being on your own can be the way in or it can be the way lost. It depends on what you do with it. | Mother
+
+@ Line 39 | moss, rolling stone
+who: The man.
+hear: The stone that was supposed to keep rolling has got fat moss growing on it.
+p: The saying goes that a rolling stone gathers no moss. This one's stopped.
+i: The stone was meant to roll. If it doesn't roll, nobody gets out.
+- ours book | **The stone at the door.** At line 22 he asked if you believe in rock and roll. The angel “rolled back the stone from the door” of the tomb, and that's Easter. Here it's ten years later and the stone's got moss on it. It hasn't moved. The music died, and nobody's rolled it away. | Mother
+- corr card | **The Wheel again.** If a wheel turned long enough for this, moss wouldn't grow. Waite's World card upside down has the word for it: “stagnation”. | Mother
+- corr tree | **The material cycle.** Antichrist's decode reads this as the floor of the Tree going round and round and getting nowhere. | Antichrist's decode
+
+@ Line 40 | not how it used to be
+who: The man.
+hear: Things weren't like this before.
+p: He misses the old days.
+i: He's looking back again. The Bible has a word for people who do that.
+- aha says book | **Ecclesiastes 7:10.** “Say not thou, What is the cause that the former days were better than these? for thou dost not enquire wisely concerning this.” It's nearly his exact line, and the wise man says don't. | Mother
+- corr book | **The Gospel of Thomas, 52.** “You've ignored the Living One right in front of you, and you've talked about those who are dead.” This is the hardest thing in the house's sheet and it might be the truest. | War
+
+@ Line 41 | jester, king and queen
+who: The man, telling an old story now.
+hear: A jester was singing for a king and a queen.
+p: Some new singer came along.
+i: The Fool is at court. The King is the heart of the Tree and the Queen is the floor.
+- aha corr card | **The Fool.** Waite says that in older decks this card was drawn “in the form of a court jester, with cap, bells and motley garb.” The Fool's number is zero. He's nobody, so he can go anywhere. His path, number 11, goes straight up to the Crown. | Famine; Mother for Waite
+- corr tree | **The King and the Queen.** The Kabbalah Unveiled calls the floor of the Tree “the Queen”, and her King is the sun at the center. A jester who sings for both of them has the whole Middle Pillar for an audience. | Mother
+- ours tree | **The new voice.** Antichrist's decode likes this jester better than most people do. He hears the new age already singing, and it's coming from the lowest place at the table. | Antichrist's decode
+
+@ Line 42 | borrowed coat
+who: The man, about the jester.
+hear: He was wearing a coat he'd borrowed from James Dean.
+p: He looked the part.
+i: He came in somebody else's clothes. That's how you get a blessing that isn't yours.
+- aha says book | **Jacob in his brother's clothes.** Isaac is old, “and his eyes were dim, so that he could not see” (Genesis 27:1). His younger son Jacob wants the blessing that belongs to the older one, Esau. So his mother “took goodly raiment of her eldest son Esau” and dressed Jacob in it. He goes in to his father wearing his brother's coat, and he walks out with the blessing. The father says when he finds out: “Thy brother came with subtilty, and hath taken away thy blessing.” Now read this song's next three lines: a borrowed coat, a voice, a king who isn't looking, and a stolen crown. It's the same story in the same order. | Mother
+- aha says book | **The king for five days.** The Golden Bough tells about a feast in Babylon where “A prisoner condemned to death was dressed in the king's robes, seated on the king's throne, allowed to issue whatever commands he pleased”. After five days “he was stripped of his royal robes, scourged, and crucified.” The borrowed clothes come with a bill. | Mother
+- corr count | **James Dean.** He was a movie star who died young in a car. So even the coat belongs to a dead man. | Mother
+
+@ Line 43 | voice from you and me
+who: The man, to everyone.
+hear: The jester's voice came from all of us.
+p: He was singing what everybody felt.
+i: One voice with everybody in it.
+- aha says book | **“The voice is Jacob's voice”.** This is the next beat of the same Bible story. Old Isaac can't see, so he listens. He says: “The voice is Jacob's voice, but the hands are the hands of Esau.” (Genesis 27:22) A coat from one person and a voice from another. The song has both, in the same two lines. | Mother
+- corr book | **Liber AL I:3.** “Every man and every woman is a star.” If the voice comes from you and me, it doesn't belong to the king. | Mother
+
+@ Line 44 | king looking down
+who: The man.
+hear: The king was looking down.
+p: He wasn't paying attention.
+i: The heart is meant to look up. This one's looking at the floor.
+- corr tree | **Which way the King faces.** Tiphareth stands in the middle of the Tree. It can take light from above or stare at what's below. When the King looks down, there's nobody watching the Crown. | Mother
+- corr book | **Isaac's eyes.** See line 42. The old man in the story can't see what's right in front of him either. | Mother
+
+@ Line 45 | stole, thorny crown
+who: The man.
+hear: The jester stole the king's crown, and it was made of thorns.
+p: The new star took over from the old one.
+i: Look at what kind of crown it is. He stole the job of dying.
+- aha says book | **Matthew 27:29.** “And when they had platted a crown of thorns, they put it upon his head, and a reed in his right hand: and they bowed the knee before him, and mocked him, saying, Hail, King of the Jews!” There's only one thorny crown, and it was made as a joke on a king. So the fool's hat and the king's crown were the same hat to begin with. | Death
+- says book | **Revelation 3:11.** “hold that fast which thou hast, that no man take thy crown.” Somebody did warn him. | Mother
+- aha corr tree | **The Crown.** Kether, the top sphere, means crown. The Fool's path leads right to it. All four Horsemen heard this one. A fool gets to the crown by the front door when he's empty enough. This one put it in his pocket. | Famine; Death; Conquest; War
+- corr book | **Fools and kings.** Liber AL I:11: “These are fools that men adore; both their Gods & their men are fools.” The Dhammapada has a kinder version: “The fool who knows his foolishness, is wise at least so far.” | War; Conquest
+- ours tree | **The veil.** Antichrist's decode says that at this moment, with the crown moving and the court in the air, a curtain parts. It's called Paroketh, the veil just under the heart of the Tree. | Antichrist's decode
+
+@ Line 46 | courtroom adjourned
+who: The man.
+hear: The court packed up and went home.
+p: The trial's over.
+i: Somebody's been robbed of a crown, and the judge has left.
+- corr card | **Justice.** She's on path 22, she holds the scales, and her chair is empty here. Waite calls the card “the moral principle which deals unto every man according to his works”. | Famine; Mother for Waite
+- corr book | **The trial of Carnival.** In The Golden Bough's village the Fool's trial is held outdoors, “under a tree, at which lads disguised as soldiers pronounce sentence of death.” That court does finish. | Mother
+
+@ Line 47 | no verdict
+who: The man.
+hear: Nobody was found guilty.
+p: They got away with it.
+i: If nothing's weighed, nothing's settled, and it goes on happening.
+- aha says book | **Ecclesiastes 8:11.** “Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil.” That's a prophecy of verse five. There's no verdict at line 47 and by line 87 there's a killing. | Mother
+- corr book | **Pilate.** He's the other judge with a thorn-crowned king in front of him and no verdict. “he took water, and washed his hands before the multitude” (Matthew 27:24). In this song there isn't even any water to wash with. | Mother
+- ours tree | **The scales hang still.** Antichrist's decode doesn't hear this as a failure. The judgment is held open, and that's the gap you can climb through. | Antichrist's decode
+
+@ Line 48 | Lenin, Marx, a book
+who: The man.
+hear: Somebody was reading a book about Marx.
+p: The singers got political.
+i: At line 21 the book was the Bible. Now it's a different one. It's still a book.
+- corr count | **Lenin or Lennon.** Say it out loud and you can't tell the revolutionary from the Beatle. On paper it's Lenin. The song wants you to hear both. | the house; Mother
+- corr book | **The wheelwright again.** See line 21. Those are the words of dead men as well, and he'd say the same thing to this reader. | Mother
+- corr contra book | **Liber AL II:21.** Marx wanted the last to be first. The Book of the Law says its own law is for the strong. The two of them have been arguing ever since, and neither one can sing. | Mother
+
+@ Line 49 | quartet, park
+who: The man.
+hear: Four players were rehearsing in the park.
+p: The biggest band in the world was still playing.
+i: Four in a garden. For one line nothing's wrong.
+- poss book | **Eden.** The word paradise comes from an old Persian word for a walled park. Genesis 2:10 says a river ran out of the garden, “and from thence it was parted, and became into four heads.” So you've got a park with four streams coming out of it. It's the only water anywhere near this verse, and you have to go back to Eden to find it. | Mother
+- poss tree | **The four elements.** Fire, water, air and earth, playing together. The fifth one is Spirit, and it's the one that hears. | Mother
+
+@ Line 50 | dirges, dark
+who: The man, and everybody. We.
+hear: They all sang funeral songs in the dark.
+p: It was a sad time.
+i: The Bible's best jailbreak starts just like this.
+- aha says book | **Psalm 137.** The people have been dragged off to Babylon. “By the rivers of Babylon, there we sat down, yea, we wept”. The guards want a happy song and they can't do it: “We hanged our harps upon the willows”. “How shall we sing the LORD'S song in a strange land?” They're by the water, with no music left, mourning a country. That's this whole song in four verses, and it's about two and a half thousand years old. | Mother
+- aha says book | **The dirge for the Fool.** See line 16. The Golden Bough's villagers bury a pretend man, with real singing, and drink at the grave. In one town the “Carnival Fool” is made drunk and then “buried under straw amid loud lamentation.” The song has a jester, a court, whiskey, dirges and dancing. So does the old festival. It usually falls in February. | Mother
+- ours tree | **Contact in the dark.** Antichrist's decode chooses this line for the heart of the Tree. When the singing is all that's left, and there's no light to see by, you're finally near enough to be heard. | Antichrist's decode
+
+@ Line 51 | music died, third time
+who: The man.
+hear: The day the music died.
+p: It's the end of the sixties now.
+i: This time what's died is judgment. See line 13 and line 32.
+- corr card | **The other Judgement.** The tarot has two cards about being judged. Justice weighs you. Judgement wakes you up with a trumpet. Here the first one's gone home, and the second one needs music. | Mother
+
+@ Lines 52 to 56 | the chorus, a third time
+who: Everybody. He says we were.
+hear: The same five lines as 14 to 18.
+p: The chorus.
+i: It was I at line 33. Now it's we.
+- corr count | **Who's singing, part two.** Ten years on, a whole generation knows the words to a song about the day it's going to die. | Mother
+@ Line 57 | helter skelter, summer
+who: The man.
+hear: It was a wild, sweltering summer.
+p: The end of the sixties. Riots, war and murders.
+i: The song has left the cold and walked into the sun, and it's too much sun.
+- aha corr tree | **Path 30, the Sun.** Yesod, where the dance was, has a road going out to Hod, the eighth sphere. That road is path 30, and its card is the Sun. 777 titles it “The Lord of the Fire of the World.” So this verse has a burning summer at line 57 and the number eight at line 59. That's the road, and that's where it goes. | Mother
+- corr card | **The Tower.** Waite: “it depicts ruin in all its aspects”. Helter skelter is a spiral slide at an English fair. It's a tower you come down fast. | Famine; Mother for the slide
+- corr count | **From February to summer.** The song opened with a boy shivering. There isn't any spring in it. | Mother
+
+@ Line 58 | birds, fallout shelter
+who: The man.
+hear: The birds took off, along with a fallout shelter.
+p: It's the bomb, and a band with a bird name.
+i: Everyone's looking for somewhere to hide. The birds were supposed to be the messengers.
+- says book | **Psalm 55.** “Oh that I had wings like a dove! for then would I fly away, and be at rest. I would hasten my escape from the windy storm and tempest.” It's birds, flying off, and shelter from what's coming. | Mother
+- corr book | **The Gospel of Thomas, 3.** See line 20. If the kingdom's up in the sky then the birds get there first. Well, here go the birds. | Mother
+- corr count | **Fallout and fall.** In four lines he gives us fallout, falling and foul. Things are coming down. | Mother
+
+@ Line 59 | eight miles high
+who: The man.
+hear: Something was eight miles up, and it was dropping fast.
+p: A plane, or a trip.
+i: Eight is the sphere. High is the trouble.
+- aha corr tree | **Hod, the eighth sphere.** Hod is Mercury's place, on the left side of the Tree. It's where words, wits and cleverness live. Its vision in 777 is “The Vision of Splendour”. The song gets eight miles up, by the Sun's road, into splendor, and then it can't hold the height. The house had eight as a weak match. With the summer two lines before it, it's a stronger one. | Mother; Famine for the eight
+- aha says book | **Isaiah 14.** “How art thou fallen from heaven, O Lucifer, son of the morning!” The verse before that is about music: “Thy pomp is brought down to the grave, and the noise of thy viols”. A viol is an old fiddle. So a shining one falls out of the sky and the strings go down with him. It works for this line, and it works for a plane full of singers. | Death; Mother for the viols
+- corr count | **The second plane.** The song starts with a plane coming down. Line 59 brings one down again. | Mother
+
+@ Line 60 | foul, grass
+who: The man.
+hear: It came down foul on the grass.
+p: It's football talk now. A foul ball.
+i: What goes up falls on the ground, and the ground is flesh.
+- says book | **The sparrow.** Jesus says about two little birds that sell for a farthing: “one of them shall not fall on the ground without your Father.” (Matthew 10:29) The birds flew at line 58 and here's the thing on the ground. Foul sounds just like fowl. He's punning, and the pun's a prayer. | Mother
+- corr book | **Isaiah 40:6.** “All flesh is grass”. When the Bible says grass it usually means us. | Mother
+
+@ Line 61 | players, forward pass
+who: The man.
+hear: The players tried to throw the ball ahead.
+p: Somebody tried to move things forward.
+i: Everybody's playing a part, and nobody's told them whose game it is.
+- corr book | **Hamlet's players.** In Hamlet the players are actors, and the prince uses them to make a guilty king show himself. This song has players, a king and a stage as well. | Mother
+- corr tree | **A game on the middle line.** A football field has two sides and a line down the middle, and so does the Tree. A forward pass is a shot straight up the center. It isn't caught. | Mother
+- weak card | **The Five of Wands.** It's a card of young men having a fight with sticks, and Waite can't decide if it's a battle or a sport. | Mother
+
+@ Line 62 | jester, sidelines, cast
+who: The man, about the jester.
+hear: The jester was out of the game with his leg in plaster.
+p: The big star got hurt and dropped out.
+i: The one who stole the crown has been hurt, and he's off to the side. That's still the same Bible story.
+- aha says book | **Jacob's limp.** At line 42 the jester was Jacob, in his brother's coat, stealing a blessing. Here's what happens to Jacob later. He's alone at night and a stranger wrestles him until daybreak. The stranger “touched the hollow of his thigh”, and it goes out of joint. In the morning Jacob “halted upon his thigh.” (Genesis 32) He limps. The coat, the voice, the stolen prize and the bad leg are all there, in the right order. | Mother
+- says book | **Who hurt him.** Jacob won't let the stranger go. “I will not let thee go, except thou bless me.” This time he gets a blessing under his own name, and he gets it from an angel. In Antichrist's lens that's the Holy Guardian Angel. The jester had to be put on the sidelines before he could get anything real. | Mother; Antichrist's lens
+- corr card | **The Hanged Man.** He's held by one leg and he can't move. Waite says he's in “life in suspension, but life and not death.” | Mother
+- corr count | **In a cast.** A cast is what's on his leg. It's also everybody in the play. | Mother
+
+@ Line 63 | halftime, sweet perfume
+who: The man.
+hear: At halftime the air smelled sweet.
+p: McLean has said the sweet perfume is tear gas.
+i: Halfway is where the veil hangs, and there's always incense in front of it. This isn't incense.
+- aha says book | **Isaiah 3:24.** “instead of sweet smell there shall be stink”. The prophet's telling a proud city what it'll be like when the war comes. The same verse ends “and burning instead of beauty.” In this verse it's a sweet smell that isn't, and in the next one it's burning. | Mother
+- corr tree | **Halftime.** The middle of the Tree has a curtain across it, called Paroketh. Antichrist's decode has it opening at the jester's crown. In the Jewish temple the altar of incense stood right in front of the curtain. | Antichrist's decode for the veil; Mother
+- corr count | **Smell.** We've had music, tears, rye and dancing feet. This is the one smell in the song, and it's a lie. | Mother
+
+@ Line 64 | sergeants, marching tune
+who: The man.
+hear: The sergeants played a march.
+p: The army's band.
+i: Music's back. It's in uniform, and it wants you in step.
+- aha says book | **Daniel 3:5.** The king has built a golden idol and hired a band: “at what time ye hear the sound of the cornet, flute, harp, sackbut, psaltery, dulcimer, and all kinds of musick, ye fall down and worship the golden image”. So that's music being used to make people bow. Anybody who won't gets thrown in the fire. There's a fire coming in this song too. | Mother
+- corr tree | **Geburah.** The fifth sphere is Mars, which is soldiers and force. It isn't evil. It's a sword, and it's supposed to serve mercy. Here it's just running the show. | Famine
+- corr count | **Sergeants.** The Beatles had put out a record with a sergeant's band on the cover. So the line can be the army or the pop charts, and it stings either way. | the house
+
+@ Line 65 | got up to dance
+who: The man, and everyone. We.
+hear: They all stood up to dance.
+p: Finally.
+i: It's his wish from line 4. For one line it comes true.
+- corr count | **On their feet.** He said if he had his chance he could make them dance. They're up. Then the line ends. | Mother
+- corr card | **The World.** Waite's World card is a dancer, in a wreath, with a wand in each hand. At the end of the path the whole world is one person dancing. This is as near as the song gets to that. | Mother
+
+@ Line 66 | never got the chance
+who: The same.
+hear: They never got to.
+p: Something stopped them.
+i: The word chance is back from line 3. He's lost it here.
+- aha says book | **Matthew 11:17.** “We have piped unto you, and ye have not danced; we have mourned unto you, and ye have not lamented.” Jesus says that's what his generation is like. He uses the word generation, and he means people who won't answer the music, happy or sad. | Mother
+- corr count | **Chance to chance.** At line 3 it's if I had my chance. At line 66 it's never. That's the whole plot in one word. | Mother
+
+@ Line 67 | players, field
+who: The man.
+hear: The players tried to come back on the field.
+p: The young people tried to take over.
+i: The field is the world. Somebody's already standing on it.
+- corr book | **The Gospel of Thomas, 21.** Jesus says his students are “like little children living in a field which isn't theirs.” When the owners turn up they have to hand it back. | Mother
+
+@ Line 68 | marching band, yield
+who: The man.
+hear: The marching band wouldn't get out of the way.
+p: The people in charge didn't budge.
+i: Mars won't give way to Venus.
+- corr tree | **Force against the dance.** The house reads this as Geburah, Mars, blocking Netzach, Venus. McLean has said the band is the military and the businesses that live on it. | Famine; Death
+- corr book | **Pharaoh.** In Exodus he's asked ten times to let the people go, and he won't. The answer to that was plagues. The last of the plagues is the death of the young. | Mother
+- corr contra book | **The Tao Teh King.** The old book keeps saying that soft things win in the end and stiff things break. A band that can't yield is already losing. | Mother
+
+@ Line 69 | revealed
+who: The man, to everyone. Do you recall.
+hear: He asks if you remember what was shown to us.
+p: What did we learn that day?
+i: To reveal means to take the veil off. He's asking if you saw behind it.
+- ours tree | **The veil again.** Antichrist's decode says that the curtain parts in this song. Here's the word for it, and he puts it as a question. The Greek for revelation is apocalypse, and it doesn't mean the end of the world. It means the cover coming off. | Antichrist's decode for the veil; Mother for the word
+- corr book | **The Gospel of Thomas, 5.** “Know what's in front of your face, and what's hidden from you will be revealed to you”. | Mother
+- corr card | **The High Priestess.** She sits in front of a curtain with a scroll half hidden in her robe. She'd be happy to be asked. | Mother
+
+@ Line 70 | music died, fourth time
+who: The man.
+hear: The day the music died.
+p: What was it that we saw?
+i: This time the dancing died. See line 13.
+- corr count | **He never says what was revealed.** He asks you, the line runs out, and then it's the chorus. We don't know either. | Mother
+
+@ Lines 71 to 75 | the chorus, a fourth time
+who: Everybody. We started singing.
+hear: The same five lines as 14 to 18.
+p: The chorus.
+i: They couldn't dance, so they sing about dying.
+- corr count | **Who's singing, part three.** It's still we. That's the last time it is. | Mother
+
+@ Line 76 | all in one place
+who: The man, and a whole generation.
+hear: Everybody was there, all in one place.
+p: A giant rock concert. People hear the free show at Altamont in December 1969.
+i: These are the first words of Pentecost.
+- aha says book | **Acts 2:1.** “And when the day of Pentecost was fully come, they were all with one accord in one place.” There's one difference. The song leaves out the part about one accord. Then in the Bible the fire comes down. Read on. | Mother
+- corr tree | **Hod to the Devil's road.** The song is standing in the eighth sphere now. There's a road from there to the heart of the Tree, and that's path 26. It's lit by a torch held upside down. | Death; Mother
+
+@ Line 77 | generation, lost in space
+who: The man.
+hear: They were a generation lost in space.
+p: It was the year of the moon landing, and a TV show had that name.
+i: They've left the ground and they never got to heaven.
+- says book | **Numbers 32:13.** “he made them wander in the wilderness forty years, until all the generation, that had done evil in the sight of the LORD, was consumed.” That's a whole generation, lost, between the place they left and the place they were promised. They'd stopped on the way to dance around a golden calf. | Mother
+- corr tree | **The Abyss.** Near the top of the Tree there's a gap with nothing in it, and whoever tries to cross with anything still in their hands gets lost. | Mother
+- corr contra book | **Liber AL I:3.** “Every man and every woman is a star.” Space is only lonely if you think you're not one of the things shining in it. | Mother
+
+@ Line 78 | no time left
+who: The man.
+hear: There's no time left to start over.
+p: It's too late.
+i: Time was the first thing in the song. Now it's gone.
+- aha says book | **Revelation 10:6.** An angel stands with one foot on the sea and one on the land, lifts up his hand and swears “that there should be time no longer”. One foot on the water and one on the land. That's Antichrist's reading of this song, in one picture. | Mother; Antichrist's decode for water and land
+- corr tree | **Saturn's bill.** The song opened on a long, long time. For a while. Ten years. No time left. It came in by path 32, Saturn's road, and he's called time. | Famine; Mother
+
+@ Line 79 | Jack, nimble, quick
+who: The man, using a nursery rhyme.
+hear: Come on, Jack, be nimble and quick.
+p: Kids' stuff. Jack jumps over the candlestick.
+i: It's an old fire rite that shrank until only children remembered it.
+- says book | **Jumping the fire.** The Golden Bough describes the midsummer bonfires: “when the flames have subsided, the young people leap over the fire in pairs, a young man and a young woman together.” It was for luck and a good crop. You jump, and you don't get burned. That's what the rhyme's about. Now look at the next line. | Mother
+- corr count | **He says come on.** It's the only time he cheers anyone in the song. He wants Jack to jump. | Mother
+
+@ Line 80 | sat on a candlestick
+who: The man, about the figure on the stage.
+hear: Jack didn't jump over it. He sat on it.
+p: Jumpin' Jack Flash is a Rolling Stones song.
+i: The fire's meant to sit on you. He's sitting on the fire.
+- aha says book | **Acts 2:3.** “cloven tongues like as of fire, and it sat upon each of them.” It's the same verb and the same fire. At Pentecost the flame comes down and sits on every person, and they're all filled. Here one man climbs up and sits on the flame, and everyone else watches. That's the difference between a spirit and a star. | Mother
+- aha says book | **Revelation 2:5.** Jesus walks among seven candlesticks, and each one of them is a church. He says to one: “thou hast left thy first love”, and if it doesn't come back he “will remove thy candlestick out of his place”. A candlestick is a church. Somebody's sitting on it. By line 104 all the church bells are broken. | Mother
+
+@ Line 81 | fire, devil's friend
+who: The man.
+hear: Fire is the only friend the devil's got.
+p: The fire's bad news.
+i: The Devil, by name. His card has a torch in its hand, and it's pointing at the ground.
+- aha says card | **The Devil.** Waite: he's “standing on an altar”. “In the left hand there is a great flaming torch, inverted towards the earth.” Two people are chained to the altar. So it's a stage, a fire, a devil and a crowd that can't leave. This is path 26. | Death; Conquest; War
+- says contra book | **The Gospel of Thomas, 10 and 82.** “I've cast fire on the world, and look, I'm watching over it until it blazes.” And: “Whoever is near me is near the fire”. That's Jesus talking. Fire's got another friend. | Death
+- aha says contra book | **Konx Om Pax.** On this same road, in Crowley's fairy tale, the girl finds the Devil on a throne at midnight with everybody dancing round him. Her Fairy Prince whispers: “Hush, tell nobody ever, that is Satan, and he is the Saviour of the World.” He's showing her that the thing in the way is the way through. If you run from him you never get to the House of Gold behind him. Nobody whispers that to the man in this song. | Mother
+- corr tree | **The road's letter.** Path 26 is the letter Ayin, and it means eye. The next line is about watching. | Mother
+
+@ Line 82 | watched him, stage
+who: The man. I again.
+hear: He watched him up there on the stage.
+p: He's in the crowd.
+i: It's the eye, on the road called the Eye.
+- corr tree | **Ayin, the eye.** The Devil's hold on you is that you can't look away. The boy who wanted to be on the stage at line 3 is stuck looking at it. | Mother
+- corr count | **Watching, twice.** He watched the girl dance at line 26. He's watching the devil now. He's never once been in the dance. | Mother
+
+@ Line 83 | hands, fists
+who: The man.
+hear: His hands were clenched into fists. He was that angry.
+p: He was furious.
+i: The Devil doesn't need you to like him. Rage does just as well.
+- says book | **The Dhammapada, 221 and 223.** “Let a man leave anger, let him forsake pride, let him overcome all bondage !” And: “Let a man overcome anger by love, let him overcome evil by good”. The Devil card has two people on it in chains. The chains are loose enough to lift off. The fists are what's holding them on. | Mother
+- corr tree | **Mars again.** At line 64 the soldiers were outside him. Now they've got in. | Mother
+
+@ Line 84 | angel, hell
+who: The man.
+hear: No angel born in hell could have broken that spell.
+p: The Hells Angels were hired as security at Altamont.
+i: He's asking for an angel. It's the only time he does, and he says there isn't one.
+- aha says book | **Abramelin's order.** Abramelin's book is a plan for meeting your Holy Guardian Angel. It's strict about the order. Chapter 13 is the good spirits, and first of all your Angel. The evil ones don't come until chapter 14, once your Angel has taught you what to do with them. This crowd skipped a chapter. They've called up the devil and nobody has met the Angel. | Mother; Antichrist's lens
+- says book | **2 Corinthians 11:14.** “And no marvel; for Satan himself is transformed into an angel of light.” That's a stage light, and a man in it. | Mother
+- corr count | **The name on the jackets.** The guards really were called angels, and really did have hell on their backs. He didn't have to invent a thing. | the house
+
+@ Line 85 | Satan's spell
+who: The man.
+hear: Nothing was going to break that spell.
+p: The whole crowd was under it.
+i: A spell is only words and music, pointed at somebody.
+- corr book | **The musical spirits.** The Goetia is an old list of 72 demons, and several of them turn up with bands. Paimon comes with men “with Trumpets and well sounding Cymbals, and all other sorts of Musical Instruments.” Amdusias can make all kinds of instruments be heard. So music can save your soul, and it can also walk in front of a devil. That's the answer to line 23. It depends who's behind the band. | Mother
+- corr book | **David's harp.** See line 23. An evil spirit is on the king, and a boy plays, and it goes. Nobody's playing. | Mother
+
+@ Line 86 | flames, high, night
+who: The man.
+hear: The flames went up high into the night.
+p: The bonfires in the crowd.
+i: The fire's climbing the Tree. Nobody else is.
+- aha says book | **Lévi's black mass.** In Transcendental Magic Lévi takes you to a witches' meeting at night. “black torches flare up on every side.” A crowd rushes around an empty throne. “A goat-headed prince bounds forward” and takes it. Then “fires are lighted”, there's a killing, and “the whole assembly is drunk with wine, with pleasure, with crime, and singing.” Fires, a stage, a crowd, a killing, and drunk people singing. And there's one more thing in it. Wait for line 88. | Mother
+- corr contra book | **The burning bush.** At line 27 the shoes came off. In Moses' fire the angel spoke, and “the bush was not consumed.” This fire is eating what it's fed. | Mother
+
+@ Line 87 | sacrificial rite
+who: The man.
+hear: It was there to light up the sacrifice.
+p: A young man called Meredith Hunter was killed in front of the stage at Altamont.
+i: This is what happens if nobody ever says the verdict. Somebody pays anyway.
+- aha says contra book | **Liber AL I:58.** The goddess lists what she gives, and she ends: “nor do I demand aught in sacrifice.” The Book of the Law says that's over. The people in this verse didn't get the news. | Death; War
+- says book | **Abraham's knife.** Isaac says to his father: “Behold the fire and the wood: but where is the lamb for a burnt offering?” (Genesis 22:7) And a voice calls down: “Lay not thine hand upon the lad”. An angel stops it. See line 84. There wasn't an angel. | Mother
+- says tree | **Where this road ends.** Path 26 runs from Hod up to Tiphareth. 777 gives Tiphareth “the Mysteries of the Crucifixion”. So there is a sacrifice at the end of this road. But that one's a king giving up himself. This one's a crowd giving up somebody else. | Mother
+- corr book | **The king's stand-in.** The Golden Bough again, and line 42. Somebody dressed up like the king has to be the one who dies. | Mother
+
+@ Line 88 | Satan laughing
+who: The man, watching the devil's face.
+hear: He saw Satan laughing. He was loving it.
+p: Evil's enjoying itself.
+i: Somebody's finally happy in this song. It's him.
+- aha says book | **Lévi again.** That goat-headed prince on the throne, with the fires lit and the killing about to start? “With a hoarse laugh he recovers an upright position”. And the scene closes on cries in the dark “mingled with peals of laughter”. Lévi wrote it in the 1850s. Verse five has every beat of it. | Mother
+- says contra book | **Psalm 2:4.** “He that sitteth in the heavens shall laugh”. The Bible says God gets the last laugh. The song never gets up that high, so the only one it hears is this one. | Mother
+- corr count | **A smile and a laugh.** At line 2 the music made a boy smile. At line 88 the devil laughs with delight. That's the pendulum, from one side to the other. | Conquest for the pendulum; Mother
+
+@ Line 89 | music died, fifth time
+who: The man.
+hear: The day the music died.
+p: The dream's over.
+i: This time it's innocence. See line 13.
+- corr count | **The last I saw.** He saw them dance. He watched him on the stage. He saw Satan laugh. After this he stops watching and goes and asks somebody. | Mother
+
+@ Lines 90 to 94 | the chorus, a fifth time
+who: He. The one on the stage.
+hear: The same five lines as 14 to 18. This time it's he was singing.
+p: The chorus.
+i: The devil knows the words.
+- aha corr count | **Who's singing, part four.** It was I, then we, and now it's he. The last he in the song before this one was Satan. So he's the one waving goodbye to Miss American Pie, and it's his party at the levee. | Famine
+
+@ Line 95 | girl, blues
+who: The man, on his own again.
+hear: He met a girl who sang the blues.
+p: People say it's Janis Joplin. McLean has said it isn't.
+i: He goes back to where he started, to a girl and some music, to ask one more question.
+- corr card | **The High Priestess.** A woman who knows and doesn't say. Waite calls her “the Secret Tradition”. You can ask her anything. | Mother
+- corr count | **Two girls.** At line 19 he asked a girl if she had faith. At line 95 he asks a girl if there's any good news. Neither one of them says a word to him. | Mother
+
+@ Line 96 | happy news
+who: The man, to her.
+hear: He asked her for some happy news.
+p: He'd like to hear something good for once.
+i: Happy news, good news. There's a church word for that, and it's gospel.
+- aha says book | **Good news.** That's what the word gospel means. The angel says to the shepherds: “Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.” (Luke 2:10) This man used to deliver the news. It was a death, and it was on every doorstep. All he's ever wanted since is one that says the other thing. | Mother
+- corr book | **Ask.** “Ask, and it shall be given you” (Matthew 7:7). He asks. | Mother
+
+@ Line 97 | smiled, turned away
+who: The man.
+hear: She just smiled and turned away.
+p: She had nothing for him.
+i: A smile isn't a no. He can't read it.
+- corr book | **The Song of Solomon 5:6.** “I opened to my beloved; but my beloved had withdrawn himself, and was gone”. “I called him, but he gave me no answer.” The mystics all loved this verse. They said God does that. He pulls back so you'll come further. | Mother
+- poss tree | **Antichrist's lens.** If she's the Angel, then she's shown her face and gone quiet. That happens to everybody who gets close, and it's not the same as being left. | Antichrist's lens; Mother
+- corr count | **The smile comes back.** The music made him smile at line 2. It's the same word here, on her face. | Mother
+
+@ Line 98 | sacred store
+who: The man.
+hear: He went down to the sacred store.
+p: The record shop.
+i: It's a temple with a cash register.
+- aha says book | **John 2:16.** Jesus throws the traders out: “make not my Father's house an house of merchandise.” He'd be angry about a temple that turned into a shop. This is a shop that used to be a temple. Look at the two words McLean's put next to each other. | Mother
+- corr count | **Down.** He went up eight miles and it fell. Now he goes down. He's on his way back to the floor. | Mother
+
+@ Line 99 | heard music, years before
+who: The man.
+hear: He'd heard the music there, years ago.
+p: He used to go there as a kid.
+i: Hearing's the Spirit's sense, and he says it in the past tense.
+- says tree | **Spirit, Hearing.** See line 2. | Famine
+- corr book | **Lamentations 5:14.** “The elders have ceased from the gate, the young men from their musick.” | Mother
+- corr card | **The Six of Cups.** See line 1. He's come all the way back to his own childhood, and he's found the actual shop. | Mother
+
+@ Line 100 | wouldn't play
+who: The man behind the counter.
+hear: The man there said the music wouldn't play.
+p: They don't sell that anymore.
+i: Not couldn't. Wouldn't.
+- says book | **Psalm 137 again.** “We hanged our harps upon the willows”. The harps aren't broken. The players won't play for these people. See line 50. | Mother
+- corr count | **The last person who speaks.** Of everybody in the song, he's the only one who answers a question. He says no. | Mother
+
+@ Line 101 | streets, children
+who: The man, outside.
+hear: Children were screaming in the streets.
+p: It's chaos.
+i: He started out as a child in the street with a bag of papers.
+- says book | **Lamentations 2:11.** “the children and the sucklings swoon in the streets of the city.” It's the same book that called the city a widow at line 11. The prophet walks round a ruined town and writes down what he sees, and that's what this man's doing. | Mother
+- corr book | **The Gospel of Thomas, 22.** “These nursing children can be compared to those who enter the kingdom.” The ones who could get in are the ones who are screaming. | Mother
+
+@ Line 102 | lovers, poets
+who: The man.
+hear: Lovers were crying, and poets were dreaming.
+p: Everybody was doing what they could.
+i: The Spirit's gone, and look who still feels it.
+- corr book | **The Book of Lies, chapter 30.** It says dreams are “imperfections of sleep”, and that being awake is another kind of dream. “Awake from dream, the truth is known”. The poets are still in the first half. | Mother
+- corr tree | **Netzach and Yesod.** Lovers belong to Venus and dreams belong to the Moon. Those are the two spheres from the dance at line 24. Everybody's still in the gym, and the band's gone. | Mother
+
+@ Line 103 | not a word
+who: The man.
+hear: Nobody said a thing.
+p: Silence.
+i: First the music, now the words. In the beginning was the Word, and here it's stopped.
+- aha says book | **Amos 8:11.** “I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing the words of the LORD”. It's a famine of hearing. The levee's dry, but water was never what they were thirsty for. | Mother
+- corr contra book | **The Tao Teh King.** “he who is (ever ready to) speak about it does not know it.” There's a silence that's empty and a silence that's full. He can't tell which one this is. | Mother
+
+@ Line 104 | church bells, broken
+who: The man.
+hear: Every church bell was broken.
+p: Nothing's calling anybody.
+i: The last instrument in the song. It's the one that calls you.
+- aha says book | **The Bell.** In Book Four Crowley goes through a magician's tools one by one. “This Bell summons and alarms; and it is also the Bell which sounds at the elevation of the Host.” So it wakes you up, it warns you, and it rings at the moment when God's in the room. Break it and all three are gone. | Mother
+- says tree | **Hearing goes dead.** Famine heard this one, and the whole house agreed. The song began with music and it ends with a bell that can't ring. The Spirit's sense is the first to be hurt and the last to go. | Famine; Death; Conquest; War
+- corr book | **1 Corinthians 13:1.** Without love “I am become as sounding brass, or a tinkling cymbal.” A bell with nothing behind it is only metal. | Mother
+
+@ Line 105 | three men, admire
+who: The man.
+hear: He names the three men he admires the most.
+p: Three singers died on that plane.
+i: Three at the very top. They're about to go.
+- corr tree | **The top three.** The first three spheres of the Tree are Kether, Chokmah and Binah, and they're called the Supernals. They sit above the Abyss. The rest of the Tree is ours. Those three are God's. | all four Horsemen
+- corr count | **Three and three.** Three men got on a plane at the start, and three get on a train at the end. He doesn't say it. He lets you count. | Mother
+
+@ Line 106 | Father, Son, Holy Ghost
+who: The man.
+hear: The Father, the Son and the Holy Ghost.
+p: It's God.
+i: The names the priest says at a baptism, at an empty church.
+- aha says book | **The glory is gone.** The ark of God is captured in a battle. A woman gives birth that day, and dies, and with her last breath she names the baby. “And she named the child Ichabod, saying, The glory is departed from Israel” (1 Samuel 4:21). It's a story about God leaving a country, and she tells it by naming someone. | Mother
+- says tree | **On the Tree.** 777 has a column of Christian names for the spheres. The Father is on the second, the Son on the sixth, and the Holy Ghost on the eighth and the ninth. So when these three leave, they don't only clear out the top. The heart goes, and so do Hod and Yesod. The only one that column leaves at the bottom of the Tree is the Church, and she's the Bride. | Mother
+- says book | **Pentecost, undone.** See the big A-HA, and line 76. “they were all filled with the Holy Ghost” (Acts 2:4). That was the arrival. This is the departure. | Mother
+- corr book | **The Gospel of Thomas, 44.** It says you'll be forgiven for speaking against the Father, and against the Son, but not against the Holy Spirit. It's the one you can't afford to lose. | Famine; Death; War
+
+@ Line 107 | last train, coast
+who: The man.
+hear: They caught the last train to the coast.
+p: God's gone to California. McLean said it means that “Even God has been corrupted.”
+i: The coast is where the water is.
+- aha ours tree | **The only water in the song.** The levee's dry in every single chorus. Nobody in eight minutes finds a drop. And where do the three of them go at the end? To the sea. On the Tree the great sea is Binah, the third sphere, the Mother at the top, where all the water comes from. They haven't gone away. They've gone back to the source, and they left the direction in the song. | Mother
+- ours tree | **Antichrist's water and land.** His decode is about the line where water meets land. A coast is that line. The song starts at a doorstep and it ends at a shore. | Antichrist's decode; Mother for the coast
+- corr card | **The Six of Swords.** Waite: “A ferryman carrying passengers in his punt to the further shore.” They're quiet people, leaving, by water, and it's not a bad card. | Mother
+- corr tree | **The last.** It's Saturn's word again. The last train goes and that's the end of time, for this song. | Famine
+
+@ Line 108 | music died, last time
+who: The man.
+hear: The day the music died.
+p: It's the last time he says it.
+i: He's told you everything he saw. He never says it's over.
+- corr contra book | **The Gospel of Thomas, 113.** They ask Jesus when the kingdom's coming. “the Father's kingdom is already spread out over the earth, and people don't see it.” | Mother
+- ours count | **He's singing it.** The music died. You've been listening to music for eight minutes. | Mother
+
+@ Lines 109 to 118 | the chorus, twice, to the end
+who: They. And then all of us.
+hear: The same five lines as 14 to 18, slow at first and then with a crowd.
+p: The big finish.
+i: It's they were singing. He's walked off and left us with it.
+- aha corr count | **Who's singing, part five.** I, we, we, he, they. The song goes from one man, to his friends, to the devil, to everybody he isn't. And then, if you've ever been in a room when this comes on, it goes one more step, because everybody in the room sings it. He wanted to make those people dance and be happy for a while. He did. | Mother; Famine for the voices
+- ours tree | **The seal.** Antichrist's decode says the chorus is a mantra, and that each time round it closes the old age a little tighter so the new one can start. | Antichrist's decode
+== voices | Five proofs that the music is the Spirit
+It's asked about like a god. At line 22 he uses the word believe, and at line 23 he asks if it can save your soul.
+When it goes, he doesn't lose his fun. He loses faith, love, justice, dancing, words and bells, in that order.
+Hearing is the Spirit's sense in 777, and the song opens on music and closes on broken bells.
+The verse where God leaves is the verse where the store won't play the record.
+The you he talks to in verse two never answers him. The music does, every time, in the chorus.
+close: He never says God died. He says the music did, and then he shows you it's the same thing.
+
+== senses | The words that change
+Chance is a hope at line 3 and it's gone at line 66.
+Dance starts as his gift to people. Then it's somebody else's, then it's forbidden, then it's never mentioned again.
+Smile is what music does to a boy at line 2. It's what a stranger does at line 97 instead of answering.
+News is a death at line 8. At line 96 he asks for the happy kind, and nobody's got any.
+Time is long at line 1, and there's none left at line 78.
+Dry is the only thing that never changes. The levee's dry in every chorus.
+credit: Mother.
+
+== you | Who is the you?
+There's one real you, and it's in verse two. He asks her about love, faith, the Bible, music and dancing. The house hears a girl at a school dance, and it's a real girl.
+Antichrist's lens says to listen to the questions. Did you write the book of love? Can you teach me how to dance? Nobody asks a girl in a gym if she wrote the holy book. You'd ask that of the one who did. Antichrist's decode puts the meeting with the Holy Guardian Angel at the loneliest points in the song, when his luck's gone and when they're singing in the dark. So the man in this song may be mourning the one thing that's been singing to him the whole time.
+
+== climb
+Start | Malkuth, the floor. The Gate, the Gates of Death, Tears and the Bride (lines 8 to 13).
+Gate | Path 32, the World. The long time ago, the story of the past, and Saturn's clock (line 1). It's still ticking at lines 5, 38, 78 and 107.
+Yesod | The dance in the gym, the slow dance, the shoes (lines 24 to 27). Antichrist's decode puts the threshold here.
+What's held up | Path 22, Justice, with no verdict (line 47). Kether, the Crown, stolen (line 45).
+Path 30 | The Sun. The sweltering summer (line 57).
+Hod | The eighth sphere, eight miles high (line 59), and falling.
+The dark road | Path 26, the Devil. The torch, the stage, the eye, the rite and the laugh (lines 76 to 89).
+Tiphareth | The heart. In the plain story he never gets there. Antichrist's decode says he's touched by it in the dark (lines 12, 31 and 50).
+End | The top three go to the sea (line 107), and he's back on the floor by the dry levee.
+
+== endings
+The Spirit left. | Pentecost ran backwards. The fire burned, the bells broke, the three got on a train, and what's left is people singing about the day they'll die. War says he's mourning a corpse, and that the Living One was in front of him the whole time. | the house; Mother for Pentecost
+The old age closed. | Antichrist's decode says the music had to die. It was the old form, and the old form had to be sealed so the sun inside could rise. The dark is where the Angel gets close, and each chorus shuts the door a little tighter on what's finished. | Antichrist's decode
+
+== found
+Antichrist | The climb up the Middle Pillar, the line between water and land, the gym as Yesod's threshold, the shoes, the veil at the stolen crown, the Angel met in the dark, and the chorus as a mantra.
+Famine | The four names of the floor in one verse, the World as the gate, the Fool and the Crown, Mars against the dancers, Hearing as the Spirit's sense, Thomas 74, and who's singing each chorus.
+Death | The crown of thorns, Revelation 18:22 and Ecclesiastes 12:4, the Devil card at the fire, and Lucifer's fall.
+Conquest | The pendulum from the first verse to the fifth, and the fool who thinks he's wise.
+War | Thomas 28 and the drunk who aren't thirsty, Thomas 52, and Liber AL's fools, kings and refusal of sacrifice.
+Mother | Pentecost turned inside out, Jacob's coat, voice, theft and limp, the widow and the bride together, Jeremiah's broken cisterns, the burial of the Carnival Fool, the rock that rolled and the stone with moss on it, Ruth's shoe, Lévi's laughing goat, the Sun's road to eight, and the coast as the only water in the song.
+
+== dropped
+Dylan as the jester and Elvis as the king: McLean said no. (the house)
+Pie as the bread of the mass and rye as the wine: a rhyme with a cross drawn on it. (the house)
+Path 24, Death, as a road of its own: death's already on the floor in verse one. (Conquest)
+Janis Joplin as the girl who sang the blues: McLean said it isn't her. (Mother)
+The plane's name. People say it was called American Pie. It wasn't. It had a number. (Mother)
+
+== unknown
+Line 48 is printed Lenin on some lyric sheets and Lennon on others. Nothing here depends on which.
+What McLean said in the 2022 film, about the tear gas, the band and God being corrupted, is quoted as the house has it from the news reports. We haven't watched the film.
+2 Peter and Philippians are marked as the house has them.
+What McLean meant by most of it. He says it's poetry, and he's allowed to.
+
+== links
+The house's merged sheet, from all four Horsemen | /house/american-pie/
