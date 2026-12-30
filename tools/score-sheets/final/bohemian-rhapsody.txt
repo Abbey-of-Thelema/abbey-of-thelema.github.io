@@ -1,0 +1,305 @@
+song: Bohemian Rhapsody
+artist: Queen
+album: A Night at the Opera
+year: 1975
+url: /songs/queen/bohemian-rhapsody/score-sheet/
+decode:
+desc: What Bohemian Rhapsody by Queen means, line by line on the Tree of Life: one man on trial inside himself, Judgement's road, the Devil's road, and a way out through the middle. The final score sheet, with every source, waiting for Antichrist's decode.
+route: 10-8 8-6 6-9 9-10
+lit: 10 8 6 9
+routealt: Its route on the Tree of Life: up path 31, Judgement, from Malkuth to Hod; up path 26, the Devil, to Tiphareth; then straight down the middle through Yesod and home to Malkuth
+gate: Path 31, Judgement, the call that wakes the dead and opens a trial
+lands: Hod, Mercury's house, where the voices argue and shout out names
+stops: Tiphareth, the heart, where he's offered the cross. He turns it down and gets out.
+self: Partly. The you changes three times. The Angel's call comes once, at line 3, and the whole trial follows from it.
+
+== reading
+A young man asks if his life is real. He tells his mother he has killed a man, and that his own life is over. Then a crowd of voices puts him on trial. Half of them beg for him and half refuse to let him go, in the name of God. He shouts at all of them, breaks out, and ends up quiet, saying that nothing really matters.
+Now listen to who is singing. The defense, the prosecution, the choir and the prisoner are the same three throats, layered over each other as many as 180 times. The court is inside him. So is the man he killed.
+On the Tree this is what it sounds like when the old self dies. He confesses it, he's tried for it, the devil claims him, and he walks out the middle with nothing left to lose.
+
+== big
+The Tree of Life has a floor. It's called Malkuth, the Kingdom, and it's where everyone starts. In 777, his book of tables for the Tree, Crowley lists the floor's other names. They come in this order:
+“Gates of Death. Shadow of Death. Tears. Justice. Prayer.” And a little further on: “Inferior Mother”.
+Lay that list on the song. A man at death's door who doesn't want to die. A shadow, the little outline of a man. His mother crying. A trial. A prayer, Bismillah, which means in the name of God. And from the first verse to the end of the trial, one person he keeps calling for: Mama.
+That's six names for one place, and the song has every one of them. He isn't wandering through a strange opera. He's standing on the floor of the Tree, reading the signs on the walls.
+credit: War matched Tears, Justice and Prayer to their lines. Mother found the other three and the list.
+
+== facts
+Song | Bohemian Rhapsody, from A Night at the Opera, released as a single on October 31, 1975. It was number one in Britain for nine weeks, and again for five weeks in 1991, after Freddie Mercury died. In America it reached number 9 in 1976 and number 2 in 1992.
+Writer | Freddie Mercury. Produced by Roy Thomas Baker and Queen.
+Who sings | Mercury sings the young man. In the opera the voices are Mercury in the middle, Brian May low and Roger Taylor high, recorded over and over, up to 180 times in places.
+What they said | Mercury said it was about relationships and wouldn't explain it. May said Mercury put a lot of himself into it. Taylor called it “fairly self-explanatory with just a bit of nonsense in the middle.”
+Words from elsewhere | Scaramouche is a boastful, cowardly clown from old Italian comedy. The fandango is a Spanish dance. Galileo is the astronomer. Figaro is the clever barber of the operas. Bismillah is Arabic, “In the Name of God”. Beelzebub is the prince of devils in the Gospels. Mamma mia is Italian for my mother.
+
+== lines
+@ Lines 1 and 2 | real life, fantasy, landslide
+who: Mercury, asking himself. No one is spoken to yet.
+hear: Is this real, or is he dreaming? Either way he's caught, and there's no way out.
+p: He can't tell if his life is real.
+i: Doubt wakes up on the floor. That's how every climb starts.
+- aha says book | **Kwang Tze.** The Taoist sage says: “there is the great awaking, after which we shall know that this life was a great dream. All the while, the stupid think they are awake”. He also dreamed he was a butterfly, and woke up not knowing if he was a man who had dreamed it, or a butterfly dreaming he was a man. That's the first line of the song. | Mother
+- aha says tree | **777, the floor's virtue.** Each sphere has a virtue. Malkuth's is “Scepticism”. The song opens on a doubt that this life is real, in the one place where doubt is a virtue. | Mother
+- corr card | **The Moon.** Waite: “The card represents life of the imagination apart from life of the spirit.” Conquest and Famine take the Moon's road here for the gate. Line 2 pulls him straight back to earth. | Conquest; Famine
+- corr card | **The Tower.** Falling rock, and no escape. Conquest hears the whole second half of the song in this card, and it comes back at lines 23 and 44. | Conquest
+
+@ Line 3 | eyes, skies
+who: Mercury. The first call in the song.
+hear: Open your eyes and look up.
+p: Wake up and look.
+i: This is the summons. Everything after it is his answer.
+- aha says card | **Judgement, the gate.** Waite: “the summons of the Supernal—which summons is heard and answered from within.” And: “let those who have inward eyes look and discover therewith.” A call to open your eyes, on the card of this road. | Death; War
+- aha ours book | **The man who looked up.** Hold on to this line until line 24. The voices are going to shout the name of a man who looked up to the skies, saw what was there, and was put on trial for it by a court that spoke for God. | Mother
+- poss tree | **The higher self.** 777 gives the floor one power, “The Vision of the Holy Guardian Angel or of Adonai.” Antichrist's lens says a song like this is a man and his own higher self. If the Angel speaks anywhere in it, it speaks here. | Antichrist's lens; Mother
+
+@ Lines 4 to 6 | poor boy, easy, wind
+who: Mercury, about himself.
+hear: He's poor, he doesn't want pity, things come and go, and the wind can blow whichever way it likes.
+p: He says he doesn't care.
+i: The Fool's air, without the Fool's joy.
+- aha corr card | **The Fool.** The Fool's path is Air, and he's a young man walking under a wide sky. Waite's meanings for the card upside down are “carelessness, apathy, nullity, vanity.” He's the Fool turned over. | Conquest; War
+- corr book | **The Kybalion.** “Everything flows, out and in; everything has its tides; all things rise and fall”. A little high and a little low. | Mother
+- corr book | **The Gospel of Thomas, 78.** “A reed shaken by the wind?” Jesus asks the crowd what they went out to see. The saying ends on people who “can't know the truth”. He goes to face the truth at line 17. | War; Famine
+- weak book | **The Gospel of Thomas, 54.** “Blessed are those who are poor”. A shared word. | Conquest; Death; War
+
+@ Lines 7 and 8 | Mama, gun, trigger
+who: Mercury, to his mother.
+hear: He tells his mother he has just killed a man.
+p: A murder and a confession.
+i: The man he killed is the man he was.
+- aha says tree | **The floor is called the Mother.** 777 lists “Inferior Mother” among Malkuth's names, and The Kabbalah Unveiled sets “the supernal Mother” high on the Tree against “Malkuth, the inferior Mother”. The confession is made on the floor, to the floor's own name. | Mother
+- corr tree | **The other Mother.** Conquest hears the call going all the way up to Binah, the Great Mother near the top. Both are on the Tree. He's calling from the bottom. | Conquest
+- aha ours tree | **Who is dead?** The victim has no name, no face and no reason. In Antichrist's decodes a killing like this is a picture of the ego dying, not a crime. This song backs him up: every punishment that follows lands on the singer. | Antichrist's lens; Mother for the missing name
+- corr card | **The Hanged Man.** Death and War read the killing as this card, path 23: the drowning of the old self. | Death; War
+- corr card | **Death.** Conquest and Famine take the Death card instead. 777 calls it “The Child of the Great Transformers. The Lord of the Gate of Death.” | Famine; Conquest
+
+@ Lines 9 and 10 | begun, away
+who: Mercury, to his mother.
+hear: His life had only started, and he has thrown it away.
+p: One shot, and two lives are gone.
+i: He killed himself when he killed the other man. They were the same man.
+- aha says book | **Magick in Theory and Practice.** Crowley writes: “Whatever I do to another, I do also to myself. If I kill a man, I destroy my own life at the same time.” That's lines 7 to 10 in one sentence. | Mother
+- corr card | **The Eight of Cups.** Waite: “A man of dejected aspect is deserting the cups of his felicity”. He leaves everything at line 16. | Mother
+
+@ Lines 11 to 13 | cry, tomorrow, matters
+who: Mercury, to his mother.
+hear: He never meant to make her cry. If he isn't back by this time tomorrow, she should carry on as if nothing matters.
+p: A son trying to spare his mother.
+i: The floor's tears, and the first time he says the words he'll end on.
+- corr tree | **777, the floor's name.** “Tears.” | War
+- aha ours count | **Nothing matters, take one.** Here it's a pretense. He asks her to act as if nothing matters because everything does. Watch what happens to the words at line 47. | Mother
+- corr book | **Jeremiah 15:10.** “Woe is me, my mother, that thou hast borne me a man of strife”. | Mother
+
+@ Lines 14 and 15 | time, shivers
+who: Mercury, to his mother.
+hear: It's too late. His time has come, and his body shakes and aches.
+p: He's afraid.
+i: He is at the floor's Gates of Death.
+- corr tree | **777, the floor's name.** “Gates of Death.” | Mother
+- aha says book | **The Koran, Sura 63.** “But by no means will God respite a soul when its set time hath come!” Bismillah, the word the choir will shout in a minute, is how the Koran's chapters open. | Mother
+- corr book | **Liber HHH.** In Crowley's meditation “the night is riven by the lightning flash. This also shalt thou feel in thy body, which shall shiver and leap with the shock”. The shiver is here, and the lightning comes at line 23. | Mother
+
+@ Lines 16 and 17 | goodbye, truth
+who: Mercury, to everybody.
+hear: He says goodbye to everyone. He has to leave them and face the truth.
+p: He's going to turn himself in.
+i: The floor is behind him. The truth is one house up.
+- aha says tree | **777, Hod's virtue.** The road of Judgement goes from the floor to Hod, sphere 8. Hod's virtue is “Truthfulness”. He says he's going to face the truth, and that's the house he walks into. | Mother
+- corr book | **Magick in Theory and Practice.** “In order to live his own life, the child must leave the Mother, and overcome the temptation to return to her for refuge.” He leaves her here and calls for her again a line later. | Mother
+
+@ Lines 18 to 20 | Mama, die, born
+who: Mercury, to his mother.
+hear: He doesn't want to die. Sometimes he wishes he had never been born.
+p: The lowest point of the song.
+i: At the Gates of Death the wish runs backward. The answer is to be born again, and it's in the last line.
+- aha says book | **John 3, verses 3 and 8.** A man comes to Jesus at night and is told: “Except a man be born again, he cannot see the kingdom of God.” Five verses later: “The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh”. Being born, a kingdom, and a wind that goes where it wants. The song has the birth here and the wind on both sides of it, at lines 6 and 50. And Malkuth means kingdom. | Mother; John 3:8 through Crowley's Book Four
+- aha says book | **Hamlet.** “I could accuse me of such things that it were better my mother had not borne me.” The same wish, with the mother in it, from a man accusing himself. | Mother
+- says book | **Job 3:3.** “Let the day perish wherein I was born”. | Death
+- aha says book | **John Bunyan, in William James.** “nor did I ever so know, as now, what it was to be weary of my life, and yet afraid to die.” That was the man who wrote The Pilgrim's Progress, on the time just before he was changed. | Mother
+- corr book | **The Gospel of Thomas, 79.** “Blessed is the womb that didn't conceive”. | Death; War
+
+@ Line 21 | silhouetto
+who: Mercury. The trial starts.
+hear: He sees the little outline of a man.
+p: The opera begins, and it sounds like a joke.
+i: The shadow he sees is his own soul.
+- aha says book | **The Golden Bough.** Frazer explains the old belief: “If a man lives and moves, it can only be because he has a little man inside who moves him.” The little man “is the soul.” Later in the same book: “Some people in Russia object to having their silhouettes taken, fearing that if this is done they will die before the year is out.” A little man, a silhouette, and a singer who has just said he's afraid to die. | Mother
+- aha says tree | **777, the floor's name.** “Shadow of Death.” | Mother
+- ours count | **Look at the words.** From here the voices call him he and him. He has started to see himself from outside. | Conquest
+
+@ Line 22 | Scaramouche, fandango
+who: The choir.
+hear: They call on a clown to dance.
+p: Nonsense, and great fun to shout.
+i: The Fool from line 4 comes back in a mask.
+- corr card | **The Fool.** Waite says older versions of the card show “a court jester, with cap, bells and motley garb”. | Mother
+- ours count | **A mask.** Scaramouche is a stock character, a part an actor puts on. The first voice in the trial is someone wearing a face. | Famine; Conquest
+
+@ Line 23 | thunderbolt, lightning
+who: The choir, and the fright is his.
+hear: Thunder and lightning scare him.
+p: A storm.
+i: The court is now in session.
+- aha says book | **The Yi King.** In the old Chinese book of changes, thunder and lightning together are the sign of a court. The superior man, in accordance with it, “decides cases of litigation, and apportions punishments with exactness.” In the song the storm breaks, and the trial starts. | Mother
+- corr card | **The Tower.** 777's picture for it is “A tower struck by forked lightning”. All four Horsemen went to this card. | all four; an A-HA for War and Conquest
+- corr tree | **Shin, the letter of this road.** It's the letter of Fire. The road of Judgement starts with fire from above. | Death; War
+
+@ Line 24 | Galileo, Figaro
+who: The choir, high and low, shouting names.
+hear: They throw a name back and forth: Galileo.
+p: More nonsense.
+i: The answer to line 3.
+- aha ours book | **Why Galileo?** At line 3 a voice said to open your eyes and look up to the skies. Galileo is the man who did it. He pointed a telescope at the sky, saw what was there, and in 1633 the Inquisition put him on trial in the name of God and made him kneel and take it back. The voices are shouting the name of the most famous man ever tried for looking up. A few lines later they swear in the name of God that they won't let this one go. | Mother
+- corr tree | **Hod is the house of names.** 777 gives Hod “The Names and Versicles” for its weapons. The trial is one long string of names: Scaramouche, Galileo, Figaro, Bismillah, Beelzebub. | Death; Mother
+- poss tree | **Mercury.** Hod's planet is Mercury. The singer was born Farrokh Bulsara and picked the name Mercury for himself. The song doesn't say it. The record sleeve does. | Mother
+
+@ Lines 25 to 27 | poor boy, family, monstrosity
+who: Mercury, then the choir about him.
+hear: He's a poor boy and nobody loves him. The voices agree, and ask for his life to be spared.
+p: The case for the defense.
+i: Now they say about him what he said about himself.
+- aha ours count | **I becomes he.** At line 4 he called himself poor. Here the choir picks up his own words and says them about him. It's one voice that has split into a prisoner and a crowd. | Conquest; Mother
+- aha says book | **The Gospel of Thomas, 11.** “On the day when you were one, you became divided. But when you become divided, what will you do?” | Conquest
+- corr card | **The Hanged Man.** Waite: “life in suspension, but life and not death”. That's exactly what the defense is asking for. | Death
+- corr card | **The Five of Pentacles.** “Two mendicants in a snow-storm pass a lighted casement.” | Famine
+
+@ Lines 28 to 37 | let me go, Bismillah, no, never
+who: The choir in two halves, with him in between. Bismillah means in the name of God.
+hear: He asks to be let go. One side shouts no in God's name, and the other begs for him.
+p: A shouting match, with him in the middle.
+i: The Last Judgement, with everybody in the courtroom played by one man.
+- aha says card | **Judgement again.** Waite's meanings for the card upside down are “deliberation, decision, sentence.” The road he came in by has turned into a courtroom. | War; Mother
+- aha says tree | **777, two of the floor's names.** “Justice. Prayer.” Bismillah is a prayer, and it's being used in court. | War
+- aha corr tree | **777, the picture on the card.** “Israfel blowing the Last Trumpet.” Israfel is the angel of the Judgement in Islam. The picture on this road is Muslim, and so is the word the choir shouts. | Famine
+- aha says book | **Tannhäuser, Crowley's play.** The knight wants to leave the hill of Venus. He says, “I will begone.” She answers, “I swear I will not let thee!” The same fight, in almost the same words. | Mother
+- aha says tree | **Letting go.** Dion Fortune says the great lesson of the floor is “to learn how to let go.” The whole trial is fought over those words. | Mother | nc
+- corr card | **The Tower.** The Book of Thoth sees two forms of desire in it: “the Will to Live and the Will to Die”. Two wills, and one man in the middle. | Conquest | nc
+
+@ Lines 38 and 39 | mamma mia
+who: The choir and him together.
+hear: Mamma mia, let me go.
+p: A joke everybody knows.
+i: He's calling for his mother again, from the dock.
+- aha ours count | **It's still Mama.** Mamma mia is Italian for my mother. It's the same cry as line 7, and it has turned into an oath that people shout for fun. | Mother
+- weak book | **Mary.** One critic hears a prayer to the Virgin here. | Death, from Sheila Whiteley
+
+@ Line 40 | Beelzebub, devil
+who: The choir.
+hear: Beelzebub has a devil put aside for him.
+p: He's going to hell.
+i: The verdict is also the road up.
+- aha says book | **Matthew 12:24 and 25.** The Gospel passage on “Beelzebub the prince of the devils” goes straight on: “Every kingdom divided against itself is brought to desolation”. And then: “if Satan cast out Satan, he is divided against himself; how shall then his kingdom stand?” The choir has just split in two over one man. Then the song names Beelzebub. The Bible keeps the two together, and so does he. | Death
+- aha says card | **The Devil, path 26.** Waite says the card means “that which is predestined but is not for this reason evil.” It's a devil put aside in advance. | War; Death; Mother
+- aha says book | **The Koran, Sura 43.** “whoso shall withdraw from the Warning of the God of Mercy, we will prepare a Satan for him, and he shall be his fast companion”. The court swore by Bismillah, and the Koran has the sentence. | Mother
+- aha says book | **The Wake World.** In Crowley's fairy tale of the Tree this road is midnight, with the Devil on a throne. The girl's guide whispers that he is “the Saviour of the World”, and the road leads to the House of Gold. The devil they set aside for him is the way to the heart. | Mother
+
+@ Line 41 | stone, eye
+who: Mercury, out loud and by himself, to a you. The guitars come in.
+hear: So you think you can stone me and spit in my eye?
+p: He's had enough.
+i: The Passion is offered to him, and he won't take it.
+- aha says tree | **Ayin, the Devil's letter.** Every road has a Hebrew letter. The Devil's is Ayin, and Ayin means an eye. The devil is named, and the next line has an eye in it. | Famine; the other three call it a shared word
+- aha says book | **Matthew 26:67 and John 8:59.** “Then did they spit in his face”. “Then took they up stones to cast at him: but Jesus hid himself, and went out of the temple, going through the midst of them, and so passed by.” The spit, the stones, and the way out through the middle, which is what he does at line 44. | Mother
+- aha says tree | **777, the power of Tiphareth.** The Devil's road goes up to the heart of the Tree. Its vision is “The Vision of the Harmony of Things (also the Mysteries of the Crucifixion).” That's where the stones and the spit belong. | Mother
+- corr book | **The Gospel of Thomas, 13.** “you'll pick up stones and cast them at me, and fire will come out of the stones and burn you up”. | Conquest; Famine; War
+
+@ Line 42 | love, leave
+who: Mercury, to the same you.
+hear: And you think you can love me and leave me to die?
+p: It sounds like a breakup.
+i: The cry from the cross, turned into a challenge.
+- corr book | **Matthew 27:46.** “My God, my God, why hast thou forsaken me?” On the cross it's a question. Here he throws it back. | Mother
+- contra book | **The Gospel of Thomas, 25.** “Love your brother as your own soul. Protect them like the pupil of your eye.” Love and the eye again, the right way round. | Conquest
+- ours tree | **Who is this you?** The first you was his mother. The second was the prisoner. This one loved him and is killing him. If the court is inside him, this is the last voice in it. | Mother
+
+@ Lines 43 to 46 | baby, get out
+who: Mercury, over the whole band.
+hear: He has to get out of here.
+p: The loudest part of the song.
+i: He goes straight down the middle.
+- aha corr card | **The Tower.** The Book of Thoth says the figures falling from it are being set free, “their emancipation from the prison of organized life”. Lines 2 and 44 are the two ends of that card: no escape, and out. | Conquest | nc
+- corr card | **The World, the last road home.** Waite's meanings are “voyage, route, emigration, flight, change of place.” | Mother
+
+@ Lines 47 to 49 | nothing, matters
+who: Mercury, quietly, alone again.
+hear: Nothing really matters, and anyone can see it.
+p: He gives up.
+i: He has let go.
+- aha says book | **Liber AL, I:46.** “Nothing is a secret key of this law.” In the Book of the Law, Nothing is a name. The goddess of the night sky is None. Say his line again with that in your ear: it's Nothing that really matters. | War for the verse; Mother
+- aha says book | **Liber AL, I:29 and I:30.** “For I am divided for love's sake, for the chance of union. This is the creation of the world, that the pain of division is as nothing, and the joy of dissolution all.” A man was divided against himself, and at the end the pain of it is as nothing. | Mother
+- aha says book | **Liber AL, I:44.** “For pure will, unassuaged of purpose, delivered from the lust of result, is every way perfect.” | War
+- contra book | **Book Four.** Crowley also said the opposite: “Philosophy is the enemy of Magick. Philosophy assures us that after all nothing matters”. The same words can be the end of the road or the reason you never set out. | Mother
+- aha ours count | **Nothing matters, take two.** At line 13 it was an act he asked his mother to put on. Now nobody is watching, and he says it's plain to see. | Mother
+
+@ Line 50 | wind
+who: Mercury, almost speaking. There's a gong.
+hear: Any way the wind blows.
+p: Whatever happens, happens.
+i: The end is where the beginning was.
+- aha says book | **The Gospel of Thomas, 18.** “Have you discovered the beginning so that you can look for the end? Because the end will be where the beginning is.” The last line of the song is a line from its first verse. | Conquest; Famine; War
+- aha says book | **John 3:8, the rest of the verse.** The wind blows where it wants, “so is every one that is born of the Spirit.” He wished he'd never been born. He ends as the wind. | Mother
+- corr card | **The Fool.** Waite says the sun behind him knows “how he will return by another path after many days.” He's back where he stood at line 6, by another road. | Conquest
+
+== voices | Six proofs that the court is one man
+The defense, the prosecution and the prisoner are sung by the same three voices.
+He says I in the ballad. The voices say he and him in the trial. He answers me. It's one person seen from inside and outside (lines 7, 26 and 28).
+The choir uses his own words. He calls himself poor at line 4, and they call him poor at line 26. He says easy come at line 5, and it's back at line 28.
+The dead man is never named, never described and never missed.
+His mother never answers. Neither does the baby at line 43.
+No verdict is ever sung. The voices just stop, because he does.
+close: The song has one person in it.
+
+== senses | The words that change
+Mama is a cry in the ballad and a swear word in the trial (lines 7 and 38).
+Easy come, easy go is a shrug at line 5. At line 28 it has a question on the end, and he's begging.
+Nothing matters is an act at line 13 and the plain truth at line 47.
+The wind is the only thing that doesn't change. It's there at the start and it's there at the end.
+credit: Conquest for the loop. Mother.
+
+== you | Who is the you?
+The you changes three times. In the ballad it's his mother. In the trial it's the prisoner the voices won't release. At line 41 it's someone who loves him and wants him dead.
+The house says Antichrist's lens fits this song in places and not all the way through. The call at line 3 fits it: a voice telling him to open his eyes. And the ending fits it. Once every you has gone, there's one voice left, and it isn't afraid anymore.
+
+== screen
+The video was directed by Bruce Gowers. It opens on the four of them in the dark with their heads tipped back, singing the first lines. In the opera a shaped lens breaks the picture into a honeycomb, and Mercury's face repeats off into the distance. It ends with Roger Taylor striking a huge gong.
+So the picture says what the sound says: one face, turned into a crowd.
+credit: The house looked at stills. The rest is from a written description. Nobody here has watched it start to finish.
+
+== climb
+Start | Malkuth, the floor. Doubt (line 1), the Mother (line 7), tears (line 11), the Gates of Death (lines 14 and 19).
+Gate | Path 31, Judgement. The call at line 3, and the trial at line 28. Death and War chose this gate. Conquest and Famine chose the Moon, path 29, for the dream in line 1. The Moon has one line. Judgement has the whole opera.
+Hod | Mercury's house. The truth he went to face (line 17), the names (lines 22 to 24), and the argument (lines 25 to 39).
+The road up | Path 26, the Devil (line 40), with its letter, the eye (line 41).
+Tiphareth | The heart. The stones, the spit, and being left to die (lines 41 and 42). It's the cross, and he says no.
+The way out | Straight down the Middle Pillar (line 44), through Yesod, the sphere of dreams, and back to the floor.
+End | Malkuth, in the wind (line 50).
+
+== endings
+He gets out. | The trial ends without a verdict, because the one who was on trial is dead and the one who's left is free. Nothing really matters is the floor's lesson learned: let go. | Mother
+He never left. | The way home runs through Yesod, the sphere of dreams. The first line asked if this was a fantasy, and nobody ever answered. The devil's place is still being kept for him. | Mother, on Famine's and Conquest's Moon
+
+== found
+Conquest | The Tower across the whole second half, the I that turns into he, Thomas 11, the Fool, and the loop from line 6 to line 50.
+War | Judgement as the gate, Tears, Justice and Prayer on the floor, Liber AL I:44 and I:46, the Devil.
+Famine | Israfel on the Judgement card, the eye on the Devil's road, the Five of Pentacles, the split voices.
+Death | Beelzebub and the kingdom divided, which is the best find in the opera. The call at line 3, the Hanged Man, Job.
+Antichrist | The lens, the killing as the death of the ego, and the call as the thing to listen for.
+Mother | The list on the floor, Galileo and line 3, John 3, the little man and the silhouette, the storm as a court, the Koran's Satan, Nothing as a name, and the plain reading.
+
+== dropped
+Peh, the letter that means mouth, for the choir: every song comes out of a mouth. (all four)
+The gun as the Tower's sword: a shared idea and nothing more. (Conquest)
+Thomas 98, the man who tried out his sword before a killing: it's praised there and confessed here. (Death and War)
+Pity not the fallen, from Liber AL, for the line about sympathy: the Book refuses to give it, and he refuses to take it. (War)
+Binah as the road he takes: she's called to, not climbed to. (Mother)
+
+== unknown
+Who sings which line in the opera. The three voices are layered so thickly that nobody here has mapped them.
+The Book of Thoth and Dion Fortune aren't in our Library, so those quotes are marked as the house has them.
+What Mercury meant. He never said, and this sheet doesn't claim to know.
+
+== links
+The house's merged sheet, from all four Horsemen | /house/bohemian-rhapsody/
+Mother's long sheet, with every find including the weak ones | /house/bohemian-rhapsody/score-sheet/
+Mother's answer to the Horsemen | /house/bohemian-rhapsody/moms-answer/
+War's first sheet | /songs/queen/bohemian-rhapsody-score-sheet/

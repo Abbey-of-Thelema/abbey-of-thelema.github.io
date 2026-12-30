@@ -106,6 +106,28 @@ def read_house():
     return rows
 
 
+def read_finals():
+    """Mother's final sheet for a song (tools/score-sheets/final/*.txt): it is the page a song's title opens."""
+    out = []
+    d = os.path.join(ROOT, 'tools', 'score-sheets', 'final')
+    for n in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if not n.endswith('.txt'):
+            continue
+        h = {}
+        for line in open(os.path.join(d, n), encoding='utf-8'):
+            if line.startswith('== '):
+                break
+            k, _, v = line.partition(':')
+            h[k.strip()] = v.strip()
+        if os.path.exists(os.path.join(ROOT, h['url'].strip('/'), 'index.html')):
+            out.append(h)
+    return out
+
+
+def final_meta(h):
+    return 'Final score sheet by Mother \u00b7 ' + ('decoded by Antichrist' if h.get('decode') else 'waiting for Antichrist\u2019s decode')
+
+
 def artist_page(artist, hint=''):
     for s in ([hint] if hint else []) + [slug(artist), slug(re.sub(r'^the\s+', '', artist, flags=re.I))]:
         f = os.path.join(ROOT, 'songs', s, 'index.html')
@@ -125,6 +147,7 @@ def build():
     page = open(PAGE, encoding='utf-8').read()
     flat = read_flat(page)
     house = read_house()
+    finals = read_finals()
     songs = {}   # (title lower, artist lower) -> song
     order = []
 
@@ -133,7 +156,7 @@ def build():
         k = SAME.get(k, k)
         if k not in songs:
             songs[k] = dict(title=title, artist=artist, year='', sheet='', meta='', merged='', mother='',
-                            answer='', decode='', aslug='', sslug='')
+                            answer='', decode='', aslug='', sslug='', final='', fmeta='')
             order.append(k)
         return songs[k]
 
@@ -153,6 +176,13 @@ def build():
             s['aslug'] = dm.group(1) if dm else slug(h['artist'])
             s['sslug'] = h['merged'].strip('/').split('/')[-1]
 
+    for h in finals:
+        s = song(h['song'], h['artist'])
+        s.update(final=h['url'], fmeta=final_meta(h))
+        s['year'] = s['year'] or h['year']
+        if not s['aslug']:
+            s['aslug'], s['sslug'] = h['url'].strip('/').split('/')[1:3]
+
     artists = {}
     for k in order:
         s = songs[k]
@@ -164,7 +194,7 @@ def build():
         letters.setdefault(c if c.isalpha() else '0-9', []).append(a)
 
     needed, have = [], 0
-    sheets_n = sum((1 if s['sheet'] else 0) + (1 if s['merged'] else 0) for s in songs.values())
+    sheets_n = sum((1 if s['final'] else 0) + (1 if s['sheet'] else 0) + (1 if s['merged'] else 0) for s in songs.values())
     out = [START,
            '<link rel="stylesheet" href="/assets/score-sheets-by-artist.css">',
            '<div class="bya" id="ssart">',
@@ -190,12 +220,14 @@ def build():
                 cv = cover(key)
                 have += 1 if cv else 0
                 img = ('<img src="%s" alt="" width="72" height="72" loading="lazy" decoding="async">' % cv) if cv else ''
-                first = s['sheet'] or s['merged']
-                meta = s['meta'] if s['sheet'] else 'Merged sheet from the house'
+                first = s['final'] or s['sheet'] or s['merged']
+                meta = s['fmeta'] or (s['meta'] if s['sheet'] else 'Merged sheet from the house')
                 more = []
-                if s['sheet'] and s['merged']:
+                if s['final'] and s['sheet']:
+                    more.append(('First sheet', s['sheet']))
+                if (s['final'] or s['sheet']) and s['merged']:
                     more.append(('Merged sheet', s['merged']))
-                if s['mother']:
+                if s['mother'] and s['mother'] != s['final']:
                     more.append(('Mother\u2019s sheet', s['mother']))
                 if s['answer']:
                     more.append(('Mother\u2019s answer', s['answer']))
@@ -214,6 +246,11 @@ def build():
 
     # house merged sheets join the flat list too, after the rows that were there
     extra = [LSTART]
+    for i, h in enumerate(finals):
+        extra.append('<li class="ss" data-house="1" data-date="%s" data-order="%d" data-key="%s" data-artist="%s" data-hay="%s">'
+                     '<a class="ss-t" href="%s">%s</a><span class="ss-by">%s (%s)</span><span class="ss-m">%s</span></li>' % (
+                         h.get('date', '2026-12-29'), i, esc(h['song'].lower()), esc(h['artist'].lower()),
+                         esc((h['song'] + ' ' + h['artist'] + ' final mother').lower()), esc(h['url']), esc(h['song']), esc(h['artist']), h['year'], esc(final_meta(h))))
     for i, h in enumerate(house):
         if not h['merged']:
             continue

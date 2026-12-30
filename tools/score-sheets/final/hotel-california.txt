@@ -1,0 +1,295 @@
+song: Hotel California
+artist: Eagles
+album: Hotel California
+year: 1976
+url: /songs/eagles/hotel-california/score-sheet/
+decode: /songs/eagles/hotel-california/
+desc: What Hotel California by the Eagles means, line by line on the Tree of Life: the Moon's road, the house of Venus, the Devil's prison, and a guest who never finds the way up. The final score sheet, with every source.
+route: 10-7 7-9
+lit: 10 7 9
+routealt: Its route on the Tree of Life: up path 29, the Moon, from Malkuth to Netzach, then into Yesod, and no higher
+gate: Path 29, the Moon
+lands: Netzach, the house of Venus. In the mirrors it slips into Yesod, the Moon's own room.
+stops: Below Tiphareth. He asks for the Sun's drink and is told there is none.
+self: Missing. The song is built around the empty place where the Holy Guardian Angel should be.
+
+== reading
+A tired man follows a sweet smell and a faint light off the road. A woman at a door lets him in. Inside, everyone has everything except the one drink he asks for, and everyone put themselves there, the woman too. When he runs for the door he came in by, a man is standing at it. He is still telling the story from inside.
+One man says I all the way through. Everyone inside the hotel says we. He never does. He thinks he is a guest, and there are no guests.
+On the Tree it is a climb that stops one floor too soon. He goes up by the Moon's road, reaches the palace of Venus, and falls asleep there.
+
+== big
+The Wake World is Crowley's fairy tale of the Tree, printed in Konx Om Pax in 1907. A girl climbs the Tree house by house with her Fairy Prince, who is her Holy Guardian Angel. There are three ways into the Seventh House, which is Netzach, and the first is the road this song takes. On it she sees “the queerest moon you ever saw”, two towers, and lovely women who crumble as you look at them.
+She calls the house the Green Palace. It is all pleasure, she nearly falls asleep, and her Prince tells her: “Most people who reach the Seventh House stay there all their lives, I can tell you.”
+Then she looks up. “And when I saw myself in the mirrors, the dome was one mass of beautiful green mirrors, I saw how serious I looked, and that I had to go on.”
+A palace, a road of moonlight, a lovely woman, mirrors overhead, and people who never leave. That is this song. There is one difference: the girl has her Angel with her, she sees herself in the mirror, and she goes on.
+credit: Famine opened The Wake World for the mirrors. Mother read the rest of the house.
+
+== facts
+Song | Hotel California, the title track of the album released December 8, 1976. The single came out on February 22, 1977, and was number one in America for a week that May. It won the Grammy for Record of the Year.
+Writers | Don Felder, Don Henley and Glenn Frey. Produced by Bill Szymczyk.
+Who sings | Don Henley, one narrator from start to finish. Inside his story others speak: voices in a corridor, the Captain, the woman, and the night man.
+What they said | Henley called it “our interpretation of the high life in Los Angeles” and a journey from innocence to experience. Frey said they wanted to make something strange, just to see if they could.
+The screen | There is a filmed performance from March 1977. It is the band on a stage and tells no story, so nothing here is read from it. The album cover is a photograph of the Beverly Hills Hotel at dusk.
+
+== lines
+@ Line 1 | highway
+who: Henley, alone, telling it afterwards.
+hear: He is driving through the desert at night, with the wind in his hair.
+p: A man on a long drive.
+i: Everyone starts here, on the floor of the Tree, going straight.
+- corr tree | **Malkuth, the floor.** A road, a body, weather on the skin. Malkuth is the Kingdom, the everyday world of the five senses. | Conquest; Antichrist's decode
+- corr book | **Proverbs 9:15.** The woman of the roadside house sits “To call passengers who go right on their ways.” He is that passenger. She comes in at line 6. | Death; the tie to this line, Mother
+
+@ Line 2 | smell
+who: Henley.
+hear: Something sweet rises on the air. The writers' odd Spanish word means little tails. Frey said it was “the very top of the plant”.
+p: Something sweet on the wind.
+i: The Devil's plant is already in the air, before he sees the building.
+- aha says tree | **777, the senses.** Crowley's table gives each element a sense, and Air gets Smell: “Air, Smell.” The line names the sense and its element together. | Conquest found the table; Mother, the pair
+- aha corr tree | **777, the plants and the drugs.** The Moon's road is given “All narcotics.” The Devil's road is given “Indian Hemp”. If the plant is what Frey said, the last trap in the song is announced in its second line. | Mother; Antichrist's decode reads the plant the same way
+
+@ Lines 3 and 4 | light, sight
+who: Henley.
+hear: He sees a light far ahead. His head grows heavy and he can't see well.
+p: He's getting drowsy.
+i: The eye of fire closes. From here he walks by borrowed light.
+- aha corr card | **The Moon.** Waite says the fears of the natural mind stand at the place of exit “when there is only reflected light to guide it.” | Conquest
+- aha says tree | **777, the senses again.** “Fire, Sight.” Sight is the sense of Fire, and it is the first thing to go. | Conquest
+- aha says tree | **777, the power of the floor.** Malkuth has one power: “The Vision of the Holy Guardian Angel or of Adonai.” The one vision that belongs to the floor goes dim while he is still on the floor. | Mother, on Conquest's note that no such vision is here
+- says tree | **777, the power of the Moon's road.** “Bewitchments, Casting Illusions.” That is what he gets in its place. | Mother
+
+@ Line 5 | stop
+who: Henley.
+hear: He has to stop for the night.
+p: He pulls in.
+i: The passerby stops. Everything after this follows from it.
+- aha says book | **The Gospel of Thomas, 42.** “Become passersby.” It's two words long, and this is the line where he breaks it. | War; Mother set it here
+- corr book | **Proverbs 9:16.** “Whoso is simple, let him turn in hither.” | Death
+
+@ Line 6 | doorway
+who: Henley, about the woman. She hasn't spoken yet.
+hear: A woman is standing in the doorway.
+p: Somebody's at the door.
+i: The first figure on the road to Venus is a woman, and she sits at a door in Proverbs.
+- aha says book | **Proverbs 9:14.** “For she sitteth at the door of her house”. The chapter is about a woman whose house is by the road, and what happens to the people she calls in. | Death
+- corr tree | **Path 29 ends in Netzach.** Netzach is the sphere of Venus. | Conquest
+- ours tree | **The guide.** Antichrist's decode sees her differently: a guide at the gate of dreams, the divine feminine, Babalon. Both can be true. Whoever stands at that door, he follows her without asking who she is. | Antichrist's decode
+
+@ Line 7 | bell
+who: Henley.
+hear: He hears a church bell.
+p: A bell rings somewhere.
+i: He is called, and takes it for a welcome.
+- corr tree | **777, the senses.** “Spirit, Hearing”. Hearing is the one sense the song never takes from him. | Mother
+- ours tree | **The bell as a ritual call.** A mission bell calls people to prayer. The true call and the false one ring in the same line, and he can't tell them apart. | Antichrist's decode; Mother for the two calls
+
+@ Line 8 | Heaven, Hell
+who: Henley, to himself. It's the only time he talks to himself.
+hear: He thinks it could be either one.
+p: This could go either way.
+i: On the Moon's road nothing can be told from its opposite.
+- aha corr card | **The Moon in The Book of Thoth.** “This is the threshold of life; this is the threshold of death.” | Conquest | nc
+- ours count | **Two answers and no choice.** He names both and then walks in. | Famine for the count; Mother
+- ours tree | **The trickster sphere.** Dreams can lift you or trap you, and he is on their doorstep. | Antichrist's decode
+
+@ Lines 9 and 10 | candle, voices
+who: Henley.
+hear: She lights a candle and leads him in. He thinks he hears voices down a corridor.
+p: She lights the way.
+i: He is led by someone else's light, along a corridor of the Tree.
+- corr tree | **777, the magical weapons.** Netzach's are “The Lamp and Girdle.” A woman with a light leads him to the house whose weapon is a lamp. | Mother
+- corr book | **The Siva Samhita, I.37.** “As through illusion a rope appears like a snake”. In the yoga book the whole world is a lovely surface taken for the real thing. | Conquest
+- ours tree | **A corridor is a path.** The twenty-two paths of the Tree are corridors between ten rooms. He is walking one. | Mother
+
+@ Lines 11 to 14, the first chorus | welcome, lovely, room
+who: The voices, to you. This is the first you in the song. It means the guest, any guest.
+hear: They welcome him, call the place lovely, and say there's always room.
+p: A warm welcome.
+i: The house is calling, and the simple turn in.
+- aha says book | **Proverbs 9:15 and 16.** “To call passengers who go right on their ways: Whoso is simple, let him turn in hither”. The chorus is that call, sung. | Death; Mother for the chorus
+- aha says book | **Proverbs 9:18.** “But he knoweth not that the dead are there; and that her guests are in the depths of hell.” The Bible uses the hotel's own word for them. | Death
+- corr tree | **777, the vision of Netzach.** “The Vision of Beauty Triumphant.” The chorus says lovely twice, once for the place and once for the face. | Mother
+- corr book | **Proverbs 9:17.** “Stolen waters are sweet, and bread eaten in secret is pleasant.” | Death
+
+@ Lines 15 and 16 | Tiffany, boys
+who: Henley, about the woman.
+hear: She loves expensive things and keeps a crowd of pretty young men around her.
+p: She's rich, spoiled and never alone.
+i: Babylon in her jewels, with the merchants around her.
+- corr book | **Revelation 17:4.** The woman “arrayed in purple and scarlet colour, and decked with gold and precious stones and pearls”. There is a jeweller's name in this line. | Death
+- corr book | **Revelation 18:3.** “the merchants of the earth are waxed rich through the abundance of her delicacies.” Two brand names in one line. | Death
+- corr book | **The Bhagavad Gita, chapter 16.** Those “surrounded by the net of delusion, and attached to the enjoyment of objects of desire, they fall down into impure hell.” It goes on: “full of the pride and frenzy of wealth”. | Conquest
+- contra book | **The Gospel of Thomas, 110.** “Whoever has found the world and become rich should renounce the world.” They found it and stayed. | War
+
+@ Lines 17 and 18 | courtyard, remember, forget
+who: Henley, about the others.
+hear: They dance in the courtyard in the summer heat. Some do it to remember and some to forget.
+p: People dancing for opposite reasons.
+i: The Moon's tide. Nobody here dances to wake up.
+- aha says tree | **777, the title of the Moon card.** “The Ruler of Flux and Reflux.” Flux and reflux is the tide. The line has a tide in it: in to remember, out to forget. | Mother
+- corr tree | **Yesod.** The Moon's own sphere is memory. This is the first line that stands in it. | Famine
+- corr book | **The Wake World.** On the Devil's road the company danced “face outwards in a great circle ever closing in on the Devil on the throne.” Hold that for line 30. | Mother
+
+@ Lines 19 and 20 | wine, spirit
+who: He asks the Captain for wine. The Captain answers, and says we. It's the first we in the song.
+hear: The Captain says they haven't had that spirit since 1969.
+p: They stopped serving it years ago.
+i: He asks for the cup of the Sun in the house of the Moon.
+- aha says tree | **777, what belongs to the Sun.** Tiphareth, the heart of the Tree, is given the Vine, and among its drugs is “Alcohol”. Wine is the Sun's drink. He asks for it by name, and the house has none. | Mother
+- aha ours book | **One word for another.** He asks for a drink and is told about a spirit. Henley said the line has little to do with liquor and called it a sociopolitical statement. The thing that is missing is the thing itself. | all four Horsemen
+- aha says book | **The Gospel of Thomas, 28.** “I found them all drunk; I didn't find any of them thirsty.” He is the one thirsty man in the house. The saying ends: “When they shake off their wine, then they'll change.” | Conquest; War
+- corr book | **The Gospel of Thomas, 74.** “Lord, many are gathered around the well, but there's nothing to drink.” | War
+- contra book | **Liber AL, II:22.** “To worship me take wine and strange drugs whereof I will tell my prophet, & be drunk thereof! They shall not harm ye at all”. The Book of the Law has no quarrel with wine. It has a condition, and line 28 shows what it is. | War
+- contra book | **The Book of Lies, chapter 49.** “In Her wine-cup are seven streams”. That cup is kept. This one is empty. | Famine
+
+@ Lines 21 and 22 | calling, wake
+who: Henley. The you is the guest again.
+hear: The voices call from far away and wake you at night.
+p: You can't sleep for the noise.
+i: Woken into the dark, not out of it.
+- ours tree | **No sun rises in this song.** There's no morning and no daylight anywhere in it. Four Horsemen looked, and nobody found one. | Conquest; checked by War and Famine
+- contra card | **Judgement.** Waite says the true summons “is heard and answered from within.” These voices come from down the hall, and they wake you to stay. | War, from the earlier sheet
+
+@ Lines 23 to 26, the second chorus | livin', alibis
+who: The voices. Now they talk about they as well as you.
+hear: Everyone's having a wonderful time. Bring your excuses.
+p: Come in, and don't worry about what you left.
+i: The hosts know what the guests came here to avoid.
+- ours count | **The chorus has changed.** The first time it only spoke to you. Now it also talks about them, the ones already inside. He is being shown what he'll become. | Mother
+- ours book | **Alibi is Latin for elsewhere.** The house asks its guests to bring their reasons for being somewhere else. | Mother
+- ours tree | **Excuses for a trap you made.** That's how Antichrist's decode reads the word, and line 29 says it outright. | Antichrist's decode
+
+@ Line 27 | mirrors
+who: Henley, describing the room.
+hear: The ceiling is mirrors.
+p: A strange, rich bedroom.
+i: The one thing in the house that could wake him up.
+- aha says book | **The Wake World.** The Seventh House has a dome of mirrors. The girl looks up, sees herself, and knows “that I had to go on.” He looks up and sees a ceiling. | Famine for the mirrors; Mother
+- aha says tree | **777, the magical weapons.** The Moon road's are “The Twilight of the Place and Magic Mirror”. Three verses in, he still hasn't left the road he came by. | Mother
+- aha says card | **The Moon.** Waite: “The card represents life of the imagination apart from life of the spirit.” Put that beside what the Captain said at line 20. | Mother
+- corr book | **Dion Fortune on Yesod.** She describes a person who has “made himself a dwelling in the sphere of illusion.” | Famine | nc
+- ours tree | **Facing yourself.** Antichrist's decode says the reflections force him to look at himself. They do, and he looks away. | Antichrist's decode
+
+@ Line 28 | champagne
+who: Henley.
+hear: There's pink champagne, on ice.
+p: Expensive drink, laid on.
+i: The palace of the Goddess, with her name taken off it.
+- aha says book | **Liber AL, I:51.** Read the whole verse beside the hotel. “There are four gates to one palace; the floor of that palace is of silver and gold”. It is scented with “jasmine & rose, and the emblems of death.” It tells you to “drink sweet wines and wines that foam!” And it ends on four words: “But always unto me.” The hotel has the palace, the scent and the foaming wine. It leaves out the four words. | War for the verse; Mother for the reading
+- aha says tree | **777, the perfumes.** Yesod's list starts with Jasmine. Netzach's is “Benzoin, Rose, Red Sandal”. The two flowers in the verse are the scents of the two rooms this hotel is built in. | Mother
+- corr book | **Liber AL, I:52.** “if the ritual be not ever unto me: then expect the direful judgments of Ra Hoor Khuit!” | War
+
+@ Line 29 | prisoners
+who: The woman. She says we. It's the second we.
+hear: She says they are all prisoners, and they did it themselves.
+p: Nobody made them stay.
+i: The prisoner builds the prison, and the keeper lives in it.
+- aha says book | **Raja Yoga, Vivekananda.** “As a spider makes his net out of his own substance, and becomes bound in his net, and cannot go anywhere except along the lines of that net”. That is her line, almost word for word. | Conquest for the spider; Mother for the rest of the sentence
+- aha says tree | **777, the Devil's figure.** Every path has a figure from geomancy, an old way of telling fortunes with dots. The Devil's is “Carcer”. It's Latin for prison. | Mother
+- aha says book | **Proverbs 5:22.** “His own iniquities shall take the wicked himself, and he shall be holden with the cords of his sins.” | Death
+- aha ours count | **She says we.** The one who let him in is locked in too. | Mother
+- corr card | **The Devil.** Waite: “Hereof is the chain and fatality of the material life.” | Conquest; War
+- corr tree | **777, the title of the Devil card.** “The Lord of the Gates of Matter.” | Mother
+- corr book | **Molinos, The Spiritual Guide.** He writes of people “void of God, and full of themselves.” | Death | nc
+
+@ Line 30 | chambers, feast
+who: Henley, about them.
+hear: They gather in the master's rooms for a feast.
+p: A banquet at the owner's table.
+i: The witches' sabbath, with the wrong ending.
+- aha says tree | **777, the power of the Devil's road.** “The Witches' Sabbath so-called, the evil eye”. It's a night gathering in the master's rooms, for a feast. | Mother
+- aha corr book | **The Wake World.** On that road, at midnight, with the Devil on his throne, the girl says: “So we enjoyed ourselves very much and ate the most extraordinary supper you can think of.” But she says why she's there: it “must be done if ever we were to get to the House of Gold”. The House of Gold is Tiphareth. For her the feast is a road. For them it's the place they stopped. | Mother
+- aha says card | **The Devil.** Waite, on the figure above the two in chains: “Even now, he is also a bondsman, sustained by the evil that is in him and blind to the liberty of service.” The master of the house is a prisoner in it. | War; Mother
+- says book | **Proverbs 7:27.** “Her house is the way to hell, going down to the chambers of death.” The Bible has the same word for the rooms. | Death
+- contra book | **Liber AL, II:44.** “Aye! feast! rejoice! there is no dread hereafter.” | War
+- ours tree | **The approach to the heart.** Antichrist's decode takes the inner rooms as the edge of Tiphareth, a communion that goes wrong. | Antichrist's decode
+
+@ Lines 31 and 32 | knives, beast
+who: Henley, about them.
+hear: They stab at the beast with steel knives and can't kill it.
+p: They go at it and it won't die.
+i: The road up runs through a death that nobody here will die.
+- aha says book | **Revelation 13:3 and 4.** “his deadly wound was healed”, and the crowd asks, “Who is like unto the beast? who is able to make war with him?” | Death
+- aha ours tree | **The gate that stays shut.** The only road from this room up to the Sun is path 24, and 777 calls its card “The Lord of the Gate of Death”. Nothing dies here, so the gate never opens. | Mother, on a card Conquest tried and dropped
+- aha ours card | **Knives are the mind.** Swords are the suit of thought. Antichrist's decode says the beast is the shadow, and cutting at it with the intellect fails, because you have to go past it and not destroy it. | Antichrist's decode; Mother for the suit
+- corr card | **The Moon.** Waite says the thing in the pool comes up out of the deeps, and “as a rule it sinks back whence it came.” It isn't killed. It goes under and comes back. | Conquest; Mother
+- contra book | **The Book of Lies, chapter 49.** “Seven are the heads of THE BEAST”. There the beast is ridden, not stabbed. | Famine
+
+@ Lines 33 and 34 | door, passage
+who: Henley.
+hear: The last thing he remembers is running, trying to get back to where he was before.
+p: He runs for the exit.
+i: He runs backward. The door is forward and up.
+- aha ours count | **He is telling this from inside.** Nothing comes after this memory. The whole song is told in the past, by a man who is still there. | Mother, on Conquest's note
+- aha says book | **Liber AL, III:38.** “I have made a secret door / Into the House of Ra and Tum”. Ra is the rising Sun and Tum is the setting Sun, as Crowley's Liber Resh has it. The door he needs opens on the one thing this hotel doesn't have, which is daylight. | War for the verse; Mother for the Sun
+- contra book | **The Gospel of Thomas, 49.** “You've come from there and will return there.” For him the way back is shut. | Conquest
+- ours tree | **Fleeing back to ignorance.** That's how Antichrist's decode puts it: he gets to the edge of the heart and runs the other way. | Antichrist's decode
+
+@ Lines 35 to 38 | relax, receive, leave
+who: The night man. He says we, the third and last. Then he says you.
+hear: He tells him to relax. The house is made to take people in. You can stop being a guest, but you can't go.
+p: You can check out and still not get away.
+i: The Dweller at the foot of the stairs.
+- aha says book | **The Wake World, one more time.** “Most people who reach the Seventh House stay there all their lives”. | Mother
+- aha says card | **The Devil.** Waite: “What it does signify is the Dweller on the Threshold without the Mystical Garden”. | Conquest; War
+- aha says tree | **777, the orders of being.** On the line of Earth it has “The Dweller of the Threshold, Gnomes”. The Dweller belongs to the element of the floor, and this man stands exactly where the road meets the floor. | Mother
+- corr book | **Revelation 18:2.** Babylon has become “the hold of every foul spirit, and a cage of every unclean and hateful bird.” A cage, and the Captain's word again. | Mother
+- corr card | **The Moon.** It gives no light of its own. It only takes light in. A house made to receive is the Moon's house. | Mother, on Conquest's Waite
+- ours tree | **Or the seal on the door.** Antichrist's decode hears this man as the guardian of Tiphareth: you have been let in, and you can never go back to not knowing. See the second ending. | Antichrist's decode
+
+== voices | Five proofs that there are no guests
+Three people speak inside the hotel, and each one says we: the Captain (line 20), the woman (line 29) and the night man (line 36).
+The woman who let him in calls herself a prisoner (line 29).
+Waite says the Devil over the two chained figures is “also a bondsman”. Even the master's rooms hold a prisoner (line 30).
+The narrator says I in every verse and never once says we. He is the only one who thinks he can leave.
+The story runs in the past until the last thing he remembers (line 33). After that only the night man speaks, and he speaks in the present.
+close: The hotel has no staff and no guests. It has people who checked in, and some have been there longer.
+
+== senses | A-HA: the two senses he loses
+Famine noticed that sight fails first (line 4) and taste is refused (line 20). Smell, touch and hearing carry him in.
+Put 777's table beside that. Sight is Fire. Taste is Water. Smell is Air, Touch is Earth, and Hearing is Spirit. The two he loses are the Fire and the Water. He is left with air, earth, and an ear that can't tell a church bell from a welcome.
+The song agrees. Its only fire is a candle and a shimmer, never a sun. Its only water is a drink, and it's either refused or frozen.
+credit: The table, Conquest. The check, Famine and Death. The elements, Mother.
+
+== you | Who is the you?
+All four Horsemen say the you in this song is the guest and not a higher self. That holds for every line where it's sung.
+Read with Antichrist's lens, where a song's I is the lower self and its you is the Holy Guardian Angel, something else shows up: the Angel's place is there, and it's empty. The vision of the Angel belongs to the floor, and it goes dim at line 4. The Sun's drink is asked for and there is none. The girl in The Wake World gets out because her Fairy Prince is with her the whole way. He came alone.
+
+== climb
+Start | Malkuth, the floor: the road, the body and the five senses (line 1). Sight goes (line 4). He stops (line 5).
+Gate | Path 29, the Moon: drugs in the air (line 2), borrowed light (line 3), the threshold (line 8), the mirror (line 27). War's first sheet took Judgement's gate instead, path 31, for the bell and the voices. The Moon has more of the song.
+Netzach | The house of Venus: the woman with the lamp (line 9), beauty that wins (lines 11 to 14), jewels and merchants (line 15).
+Yesod | The Moon's own room, one floor down: memory (line 18) and mirrors (line 27).
+Asked for | Tiphareth, the heart. He calls for the Sun's drink and it isn't there (line 20).
+The way up | Path 24, the Gate of Death, stays shut, because the beast isn't killed (line 32).
+The Devil | Path 26 joins Hod and Tiphareth, and no line stands in Hod, so he never walks it. The Devil here is the pictures on the wall: the hemp (line 2), the prison (line 29), the feast (line 30).
+End | Back down the Moon's road, and stopped at the bottom by the Dweller (lines 33 to 38).
+
+== endings
+He never gets out. | He came in with his sight gone and he's still there, telling it from the lobby. The song is the bell for whoever is listening: stay a passerby, look in the mirror, and find the door that goes forward. | Death's ending, with War's Thomas 42 and Mother's Wake World
+He gets in, and that's why he can't leave. | The night man is the guardian of the heart of the Tree. Once you have seen it you can check out any time you like, and you can never not know it again. | Antichrist's decode, December 7, 2025
+
+== found
+Conquest | The senses table, which holds the whole sheet up. The Moon from Waite and The Book of Thoth, the Gita, the Siva Samhita, the spider, Thomas 28 and 49.
+War | Liber AL, the verses themselves: the palace, the wine, the feast, the secret door. Thomas 42, 74 and 110.
+Famine | The mirrors in The Wake World, Yesod as memory, Dion Fortune, The Book of Lies, and the check on which senses fail.
+Death | Proverbs 9, 7 and 5, which are the backbone of the plain story. Revelation 13, 17 and 18. Molinos. The first ending.
+Antichrist | The knives as intellect, the guardian at the end, the second ending, the bell as a call, and the plant.
+Mother | The Green Palace, the plain reading, the five proofs, the three times someone says we, and the rows of 777 nobody had opened: hemp, prison, sabbath, tide, magic mirror, perfumes, the Dweller.
+
+== dropped
+Path 31, Judgement, for the bell: it leads him in, not up. (War cut it from the merged sheet.)
+The year 1969 as a number: it's a date, not a letter. (Conquest)
+The rumors about the Church of Satan and Boleskine: the writers don't support them, and neither does the cover. (all four)
+The Tower: nothing in the song falls. (Mother)
+The Kybalion's squirrel wheel: the spider says it better. (War)
+
+== unknown
+Felder gave a different meaning for the plant in line 2: a desert flower that opens at night. If he's right, the hemp find falls and the Moon keeps the line.
+The Book of Thoth, Dion Fortune and Molinos aren't in our Library, so three quotes are given as the house has them. They're marked.
+The long guitar ending has no words, and nobody has looked at it yet.
+
+== links
+The house's merged sheet, with all four Horsemen's own sheets | /house/hotel-california/
+War's first sheet, on the decode page | /songs/eagles/hotel-california/#score-sheet
