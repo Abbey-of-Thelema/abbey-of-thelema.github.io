@@ -24,13 +24,6 @@
 .ts .orb.sealed{opacity:.55}
 .ts .orb.kether{background:url(/assets/spheres/galaxy.webp) center/cover;opacity:.8}
 .ts .orb.chokmah{background:url(/assets/spheres/stars.webp) center/cover;opacity:1}
-.ts .orb.binah{background:none;box-shadow:none;opacity:.9}.ts .orb.binah::before{content:"";position:absolute;left:50%;top:50%;width:46px;height:21px;transform:translate(-50%,-50%);background:url(/assets/spheres/saturn.webp) center/contain no-repeat}
-.ts .orb.chesed{background:url(/assets/spheres/jupiter.webp) center/cover}
-.ts .orb.geburah{background:url(/assets/spheres/mars.webp) center/cover}
-.ts .orb.tiphareth{background:url(/assets/spheres/sun.webp) center/cover}
-.ts .orb.netzach{background:url(/assets/spheres/venus.webp) center/cover}
-.ts .orb.hod{background:url(/assets/spheres/mercury.webp) center/cover}
-.ts .orb.yesod{background:url(/assets/spheres/moon.webp) center/cover}
 .ts .orb.ring,.ts .floor-hit.ring{box-shadow:0 0 0 3px #e2b84a,0 0 14px rgba(226,184,74,.9)}
 .ts .glyph{display:none;position:absolute;left:50%;top:28%;transform:translate(-50%,-50%);font-size:13px;color:#f1ecdf;opacity:.9;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.5)}
 .ts .orb.yesod .glyph{top:32%;font-size:22px}

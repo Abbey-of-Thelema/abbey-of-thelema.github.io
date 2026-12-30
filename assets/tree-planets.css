@@ -1,0 +1,20 @@
+/* The planets on the Tree of Life. One file for every page that shows the Tree, so they always match.
+   Photographs: NASA. Mercury MESSENGER PIA15162; Venus Mariner 10 PIA23791; Mars Viking PIA00407; Jupiter and Saturn Hubble 2019;
+   the Sun Solar Dynamics Observatory, visible light; the Moon Clementine. Size order follows the sky: the Sun, Jupiter, Saturn, Venus, Mars, Mercury, the Moon. */
+:is(.ts,.tree) .orb.chesed{background:url(/assets/spheres/jupiter-real.webp) center/100% 100% no-repeat}
+:is(.ts,.tree) .orb.geburah{background:url(/assets/spheres/mars-real.webp) center/100% 100% no-repeat}
+:is(.ts,.tree) .orb.tiphareth{background:url(/assets/spheres/sun-real.webp) center/100% 100% no-repeat;box-shadow:0 0 12px 2px rgba(255,206,110,.6),0 0 34px 8px rgba(255,176,60,.3)}
+:is(.ts,.tree) .orb.netzach{background:url(/assets/spheres/venus-real.webp) center/100% 100% no-repeat}
+:is(.ts,.tree) .orb.hod{background:url(/assets/spheres/mercury-real.webp) center/100% 100% no-repeat}
+:is(.ts,.tree) .orb.yesod{background:url(/assets/spheres/moon-real.webp) center/100% 100% no-repeat}
+:is(.ts,.tree) .orb.binah{background:none;box-shadow:none;opacity:1}
+:is(.ts,.tree) .orb.binah::before{content:"";position:absolute;left:50%;top:50%;width:108px;height:49px;transform:translate(-50%,-50%);background:url(/assets/spheres/saturn-real.webp) center/100% 100% no-repeat;pointer-events:none}
+/* small planets keep a finger-sized tap area */
+:is(.ts,.tree) :is(.orb.hod,.orb.yesod,.orb.geburah,.orb.netzach)::after{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;transform:translate(-50%,-50%);border-radius:50%}
+/* paths don't show through a dimmed planet */
+:is(.ts,.tree) .orb.off:not(.kether,.chokmah){opacity:1;filter:brightness(.72)}
+/* the Moon's name sits under the Moon */
+:is(.ts,.tree) .orb.yesod .yesod-name{top:calc(100% + 3px);transform:translateX(-50%);padding:2px 9px 3px;border-radius:9px;white-space:nowrap;background:rgba(24,12,52,.9);box-shadow:0 0 6px 4px rgba(24,12,52,.9)}
+:is(.ts,.tree) .orb.ring{box-shadow:0 0 0 3px #e2b84a,0 0 14px rgba(226,184,74,.9)}
+:is(.ts,.tree) .orb.here{box-shadow:0 0 0 3px #ffe9a8,0 0 22px 8px rgba(255,214,110,.75)}
+:is(.ts,.tree) .orb.yesod.here .yesod-name{top:calc(100% + 9px)}
