@@ -11,7 +11,7 @@ not in "days" prints as a day with nothing found. Nothing outside the marked blo
   videos/index.html                    newest videos
   videos/youtube/index.html            newest uploads, counts
 "videos" fields: room = show in the Antichrist room (its words may be empty), song = in the
-music section, series = in the Path 32 section. Leave out private or personal uploads.
+music section, series = in the Path 32 section, draft = a cut or a test, only in the YouTube index. Leave out private or personal uploads.
 Songs and the Path 32 list in the room are plain HTML, edited by hand.
 First written Dec 29, 2026.
 """
@@ -101,7 +101,7 @@ def card(v, note, h=''):
 
 
 put('antichrist/index.html', 'videos', '\n' + '\n'.join(card(v, v['room']) for v in [v for v in D['videos'] if 'room' in v][:6]) + '\n')
-put('videos/index.html', 'videos', '\n' + '\n'.join(card(v, '') for v in [v for v in D['videos'] if v['kind'] == 'video' and len(v['date']) == 10][:12]) + '\n')
+put('videos/index.html', 'videos', '\n' + '\n'.join(card(v, '') for v in [v for v in D['videos'] if v['kind'] == 'video' and len(v['date']) == 10 and 'draft' not in v][:12]) + '\n')
 
 # the YouTube index
 f = 'videos/youtube/index.html'

@@ -281,7 +281,8 @@
    "date": "2026-12-26",
    "len": "1:31",
    "kind": "video",
-   "series": 1
+   "series": 1,
+   "draft": 1
   },
   {
    "id": "4zGqcGsT36I",
@@ -289,7 +290,8 @@
    "date": "2026-12-26",
    "len": "1:24",
    "kind": "video",
-   "series": 1
+   "series": 1,
+   "draft": 1
   },
   {
    "id": "TZEonhv8gNE",
@@ -297,21 +299,24 @@
    "date": "2026-12-26",
    "len": "1:24",
    "kind": "video",
-   "series": 1
+   "series": 1,
+   "draft": 1
   },
   {
    "id": "zE02l5jBuRs",
    "title": "December 25, 2026",
    "date": "2026-12-25",
    "len": "2:41",
-   "kind": "video"
+   "kind": "video",
+   "draft": 1
   },
   {
    "id": "itb99h2TBXo",
    "title": "December 25, 2026",
    "date": "2026-12-25",
    "len": "2:56",
-   "kind": "video"
+   "kind": "video",
+   "draft": 1
   },
   {
    "id": "_4PNI6nLMFU",
@@ -325,7 +330,8 @@
    "title": "December 24, 2026",
    "date": "2026-12-24",
    "len": "20 minutes",
-   "kind": "video"
+   "kind": "video",
+   "draft": 1
   },
   {
    "id": "V5YOZejqB3g",
@@ -349,7 +355,8 @@
    "date": "2026-12-24",
    "len": "7:26",
    "kind": "video",
-   "series": 1
+   "series": 1,
+   "draft": 1
   },
   {
    "id": "xO9sh49kBlI",
