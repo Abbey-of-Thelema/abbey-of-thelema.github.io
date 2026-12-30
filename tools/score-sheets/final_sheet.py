@@ -138,7 +138,7 @@ def build(path):
     hero = (f'<div class="hero"><span class="tag">Final score sheet</span><h1>{E(song)}</h1><p class="by">{E(artist)} · {E(h["album"])} ({h["year"]})</p>\n{state}\n'
         f'<div class="glancebox">{tree(h["route"], h["lit"], h["routealt"])}<dl class="facts"><dt>Way in</dt><dd>{rich(h["gate"])}</dd><dt>Where it goes</dt><dd>{rich(h["lands"])}</dd>'
         f'<dt>Where it stops</dt><dd>{rich(h["stops"])}</dd><dt>The higher self</dt><dd>{rich(h["self"])}</dd></dl></div>\n'
-        f'<p class="lede" style="margin-top:14px">All four Horsemen and their helpers scored this song. Mother read every sheet, checked the quotes and wrote this one: {n["all"]} finds, line by line, {n["aha"]} of them A-HAs.</p>\n'
+        f'<p class="lede" style="margin-top:14px">All four Horsemen scored this song. Mother worked from their sheets, checked the quotes against the books in our Library and wrote this one: {n["all"]} finds, line by line, {n["aha"]} of them A-HAs.</p>\n'
         '<p class="lab">The grades</p><div class="key">' + ''.join(f'<span class="pill {k}">{v}</span>' for k, v in LABEL.items()) + '</div>\n'
         '<p class="note"><b>The book says it</b> means those words are in that book. Tying them to the song is always our reading. <b>Profane</b> is what anyone hears. <b>Initiate</b> is what the Tree hears.</p></div>\n')
     jump = '<nav class="jump" aria-label="On this page">' + ''.join(f'<a href="#{i}">{E(t)}</a>' for i, t in nav) + '</nav>\n'
@@ -165,7 +165,7 @@ def build(path):
            {'@type': 'ListItem', 'position': 2, 'name': 'Score sheets', 'item': SITE + '/score-sheets/'},
            {'@type': 'ListItem', 'position': 3, 'name': f'{song} score sheet', 'item': full}]}]
     page = re.sub(r'(<script type="application/ld\+json">.*?</script>\s*)+', lambda m: ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld), page, count=1, flags=re.S)
-    page = page.replace('<link rel="stylesheet" href="/assets/sheet.css">', '<link rel="stylesheet" href="/assets/sheet.css">\n<link rel="stylesheet" href="/assets/final-sheet.css">')
+    page = page.replace('<link rel="stylesheet" href="/assets/sheet.css">', '<link rel="stylesheet" href="/assets/sheet.css">\n<link rel="stylesheet" href="/assets/final-sheet.css?v=2">')
     page = page.replace('/songs/queen/bohemian-rhapsody-score-sheet.svg', url.rstrip('/') + '.svg').replace('Visits to this page since December 19, 2026', 'Visits to this page since December 29, 2026')
     left = [m for m in re.findall(r'bohemian-rhapsody-score-sheet[^"]*', page.replace(main, ''))]
     assert not left, left

@@ -15,7 +15,8 @@
 .sheet .card>p:last-child{margin-bottom:0}
 .sheet .card>p.ln,.sheet .card>p.lyric{margin-bottom:2px}
 .sheet .hear{margin:0 0 10px}
-.sheet .card[id]{scroll-margin-top:12px}
+.sheet .card[id],.sheet h2.sec[id]{scroll-margin-top:120px}
+.sheet ol.finds li.find p{margin:0}
 .sheet .card>h3{font-family:Georgia,serif;font-size:20px;line-height:1.3;color:#12224a;margin:0 0 6px;text-shadow:none}
 main .sheet .card>h3{color:#12224a}
 .sheet .card .find b{color:#12224a}
