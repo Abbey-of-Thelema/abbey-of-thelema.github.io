@@ -1,0 +1,87 @@
+# title|artist|kind|page|who wrote it   Every page on the site for a song in Path 32. Add a line when a song gets a page, then run build.py again.
+# kinds: decode (his), final (Mother’s final sheet), mother (Mother’s first sheet), merged (all four Horsemen), one (one Horseman), started (one Horseman’s first read, in progress), watched (video watched, no sheet yet), brief (the 2026 song index), coming (sheet written, page not up yet)
+The Man Comes Around|Johnny Cash|mother|/songs/johnny-cash/the-man-comes-around/|Mother
+The Man Comes Around|Johnny Cash|one|/songs/johnny-cash/the-man-comes-around/|Conquest
+Bulls on Parade|Rage Against the Machine|mother|/songs/rage-against-the-machine/bulls-on-parade/|Mother
+Bulls on Parade|Rage Against the Machine|one|/songs/rage-against-the-machine/bulls-on-parade/|War
+Hero|Chad Kroeger ft. Josey Scott|decode|/songs/chad-kroeger/hero/|
+In the End|Linkin Park|decode|/songs/linkin-park/in-the-end/|
+Material Girl|Madonna|mother|/songs/madonna/material-girl/|Mother
+Material Girl|Madonna|one|/songs/madonna/material-girl/|Famine
+Rock Around the Clock|Bill Haley and His Comets|mother|/songs/bill-haley/rock-around-the-clock/|Mother
+Rock Around the Clock|Bill Haley and His Comets|one|/songs/bill-haley/rock-around-the-clock/|Death
+Time|Pink Floyd|one|/songs/pink-floyd/time-score-sheet/|War
+Paint It Black|The Rolling Stones|decode|/songs/the-rolling-stones/paint-it-black/|
+Paint It Black|The Rolling Stones|final|/songs/the-rolling-stones/paint-it-black/score-sheet/|Mother
+Paint It Black|The Rolling Stones|merged|/house/paint-it-black/|Conquest, War, Famine, Death
+The Whole of the Moon|The Waterboys|one|/songs/the-waterboys/the-whole-of-the-moon-score-sheet/|Famine
+Another Brick in the Wall, Part 2|Pink Floyd|decode|/songs/pink-floyd/another-brick-in-the-wall/|
+Another Brick in the Wall, Part 2|Pink Floyd|final|/songs/pink-floyd/another-brick-in-the-wall/score-sheet/|Mother
+Another Brick in the Wall, Part 2|Pink Floyd|merged|/house/another-brick-in-the-wall-part-2/|Conquest, War, Famine, Death
+Another Brick in the Wall, Part 2|Pink Floyd|one|/songs/pink-floyd/another-brick-in-the-wall-part-ii-score-sheet/|Famine
+Hotel California|Eagles|decode|/songs/eagles/hotel-california/|
+Hotel California|Eagles|final|/songs/eagles/hotel-california/score-sheet/|Mother
+Hotel California|Eagles|merged|/house/hotel-california/|Conquest, War, Famine, Death
+Knockin’ on Heaven’s Door|Guns N’ Roses|one|/songs/bob-dylan/knockin-on-heavens-door-score-sheet/|War (Bob Dylan’s original)
+The Fate of Ophelia|Taylor Swift|decode|/songs/taylor-swift/the-fate-of-ophelia/|
+The Fate of Ophelia|Taylor Swift|brief|/song-index/2026/the-fate-of-ophelia-taylor-swift/|
+(Don’t Fear) The Reaper|Blue Öyster Cult|one|/songs/blue-oyster-cult/dont-fear-the-reaper-score-sheet/|War
+In the Air Tonight|Phil Collins|one|/songs/phil-collins/in-the-air-tonight-score-sheet/|Famine
+Hold On|Wilson Phillips|one|/songs/wilson-phillips/hold-on-score-sheet/|Death
+Golden|HUNTR/X|brief|/song-index/2026/golden-huntrix/|
+Ordinary|Alex Warren|brief|/song-index/2026/ordinary-alex-warren/|
+Space Oddity|David Bowie|one|/songs/david-bowie/space-oddity-score-sheet/|Conquest
+You Spin Me Round (Like a Record)|Dead or Alive|decode|/songs/artist-not-named/you-spin-me-right-round/|
+Don’t Stop Believin’|Journey|one|/songs/journey/dont-stop-believin-score-sheet/|Famine
+Turn! Turn! Turn!|The Byrds|one|/songs/the-byrds/turn-turn-turn-score-sheet/|Conquest
+Time After Time|Cyndi Lauper|one|/songs/cyndi-lauper/time-after-time-score-sheet/|Famine
+Orbiter|Noah Kahan|brief|/song-index/2026/orbiter-noah-kahan/|
+I’d Do Anything for Love (But I Won’t Do That)|Meat Loaf|decode|/songs/artist-not-named/i-would-do-anything-for-love/|
+Wonderwall|Oasis|one|/songs/oasis/wonderwall-score-sheet/|Death
+Swim|BTS|brief|/song-index/2026/swim-bts/|
+Beautiful Things|Megan Moroney|brief|/song-index/2026/beautiful-things-megan-moroney/|
+Set Fire to the Rain|Adele|mother|/house/set-fire-to-the-rain/score-sheet/|Mother
+Set Fire to the Rain|Adele|merged|/house/set-fire-to-the-rain/|Conquest, War, Famine, Death
+Take a Bow|Madonna|watched|/songs/madonna/take-a-bow/|
+Sweet Dreams (Are Made of This)|Eurythmics|final|/songs/eurythmics/sweet-dreams/score-sheet/|Mother
+Sweet Dreams (Are Made of This)|Eurythmics|mother|/house/sweet-dreams/score-sheet/|Mother
+Sweet Dreams (Are Made of This)|Eurythmics|merged|/house/sweet-dreams/|Conquest, War, Famine, Death
+A Place in This World|Taylor Swift|decode|/songs/taylor-swift/a-place-in-this-world/|
+Aquarius/Let the Sunshine In|The 5th Dimension|one|/songs/the-5th-dimension/aquarius-let-the-sunshine-in-score-sheet/|Conquest
+Losing My Religion|R.E.M.|mother|/house/losing-my-religion/score-sheet/|Mother
+Losing My Religion|R.E.M.|merged|/house/losing-my-religion/|Conquest, War, Famine, Death
+Call Me Maybe|Carly Rae Jepsen|decode|/songs/carly-rae-jepsen/call-me-maybe/|
+Faded|Alan Walker|watched|/songs/alan-walker/faded/|
+Girl Crush|Little Big Town|watched|/songs/little-big-town/girl-crush/|
+Cold as Ice|Foreigner|decode|/songs/foreigner/cold-as-ice/|
+Like a Prayer|Madonna|one|/songs/madonna/like-a-prayer-score-sheet/|Famine
+Personal Jesus|Depeche Mode|decode|/songs/depeche-mode/personal-jesus/|
+Personal Jesus|Depeche Mode|mother|/songs/depeche-mode/personal-jesus-score-sheet/|Mother
+Personal Jesus|Depeche Mode|merged|/house/personal-jesus/|Conquest, War, Famine, Death
+bury a friend|Billie Eilish|decode|/songs/billie-eilish/bury-a-friend/|
+Blinding Lights|The Weeknd|mother|/house/blinding-lights/score-sheet/|Mother
+Blinding Lights|The Weeknd|merged|/house/blinding-lights/|Conquest, War, Famine, Death
+Waterfalls|TLC|mother|/house/waterfalls/score-sheet/|Mother
+Waterfalls|TLC|merged|/house/waterfalls/|Conquest, War, Famine, Death
+Oops!... I Did It Again|Britney Spears|decode|/songs/britney-spears/oops-i-did-it-again/|
+...Baby One More Time|Britney Spears|decode|/songs/britney-spears/baby-one-more-time/|
+Heaven Is a Place on Earth|Belinda Carlisle|one|/songs/belinda-carlisle/heaven-is-a-place-on-earth-score-sheet/|Famine
+Every Breath You Take|The Police|final|/songs/the-police/every-breath-you-take/score-sheet/|Mother
+Every Breath You Take|The Police|merged|/songs/the-police/every-breath-you-take-score-sheet/|Conquest, War, Famine, Death
+Reflection|TOOL|decode|/songs/tool/reflection/|
+Opalite|Taylor Swift|brief|/song-index/2026/opalite-taylor-swift/|
+Little Talks|Of Monsters and Men|decode|/songs/of-monsters-and-men/little-talks/|
+Total Eclipse of the Heart|Bonnie Tyler|mother|/house/total-eclipse-of-the-heart/score-sheet/|Mother
+Total Eclipse of the Heart|Bonnie Tyler|merged|/house/total-eclipse-of-the-heart/|Conquest, War, Famine, Death
+Out of the Woods|Taylor Swift|decode|/songs/taylor-swift/out-of-the-woods/|
+Bohemian Rhapsody|Queen|final|/songs/queen/bohemian-rhapsody/score-sheet/|Mother
+Bohemian Rhapsody|Queen|mother|/house/bohemian-rhapsody/score-sheet/|Mother
+Bohemian Rhapsody|Queen|merged|/house/bohemian-rhapsody/|Conquest, War, Famine, Death
+Bohemian Rhapsody|Queen|one|/songs/queen/bohemian-rhapsody-score-sheet/|War
+My Sweet Lord|George Harrison|one|/songs/george-harrison/my-sweet-lord-score-sheet/|War
+Baby|Justin Bieber|decode|/songs/justin-bieber/baby/|
+Radioactive|Imagine Dragons|decode|/songs/imagine-dragons/radioactive/|
+4 Minutes|Madonna ft. Justin Timberlake and Timbaland|coming||War
+TiK ToK|Kesha|coming||Famine
+Saturn|SZA|coming||Death
+9 to 5|Dolly Parton|coming||Conquest

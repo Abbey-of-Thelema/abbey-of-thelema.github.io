@@ -426,11 +426,11 @@ q.addEventListener('focus',function(){
    if(!vid&&!/^\/(songs\/[^\/]+|films|song-index\/\d{4}|house)\/[^\/#]+\/$/.test(x.u))return;
    var m=x.t.match(/^What Does (.*) by (.*?) Mean\?/)||x.t.match(/^What Does (.*) Mean\?/)||x.t.match(/^(.*?) by (.*?)(?: \(\d{4}\))? Meaning/)||(vid&&x.t.match(/^(.*) by (.*)$/))||x.t.match(/^(.*?)(?: by (.*?))?(?:: Song Meaning| Meaning: Score Sheet.*|: Meaning Explained)$/);if(!m)return;
    var sk=n(m[1]+' '+(m[2]||''));if(seen[sk])return;seen[sk]=1;
-   var d=[m[1],m[2]||'',vid?(x.d.split('. ')[0]):/song-index/.test(x.u)?'three-gates sheet':'',x.u,vid?-1:/score-sheet|song-index|house/.test(x.u)?0:1];key(d);D.push(d)});
+   var d=[m[1],m[2]||'',vid?(x.d.split('. ')[0]):/song-index/.test(x.u)?'three-gates sheet':'',x.u,vid?(/No score sheet yet/.test(x.d)?-1:0):/score-sheet|song-index|house/.test(x.u)?0:1];key(d);D.push(d)});
   if(q.value)run()}).catch(function(){})});
 function run(){var t=n(q.value);h.textContent='';if(!t){h.hidden=true;return}
  var w=t.split(' '),r=D.filter(function(d){return w.every(function(x){return(' '+d.k).indexOf(' '+x)>-1})}).sort(function(a,b){return b[4]-a[4]});
- r.slice(0,7).forEach(function(d){var l=document.createElement('li'),a=document.createElement('a'),b=document.createElement('b');a.href=d[3];b.textContent=d[0];a.appendChild(b);a.appendChild(document.createTextNode((d[1]?d[1]+'. ':'')+(d[4]>0?'Decode'+(d[2]?', '+d[2]:''):d[4]<0?d[2]+'. No sheet yet':'Score sheet'+(d[2]?', '+d[2]:''))));l.appendChild(a);h.appendChild(l)});
+ r.slice(0,7).forEach(function(d){var l=document.createElement('li'),a=document.createElement('a'),b=document.createElement('b');a.href=d[3];b.textContent=d[0];a.appendChild(b);a.appendChild(document.createTextNode((d[1]?d[1]+'. ':'')+(d[4]>0?'Decode'+(d[2]?', '+d[2]:''):d[4]<0?d[2]+'. No sheet yet':/^In Path/.test(d[2])?d[2]:'Score sheet'+(d[2]?', '+d[2]:''))));l.appendChild(a);h.appendChild(l)});
  var l2=document.createElement('li'),a2=document.createElement('a');a2.href='/search/?q='+encodeURIComponent(q.value);a2.textContent='Search the whole site for \u201c'+q.value+'\u201d';l2.appendChild(a2);h.appendChild(l2);
  if(!r.length){var l=document.createElement('li'),p=document.createElement('p');p.textContent='Nothing by that name yet. Try the artist, or another spelling.';l.appendChild(p);h.appendChild(l)}
  h.hidden=false}

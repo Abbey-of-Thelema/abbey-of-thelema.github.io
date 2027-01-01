@@ -25,3 +25,14 @@ ul.vs-list>li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:0 12px;a
 .vs .vs-go{margin:.5em 0 0;font-size:17px;color:var(--soft)}
 .sheet .vs-go a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--gold);border-radius:22px;text-decoration:none;font-family:var(--caps);letter-spacing:.03em}
 .vs-note{margin-top:34px}
+/* Jan 1, 2027: every part. Lists with no times yet, the other parts, and a plain word where a sheet is still to come. */
+ul.vs-list.vs-plain>li{grid-template-columns:minmax(0,1fr)}
+ul.vs-list>li{scroll-margin-top:150px}
+ul.vs-list>li:target{box-shadow:inset 4px 0 0 var(--gold);padding-left:14px}
+.vs .vs-wait{margin:.35em 0 0;font-size:16px;color:var(--soft)}
+.vs .vs-go{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.vs .vs-all{margin:8px 0 0}
+.vs-parts ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0}
+.vs-parts li{margin:0}
+.vs-parts a,.vs-parts b{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:22px;font-family:var(--caps);font-weight:400;font-size:17px;letter-spacing:.03em;text-decoration:none}
+.vs-parts b{border-color:var(--gold);color:var(--gold)}
