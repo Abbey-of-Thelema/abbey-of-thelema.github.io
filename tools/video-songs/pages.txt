@@ -87,12 +87,6 @@ Bohemian Rhapsody|Queen|one|/songs/queen/bohemian-rhapsody-score-sheet/|War
 My Sweet Lord|George Harrison|one|/songs/george-harrison/my-sweet-lord-score-sheet/|War
 Baby|Justin Bieber|decode|/songs/justin-bieber/baby/|
 Radioactive|Imagine Dragons|decode|/songs/imagine-dragons/radioactive/|
-Personal Jesus|Depeche Mode|final|/songs/depeche-mode/personal-jesus/score-sheet/|Mother
-Losing My Religion|R.E.M.|final|/songs/rem/losing-my-religion/score-sheet/|Mother
-Total Eclipse of the Heart|Bonnie Tyler|final|/songs/bonnie-tyler/total-eclipse-of-the-heart/score-sheet/|Mother
-Set Fire to the Rain|Adele|final|/songs/adele/set-fire-to-the-rain/score-sheet/|Mother
-Waterfalls|TLC|final|/songs/tlc/waterfalls/score-sheet/|Mother
-Blinding Lights|The Weeknd|final|/songs/the-weeknd/blinding-lights/score-sheet/|Mother
 4 Minutes|Madonna ft. Justin Timberlake and Timbaland|one|/songs/madonna/4-minutes/|Conquest
 TiK ToK|Kesha|one|/songs/kesha/tik-tok/|War
 Saturn|SZA|one|/songs/sza/saturn/|Famine
