@@ -40,6 +40,7 @@ I’d Do Anything for Love (But I Won’t Do That)|Meat Loaf|decode|/songs/artis
 Wonderwall|Oasis|one|/songs/oasis/wonderwall-score-sheet/|Death
 Swim|BTS|brief|/song-index/2026/swim-bts/|
 Beautiful Things|Megan Moroney|brief|/song-index/2026/beautiful-things-megan-moroney/|
+Set Fire to the Rain|Adele|final|/songs/adele/set-fire-to-the-rain/score-sheet/|Mother
 Set Fire to the Rain|Adele|mother|/house/set-fire-to-the-rain/score-sheet/|Mother
 Set Fire to the Rain|Adele|merged|/house/set-fire-to-the-rain/|Conquest, War, Famine, Death
 Take a Bow|Madonna|watched|/songs/madonna/take-a-bow/|
@@ -48,6 +49,7 @@ Sweet Dreams (Are Made of This)|Eurythmics|mother|/house/sweet-dreams/score-shee
 Sweet Dreams (Are Made of This)|Eurythmics|merged|/house/sweet-dreams/|Conquest, War, Famine, Death
 A Place in This World|Taylor Swift|decode|/songs/taylor-swift/a-place-in-this-world/|
 Aquarius/Let the Sunshine In|The 5th Dimension|one|/songs/the-5th-dimension/aquarius-let-the-sunshine-in-score-sheet/|Conquest
+Losing My Religion|R.E.M.|final|/songs/rem/losing-my-religion/score-sheet/|Mother
 Losing My Religion|R.E.M.|mother|/house/losing-my-religion/score-sheet/|Mother
 Losing My Religion|R.E.M.|merged|/house/losing-my-religion/|Conquest, War, Famine, Death
 Call Me Maybe|Carly Rae Jepsen|decode|/songs/carly-rae-jepsen/call-me-maybe/|
@@ -56,11 +58,14 @@ Girl Crush|Little Big Town|watched|/songs/little-big-town/girl-crush/|
 Cold as Ice|Foreigner|decode|/songs/foreigner/cold-as-ice/|
 Like a Prayer|Madonna|one|/songs/madonna/like-a-prayer-score-sheet/|Famine
 Personal Jesus|Depeche Mode|decode|/songs/depeche-mode/personal-jesus/|
+Personal Jesus|Depeche Mode|final|/songs/depeche-mode/personal-jesus/score-sheet/|Mother
 Personal Jesus|Depeche Mode|mother|/songs/depeche-mode/personal-jesus-score-sheet/|Mother
 Personal Jesus|Depeche Mode|merged|/house/personal-jesus/|Conquest, War, Famine, Death
 bury a friend|Billie Eilish|decode|/songs/billie-eilish/bury-a-friend/|
+Blinding Lights|The Weeknd|final|/songs/the-weeknd/blinding-lights/score-sheet/|Mother
 Blinding Lights|The Weeknd|mother|/house/blinding-lights/score-sheet/|Mother
 Blinding Lights|The Weeknd|merged|/house/blinding-lights/|Conquest, War, Famine, Death
+Waterfalls|TLC|final|/songs/tlc/waterfalls/score-sheet/|Mother
 Waterfalls|TLC|mother|/house/waterfalls/score-sheet/|Mother
 Waterfalls|TLC|merged|/house/waterfalls/|Conquest, War, Famine, Death
 Oops!... I Did It Again|Britney Spears|decode|/songs/britney-spears/oops-i-did-it-again/|
@@ -71,6 +76,7 @@ Every Breath You Take|The Police|merged|/songs/the-police/every-breath-you-take-
 Reflection|TOOL|decode|/songs/tool/reflection/|
 Opalite|Taylor Swift|brief|/song-index/2026/opalite-taylor-swift/|
 Little Talks|Of Monsters and Men|decode|/songs/of-monsters-and-men/little-talks/|
+Total Eclipse of the Heart|Bonnie Tyler|final|/songs/bonnie-tyler/total-eclipse-of-the-heart/score-sheet/|Mother
 Total Eclipse of the Heart|Bonnie Tyler|mother|/house/total-eclipse-of-the-heart/score-sheet/|Mother
 Total Eclipse of the Heart|Bonnie Tyler|merged|/house/total-eclipse-of-the-heart/|Conquest, War, Famine, Death
 Out of the Woods|Taylor Swift|decode|/songs/taylor-swift/out-of-the-woods/|
