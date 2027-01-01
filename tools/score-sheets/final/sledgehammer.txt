@@ -1,0 +1,512 @@
+song: Sledgehammer
+artist: Peter Gabriel
+album: So
+year: 1986
+date: 2027-01-01
+url: /songs/peter-gabriel/sledgehammer/score-sheet/
+decode:
+desc: What Sledgehammer by Peter Gabriel means, every line on its own, on the Tree of Life: a joke about sex, a name worth calling, a walled garden, a bee, a shed skin, and a hammer that turns out to be a word. The final score sheet, with every source, waiting for Antichrist's decode.
+route: 10-8 8-7 7-6
+lit: 10 8 7 6
+routealt: Its route on the Tree of Life: up path 31, Judgement, from Malkuth to Hod; across path 27, the Tower, to Netzach; then up path 24, Death, to Tiphareth
+gate: Path 31, Judgement, the road of the call. He says call in line 7, and keeps saying it. All four Horsemen chose the same gate.
+lands: Hod, the eighth sphere, Mercury's, the place of names, words and quick changes
+stops: Tiphareth, the sixth sphere, the heart, from the shed skin to the last yes. He never asks for anything higher.
+self: Better than you'd guess. In this song the I is the one who comes when he's called, so the higher self would be the singer, and the you is you. It fits the call, the name, the garden and the bee. It doesn't fit the bumper car.
+
+== reading
+Let's get it out of the way. This is a song about sex, and nobody's hiding it. Somebody asked Peter Gabriel what the words were about and he said “Isn't it obvious?” A man makes one offer after another. He's a train, a plane, a fairground ride. He's a hammer. He's a bee at the door of your fruit garden. It's silly on purpose, it's catchy, and it's good humored, the way the old soul and blues records he loved were good humored.
+But he said a second thing about it, and that's the one to hold on to. He said it was about getting through to somebody when talking has stopped working. So under the joke there's a man outside a closed place, trying everything he can think of to get in.
+Then it turns. About two thirds of the way through he quits offering. He's given something up, he's lost his old skin, and he goes in dancing. Now he wants to see you, and he wants you to see him. At the start everything was yours to have. By the end it's something the two of you are doing.
+On the Tree of Life he starts on the floor and comes up the road of Judgement, the card where a trumpet calls and somebody answers. That brings him to the sphere of words, where he talks and talks. Words don't get him in. The hammer does, on the road of the Tower, and it drops him in the garden of Venus, with the fruit and the honey. Most people would stay there. He goes up one more road, the one called Death, where the snake leaves its skin, and comes out at the heart.
+
+== big
+In the chorus he keeps asking you to call him by name. So do it. His name is Gabriel.
+Everybody knows what the hammer is a joke about. Now open 777, Crowley's book of tables. In one note it lays the Tree of Life over the human body, and when it gets to the ninth sphere, Yesod, the Foundation, it goes into Latin to be polite: “Jesod the membrum virile”. That's the part you think it is. Every sphere also has an archangel looking after it. The Kabbalah Unveiled prints the whole list, and next to the ninth sphere it says Gabriel.
+So the man who sings the best known joke in pop music about that part of the body was born with the name of the angel in charge of it.
+It keeps going. In the Bible, Gabriel carries messages. In the first chapter of Luke he comes to a young woman with one, and his first word to her is “Hail”. The news is that she's going to have a baby. He tells her “Fear not”. He tells her that “the power of the Highest shall overshadow thee”. He tells her that “with God nothing shall be impossible.” Then he waits for her to say yes, and she does: “be it unto me according to thy word.”
+Now put the song next to it. There's a hello. There's a promise to be whatever's needed. There's a name to call, and a mind told to rest. There's a power that builds up in you. And the video opens with an egg being fertilized.
+Gabriel told the press this song was “about the use of sex as a means of getting through a breakdown in communication.” That's a message that can't get through in words, so it comes through a body. You could say the same of what the angel came to do in Luke.
+It's his real family name. He didn't pick it for this, and nobody here says he had an angel in mind. Mother's earlier sheet on this site looked at the name and put it down for that reason. What brings it back is that the books had already put that name on that sphere, and that sphere on that part of the body, years before he was born.
+credit: Mother
+
+== facts
+Song | Sledgehammer, released in April 1986 as the first single from So. It's the second song on the album. It reached number one in America on July 26, 1986, his only number one there, and number four in Britain. The record it knocked off the top was Invisible Touch by Genesis, the band he used to sing for.
+Writer | Peter Gabriel. He produced it with Daniel Lanois at his own studio near Bath.
+How it started | It came out of a jam at the end of the 1984 sessions for his film music for Birdy. The version on the record was played live in two or three takes. Manu Katché, the drummer, had already called a taxi to leave.
+The horns | They're real. Wayne Jackson plays trumpet. Gabriel had watched him play behind Otis Redding in a London club in 1967, and called it the best gig of his life.
+What he said it's about | Uncut magazine asked him. “What are the lyrics about? What do you think they're about? Isn't it obvious?” In the press release for the album he said it's “about the use of sex as a means of getting through a breakdown in communication.” Songfacts has another one, with no source named: “Sometimes sex can break through barriers when other forms of communication are not working too well.”
+What his producer said | Lanois told Uncut: “It's the kind of sexual metaphor that you get in blues songs.” A metaphor is saying one thing by naming another.
+What was going on | He told Rolling Stone that the album's big theme was “the struggle to break out of a sense of separation.” He and his wife had been living apart and were back together, and they'd been going to a couples' group.
+The video | Directed by Stephen R. Johnson, with animation by Aardman and the Brothers Quay. It won nine MTV awards in 1987, more than any other video has won.
+
+== lines
+@ Line 1 | you there
+who: Peter Gabriel, to one person. Some printed copies leave this line and the next one out.
+hear: He calls out to somebody.
+p: It's a man trying to get a woman's attention.
+i: The first thing in the song is a voice, and it's aimed at you.
+- corr book | **Hail.** In Luke the angel Gabriel “came in unto her, and said, Hail”. That's an old word for hey there. Mary wonders what sort of hello this is supposed to be, which is also a fair question here. | Mother
+- corr book | **Where are you?** In Genesis the two people in the garden are hiding, and the first thing God does is call out to one of them: “Where art thou?” Somebody's hiding, somebody calls, and it happens in a garden full of fruit. Keep the garden for line 18. | Mother
+
+@ Line 2 | how you've been
+who: The same man.
+hear: He asks how the other person's been.
+p: It's small talk, and it means they haven't talked in a while.
+i: There's been a silence. The whole song is a man trying to end it.
+- corr count | **They've met before.** You don't ask a stranger this. So the breakdown in communication that Gabriel talked about is there from the start. These two used to talk. | Mother
+
+@ Line 3 | steam train
+who: The same man, making offer number one.
+hear: She could have a steam train.
+p: Yes, it's that kind of train.
+i: Fire under water, on wheels. The Tree has a road for that.
+- aha corr tree | **A chariot with a furnace in it.** Path 18 on the Tree is the Chariot, and its sign is Cancer, a water sign. 777 gives every road a magical weapon, the tool that goes with it, and for this road the weapon is “The Furnace”. Put those together and you've got wheels, water and a furnace, which is a steam engine. Conquest looked at the Chariot for this line and dropped it, because a vehicle alone wasn't enough. The furnace is what makes it a train. | Conquest for the Chariot; Mother for the furnace
+- says book | **Stronger than steam.** Éliphas Lévi wrote Transcendental Magic in the first age of the railways. He says there's a force in nature “immeasurably more powerful than steam”, and that one person who knew how to steer it “might upset and alter the face of the world.” He means the force behind all magic. The man in the song starts with the train and works up. | Mother
+
+@ Line 4 | lay down, tracks
+who: The same man.
+hear: The train's hers if she'll put down the track for it.
+p: Listen to where the word lay falls. He picked it.
+i: An engine can't go anywhere on its own. She has to build the way in.
+- aha says contra book | **The devil talks like this.** In Matthew the devil takes Jesus up a high mountain and shows him the whole world. “All these things will I give thee, if thou wilt fall down and worship me.” It's the same sentence shape as this line. You could have all this, if you'd only get down on the ground. It doesn't make the singer a devil. It does mean you should listen hard to anybody who gives with one hand and says if with the other. | Mother
+- corr book | **Make a straight road.** Isaiah says it from the other side. “Prepare ye the way of the LORD, make straight in the desert a highway for our God.” Somebody's coming, and he can't get to you until you've put down a road. Everybody who teaches prayer or yoga says some version of this. You can't make it arrive. You can lay track. | Mother
+- corr tree | **The World, the other way off the floor.** Track is laid on the ground, and the ground is Malkuth. War heard path 32 here, the World, which is Saturn's road and as solid as iron. It's the best case in the song for a different gate. | War
+
+@ Line 5 | aeroplane flying
+who: The same man. Offer number two.
+hear: She could have a plane in the air.
+p: The offers are getting bigger.
+i: He's gone from the ground to the sky in two lines.
+- corr card | **The Fool.** Path 11 is the road of Air, and its card's the Fool, the young man at the edge of a cliff. Waite says he “surveys the blue distance before him” and looks at the sky, when he should be watching his feet. He's all sky and no plan. | Mother
+- weak book | **New machines, new age.** Crowley wrote in The Book of Thoth that a new age comes in with “improvements in the means of travel and communication”. A train, a plane and a phone call are all in this verse. It's a fun fit and a thin one. | Famine; War | nc
+
+@ Line 6 | blue sky
+who: The same man.
+hear: The plane's hers if she'll give the sky back its blue.
+p: She's been under a cloud, or he has.
+i: She had it once, and it's hers to bring back. He can't do it.
+- aha says tree | **Two roads are sky blue.** In 777 every road gets a color, four times over. In one of the four lists, the Queen scale, the color “Sky blue” comes up on path 11 and again on path 14. Path 11 is Air, where things fly. Path 14 is the Empress, the woman on the Tree, and it belongs to Venus. So he's got the flying, she's got the blue, and it's the same blue. | Mother
+- corr book | **The sky is a woman.** In Liber AL, Crowley's Book of the Law, the night sky is a goddess called Nuit, and she speaks. “Above, the gemmèd azure is The naked splendour of Nuit”. Azure is blue. In Antichrist's tradition the sky isn't scenery. Somebody's up there, and she's looking back. | Mom
+- poss book | **What it cost him.** In the video clouds go across his face. They were painted on, one frame at a time. Gabriel told Uncut: “The most painful thing was having the sky painted, frame by frame, on my face.” So somebody did bring the blue sky back. It hurt. | Mother
+
+@ Line 7 | call me
+who: The same man.
+hear: All she has to do is call.
+p: Ring me.
+i: Here's the gate. The road up is the road of the call.
+- corr card | **Judgement, turned around.** The card on path 31 shows an angel with a trumpet and people getting up out of their graves. Waite says it's about a great change that comes “in answer to the summons of the Supernal”, and that the summons “is heard and answered from within.” A summons is a call. Conquest saw what the song does with it. On the card, the angel calls and the people answer. In this song you do the calling, and the one who answers is him. | Conquest; Famine and War for the card; Death thinks it's weak, since this call is a lover's
+- aha says tree | **The smith is waiting at the gate.** 777 lists the gods that go with each road. For this one, the Roman gods are “Vulcan, Pluto”. Vulcan's the blacksmith of the gods, and his tool is the hammer. He's married to Venus. So the hammer's already at the gate, six lines before anybody sings it, and the road leads around to his wife's house. | Mom for Vulcan; Mother for where he's going
+- says tree | **The power of this road.** 777 gives each road a magical power, and this one's is “Evocation, Pyromancy”. To evoke is to call something up by its name until it comes. Pyromancy is seeing things in a fire. He's asking to be evoked. | Mother
+- corr book | **Psalm 91.** “He shall call upon me, and I will answer him”. Here it's God talking, and it's the same deal as the one in this line. Call, and I come. | Mother
+- corr contra book | **Liber AL II:7.** Hadit, the hidden one inside everybody, says: “‘Come unto me’ is a foolish word: for it is I that go.” He thinks you've got it backward when you ask him to let you visit. He's the one who travels. So does the man in this song, by rail and air. | Mother
+
+@ Line 8 | anything you need
+who: The same man.
+hear: He'll be whatever she needs.
+p: It's a big promise. He hasn't said what it'll cost.
+i: He's got no shape of his own yet. That's what the next sphere is like.
+- corr tree | **Hod, where things change shape.** Path 31 comes out at Hod, the eighth sphere. It belongs to Mercury, the quick one, who's good at words, trades and disguises. In the next ten lines this man's a ride, a car, a hammer and a bee. | Mother
+- says book | **Gabriel says it bigger.** “For with God nothing shall be impossible.” That's the angel Gabriel in Luke 1:37, finishing his pitch. | Mother
+
+@ Line 9 | big dipper
+who: The same man. He's moved on to the fairground.
+hear: She could have a roller coaster.
+p: In Britain a big dipper is a roller coaster. There's a famous wooden one at Blackpool.
+i: He's run out of useful things to offer, so now he's offering fun.
+- corr tree | **Hod is a fairground.** The girl in The Wake World gets to this sphere and sees “flashes of light all over it, going so fast we couldn't see them”, and dolphins “rolling and playing for sheer joy.” It's all lights and speed. Her prince doesn't trust it. His reason's at line 12. | Mom for the fairground; Mother for the prince
+- weak tree | **Seven stars.** To an American the Big Dipper is seven stars in the Great Bear, and seven is the number of Netzach, the sphere he's on his way to. But it's next to a bumper car and it goes around bends. It's the ride. Death and War both dropped the stars, and they were right. | Death and War for dropping it; Mother
+
+@ Line 10 | up and down, bends
+who: The same man.
+hear: The ride climbs and falls and goes around curves.
+p: You know what he's describing.
+i: Up and down is also what life does to you.
+- says book | **All things rise and fall.** The Kybalion is a little book that says seven laws run everything, and one of them is Rhythm. “Everything flows, out and in; everything has its tides; all things rise and fall”. It's the first hint of a word he'll lean on at line 44. | Mother
+- corr card | **The Wheel of Fortune.** Waite says it stands for “perpetual motion” and “the flux of human life.” You go up, you come down, and you don't get to drive. | Mother
+
+@ Line 11 | bumper car
+who: The same man.
+hear: She could have a bumper car, doing what bumper cars do.
+p: It's the least romantic ride at the fair, and maybe the funniest line in the song.
+i: It's two people, each in a shell, banging into each other and never touching.
+- corr count | **Barriers.** A bumper car has a rubber wall all around it. You can hit somebody as hard as you like, and you'll never get through. He's drawn a picture of the problem. Two lines from now he sends for a heavier tool. | Mother
+
+@ Line 12 | amusement, never ends
+who: The same man, closing the sale.
+hear: The fun goes on forever.
+p: Every fairground says that. Then it closes at eleven.
+i: This is the trap in Hod, and he's just advertised it.
+- says book | **Many people stay here.** When the girl in The Wake World has had enough of the lights, she asks her prince for a kiss and they go on. He tells her: “Good little girl, there's many a one stays there all his life.” In that story a kiss gets you out of the amusement park. In this song it's going to take a hammer. | Mother; Famine, who leaves the song in Hod to the end
+
+@ Line 13 | sledgehammer
+who: The same man.
+hear: He wants to be her sledgehammer.
+p: Yes. It's that.
+i: It's that, and it's the tool you send for when the door won't open.
+- aha corr tree | **The road called Mouth.** From Hod there's a road across to Netzach, path 27. Its card's the Tower, its planet is Mars, and everything on it gets knocked down. That's a good road for a hammer, and Conquest took it there. The Hebrew letter on that road is Peh, and peh means mouth. So on the Tree the road of smashing and the road of talking are one road. Gabriel said the song's about what you do when the talking breaks down. It was already on the signpost. | Conquest for the road and the mouth; Mother for what he said
+- aha ours count | **A hammer has a handle.** Everybody hears this line as a man bragging. Listen to whose hammer it is. It's hers. A sledgehammer doesn't swing itself. Somebody picks it up, decides what has to come down, and does the work. He's asking to be held, aimed and used. It's about as humble as bragging gets. | Mother
+- says book | **A hammer that only works for two.** The Kabbalah Unveiled says the world was struck into being by a flame “like a vast and mighty hammer”. The first sparks went out. What was struck only held “when they were conjoined together, even the Great Father and Great Mother.” The translator put a note at the foot of the page: “Compare this with Miolner, the hammer of Thor”. So there's an old Jewish hammer that makes worlds, and it needs a man and a woman. | Mom for the hammer; Mother for the note
+- corr tree | **Thor lives at Strength.** 777's list of Norse gods puts “Thor” on Geburah, the fifth sphere, which means strength and belongs to Mars. Thor's the one with the hammer. And Geburah and the name Gabriel grow from the same Hebrew root, a word for being strong. | Mother
+- corr card | **The Ace of Wands.** “A hand issuing from a cloud grasps a stout wand or club.” Waite gives its meanings as beginning, birth, “and in a sense the virility which is behind them”. It's the same joke, told by a very proper English gentleman who's hoping you'll get it. | Mother
+- says book | **A hammer that makes you well.** A footnote in The Golden Bough tells of a woman in one of Plutarch's old stories who went from house to house “striking sick people with a hammer” and “bidding them be whole.” She might be the best patron saint this chorus could have. | Mother
+- contra book | **The Tao Teh King, 43.** “The softest thing in the world dashes against and overcomes the hardest”. It means water, which gets through rock without any hammer at all. | Conquest
+- corr tree | **The other road, Pan's.** Death, War and Mom send the hammer up path 26, the Devil. 777's picture for that card is “The figure of Pan or Priapus”, and Priapus is the god with the enormous one, who stood guard in gardens. It's a strong case, and it's told in full under the climb. | Death; War; Mom for the gardens
+
+@ Line 14 | call my name
+who: The same man.
+hear: Why won't she call him by his name?
+p: She isn't calling. He's noticed.
+i: His name's the oldest thing in the song.
+- aha says tree | **The name is Gabriel.** In The Kabbalah Unveiled's table of the Tree, the archangel at the ninth sphere is Gabriel. In 777's map of the body, that same sphere is the part this whole song's been winking at. The full story's at the top of this page. | Mother
+- corr book | **Angels don't like to be asked.** Jacob wrestles somebody all night and says: “Tell me, I pray thee, thy name.” He gets back: “Wherefore is it that thou dost ask after my name?” Another angel, in Judges 13, says his is secret. Gabriel's the one who walks in and says it: “I am Gabriel, that stand in the presence of God; and am sent to speak unto thee”. | Mother
+- corr tree | **Names are the tool here.** 777's magical weapon for Hod is “The Names and Versicles and Apron”. Versicles are little verses. In the sphere of words you get things done by saying the right name. | Mom
+- poss book | **The trumpet.** Nobody in the Bible says which angel blows the last trumpet. But people have been giving the job to Gabriel for hundreds of years, and our Library's Koran has a note about the last judgment and the “awakening cry of Gabriel”. 777 gives the horn to Israfel. If you go with the people, then it's Gabriel on the card at the gate. | Mother
+
+@ Line 15 | let me be
+who: The same man.
+hear: He's stopped wishing. He's asking her to let him.
+p: Please.
+i: He can't make himself her hammer. She has to say so.
+- corr book | **Let it be done.** Mary's answer to Gabriel is “be it unto me according to thy word.” That's the word let, from the other side. He's asking for it, and she gives it. Nothing happens in that story until she does. | Mother
+
+@ Line 16 | testimony
+who: The same man.
+hear: This is going to be his testimony.
+p: It's a church word in the middle of a dirty song. Soul singers did that all the time.
+i: A testimony is a true thing you say out loud, in front of people, about what happened to you.
+- aha says book | **The hammer is a word.** God asks it in Jeremiah 23:29. “Is not my word like as a fire? saith the LORD; and like a hammer that breaketh the rock in pieces?” Famine found this, and it turns the chorus over. There's fire, a hammer, a breaking, and it's all about a word. Three lines after the hammer, the singer calls it his testimony, which is words too. The thing that breaks the rock is something somebody finally says. | Famine; Death thinks it's weak, since that hammer is God's
+- poss book | **Peter means rock.** “thou art Peter, and upon this rock I will build my church”. So this singer's first name is a rock, his last name is strength, and the verse in Jeremiah is about a hammer breaking a rock. Maybe the first thing it has to break is him. In the video there's a clay Peter Gabriel being hit with hammers. | Mother
+- corr book | **Swearing on it.** In Genesis 24 Abraham makes his servant take a serious oath, and he does it like this: “Put, I pray thee, thy hand under my thigh”. Most scholars think thigh is the polite word for what this song is about. So a man's word was once sworn on exactly this. There's a pun in it, too. Testimony comes from testis, which is Latin for a witness and also Latin for a testicle. The story that Romans swore holding on to themselves isn't true, but their writers did make the joke. | Mother
+- says tree | **Truthfulness.** That's 777's one virtue for Hod, the sphere he's on his way out of. He's been selling for twelve lines. Here he tries telling the truth. | Mom
+- says book | **Sledgehammer meetings.** William James, in The Varieties of Religious Experience, prints the story of a drunk who walks into a mission and hears “the testimony of twenty-five or thirty persons, every one of whom had been saved from rum”. After that he never drinks again. A testimony, and then a habit gone. Line 33 has the habit. | Mom
+
+@ Line 17 | a shout
+who: Him, with no words.
+hear: He just yells.
+p: It feels good.
+i: The words ran out, and the sound kept going.
+- corr book | **With shouting and a trumpet.** King David brought home the ark that held the testimony “with shouting, and with the sound of the trumpet.” (2 Samuel 6:15) So that's testimony, then a shout, then horns, in that order. David's dancing in the next verse. So is this man, in about twenty lines. | Mother
+
+@ Line 18 | fruit cage
+who: The same man. He's stopped offering and started asking.
+hear: He wants a tour of her fruit cage.
+p: A fruit cage is a real thing in British gardens, a big frame with a net on it that keeps the birds off the berries. It's also what you think it is.
+i: He's standing outside a closed garden. That's one of the oldest pictures there is.
+- aha says book | **A garden shut up.** The Song of Solomon is a love poem in the middle of the Bible, and it's as frank as this song is. “A garden inclosed is my sister, my spouse; a spring shut up, a fountain sealed.” Then she answers him: “Let my beloved come into his garden, and eat his pleasant fruits.” There's a closed garden, there's fruit in it, and a man wants in. Three of the four Horsemen found it. War wanted to grade it as the book saying the line outright. | Death; Famine; War
+- aha corr tree | **The green palace.** The Tower's road comes out at Netzach, the seventh sphere, the house of Venus, who rules love and gardens. In The Wake World that road is “all a great war”, with “all the castles breaking to pieces”. And what's on the other side is a green palace where the girl gets married and has “the most delicious honeymoon”. That's the order of this song. Something gets smashed, and then there's honey. | Mother; Conquest for the road
+- says tree | **What Venus teaches, and what she's warned about.** In 777 the sphere of Venus gets the virtue “Unselfishness”. The path of Venus gets the sin, and it's “Unchastity [Lust]”. They're both hers. So the book won't tell you which one this man is. You'd have to ask her. | Mother
+- corr tree | **The gate back to Eden.** 777 lists the other names of Malkuth, the floor of the Tree, and one of them is the Gate of the Garden of Eden. War and Famine both heard it here. Another is the Bride. | War; Famine
+- corr card | **The Empress.** Waite calls her “the door or gate by which an entrance is obtained into this life, as into the Garden of Venus”. She sits outdoors in a field of ripe corn. | War
+
+@ Line 19 | honey bee
+who: The same man.
+hear: He'll be her bee.
+p: He's small, he's busy, and he knows what he came for.
+i: He was the heaviest tool in the shed. Now he's an insect with good manners.
+- aha corr book | **The bee and the hammer.** In the Book of Judges there's a prophet named Deborah. In Hebrew that name means bee. She sends an army out to war, and the other side's general runs away and hides in the tent of a woman named Jael. “Turn in, my lord, turn in to me; fear not”, she says. He lies down. She covers him up and he falls asleep. Then she “took an hammer in her hand”, and that's the end of him. When it's over they sing: “Awake, awake, Deborah: awake, awake, utter a song”. So there's a bee, a hammer, a man told not to worry, and a song, in two chapters. And in that story the woman's holding the hammer. Death weighed Jael and dropped her because it's a killing. It is. Remember whose hammer this was at line 13. | Death for Jael; Mother for the bee
+- aha says book | **A bee for every flower.** Aha! is a long poem Crowley wrote about meeting the Holy Guardian Angel. The teacher tells his student how it's done: “Son, there's a bee for every flower. Lie open, a chameleon cup, And let Him suck thine honey up!” The Him with a capital letter is the Angel. So in that poem the bee is your own higher self, you're the flower, and all you've got to do is open. It's this verse, in a book about God. | Mother
+- corr book | **Out of the strong came forth sweetness.** Samson killed a lion, and when he came back there was “a swarm of bees and honey in the carcase”. He made a riddle out of it: “out of the strong came forth sweetness.” He's the strongest man in the Bible, and the riddle's about how something strong turns into something sweet. This song does it in six lines, from hammer to honey bee. | Mother; Mom for the riddle
+- corr contra book | **How a good bee behaves.** The Dhammapada, a book of the Buddha's sayings, says “the bee collects nectar and departs without injuring the flower, or its colour or scent”. If you're going to be a guest in somebody's garden, that's the rule. You can't say as much for a sledgehammer. | Mom
+- weak contra tree | **The bee is hers.** A later edition of 777 says “The Bee is the traditional attribution of the Yoni”, which is the woman's side of things. All four Horsemen found it. In the song the bee's the man, so it's backward. | all four Horsemen | nc
+
+@ Line 20 | open up
+who: The same man.
+hear: He asks her to open it.
+p: It's the same request as two lines ago, with less small talk.
+i: He's got a sledgehammer, and he's asking.
+- corr count | **He doesn't use it.** You'd expect a man who calls himself a sledgehammer to go straight through the door. When he gets to hers he says open up. It can only be opened from her side, and he knows it. | Mother
+- says book | **Song of Solomon 5:2.** “it is the voice of my beloved that knocketh, saying, Open to me, my sister, my love”. It's the same garden, one chapter on. He's outside in the wet, and he wants to come in. | Death; War
+- poss book | **The Gospel of Thomas, 94.** “Whoever looks will find, [and whoever knocks], it will be opened for them.” War liked it. The other three said that this man doesn't knock. | War; Conquest, Death and Famine call it weak
+
+@ Line 21 | fruit, sweet
+who: The same man.
+hear: The fruit in there couldn't be sweeter.
+p: He's guessing. He hasn't been in yet.
+i: In the Song of Solomon the woman gets to say this one.
+- says book | **Sweet to my taste.** “I sat down under his shadow with great delight, and his fruit was sweet to my taste.” (Song of Solomon 2:3) In the Bible it's his fruit, and she's the one doing the tasting. By chapter 5 they've swapped and he's the one eating: “I have eaten my honeycomb with my honey”. They take turns. That's where this song ends up, too. | Death and War; Mother for the turns
+- corr contra book | **Genesis 3:6.** “And when the woman saw that the tree was good for food, and that it was pleasant to the eyes”. That was the first time anybody went into a garden after sweet fruit. Then everybody got a skin to wear. You'll want that for line 34. | Mother
+
+@ Lines 22 and 23 | the hammer and the name come back
+who: The same man.
+hear: He's back to wanting, and back to asking why she won't call.
+p: It's the chorus.
+i: She still hasn't said anything. This is the second time he's asked.
+- corr count | **Nobody's answered.** He's made four offers and two requests and she hasn't said a word. Once you notice that, the song gets a little sad under the horns. | Mother
+
+@ Line 24 | better call
+who: The same man, and he's pushing now.
+hear: She had better call the sledgehammer.
+p: It sounds like an ad for a plumber.
+i: It's gone from please to you'd better. That's what a summons is.
+- corr count | **From your to the.** At line 13 he was her hammer. Here he's the sledgehammer, like there's only one. He's stopped being a boyfriend and turned into an office you can ring. | Mother
+
+@ Line 25 | mind at rest
+who: The same man.
+hear: She can stop worrying.
+p: Relax. I've got this.
+i: It's the quietest thing he says, and it's aimed at her head.
+- aha says book | **Rhythm first, then rest.** Raja Yoga, the book on training the mind, tells you to breathe in time and keep at it until “the whole body is becoming rhythmical. Then you will learn what rest is.” It says sleep isn't really rest. Rest is what comes after rhythm. So the two things he promises in this song, a quiet mind here and a fed rhythm at line 44, are one thing, and the yogis knew which comes first. | Mother
+- says book | **Fear not, Mary.** It's the second thing Gabriel says to her in Luke. Angels say it nearly every time they turn up, so they must be alarming. | Mother
+
+@ Lines 26 and 27 | going to be, testimony again
+who: The same man.
+hear: He's going to be the hammer, and this can be his testimony.
+p: He's talked himself into it.
+i: Nobody's given him permission yet. He's decided.
+- corr count | **Will, then can.** The first time he said this will be his testimony. The second time it's can. He's got louder about the hammer and softer about the truth of it. It's one small word, and not every singer would've moved it. | Mother
+
+@ Line 28 | I'm yours
+who: The same man.
+hear: He is her sledgehammer.
+p: Sold.
+i: He's finally used the verb he's been climbing toward.
+- aha ours count | **Want, let, want, going to, am.** Write down only the verbs he puts with the hammer, from line 13 to here. First he wants to be it. Then it's let me. Then he wants it again. Then he's going to be. Now he is. It's a climb, done in the smallest words in English, and at the top is I am. God gives his own name in Exodus and it's “I AM THAT I AM”. On the Tree that name belongs to the crown. A man doesn't have to get all the way there to use the grammar. | Mother
+
+@ Line 29 | no doubt
+who: The same man, like a judge.
+hear: Let nobody doubt it.
+p: If you've got to say so, somebody doubts it.
+i: It starts like the first thing God ever says.
+- corr book | **Let there be.** “And God said, Let there be light: and there was light.” (Genesis 1:3) He's borrowed the grammar of making a world to make a promise. | Mother
+- says contra tree | **Scepticism.** 777's virtue for the floor of the Tree, where everybody starts, is “Scepticism”. Doubt's the one good habit it says to learn down here. So be careful when somebody tells you to drop it, even if he's charming. | Mother
+
+@ Lines 30 to 32 | sledge, sledge
+who: Him and the backing singers: P. P. Arnold, Coral Gordon and Dee Lewis.
+hear: They chop the word in pieces and chant it.
+p: It's fun to yell.
+i: It's stopped being a word and turned into the sound of the thing. That's three swings.
+- corr book | **Music came out of a forge.** The Canon retells an old story about Pythagoras. He discovered musical harmony, it says, “on hearing the hammers striking the anvil in a blacksmith's shop.” The notes between hammers turned out to be numbers. So a hammer isn't a strange thing to build a song on. One legend says it's the first thing anybody built one on. | Mom for the story; Mother
+- aha corr book | **Hit the egg.** In the video a hammer comes down on a stage, up comes an egg, the egg hatches, and two plucked chickens dance to the flute solo. There's an old alchemy book in our Library from 1687 with fifty pictures in it. The eighth one is a man with a sword about to hit an egg, and the Latin over him says to take the egg and strike it with a fiery sword. The verse under it says that Mars should give Vulcan a hand, and that the bird that hatches will beat both iron and fire. Mars is the road of the hammer in this song. Vulcan's on the gate. In alchemy you have to hit the shut thing, or nothing's ever born from it. | Mother
+- corr book | **Somebody else comes with a hammer.** In The Vision and the Voice, Crowley's record of his visions, an angel explains a visit this way: “Yet for this cause am I come unto thee as the Angel of the Aethyr, striking with my hammer upon thy bell”. He does it so the man will understand. War found it. That angel's hammer isn't there to break anything. It rings. | War
+
+@ Line 33 | kicked the habit
+who: The same man. For the first time he's telling her about something that happened to him.
+hear: He's given up whatever it was.
+p: People say it about drugs or cigarettes. He never tells you which habit.
+i: This is the hinge. Everything before it was what she could have, and everything after it is what he's become.
+- corr count | **He stops selling.** Count the offers before this line. There are four of them, with two ifs. After it there isn't one. Something's happened to him, and it didn't happen to her. | Mother
+- poss count | **Nuns wear one.** A habit's also the robe a monk or a nun puts on. He's kicked his off. War and Famine's saying from Thomas, in the next line, has people treading on their clothes. You can decide if he's that clever. | War; Mother
+- corr tree | **The price of this road.** The way up from Netzach to the heart is path 24, Death. 777's magical weapon for it is “The Pain of the Obligation”. That's the cost of keeping a promise. Giving something up hurts, and on this road the hurting is the tool. | Mother
+- says book | **From that moment.** The drunk in William James, after the testimonies: “From that moment till now I have never wanted a drink of whiskey”. First somebody testifies, and then a habit's gone. The song has them in the same order, seventeen lines apart. | Mom
+
+@ Line 34 | shed my skin
+who: The same man, with the singers behind him.
+hear: He's left his old skin behind.
+p: I'm a new man.
+i: A snake does this when the skin it's wearing gets too small.
+- aha corr tree | **The road called Death.** Path 24 has the letter Nun, the sign of Scorpio and the Death card. In 777 its sacred animal is “Eagle-snake-scorpion”. It's the road between love and the heart, and there's a snake on it. Waite says the card is about “change, transformation and passage from lower to higher”. Conquest walked the song up here. So between the garden and the heart he has to leave something behind, and on the Tree that's the only way this road lets you through. | Conquest for the road and the card; Mother for the snake
+- aha says book | **All three in one verse.** The Brihadaranyaka Upanishad is a holy book of India, well over two thousand years old. It says that when a man's old desires come undone he stops being a mortal, and “as the slough of a snake lies on an ant-hill, dead and cast away, thus lies this body”. What's left, it says, “is only light”. A slough is a shed skin. So the habit goes, and the skin goes, and something new is standing there. And the video ends with Gabriel all lit up against the dark. | Mom for the verse; Mother for the light
+- corr book | **The first skins.** “Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them.” That's what they got on the way out of the garden. So if you're going back in, you'd have to take it off. | Mother
+- says book | **Stomp on them.** Somebody asks Jesus in the Gospel of Thomas when they'll get to see him. He says it'll be “When you strip naked without being ashamed, and throw your clothes on the ground and stomp on them as little children would”. After that you see, and you aren't afraid. | War; Famine; Conquest
+- corr book | **Skin on the doorstep.** When the girl in The Wake World gets to the sixth house, the golden one at the heart of the Tree, the door's so small that “I scraped ever such a lot of skin off my back”. | Mom
+- corr count | **The costumes.** When he sang for Genesis, Gabriel was known for going on stage in masks. This was the album with his plain face on the front. He told Rolling Stone that making it was part of “a coming-out process.” | Mother
+
+@ Line 35 | the new stuff
+who: The same man.
+hear: What you're getting now is different.
+p: It's also what a singer says before he plays the new record.
+i: Once the old skin's gone you can see what was growing under it.
+- says book | **The old man and the new man.** Paul says it as if it were laundry. “ye have put off the old man with his deeds; And have put on the new man”. In another letter he says it in one breath: “old things are passed away; behold, all things are become new.” (2 Corinthians 5:17) | Death and Famine for the first; Mom for the second
+- corr book | **A new skin for it.** The Gospel of Thomas, 47: “new wine isn't put in old wineskins, because they'd burst.” That's why the skin goes in line 34 and the stuff comes in line 35. | Conquest; Death; War; Famine calls it weak
+- corr card | **Renewal.** That's one of the three things Waite says the Judgement card means: “Change of position, renewal, outcome.” The call at line 7 has done what it does. | War; Famine calls it weak
+
+@ Line 36 | dancing in
+who: The same man. The singers answer him, and they say we.
+hear: He goes in dancing, and then they both do.
+p: He's in.
+i: He talked for thirty lines at the door. What gets him through is dancing.
+- aha says book | **David, with nothing on.** When David brought the ark into the city he “danced before the LORD with all his might”. He had on a little linen apron where his king's robes should've been. His wife was watching from a window and she was ashamed of him, because he “uncovered himself to day in the eyes of the handmaids”. He told her he'd do it again. The ark's the box that held what Exodus calls “the testimony”. So you've got the testimony, the shouting and the horns, a man who's thrown off his clothes, and a man who goes in dancing. This song has all of that, and people are still embarrassed by it. | Mother
+- says book | **Psalm 30:11.** “Thou hast turned for me my mourning into dancing: thou hast put off my sackcloth, and girded me with gladness”. Sackcloth's the scratchy thing you wear when you're miserable. In this verse, as in this song, the clothes come off right next to the dancing. | Mother
+- corr card | **The Sun's two dancers.** War sends the song across path 30, the Sun, at this point. Crowley's Book of Thoth says the twins on that card are “male and female, eternally young, shameless and innocent. They are dancing in the light”. | War | nc
+- ours count | **The first we.** For thirty-five lines it's I and you. In the singers' answer here the word is we. It took a hammer, a bee and a lost skin to get from two words to one. | Mother
+
+@ Line 37 | show for me
+who: The same man, and the singers echo him.
+hear: He asks her to show herself.
+p: It's a flirt's line.
+i: The sense he's asking for has changed. He used to want to be called. Now he wants to see.
+- says book | **Let me see thee.** “let me see thy countenance, let me hear thy voice; for sweet is thy voice, and thy countenance is comely.” That's the lover in the Song of Solomon, 2:14, talking to somebody who's hiding in a cliff. Countenance means face. | Mother
+- corr book | **Arjuna wanted it too.** In the Bhagavad Gita, Arjuna says to the god driving his chariot: “show your inexhaustible form to me.” And he does, and the whole universe is in there. 777 puts that vision on Tiphareth, the heart, where this song has just arrived. | Mom
+
+@ Line 38 | I will show
+who: The same man.
+hear: He'll show himself too.
+p: You show me yours.
+i: Nobody has to be first if it's both at once.
+- aha says book | **Through the lattice.** Five verses before he asks to see her face, the lover in the Song of Solomon does his half. “behold, he standeth behind our wall, he looketh forth at the windows, shewing himself through the lattice.” A lattice is a screen with holes in it. So he shows himself to her through something like a cage, and then he asks her to show herself. In the song it's the other way around, and it's the same trade. | Mother
+- says book | **Show me, and I'll show you.** James has the whole exchange in one sentence. “shew me thy faith without thy works, and I will shew thee my faith by my works.” (James 2:18) He's making a point about talkers and doers, and this singer's on the doers' side by now. | Mother
+- corr book | **The Gospel of Thomas, 88.** “The angels and the prophets will come to you and give you what belongs to you. You'll give them what you have”. Conquest noticed that in this saying the trade's with an angel. | Conquest
+
+@ Lines 39 and 40 | show, and show again
+who: Him and the singers.
+hear: They go around it once more.
+p: It's a call and an answer.
+i: The record does what the words say. One side shows and the other shows back.
+- corr count | **Somebody answers.** For thirty lines he's been calling and getting nothing. Now every line he sings gets sung back to him. On the record it's only the backing singers, and you can hear that it's what he wanted the whole time. | Mother
+
+@ Line 41 | I do mean you
+who: The same man.
+hear: Yes, you.
+p: She must have looked behind her to see who he was talking to.
+i: The call isn't to people in general. It's got one address.
+- corr book | **None upon earth.** “Whom have I in heaven but thee? and there is none upon earth that I desire beside thee.” (Psalm 73:25) Take away the word heaven and it's a soul record. | Mother
+
+@ Line 42 | only you, coming through
+who: The same man.
+hear: There's only her, and she's getting through to him.
+p: The line's clear at last.
+i: Listen to who's coming through. It's her.
+- aha ours count | **She's the one who broke in.** This whole song's been about him getting through to her, with a train, a plane and a hammer. Here he says that she's been coming through. You'd say that about a voice on a bad phone line, and you'd say it about somebody who doesn't let you down. He thought he was the hammer. | Mother
+
+@ Line 43 | build that power
+who: Him, then the singers.
+hear: He's going to build up the power.
+p: Yes, still that.
+i: He came in to knock something down. Now he's building.
+- says book | **The power asleep.** The yogis say there's a power curled up like a snake at the bottom of the spine. They call it Kundalini. The Siva Samhita teaches how to wake it: “Leaving sleep, the serpent” goes up by herself, it says, and this is for “the Yogi desirous of power”. The snake at line 34 took off her skin, and here she stands up. | Conquest; Mother for the order
+- says book | **Luke 1:35.** “The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee”. Mary had asked how this was going to work, and this was the whole explanation. | Mother
+
+@ Lines 44 and 45 | feeding the rhythm
+who: Him, then the singers.
+hear: He's been feeding it, and he says so twice.
+p: The band's been doing it for four minutes.
+i: You feed a fire, and you feed something alive.
+- says book | **A gigantic battery.** Raja Yoga again: “When all the motions of the body have become perfectly rhythmical the body has, as it were, become a gigantic battery of will.” So rhythm's how the power gets stored. That's lines 43 and 44 in one sentence, in the order he sings them. | Mother
+- corr tree | **The harmony of things.** Each sphere has its own vision in 777, and for Tiphareth it's “The Vision of the Harmony of Things”. At the heart you see everything keeping time with everything else. | Mom; Conquest dropped it
+
+@ Line 46 | power, in you
+who: The same man.
+hear: She'll feel the power building in her.
+p: He's pleased with himself.
+i: The power's changed places. Three lines ago it was his.
+- corr count | **Into you.** At line 43 he's building it. At line 46 it's in her. All those things she could have, back in the first verse, were outside her, and you could get bored of them. This one's inside. | Mother
+
+@ Lines 47 and 48 | help me
+who: The same man.
+hear: Come on, he says. Help.
+p: He's out of breath.
+i: The one who said he'd be anything you need has a need.
+- ours count | **The sledgehammer asks for help.** At line 8 he'd be anything for her. Forty lines on, he can't do it alone. He's asking her to do it with him, and he says it twice. That's the real end of the sales pitch. Nobody who's selling you something asks for help. | Mother
+- corr contra tree | **Where the Angel reading slips.** An Angel doesn't get tired. If this is the higher self talking, it's an odd thing for him to say. Then again, every book about it says the same thing. He can come as far as the door, and after that it's up to you. | Mother, on Antichrist's lens
+
+@ Line 49 | yeah, and you
+who: The same man.
+hear: It's one long string of yes, with you at the end of it.
+p: He's having a very good time.
+i: The words have worn down to the two that matter.
+- corr count | **Yes and you.** He's used trains and planes and bees. What's left at the end is yes, and you. It would've been a shorter song if he'd started there. | Mother
+
+@ Lines 50 and 51 | the rhythm comes back
+who: Him and the singers.
+hear: He's still feeding it.
+p: They've found a groove, and nobody wants to stop.
+i: Now you know what it's for.
+- corr count | **Amusement never ends, rhythm doesn't either.** At line 12 he promised a thing that never ends, and it was a fairground. Now he's in something that isn't ending, and he isn't promising it. He's busy. | Mother
+
+@ Line 52 | what we're doing
+who: The same man. He says we himself this time.
+hear: It's the thing the two of them are doing.
+p: He doesn't say what.
+i: He had a picture for everything. Here he quits trying to name it, and it's the truest name it gets.
+- says book | **The man who put down his hammer.** Kwang Tze tells of a wheelwright who sees a duke reading and lays “aside his hammer and chisel” to say it's a waste of time. If he hits the wheel too softly, it won't hold. If he hits it too hard, it won't fit. He's got the feel of it in his hand, and he says “I cannot tell (how to do this) by word of mouth ; there is a knack in it.” He's a man with a hammer who knows that the real thing won't go into words. Mother's earlier sheet weighed him and left him out. He belongs here. | Mother
+
+@ Line 53 | day and night
+who: The same man.
+hear: All day, all night.
+p: Of course.
+i: Sun and moon, and no break between them.
+- says book | **A feast every day, a feast every night.** Liber AL has it as a commandment. “A feast every day in your hearts in the joy of my rapture! A feast every night unto Nu, and the pleasure of uttermost delight!” | Mother
+- corr tree | **The two lights.** On the Tree the Sun's sphere is Tiphareth and the Moon's is Yesod, one right above the other. He's at the Sun, and the sphere with his name on it is the Moon's. Day and night are the two places this song lives. | Mother
+
+@ Lines 54 to 56 | come on, and you
+who: Him and the singers, as it fades.
+hear: Help me, come on, yes, you.
+p: The record fades, and as far as we know they're still at it.
+i: The last word we have is the one he started with.
+- corr count | **It closes on you.** In the copy we numbered from, the last word of the song is you. Some copies fade out on the rhythm instead. Line 1 says it, and line 56 says it. He never found out her name either. | Mother
+
+== voices | Six things the small words are doing
+He says you could have four times in the first twelve lines. He says if twice. After line 33 he never says either again.
+The verbs on the hammer go up like steps: want, let, want, going to, am.
+Nobody answers him for about thirty lines. After the bridge every line gets an answer from the three women singing behind him.
+I and you are all there is until the singers say we at line 36. He says it himself at line 52.
+The testimony will be at line 16 and can be at line 27.
+The power's his to build at line 43, and by line 46 it's in her.
+close: He starts out saying what you could have. He ends up asking you to help.
+credit: Mother; Mom for the change of tense at the bridge; the line numbers are War's and Conquest's.
+
+== senses | Words that change as he goes
+Call is a phone call at line 7. At line 14 it's his name. At line 24 it's a summons.
+The sledgehammer is something he wishes he was, then something he is, then only a noise the singers make, and by the end it's the beat.
+Coming through sounds like his job. At line 42 it's hers.
+Never ending is a fairground at line 12. By line 53 it's two people who've lost track of time.
+Need is hers at line 8 and his at line 47.
+credit: Mother
+
+== you | Who is the you?
+Plainly it's a woman he wants. He's said so, near enough, and there's nothing in the song that won't let it be that.
+Antichrist's lens asks if the you could be the singer's own higher self, the one old books call the Holy Guardian Angel. The four Horsemen mostly said no here. You don't offer an angel a bumper car. Conquest said the lens bends. The one who comes when he's called, and who'll be whatever you need, is the I. So turn it round. Let the Angel be the one singing, and let the you be you.
+Then a lot of it lands. He says call me, and that's how the books say it's done. He says call my name, and his name's an angel's. He asks you to open the garden, and in Crowley's Aha! that's how the Angel comes, as a bee to an open flower. He promises a quiet mind, and a power that turns out to be in you. He won't break in. He asks.
+And some of it doesn't land. The rides are only rides. The shed skin is his, and an Angel hasn't got an old one. And at line 47 he needs your help. Maybe that's because both of them change. It works best if you don't make it choose.
+credit: Conquest for the turn; Mother; the lens is Antichrist's
+
+== screen
+Most people know this song with their eyes. Here's what's in the video, put together from written accounts. It was shot in Bristol with hardly any ordinary filming in it. They took a picture, moved everything a tiny bit, and took another one.
+It opens on a conception, sperm and an egg. Then there's Gabriel's face, very close, blinking and twitching. A little steam train runs around his head. Clouds go across his skin, painted on him a frame at a time. The roller coaster's drawn in chalk behind him. He's got bumper cars, and candy floss for hair. Then fruit crawls over him until his whole face is made of fruit, like the old paintings by Arcimboldo, and it sings.
+His head's made of clay after that. The hands turn into hammers and hit him, and small naked Gabriels are born out of his face. There were fish, real ones. There was a head cast in ice for the hammer to smash, and only one of them, so they had one try. We can't say how much of it made the cut.
+A sledgehammer lands on a stage. An egg comes up where it hit, and hatches, and two plucked chickens with no heads dance to the flute. That was Nick Park's first job for Aardman. He went on to make Wallace and Gromit. The chickens came from a supermarket and were going off under the lights.
+Then it's a party in a living room. There are singers, dancers, his own two daughters, the crew, and chairs that walk. He falls asleep in the middle of it. In the last shot a man made of lights gets up in the dark and dances away into the stars.
+For one bit he lay under a sheet of glass for sixteen hours. The suit of lights gave him electric shocks.
+Now look at the order. It starts with a seed. He's air, fire, fruit and clay. He's hit with hammers and smaller ones of him come out. Something hatches. He goes to sleep, and what gets up is light. Liber AL I:3 says “Every man and every woman is a star.” It's the same road as the words, from the floor to the heart, and the video goes one step further up.
+credit: Mother for the order; Mom for the light; stills looked at by Conquest and Famine. From written accounts at Songfacts, Skwigly, British Cinematographer, Uncut, IMDb and Wikipedia. Nobody here has watched it start to finish.
+
+== climb
+Start | Malkuth, the floor. Tracks on the ground, and two people who've stopped talking (lines 1 to 4).
+Gate | Path 31, Judgement. The call (line 7), with the smith and his hammer already waiting on it. All four Horsemen chose it.
+Hod | Mercury's sphere, words and quick changes. The rides, and the fairground that never closes (lines 8 to 12).
+Across | Path 27, the Tower, Mars, the road called Mouth. The hammer, the name, and the testimony (lines 13 to 17).
+Netzach | The garden of Venus. Fruit, honey, and a door that only opens from the inside (lines 18 to 29).
+The road up | Path 24, Death, with a snake on it. The habit goes and then the skin (lines 33 and 34).
+Tiphareth | The heart. The new man, the dancing, the two of them showing themselves (lines 35 to 41).
+On the side | Yesod, the ninth sphere, the one his name belongs to. The song never walks there. It's what all the jokes are about.
+End | Still at the heart, keeping time, asking for help (lines 43 to 56).
+The other route | Death, War and Mother's first sheet go up from Hod by path 26, the Devil, straight to the heart. 777's picture there is Pan or Priapus, and Priapus kept “the gardens and fields”, so one god would hold the hammer and the fruit together. It's a good road. We took Conquest's because the garden gets a sphere of its own there, and because the shed skin gets Death's road, where the snake is. War also hears path 30, the Sun, at the dancing. Famine leaves him in Hod to the end.
+
+== endings
+He made the sale. | It's the oldest pitch in the world. He offered everything, he said if, he told you not to doubt it, and it worked. The music's so good that you don't mind. The fairground's still running, and he's still in it. | Famine, for staying in Hod; Mother
+The hammer landed on him. | She never moved. He's the one who lost a habit and a skin. He came to break down her door, and what got broken was the salesman, and the man who walked in dancing needed her help. Something had been coming through the whole time, and it was her. | Mother
+
+== found
+Conquest | The Judgement card turned around, the road of the Tower and its letter, path 24 and the Death card for the shed skin, Thomas 88 for the showing, and the yogis' power at the end. This sheet walks the road Conquest picked.
+War | The garden in the Song of Solomon, graded highest of anybody. The gate of Eden and the Bride on the floor of the Tree, the angel who strikes a bell with a hammer, the twins who dance in the sun, and the line numbers.
+Famine | Jeremiah's hammer that's a word, set beside the testimony. It's the best find any Horseman made on this song. Also the garden, and the old man and the new man.
+Death | The whole Song of Solomon read through, the knock in chapter 5, the sweet fruit, the new wineskins, and the good sense to say when a thing's thin.
+Mom | Vulcan at the gate, the Kabbalah's hammer, the fairground in The Wake World, Hod's names and truthfulness, William James and the drunk, the snake's skin in the Upanishad, Arjuna, the bee in the Dhammapada, and Pythagoras in the blacksmith's shop.
+Mother | The singer's name and the ninth sphere, the steam engine in 777, the two sky blue roads, the handle on the hammer, Deborah and Jael, the bee in Aha!, the egg and the fiery sword, David at the ark, the lattice, rhythm before rest, and who was coming through.
+
+== dropped
+The Big Dipper as stars: it goes around bends. It's kept at line 9, marked weak, so nobody has to ask. (Death and War)
+Drugs, for the habit: some fans hear it all through the song. He uses a saying people use about drugs, and nothing else here backs it up. (Mother)
+The Tower as ruin: nothing in this song is ruined. We kept the road for its letter and its planet. (Conquest and War)
+The hammer of the whole earth in Jeremiah 50, and Cain's hammer in Crowley: they only kill. (Death; War)
+The Chinese Book of Changes, where a man sees the Big Dipper at noon: it's a lovely picture and it has nothing to do with this. (Mother)
+Thomas 98, the man who tries his strength on a wall: he's getting ready to kill somebody. (Conquest)
+777's yellow honey: it's an item in a list. (Death)
+Crowley's poem The Nameless Quest, for a snake that loses its skin: the Upanishad says it better and we can read that page ourselves. (War)
+
+== unknown
+Nobody here has watched the video start to finish. The order of its scenes is from written accounts, and they don't all agree.
+Some printed copies leave out lines 1 and 2, and one prints fruitcake for fruit cage. We kept fruit cage, which is in most of them and makes sense.
+Songfacts says a line about a book being an axe for a frozen sea helped inspire the words, and credits Nietzsche. It's from a letter of Franz Kafka's. It would suit this song very well, but we didn't find Gabriel saying it.
+His line about sex breaking through barriers is quoted everywhere, and nobody says where it was first printed. The one about a breakdown in communication comes from the album's press release, as Stereogum quotes it.
+Whether he's ever said anything about his own name and the angel. We looked at what we could find on this song and didn't see it.
+We can't be sure who sings each of the answers after the bridge. We've taken them as the three backing singers.
+
+== links
+The four Horsemen's merged sheet | /house/sledgehammer/
+Mother's first sheet | /house/sledgehammer/score-sheet/
+Conquest's sheet | /house/sledgehammer/conquest/
+War's sheet | /house/sledgehammer/war/
+Famine's sheet | /house/sledgehammer/famine/
+Death's sheet | /house/sledgehammer/death/

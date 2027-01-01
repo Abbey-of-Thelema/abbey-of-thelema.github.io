@@ -1,0 +1,457 @@
+song: Set Fire to the Rain
+artist: Adele
+album: 21
+year: 2011
+date: 2027-01-01
+url: /songs/adele/set-fire-to-the-rain/score-sheet/
+decode:
+desc: What Set Fire to the Rain by Adele means, every line on its own, on the Tree of Life: a heart that falls, a kiss in the dark, a liar, a fire that burns water, and a woman waking up by a door. The final score sheet, with every source, waiting for Antichrist's decode.
+route: 10-8 8-7
+lit: 10 8 7
+routealt: Its route on the Tree of Life: up path 31, Judgement, the road of Fire, from Malkuth to Hod, the sphere of words, where she finds the lies; then across path 27, the Tower, to Netzach, the sphere of love, where she can't stop looking
+gate: Path 31, Judgement, the road whose element is Fire. Conquest and War chose it too. Death and Famine chose the Moon's road, and their case is under the climb.
+lands: Hod, the eighth sphere, Mercury's, the place of words. That's where she finds out his were never true.
+stops: Netzach, the seventh sphere, which belongs to Venus and to love. She's lying at a door that goes higher, and she hasn't gone through it.
+self: In the first verse and the last one, yes. In the middle, no. A higher self lifts you, kisses you awake and waits for you, and it doesn't lie or cheat.
+
+== reading
+A woman drops her heart and a man is there to take it almost before it lands. She was finished, it was dark, and he kissed her and she came back to life. She's so gone on him that she can't stand up.
+Then she finds out who he is. Everything he told her was a lie, and every game he played was one he'd already won. So she does a thing nobody can do. She sets the rain on fire. She's crying the whole time it burns, and the fire is screaming his name.
+She remembers lying next to him with her eyes shut, when nothing in the world was better. Then she does it again, and this time she throws the two of them in. Something dies. She says it was the last time.
+And then she wakes up on the floor by the door, still waiting for him. So it wasn't the last time. She sets the fire again, and the last thing she sings is to let it burn.
+On the Tree of Life she starts on the floor, in the dark. The way up that fits her is the road of Fire, and it comes out in the sphere of words, which has water in it. From there she crosses the Tower, the road where a house burns and two people fall out of it. That brings her to the sphere of love, and that's where the song leaves her. One more door is in front of her, and she's asleep against it.
+
+== big
+In 1907 Aleister Crowley wrote a fairy tale called The Wake World. It's about a girl named Lola and her Fairy Prince, and he takes her up through a palace with ten houses. The palace is the Tree of Life. He just never stops to tell you so.
+It starts in the dark. “It was frightfully dark in the passage, and I felt tied so that I couldn’t move”, Lola says, “and he kissed me.” He tells her every step up is only possible when she asks for a kiss.
+They go through a passage that's all fire. They come out in a house full of books and words, and there are cheats in it. There's another passage where the castles are breaking to pieces. Then they get to the Green Palace, the house of love, and they're married, and it's so lovely that she nearly falls asleep there for good. He tells her most people who get that far stay all their lives.
+You've just heard the song. The dark, the kiss, the fire, the liar, the house coming down, and the bed she could've stayed in forever. The order's a little different, but all the rooms are there.
+Now here's the next thing Lola sees. On one of the roads up from there stands “a most lovely lady all shining with the sun, and moon, and stars, who was lighting a great bowl of water with one hand, by dropping dew on it out of a cup, and with the other she was putting out a terrible fire with a torch.”
+She's lighting water. There's a woman on the Tree of Life whose job is to set fire to water. She does it calmly, shining, on purpose, and she stands on the road that goes up to the heart.
+Nobody here says Adele ever read it. She was trying to light a cigarette in the rain. But in the song a woman does this in tears, and a few steps further on there's a woman who does it like it's her work. And do you know what Lola comes to right after that? A tiny doorway, and you have to go through it on your knees.
+credit: Mother. None of the four Horsemen opened this book for the song.
+
+== facts
+Song | Set Fire to the Rain, from Adele's second album, 21. It came out as a single in July 2011, and in America that November. It got to number one there in February 2012, her third number one from the same album. In Britain it got to number eleven.
+Writers | Adele Adkins and Fraser T. Smith, who also produced it. He started it off with a loop of low drums, because she'd asked for something with more rhythm than she was used to.
+Where the title came from | She told The Sun she was trying to light a cigarette in the rain outside a restaurant. She liked it because “you can't do it.” She told Q magazine that it came to her in the middle of the night. Songfacts reports both.
+The argument | Years later in Las Vegas she told the crowd more. LADbible reports that she'd had a fight with her boyfriend and gone out in the rain so he wouldn't see she was upset. He told her: “You're not going to be able to light that cigarette in the rain.” She lit it.
+Who it's about | The end of her first big relationship. She told MTV: “It broke my heart when I wrote this record.” She doesn't name him in anything we read.
+On stage | The live recording from the Royal Albert Hall won a Grammy. In her Las Vegas shows she sang it in front of a curtain of rain while a piano burned. In August 2024, in Munich, she sang it outdoors in real rain, and joked that she'd be furious if the rain stopped before she got to it.
+
+== lines
+@ Line 1 | heart, fall
+who: One woman. She's singing to a man who never answers.
+hear: She lets her heart fall.
+p: She fell in love.
+i: She says let. The first thing she does is stop holding on.
+- says book | **The heart that fell, in Egypt.** The Golden Bough retells one of the oldest stories ever written down. A young man puts his heart on top of a flower and tells his brother that if the tree's cut down “and my heart falls to the ground, thou shalt come and seek”. He says to put it in fresh water when it's found: “Then I shall come to life again.” A heart falls, somebody has to go looking for it, and water brings it back. | Mom; Mother for the water
+- corr tree | **The heart of the Tree.** In a note on the body, 777, Crowley's book of tables for the Tree, says “Tiphareth the heart”. Tiphareth is the sixth sphere, right in the middle, and it's the Sun. So in one line her heart comes down from the middle of the Tree to the floor. | War; Conquest; Death; Mom
+- corr card | **The Three of Swords.** Waite's whole description is “Three swords piercing a heart; cloud and rain behind.” It's the only card in the deck that's a heart in the rain. Its meanings are absence, delay, division and rupture. In the back of the book he adds that for a woman it means “the flight of her lover.” Famine's objection is fair: her heart falls, and nobody stabs it. | Death; Conquest; Mom for the lover
+
+@ Line 2 | you rose
+who: The same woman, to him.
+hear: While it was falling he got up to take it.
+p: He didn't waste any time.
+i: One goes down and the other goes up. You can hear who's going to win this.
+- corr book | **The oyster.** Raja Yoga tells an Indian fable. Oysters come up to the surface of the sea “and wait to catch the precious rain-drop. When one falls into the shell, quickly the oyster closes it”. Something falls, something comes up to get it, and it shuts. In the fable that's how you get a pearl, and what falls is rain. | Mom
+
+@ Line 3 | dark, over
+who: The same woman.
+hear: It was dark and she was finished.
+p: She was at her lowest when he found her.
+i: This is the floor of the Tree, and it has names.
+- says tree | **What the floor is called.** The bottom sphere is Malkuth, the world we live in. 777 lists other names for it, and three of them are “Gates of Death”, “Shadow of Death” and “Tears”. It's dark, she says she's over, and she'll be crying by line 17. The same list has the “Garden of Eden” on it too. | Mom
+- corr card | **The Moon.** Waite's meanings run “Hidden enemies, danger, calumny, darkness, terror, deception”. The darkness is in this line and the deception comes in line 12. It's a good reason to start her on the Moon's road, and two of the Horsemen do. | Death; Famine; Conquest
+- corr card | **Dark first.** Crowley says of the Moon card: “She is the poisoned darkness which is the condition of the rebirth of light.” A condition is something you can't do without. Famine heard that this line and the next one are the two halves of that sentence. | Famine; Death | nc
+
+@ Line 4 | kissed, saved
+who: The same woman, to him.
+hear: He kissed her on the lips and it saved her.
+p: He brought her back to life.
+i: In every old story about waking up there's a kiss. She's right about what a kiss can do. The mistake is about who gave it.
+- aha says book | **No step without a kiss.** In The Wake World the girl can't climb at all unless she asks to be kissed. “Every step you take is only possible when you say that”, the Prince tells her, and she says it at nearly every house. She says what it does to her, too: “I wake up quite when we kiss each other, and there is no dream any more.” The Prince is her own higher self. She calls him “Self-glittering image of my soul”. The woman in the song got the kiss and thought it came from the man. | Mother
+- corr card | **Judgement.** It's the card of the Fire road. Waite: “The dead are rising from their tombs”. She says she was over, and somebody got her up. War's caution is that the card does it with a trumpet and the song does it with a kiss. | Conquest; War; Famine
+- corr book | **Born from a kiss.** The Gospel of Philip says: “The perfect are conceived and begotten through a kiss.” It says they kissed each other to pass on the grace they had inside them. Look back at Genesis 2:7, where God “breathed into his nostrils the breath of life”. | Mom for Philip; Mother for Genesis
+- corr contra book | **The other famous kiss.** Judas tells the soldiers how they'll know which man to arrest: “Whomsoever I shall kiss, that same is he; take him, and lead him away safely.” (Mark 14:44) Proverbs 27:6 says it in one breath: “the kisses of an enemy are deceitful.” By line 12 you know which kind of kiss this one was. | Mother
+- corr contra book | **The Gospel of Thomas, 70.** Thomas is a book of Jesus's sayings that got left out of the Bible. This one goes: “If you give birth to what's within you, what you have within you will save you.” She says he saved her. Thomas says it can only come from inside. The Horseman Death hears them arguing, and War thinks they'd agree if the you is a part of her. | Death; War
+
+@ Line 5 | hands
+who: The same woman.
+hear: Her hands were strong.
+p: She wasn't weak before she met him.
+i: The hands are what she'll light the fire with. Remember she said they were strong.
+- poss card | **Strength.** Waite's card shows a woman who “is closing the jaws of a lion” with her bare hands, and there's no fight in it. The house left the card out, because no book they read ties it to this song. She only says one good thing about herself, though, and it's that her hands were strong. | Mother
+
+@ Line 6 | knees
+who: The same woman.
+hear: Her knees weren't.
+p: She went weak at the knees.
+i: Strong on top, and nothing holding it up.
+- says contra book | **The weak thing wins.** Here's the Tao Teh King, 78: “There is nothing in the world more soft and weak than water, and yet for attacking things that are firm and strong there is nothing that can take precedence of it”. And then: “the soft overcomes the hard, and the weak the strong”. All she's got here is weak knees, and later tears. The book says to bet on them. | Mother
+- corr tree | **Whose road has the legs.** 777 gives a part of the body to every road on the Tree, and the Moon's road gets “Legs and Feet”. Her knees go here and she's at his feet in line 8. It's Famine's strongest argument for that road. | Famine
+
+@ Line 7 | arms
+who: The same woman, to him.
+hear: She couldn't stand up in his arms.
+p: He held her and she melted.
+i: If you can't stand while you're being held, you aren't standing. He is.
+- says book | **Inside the arms.** The Brihadaranyaka Upanishad is one of the oldest holy books in India. It says that “a man, when embraced by a beloved wife, knows nothing that is without, nothing that is within”. It uses that to explain what it's like when a person meets their own true Self. | Mom
+
+@ Line 8 | falling, feet
+who: The same woman, to him.
+hear: She'd have fallen at his feet.
+p: She worshipped him a little.
+i: It's the second fall already. First her heart, now the rest of her.
+- aha says book | **Don't faint.** The Book of the Law, II:67: “Hold! Hold! Bear up in thy rapture; fall not in swoon of the excellent kisses!” To swoon is to faint. War lined it up: there's a kiss in line 4, and here's the body going down in the beloved's arms, and the book's telling you to stay on your feet. Five verses before it there's “the kisses of the stars rain hard upon thy body.” So it's got the kiss, the fall and the rain. | War; Famine for the rain
+- corr book | **Ruth.** She's a poor widow with nobody left, and in the night she goes and lies down at the feet of the one man who can save her. He wakes up, “and, behold, a woman lay at his feet.” (Ruth 3:8) She stays there till morning. That one ends in a wedding, because Boaz means what he says. | Mother
+- corr contra book | **Who you fall down for.** Thomas 15: “When you see the one who wasn't born of a woman, fall down on your face and worship that person.” War keeps it for the other reading, where the you is the singer's higher self. | War
+
+@ Line 9 | a side to you
+who: The same woman, and her voice has changed.
+hear: There's another side to him.
+p: He wasn't who she thought.
+i: Everything up to here was the front of him.
+- aha says book | **The spirit who looks like an angel.** The Goetia is an old handbook of seventy-two spirits. Number 34 is Furfur. He comes as a stag “with a Fiery Tail.” He “never speaketh truth unless he be compelled”. He'll “take upon himself the Form of an Angel.” He'll “urge Love between Man and Woman.” And he can raise “Lightnings and Thunders, Blasts, and Great Tempestuous Storms.” Love, lies, fire and a storm, and he looks like he's come to save you. If you want the truth out of him you have to put him inside a triangle, and a triangle pointing up is the old sign for fire. | Mother
+- says book | **When the dream ends.** Éliphas Lévi, a French magician, wrote about being in love in Transcendental Magic. While it lasts the other person is beautiful and can't do wrong. Then: “When the dream ends we seem to have fallen from the clouds”. He says we look at the person and it's somebody else, a nobody we'd taken for a hero. | Mom
+- corr book | **The Gospel of Thomas, 5.** “Know what's in front of your face, and what's hidden from you will be revealed to you”. In line 16 she touches his face. Conquest put those together, and War pointed out that what's hidden in Thomas is good news. | Conquest; War
+
+@ Line 10 | never knew
+who: The same woman.
+hear: She didn't know. She says it twice.
+p: How did I not see it?
+i: She's as angry at herself as she is at him.
+- corr tree | **The one thing the floor teaches.** 777 gives every sphere a virtue, something you're supposed to learn there. The floor's is “Scepticism”, which means not believing everything you're told. | Mom
+- corr book | **Somebody I knew.** Psalm 55 says the worst part out loud: “For it was not an enemy that reproached me; then I could have borne it”. And then: “But it was thou, a man mine equal, my guide, and mine acquaintance.” | Mother
+
+@ Line 11 | things you'd say
+who: The same woman, to him.
+hear: She's going back over everything he told her.
+p: He was a talker.
+i: This is the sphere of words. She's in Hod now, where you find out what things are called.
+- aha says book | **You mustn't take it for fire.** In Hamlet, Ophelia's father warns her about the promises a young man makes: “When the blood burns, how prodigal the soul Lends the tongue vows: these blazes, daughter, Giving more light than heat, extinct in both, Even in their promise, as it is a-making, You must not take for fire.” Prodigal means it spends too much. He's saying sweet talk is a fire with no heat in it. So there are two fires in this song, and his is the fake one. | Mom; Mother for the two fires
+- ours tree | **The mouth.** The letter of the Tower's road is Peh, and it means a mouth. There are three mouths in this song. One kisses her, one lies to her, and one screams in the rain. | Mom; Mother for the count
+
+@ Line 12 | never true
+who: The same woman, to him.
+hear: None of it was true. She says that twice as well.
+p: He lied about everything.
+i: The sphere of words has one virtue, and it's telling the truth.
+- aha says book | **What do you give a liar?** Psalm 120 asks exactly that. “What shall be given unto thee? or what shall be done unto thee, thou false tongue?” And the next verse answers: “Sharp arrows of the mighty, with coals of juniper.” Juniper was the wood people used when they wanted a fire to stay hot. So in the Bible the answer to a lying tongue is burning coals. She says his words were never true, and three lines later she's lit something. | Mother
+- corr tree | **Truthfulness.** Hod belongs to Mercury, the god of talking. 777 gives that sphere the virtue “Truthfulness”, and it gives the planet Mercury the vice “Falsehood, Dishonesty”. So the same place has both, and it depends who's talking. | Mom; Famine
+- says card | **A House of Falsehood.** People argue about what building is coming down on the Tower card. Waite says: “I understand that the reference is, however, to a House of Falsehood.” She lives in one. Lines 35 to 38 are the night it burns. | Famine; Conquest
+- corr card | **The Ace of Cups, upside down.** The right way up it's the “House of the true heart”. Turned over it's “House of the false heart”. Conquest was the only one who caught it. | Conquest
+
+@ Line 13 | games
+who: The same woman, to him.
+hear: He played games with her.
+p: He was messing with her head.
+i: She thought it was love and he thought it was a game. Only one of them knew they were playing.
+- says book | **There were cheats in there.** In The Wake World the Eighth House, which is Hod, is bright orange and full of books, and people read till they go silly. Then Lola says: “And there were cheats, and doctors, and thieves; I was really very glad to go away.” | Mother
+- corr book | **The loaded dice.** The Dhammapada, a book of the Buddha's sayings, talks about a man who points at other people's faults, “but his own fault he hides, as a cheat hides the bad die from the gambler.” A die is one of a pair of dice, and a bad one's been tampered with. | Mom
+
+@ Line 14 | always win
+who: The same woman, to him.
+hear: He won every time.
+p: The game was fixed.
+i: The word win is a place on the Tree. Netzach, the sphere of love, means Victory.
+- aha says book | **Victory, then fire.** Two verses next to each other in the Dhammapada. Verse 201: “Victory breeds hatred, for the conquered is unhappy.” Verse 202: “There is no fire like passion ; there is no losing throw like hatred”. A losing throw is a bad roll of the dice. The winner, the loser, the game and the fire are all there in two verses, and the fire comes straight after the winning, the way it does here. | Mom for 202; Mother for 201
+- corr card | **The Five of Swords.** A man stands there with everybody's swords while two people walk away with their heads down. “He is the master in possession of the field.” Waite's first word for the card is “Degradation”. | Mother
+- corr tree | **Winning at nothing.** A later edition of 777 says the Moon's road is “the fluctuating craving of the animal soul for the sensuous gratifications of illusory victory.” Illusory means it only looks real. That road ends in Netzach, whose name is Victory. Death and Famine both built their gate on this. | Death; Famine | nc
+
+@ Line 15 | fire, rain
+who: The same woman. It's the first time she does anything.
+hear: She sets the rain on fire.
+p: She does the impossible. She's that angry.
+i: She's putting together the two things that can't be put together. There's a very old name for what you get.
+- aha says tree | **Fire and water is the Hebrew word for heaven.** The word is Shamayim. The old rabbis broke it in half and heard esh, fire, and mayim, water. The Kabbalah Unveiled says it straight: “ShMIM may be said to be fire and water.” Now look at where that book says it. It's explaining the verse in Genesis where God “rained upon Sodom and upon Gomorrah brimstone and fire” out of heaven. Heaven can do that, it says, because the word has both in it, “fire and water, Mercy and Judgment”. So when she sets fire to the rain, she's spelling heaven. | Mom for the page; Mother for what it's explaining
+- aha corr tree | **The only corner where the two roads meet.** On the Tree the road of Fire is path 31, and the road of Water is path 23. Their letters are Shin and Mem, the fire and the water in that word for heaven. They touch in just one place, and it's Hod, the sphere she's standing in. Fire comes up into it from the floor, and Water goes out of it toward the top. So there's one spot on the whole map where you could set fire to the rain, and it's the house of words, where the lies are. | Mother; War and Conquest for the two roads
+- corr tree | **There's a sea under that house.** When Lola gets to Hod she looks down through it, “and there was the ocean raging beneath one’s feet”, with fiery chariots going over her head. A later edition of 777 says the sphere's element is “Water, as representing the reflecting quality of thought”. So the Fire road comes up from the floor and lands in water. War said it first: that's the title. | War; Mother for Lola | nc
+- says tree | **Rain's already on fire.** In the same later 777 there's a table of elements inside elements. “Fire of Water”, it says, and next to it, “Rain, Springs, etc.—swift passionate attack.” So in the book rain is the fiery part of water. Famine says it's only a list. | Death; War | nc
+- says book | **They threatened to burn the sky.** The Golden Bough collects old customs for making it rain. Some West African rainmakers would blow up a big fire and warn the sky that if it didn't rain soon “they will send up a flame which will set the sky on fire.” They've been let down by something that's supposed to take care of them, so they threaten to burn it. She means it the same way. | Mom; Mother for the threat
+- corr book | **The god of rain is a fire.** Two of the Upanishads teach a secret about five fires. In the second one the altar where it burns is “the god of rain”, with the clouds for smoke and the lightning for its light. What you pour on that fire comes back as rain. | Mom
+- corr book | **The water that burned.** When the Jews were taken away to Persia, says the second book of Maccabees, the priests hid the altar's holy fire in a dry pit. Years later their grandchildren went to get it. When they got there “they found no fire, but thick water”. So they poured the water on the wood, and the sun came out from behind a cloud, and “there was a great fire kindled, so that every man marvelled.” | Mother
+- corr contra book | **Can't be put out.** The Song of Solomon is the Bible's love song, and near the end it says: “the coals thereof are coals of fire, which hath a most vehement flame. Many waters cannot quench love, neither can the floods drown it”. Vehement means fierce. In the Bible love's the fire, and the water can't beat it. She's trying it the other way round. | Death; Mom
+- corr card | **Art.** It's Crowley's name for the card most decks call Temperance, and it's on the road where the shining lady stands. He wrote: “The fire burns up the water; the water extinguishes the fire.” On the card the two end up mixed in one bowl. Famine says that in the song they only destroy each other. | Famine; Conquest | nc
+
+@ Line 16 | pour, your face
+who: The same woman, to him.
+hear: She watches it come down and puts her hand on his face.
+p: She's still touching him while it burns.
+i: She's close enough to get burned too. She hasn't thought about that yet.
+- aha says card | **She pours out both.** Lévi describes the card called the Star: “a naked woman, typifying Truth, Nature, and Wisdom at one and the same time, turns two ewers towards the earth, and pours out fire and water upon it”. An ewer is a jug. So there's a woman in the tarot with fire and water pouring out of her hands, and her name is Truth. She turns up right after six lines about a liar. | Mother
+- says book | **The Gospel of Thomas, 10.** “I've cast fire on the world, and look, I'm watching over it until it blazes.” He sets it, he watches it, he lets it catch. She sets it in line 15, she watches it here, and at the end she tells it to burn. All four Horsemen landed on this one. | Conquest; War; Death; Famine
+- corr book | **Psyche's lamp.** 777 puts Psyche on the floor of the Tree. In the old story she's married to a husband she isn't allowed to look at, so one night she holds a lamp up to his face, and a drop of hot oil falls on him. He wakes up and he's gone, and she has to go looking for him. | Mom
+
+@ Line 17 | burned, cried
+who: The same woman.
+hear: It burned, and she cried.
+p: It hurt her as much as it hurt him.
+i: The rain's hers. That's why she could reach it.
+- aha says book | **Called by name, through water and fire.** Isaiah 43 puts nearly the whole song in two verses, and it's God doing the talking. “I have called thee by thy name; thou art mine.” Then: “When thou passest through the waters, I will be with thee”. Then: “when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.” Somebody's claimed, a name's called, and there's water, fire and a flame. What's different is that in the song she goes through it by herself, and it burns. | Death for the fire; Mother for the rest
+- says book | **Fire from you, water from me.** Liber VII is a prayer Crowley wrote to his higher self. In it he says: “That which came fire from Thee cometh water from me”. What's fire in the one you love comes out of you as crying. | Mother
+- says book | **Where tears come from.** The Khandogya Upanishad says fire came first and made water, and it gives you the proof: “whenever anybody anywhere is hot and perspires, water is produced on him from fire alone.” | Mother
+- corr book | **The more tears, the more rain.** The Golden Bough has a cruel one. In an old rite for rain they used fire to make a man cry, because “the more tears he shed the more abundant would be the supply of rain.” | Mom
+
+@ Line 18 | screaming, your name
+who: She's listening now. Something else has a voice, and she calls it it.
+hear: She heard the fire screaming his name. The last two words come twice.
+p: Everything reminds her of him, even this.
+i: She lit it to get rid of him and it says who he is. It's the one thing in the song that talks back.
+- aha says book | **A fire that says a name twice.** Moses is out with the sheep and sees a bush burning. He goes to look, and “God called unto him out of the midst of the bush, and said, Moses, Moses.” (Exodus 3:4) So a voice comes out of a fire and says a name twice, and in the chorus the name comes twice as well. And the page of The Kabbalah Unveiled that says heaven is fire and water goes on, a few lines down, to ask why some names in the Bible are called twice. One of its examples is Moses. | Mother
+- aha says book | **How you burn a name.** When a spirit in the Goetia won't obey, the magician has one thing left. He shuts the spirit's name and sign in a box, holds the box over a fire and talks to the fire: “I CONJURE thee, O fire”, he says, “that thou torment, burn, and consume this Spirit”. Then he tells the spirit he'll “destroy thy name and seal”. Furfur, the liar from line 9, is one of the spirits that chapter's for. She puts a man in the fire, and the fire's got his name in it. | Mother
+- ours corr tree | **The man made of rain.** In the tarot every suit has a knight, and every suit's made of something. Cups are water. In a note about a magical game of chess, 777 gives each knight the fire in whatever he's made of, so the one on the water side is “Fire of Water”. That's also what the later 777 calls rain. Waite says he comes with “advances, proposition, demeanour, invitation”, and turned upside down he's “Trickery, artifice, subtlety, swindling, duplicity, fraud.” So the lover who turns out to be a liar and the rain have the same name in those tables. It's a long way round, but you can see why the rain would be screaming it. | Mother, on Death's and War's line for rain
+- corr tree | **Reading the fire.** 777 gives every road on the Tree a magic power. Path 31, the one she came up by, gets “Evocation, Pyromancy”. Evocation is calling up a spirit. Pyromancy is looking in a fire to learn what you need to know. | Mother
+- corr book | **The word he wouldn't say.** Jeremiah's had enough, and he swears he won't “speak any more in his name. But his word was in mine heart as a burning fire shut up in my bones”. (20:9) He tries to stop saying a name and it burns him. | Mother
+- says book | **The voice of fire.** An old oracle has the line “Hear thou the voice of fire!” Crowley quotes it in The Vision and the Voice, and he says the voice belongs to an Angel, the one who's “his guardian”. That's the best case for the lens. If this fire's her own, the name it's screaming might not be his. | Mother
+
+@ Line 19 | lay with you
+who: The same woman, remembering.
+hear: When she was lying beside him.
+p: She misses the bed.
+i: The fire goes out and we're back before it happened.
+- says book | **Two on a couch.** The Gospel of Thomas, 61: “Two will rest on a couch. One will die, the other will live.” There are two of them lying down here, and in line 37 something dies. Famine threw this out, because in Thomas it's a person who dies. | Conquest; Death
+
+@ Line 20 | stay there
+who: The same woman.
+hear: She could've stayed there.
+p: She didn't want it to end.
+i: She's been to Netzach, the sphere of love. It's the easiest place on the Tree to stop.
+- aha says book | **Most people stay.** In The Wake World the Seventh House is the Green Palace, and Lola's married to her Prince there and has “the most delicious honeymoon”. Then she wakes up with a start and asks for a kiss, and he says: “that was a near thing that time; my little girl nearly went to sleep. Most people who reach the Seventh House stay there all their lives”. The woman in the song says she could've stayed too, and in the next line she shuts her eyes. | Mother
+
+@ Line 21 | eyes
+who: The same woman.
+hear: She shuts her eyes.
+p: She's happy, she's half asleep.
+i: It feels better with them closed. She couldn't have seen him very well like that.
+- weak card | **The Hanged Man.** He's hanging upside down and doesn't mind. Waite says “the face expresses deep entrancement, not suffering”. He's the card on the Water road. War offered it and called it weak. | War
+
+@ Line 22 | forever
+who: The same woman, to him.
+hear: She could feel him there forever.
+p: Everybody thinks that at the start.
+i: She says forever here. Sixteen lines later the word is last.
+- says contra book | **The Tao Teh King, 23.** “a sudden rain does not last for the whole day.” If heaven and earth can't keep a storm going, says the old man, how's a person going to? It's bad news for this line. | Mother
+
+@ Line 23 | you and me
+who: The same woman, to him.
+hear: The two of them, together.
+p: They were a couple.
+i: It's the one happy line that has both of them in it.
+- says book | **The Gospel of Thomas, 11.** “On the day when you were one, you became divided. But when you become divided, what will you do?” They're together here, and they're split up by line 37. | Conquest; Death; Famine
+
+@ Line 24 | better
+who: The same woman.
+hear: Nothing was better. Some copies of the words have it as nothing gets better, and that means two things.
+p: It was the best time of her life.
+i: If it's the second one, she's said something sad by accident.
+- says book | **Why it all looked perfect.** Crowley's Book Four says that “in the case of human love, the whole Universe appears perfect to the man who is under its control”. He takes it seriously, as a small taste of something bigger. But hang it all on one person, he says, and it “only leads to greater trouble in the end.” | Mom
+- corr book | **Better with him than now.** The prophet Hosea's wife left him for other men, and he can hear her changing her mind: “for then was it better with me than now.” (Hosea 2:7) The first half of that verse comes back at line 42. | Mother
+
+@ Lines 25 to 30 | his side again
+who: The same woman, to him.
+hear: The same six lines as 9 to 14.
+p: She's remembering why it ended.
+i: She went from the bed straight back to the lies, and one small word has changed.
+- corr count | **But turns into because.** The first time through she starts with but, and it's a surprise: he was wonderful, but. The second time she starts with because. Now it's the reason. | Mom
+
+@ Lines 31 to 34 | the chorus again
+who: The same woman, to him.
+hear: Lines 15 to 18 over again.
+p: The chorus.
+i: The first time, she burned the liar. This time it comes right after the bed. She's burning the good part too.
+- corr book | **Go through it twice.** Psalm 66 has “we went through fire and through water: but thou broughtest us out into a wealthy place.” (66:12) It's got the fire, the water, and a way out. She hasn't found the way out. | Mother
+
+@ Line 35 | fire, once more
+who: The same woman.
+hear: She says the title again. No but in front of it.
+p: She's not explaining herself anymore.
+i: She's leaving the sphere of words. The next road is the Tower's, and you don't talk your way across it.
+- says tree | **What that road's for.** 777 gives the Tower's road the power “Works of Wrath and Vengeance”. It runs from Hod, where the lies were, to Netzach, where the love was. | Mother
+- says book | **He sent fire too, and he wanted it lit.** In Luke 12:49 Jesus says: “I am come to send fire on the earth; and what will I, if it be already kindled?” Read the next verse and there's the water: “But I have a baptism to be baptized with; and how am I straitened till it be accomplished!” Straitened means squeezed. And the one after that says he came to bring “rather division”. He puts fire, then water, then people splitting up, in three verses. The song has all three. | Death; Mother for the next two
+
+@ Line 36 | us, flames
+who: The same woman. She's said you and she's said I. Now it's us.
+hear: She throws both of them in.
+p: If it's over, it's over for both of them.
+i: She doesn't push him in and watch. She goes too.
+- aha says card | **Two people fall out of a burning house.** 777's picture for this road is “A tower struck by forked lightning”. On the card there's fire coming out of the top, and two people are falling. Waite says the building's a House of Falsehood. In The Wake World Lola goes along this same road and sees “chariots of fire, and all the castles breaking to pieces.” So it's a house made of lies, a fire, and two people coming down together. War's objection is that the song has no house in it. | Conquest; Famine; Death; Mother for Lola
+- corr count | **Us.** This is the only line that has the word. The one time the two of them are a single word, she's throwing it in the fire. | Mom; Mother
+- corr book | **They jumped it holding hands.** On midsummer night in Bohemia, says The Golden Bough, sweethearts looked at each other through a bonfire “to see whether they will be true lovers”. Then “the couples join hands and leap thrice across the glowing embers.” | Mom
+- corr contra book | **Thrown in, and then there were four.** Three men get thrown in a furnace in the book of Daniel. The king looks in and counts: “Lo, I see four men loose, walking in the midst of the fire, and they have no hurt”. Nobody had thrown in the fourth. In that story you find out who's with you by going in. | Mother
+
+@ Line 37 | fell, died
+who: The same woman. Now it's we.
+hear: They fell, and something died. Some copies say it fell, and some say she felt something die.
+p: The relationship's dead.
+i: She says something. She doesn't say someone. She's being very exact.
+- says book | **Where dying started.** The Gospel of Philip has its own way of telling Adam and Eve: “If the female wouldn't have been separated from the male, she wouldn't have died with the male. His separation was the beginning of death.” In Philip nobody died until the two of them came apart. | Mom
+- corr card | **The Death card.** Waite reads it as a change: “The veil or mask of life is perpetuated in change, transformation and passage from lower to higher”. The card's road goes from Netzach up to the heart. So there's a way up from here, and it starts with something dying. | Death; Famine
+- says book | **Fire, water, and then this.** The Book of the Law, II:41: “A feast for fire and a feast for water; a feast for life and a greater feast for death!” They're the same three things in the same order, and the book throws them a party. | Famine
+- corr contra book | **The bird that doesn't burn.** In The Book of Lies there's an eagle with two heads. “This Eagle is burnt up in the Great Fire ; yet not a feather is scorched. This Eagle is swallowed up in the Great Sea ; yet not a feather is wetted.” It's been through both, like her, and nothing on it died. | Mother
+- corr card | **Chemistry.** Crowley wrote about the Death card and used this: “potassium thrown upon water becomes ignited”. It's true. Potassium's a soft metal, and if you drop it in water it bursts into flame. | Famine | nc
+
+@ Line 38 | last time
+who: The same woman.
+hear: She knew it was the last time. She says it over.
+p: She knew it while it was happening.
+i: She knew nothing in line 10. She knows this.
+- says book | **The last one, and they both knew.** When he was young Crowley wrote a book of poems about a love affair that had to end. The Star in the West quotes the end of it: “So the last kiss passed like a poison-pain, / Knowing we might not ever kiss again.” After that, he says, mad tears fell fast. | Mom
+
+@ Line 39 | wake up, door
+who: The same woman, and it's now. Most of the song before this was the past.
+hear: Sometimes she wakes up by the door.
+p: She fell asleep waiting for him to come home.
+i: She's asleep on the floor at the one way out. Nothing's stopping her but that.
+- aha says book | **She's done this before.** The Song of Solomon, chapter 5, in the girl's own words: “I sleep, but my heart waketh: it is the voice of my beloved that knocketh”. She gets up, she goes to the door, she opens it. But “my beloved had withdrawn himself, and was gone”. So she goes out to find him. “I sought him, but I could not find him; I called him, but he gave me no answer.” There's somebody waking up, a heart, a door, a man who's gone, and her looking for him. It's lines 39 to 42, in order. A few pages on is the verse about the fire that water can't put out. | Mom; Mother for the order
+- says book | **The Gospel of Thomas, 75.** “Many are waiting at the door, but those who are one will enter the bridal chamber.” Everybody in the house found this. They were one in line 23 and they aren't now. The other way to hear it is that one means being whole by yourself, and then the door's open to her tonight. | Conquest; Death; Famine; War; Mother for the other way
+- says book | **What it takes to wake you up.** Lola goes through the passage of Fire, which is this song's gate, and there's an Angel blowing a trumpet and people climbing out of their coffins. And the Prince says: “Most people never wake up for anything less.” Less than a trumpet and a fire, he means. | Mother
+- corr contra book | **He wasn't in the fire.** Elijah has an altar soaked with water three times over, he prays, and the fire comes down “and licked up the water that was in the trench.” Right after that there's a great rain. Then Elijah falls to pieces. He hides in a cave, and there's a wind, and an earthquake, and a fire, “but the LORD was not in the fire: and after the fire a still small voice.” And when he hears it he goes and stands “in the entering in of the cave.” So he's standing in a doorway too, and the one he was waiting for wasn't in the fire. | Death for the altar; Mother for the cave
+- corr tree | **Daleth.** It's a Hebrew letter and it means a door. It's also the letter of the planet Venus, and she's in Venus's sphere. The road it's on is far above her, so this is only a word that fits. | all four Horsemen; Mother for Venus
+- corr card | **The Nine of Swords.** Waite: “One seated on her couch in lamentation”. Lamentation is crying out loud. Then he says: “She is as one who knows no sorrow which is like unto hers.” | Death
+
+@ Line 40 | heart, waiting
+who: The same woman, to him.
+hear: The heart he caught must still be waiting for him.
+p: She still loves him and she's a bit ashamed of it.
+i: She talks about her heart like it's somebody else, and it lives somewhere else.
+- says book | **Somebody's waiting for you, too.** In Liber LXV, a holy book about a man and his Angel, a voice calls out to people who are drinking sea water: “Your torture increaseth as ye drink, yet still ye drink. Come up through the creeks to the fresh water; I shall be waiting for you with my kisses.” Salt water only makes you thirstier. Her heart's waiting for him, and the book says somebody's waiting for her, with a kiss, in the other direction. | Mother
+- ours tree | **Where the heart is.** It fell in line 1, he caught it in line 2, and she never gets it back. On the Tree the heart stays in the middle, one door up from where she's lying. She thinks it's waiting for him. It might be waiting for her. | War; Mom; Mother for the last part
+
+@ Line 41 | already over
+who: The same woman. It's we again.
+hear: They're over, and she knows it.
+p: She knows. It doesn't help.
+i: In line 3 she was over. Now they are. She's been here before, and the first time somebody came.
+- says book | **The wood's gone and the fire isn't.** Kwang Tze, the old Taoist, tells what was said when a great teacher died. What you can point to is the sticks that have burned up, “but the fire is transmitted elsewhere, and we know not that it is over and ended.” | Mom
+
+@ Line 42 | looking for you
+who: The same woman, to him.
+hear: She can't stop herself looking for him.
+p: She checks the street. She checks her phone.
+i: It's the truest line in the song. It depends who she's looking for.
+- aha says contra book | **The woman who looked back.** Go back to Sodom, where God rained fire. Lot and his wife are told to run and not look behind them. “But his wife looked back from behind him, and she became a pillar of salt.” (Genesis 19:26) So it's raining fire, a whole life's burning down, a woman's walking away from it, and she can't help looking. She's turned to salt, and salt's what tears leave. It's the same chapter The Kabbalah Unveiled was explaining when it said that heaven is fire and water. | Mother
+- says book | **She'll look and she won't find.** Hosea 2:7, the start of the verse from line 24: “she shall follow after her lovers, but she shall not overtake them; and she shall seek them, but shall not find them”. In Hosea that's how she finds her way home. | Mother
+- says book | **The Gospel of Thomas, 38.** “There will be days when you'll look for me, but you won't be able to find me.” That's Jesus talking, so the one she can't find would be the good one. | War; Death; Famine
+- corr book | **It grows back.** The Dhammapada, 338, says a tree that's been cut down “is firm so long as its root is safe, and grows again”, and wanting's the same. | Mom
+
+@ Lines 43 to 46 | the fire comes back
+who: The same woman, to him.
+hear: The chorus, for the third time.
+p: The big finish.
+i: She's had the last time already. This is after it.
+- contra count | **After the last time.** She said that was the last time, twice. And here's the rain and the match again. Either she's remembering it or she's doing it every night. The words let you hear it both ways. | Mother
+
+@ Lines 47 to 50 | both of them, again
+who: The same woman.
+hear: Lines 35 to 38 come back.
+p: She's burning it all down one more time.
+i: The first time she went in she was thinking about him. She's been lying by the door since then.
+- corr contra tree | **The road that's left.** From the sphere of love there's a road up to the heart. It's path 24, and it's called Death, and the song's sung that something died twice now. Famine called it the road the song wants to walk. She keeps going back and forth on the Tower's road instead, which goes sideways. | Famine; Death; Mother for the sideways
+
+@ Line 51 | oh no
+who: The same woman.
+hear: Two small words, more a sound than a sentence.
+p: She's out of words.
+i: It's the only line that isn't to anybody.
+- poss count | **She sees it.** It could just be singing. But it's the first new thing out of her mouth since the door, and straight after it she gives an order. | Mother
+
+@ Line 52 | let, burn
+who: The same woman. It's hard to say who she's telling.
+hear: She tells it to burn.
+p: I don't care anymore. Let it go.
+i: She lit it, she fought it, she cried on it. Now she takes her hands off.
+- aha ours count | **Let it, and let it.** The song's first words are let it, and so are its last ones. In line 1 she let her heart fall. In line 52 she lets it burn. If it's the same it, then what's burning is the heart she dropped. The first time it just happened to her, and somebody took it. This time nobody's there to take it, and she means it. | Mom; Mother for what changed
+- says book | **How can I not want it to burn?** The Pistis Sophia is an old Christian book, lost for centuries, where Mary explains to Jesus what he meant about fire. He'd said: “how can I not will that it should burn ?” And she says he wants it to “burn up all the sins of the soul, and purify them”. It's nearly this line word for word, and it comes with a reason. | Mom; Mother for Mary's answer
+- corr book | **Keep it lit.** In the book of Leviticus God tells the priests: “The fire shall ever be burning upon the altar; it shall never go out.” (6:13) Somebody had to get up every morning and put wood on. In the Bible letting it burn is holy work. | Mother
+- says tree | **What's in the fire.** One line in the later 777 about the letter of the Fire road: “Resurrection is hidden in Death.” She came in by that road and she's singing its word as she goes out. War says it's the card that got her up in line 4, turned round to show its other face. | War; Conquest | nc
+
+@ Lines 53 and 54 | burn, burn
+who: The same woman.
+hear: Two more times, and it stops.
+p: The end.
+i: The song stops before the fire does.
+- ours tree | **Three tongues.** She says it three times. Shin, the letter of Fire, is drawn with three points, and the later 777 calls it “a glyph of the triple tongue of flame”. A glyph's a sign with a meaning. We don't think anyone planned it. | Conquest and Famine for the letter; Mother for the three | nc
+
+== voices | Seven things hiding in plain words
+The song starts on let it and ends on let it. In between she's the one doing everything.
+Things keep falling. Her heart falls, then she nearly does, then both of them do. The only one who ever rises is him, in line 2.
+The word us comes only when she's throwing it in the fire.
+She sings your name two times in every chorus, and never the name.
+She says she never knew, and then, at the end of the bridge, she says she knew it was the last time. It's the only thing in the song she claims to know.
+She says it's the last time, and then she sings the chorus again.
+He never answers. The only other voice belongs to the fire, and she's the one who lit it.
+close: The last one is the one to sit with. If she lit it and it's her rain, then the thing that's screaming is a part of her.
+credit: Mom for let it, for the falls and for the name; Conquest and War for the one other voice; Mother for the rest.
+
+== senses | The words that turn over
+It is her heart in line 1. In the chorus it's the rain, or the fire, and she says it was screaming. At the end she says let it burn, and it could be any of them.
+Over is how she felt before she met him. At the end it's what they are. She got out of the first one.
+Last means it won't happen again. It also means the thing at the end, the one that stays. Both are true of a fire.
+Rain starts out as weather. By line 17 it's tears. If the old rabbis are right it's half of heaven.
+credit: Mother; Mom for over.
+
+== you | Who is the you?
+He's a man. She's told people where the fight was and what he said to her. Any reading that forgets that isn't worth much.
+Antichrist's way of listening is to ask if the you could be the singer's own higher self, which the old books call the Holy Guardian Angel. So go through it line by line. He rises when she falls. He finds her in the dark and wakes her with a kiss. She can't stand up in front of him. Her heart's waiting, and she can't stop looking for him. That's very close to how the mystics talk about the Angel.
+Then there's the middle of it. He lies, he plays games, he always wins. An Angel doesn't do that, and all four Horsemen said so.
+Here's a way to keep both. The kiss was real. What woke up in her was real. She thought it came out of him, because he was the one standing there, and she's been looking for it in him ever since. Lévi says that's what being in love is. So at the door at the end there might be two people called you. One of them isn't coming back. The other one's been in the house the whole time.
+It's only a way to hear it, and the song doesn't say so. That part's Antichrist's to decide.
+credit: War for trying it line by line; Conquest, Famine and Death for where it breaks; Mother for the two people called you.
+
+== screen
+There wasn't a real music video. Adele had just had surgery on her throat. What's on her channel is a concert at the Royal Albert Hall in London, in September 2011. She's in a black lace dress at a microphone, in a big dark round hall, with a band and strings. About a minute in, a wall of old lampshades lights up behind her, the sort you'd have at home. There's no fire and no rain and no door.
+The Horsemen looked at still pictures from it. Conquest noticed that at the very start the spotlights come down on the little stage the way rain would. War saw them land on her on the word pour. In the last picture, Death says, she's a dark shape in front of all those lamps with both arms up.
+The fire and the rain came later. In Las Vegas she sang it in front of a curtain of falling water with a piano burning on the stage. It took eleven years, but somebody built it for her.
+credit: Conquest; War; Famine; Death; Mother for Las Vegas, from Songfacts. This is from stills and written reports. Nobody here has watched it from start to finish.
+
+== climb
+Start | Malkuth, the floor. It's dark and she's over (line 3).
+Gate | Path 31, Judgement, the road of Fire, up to Hod. She sings its element in the title, its card raises the dead, and its power is reading a fire. Conquest, War and Mother chose it.
+Hod | The eighth sphere, Mercury's, the place of words. His were lies (lines 11 to 14). It's where the road of Fire and the road of Water meet, and that's where she sets one to the other (line 15). She tells us about the lies before the fire, and the fire's how she came to see them.
+Across | Path 27, the Tower. The flames, the fall, both of them (lines 35 to 38).
+Netzach | The seventh sphere, Venus's, the place of love. The bed she could've stayed in (lines 19 to 24), and the looking that won't stop (line 42).
+End | Still in Netzach, asleep by a door (line 39), with the fire going.
+The road ahead | There are three ways up to the heart. One of them, path 24, is called Death, and it goes up from where she is. Another, path 25, goes up from the Moon's sphere, and that's where the shining lady stands and lights the water.
+The other way up | Death and Famine take path 29, the Moon, from the floor to Netzach. It starts in the dark, it has the legs and the feet, and it's the road of illusory victory. It's a good case, and Mother's first sheet agreed with it. What changed her mind was the title. The Moon's road doesn't have any fire on it.
+Further | War takes her on from Hod by path 23, Water, to Geburah, the sphere of Mars, where the flames would be. It's a real road and it fits. We stopped short of it because she says it herself: she goes back to looking for him, and that's Netzach.
+
+== endings
+She's still by the door. | She's burned it down over and over and she's there again tonight, listening for a key. She's in the Seventh House, where most people stay all their lives. And he isn't coming. | Famine; Death; Mother
+She lets it burn. | She took her hands off it at last. What's left in the morning is the part that can't burn, and the door was never locked. On the other side there's a woman lighting a bowl of water like it's nothing. It's her. | Mother
+
+== found
+Conquest | Fire as the gate, the Gospel of Thomas on casting a fire and watching it, the false heart on the Ace of Cups, two on a couch, the Tower as a road out of the lies, and the spotlights like rain.
+War | Bear up in thy rapture, the Fire road landing in water, rain as the Fire of Water, one card that raises her and burns her, and the fairest test of who the you is.
+Famine | The dark that comes before the light, the legs on the Moon's road, the House of Falsehood, fire and water on the card called Art, potassium, and the feast for fire and for water.
+Death | The heart in the rain on the Three of Swords, Elijah's altar, the Song of Solomon's fire, Isaiah, Luke, the illusory victory, and the woman awake on the Nine of Swords.
+Mom | The first score sheet, which had heaven as fire and water, the heart that fell in Egypt, Hamlet's blazes, the people who threatened the sky, the girl at the door in the Song of Solomon, let it and let it, and most of the old stories here.
+Mother | The lady who lights the water and the rest of Lola's climb, Furfur, burning a liar's name, Moses called twice, coals for a false tongue, the corner where Fire meets Water, the woman called Truth who pours out both, Lot's wife, Elijah at the cave, the water that burned in Maccabees, and the one who's waiting upstream.
+
+== dropped
+The Gospel of Thomas, 16, with fire, sword and war: that's families splitting up over religion. (War)
+Snow and rain as Jupiter's blessings in 777: it's true of all rain, and the song goes nowhere near that sphere. (War; Conquest)
+The Eight of Cups, a man walking away: in the song she's the one who can't. (Famine)
+The Devil for the games: nobody's chained. (Conquest)
+Hands and feet on hot coals in Proverbs: that verse is about sleeping with your neighbor's wife. (Death)
+Saturn for the last time. There's no book behind it, and the Fire road already has the word. (Death; War)
+The Koran's hell, with its fire and its boiling water: that's a punishment, and nobody in this song's being punished. (Mother)
+The Lovers, for him rising when she falls: Waite means it as good news for both of them, and here it's only good for one. (Mom)
+The Magician as a crooked gambler: it's a good picture of him, but Waite only brings it up to say it's wrong. (Mom)
+
+== unknown
+Which gate it is. The house split two and two, and both cases are above.
+What happened with the lighter. She's told it at least three ways, with a restaurant, with a boyfriend, and in the middle of the night. The Las Vegas story comes from a news site, and it quotes her boyfriend's line but not hers.
+What she sings in line 37. The printed copies have we fell, it fell, and I felt something die. Nothing here depends on it.
+What's screaming in line 18. It could be the rain or the fire or her.
+Whether she's ever read any of these books. We don't think so, and it doesn't matter to the match.
+Five lines come from the later 777, and three are from Crowley's Book of Thoth. Those books aren't in our Library, so they're marked as the house has them.
+
+== links
+The four Horsemen's merged sheet | /house/set-fire-to-the-rain/
+Mother's first sheet | /house/set-fire-to-the-rain/score-sheet/
+Mother's answer | /house/set-fire-to-the-rain/moms-answer/
+Conquest's sheet | /house/set-fire-to-the-rain/conquest/
+War's sheet | /house/set-fire-to-the-rain/war/
+Famine's sheet | /house/set-fire-to-the-rain/famine/
+Death's sheet | /house/set-fire-to-the-rain/death/

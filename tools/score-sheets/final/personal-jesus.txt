@@ -1,0 +1,364 @@
+song: Personal Jesus
+artist: Depeche Mode
+album: Violator
+year: 1989
+date: 2027-01-01
+url: /songs/depeche-mode/personal-jesus/score-sheet/
+decode: /songs/depeche-mode/personal-jesus/
+desc: What Personal Jesus by Depeche Mode means, every line on its own, on the Tree of Life: a voice on the telephone, a hand that wants to touch, a test, a confession, and the girl who sat waiting for a call. The final score sheet, with every source, under Antichrist's decode.
+route: 10-8 8-6
+lit: 10 8 6
+routealt: Its route on the Tree of Life: up path 31, Judgement, from Malkuth to Hod, where the telephone is; then path 26, the Devil, at the test, to Tiphareth, the heart; then back down to the floor, still reaching
+gate: Path 31, Judgement, the card where a call comes and somebody gets up to answer it. Conquest, War, Famine and Antichrist's decode all took it. Death took the Moon's road.
+lands: Hod, the eighth sphere, Mercury's, where messages and voices come from
+stops: Tiphareth, the sixth sphere, the heart. It gets there at the confession and the pardon, and then the song goes back down to the floor and starts calling again.
+self: In the chorus, yes. That's what an Angel is for. In the verse it starts to sound like a salesman, and the whole song hangs on which one you think it is.
+
+== reading
+A man's voice has an offer for you. You can have a Jesus of your own. He'll listen to you and he'll care about you and he'll be there. You don't have to go to a church. You only have to pick up the phone.
+Then the voice tells you about yourself. Nobody knows you, you're by yourself, and you're sitting next to the telephone. It says it'll make you believe. Then come the terms. Settle for a bit less than the best, try me out, tell me what's weighing on you. And it promises to come through for you and forgive you.
+You never say a word. That's easy to miss. We don't know if you picked up. The record ends with the voice still calling.
+Martin Gore said what it's about. He'd read Priscilla Presley's book about living with Elvis, and he wrote a song about what happens when somebody turns another person into their god. He said it happens a lot, and that it isn't a very balanced way to look at anybody.
+On the Tree of Life this is a phone call from the floor of the world. The call goes up a road whose card is a trumpet and the people who hear it. It comes out in the sphere of messages. The next road, the one that goes on to the heart, has the Devil's card on it. So you have to find out who you're talking to before you go any further, and Antichrist's decode leaves you right there with one question. Whose voice is it?
+
+== big
+This song came out of a book about Elvis. Martin Gore has said so. What hardly anybody asks is what book Elvis was reading.
+Start with Priscilla. She was a schoolgirl when she met him, and then he went home to America and she waited by the phone. She wrote that she was “living in a state of suspended animation, waiting for Elvis’ infrequent calls.” Years later she said what he'd turned into: “my father, husband, and very nearly God.” He believed he could heal people by touching them. She says he did it to her. One touch of his hands on her head, and the headache was gone. So there's the girl on her own, and the telephone, and the touch, and the man who's nearly God. It's all in the life the song was written about.
+Now go to the other end of the line. In April 1964 a hairdresser named Larry Geller came to cut Elvis's hair, and they ended up talking about God. The next day he brought him some books. One of them took him over. “This was the book he had been looking for all his life”, his biographer Peter Guralnick says. He bought it in piles and gave it away. He read it out loud to anybody who'd sit still, and he told them “You have to read this!”
+It's called The Impersonal Life.
+It's a small book and there was no author's name on it. The whole thing is one voice talking. It says I, and it calls the reader you. And it tells you who it is: “I and I alone, your own True Self, AM The Teacher for you”. It asks you to come to it “with faith and trust in Me, your True Self within”.
+So the man she'd made into her personal Jesus was carrying around a book called The Impersonal Life, where a voice says I'm not out there, I'm in you. She was waiting for him to call. He was trying to get through to himself.
+Nobody we've read says Martin Gore knew about that book, and we don't claim he did. But Antichrist's decode has one rule for this song, that “a single person is on both ends of the line”. He set that rule from the words alone. The man behind the song had been reading the same thing since 1964.
+credit: Mother for the book, on Antichrist's rule in his decode. Martin Gore for the road in, since he named Priscilla Presley's Elvis and Me.
+
+== facts
+Song | Personal Jesus, a single on August 29, 1989, months ahead of the album Violator, which came out in 1990. It got to number 13 in Britain and number 28 in America. It sold a million copies by 2006.
+Writers | Martin Gore wrote it. Dave Gahan sings it. Depeche Mode and Flood produced it, and they recorded it in Milan.
+How it started | Gore read Elvis and Me, Priscilla Presley's book from 1985. He told Spin magazine: “It's a song about being a Jesus for somebody else, someone to give you hope and care.” He said it was about how Elvis was her man and her mentor, and how everybody's heart is like a god in some way, “and that's not a very balanced view of someone, is it?”
+What the singer said | Dave Gahan told Gear in 1998 “It's a very optimistic song.” He said he thought it was “just about believing in yourself.”
+The ad | Before it came out they ran a small personal ad in newspapers, a black box with the title and a phone number. If you rang it, you heard the song. Papers in Aberdeen and Nottingham wouldn't print it. Antichrist's decode has the story of the London paper that said no too, until somebody reminded it that it had run the same kind of ad for the preacher Billy Graham.
+That stomp | Alan Wilder said it's “a recording of 2 or 3 people jumping up and down on flight cases”, which are the big boxes bands carry their gear in. The heavy breathing came out of trying to get a bass sound from a harmonica, Flood says.
+Johnny Cash | He covered it in 2002, near the end of his life, and called it “probably the most evangelical gospel song I ever recorded”. Gore wasn't sure about letting him. Gahan told him it was like Elvis asking.
+
+== lines
+@ Line 1 | reach, touch, faith
+who: A man's voice, to you. You don't know who he is yet.
+hear: Put your hand out and touch faith.
+p: Have some faith. Go on.
+i: Faith's the one thing you'd think you can't touch. He's asking for it with your hand.
+- aha corr book | **The man who had to touch.** Jesus is back from the dead, and one of his friends wasn't there to see it. Thomas says he won't believe it until he's put his finger in the nail holes. Eight days later Jesus walks in and says to him: “reach hither thy hand, and thrust it into my side: and be not faithless, but believing.” (John 20:27) Reach, hand, faith. It's the closest thing in the Bible to this line, and everybody in the house found it. Antichrist's decode adds the best part. Thomas means twin, and so does his other name, Didymus. The man who's told to reach out is called Twin two times. | Antichrist's decode; Conquest; War; Famine; Death
+- aha ours count | **It's a phone commercial.** From about 1979 the American telephone company had a jingle on TV: “Reach out and touch someone.” Everybody over there knew it. This line's that slogan with the last word changed, so the song's already on the phone ten lines before it says so. | Antichrist's decode
+- aha says book | **The woman in the crowd.** She's been sick for twelve years and she's spent all her money on doctors. Jesus comes by in a mob of people, and she gets behind him and touches his clothes. He stops. “Who touched my clothes?” His friends think that's silly, because everybody's pushing up against him. But hers was different, and he tells her why: “thy faith hath made thee whole”. (Mark 5:30 and 34) A whole crowd touched him that day. One person touched faith. | Famine; War; Mother for the crowd
+- corr tree | **Touch is the floor.** 777, Crowley's book of tables, matches the five senses to the elements. The line for the floor of the Tree is “Earth, Touch”. The floor is Malkuth, the world you can stub your toe on. So the song starts you off with the sense that belongs down here. | all four Horsemen; Antichrist's decode
+- says book | **One word for it.** The Bible has a Greek word that means to handle something, to feel for it with your hands, like you do in the dark. It's only in the New Testament four times. In Luke the risen Jesus says “handle me, and see”. In John's letter it's “our hands have handled, of the Word of life”. In Acts it's people groping about for God, “if haply they might feel after him, and find him”. Keep those three, because the same three chapters turn up again at lines 8, 10 and 17. | Mother
+- corr book | **What faith is, says Lévi.** Éliphas Lévi was a French magician, and half of what people call magic now goes back to him. “All miracles are promised to faith”, he says, and faith is “the audacity of a will which does not hesitate in the darkness, but advances towards the light”. That's somebody putting a hand out before they can see. | Mother
+- corr book | **To pay attention is to reach.** The Kybalion, a little book about the old Egyptian teachings, says the word attention comes from Latin and means “to reach out; to stretch out”. When you listen hard to somebody, it says, your mind's reaching for them. So you've done what the line says by the time you've listened to it. | Mother
+- says contra book | **Faith is what you can't touch.** Hebrews 11:1 calls it “the evidence of things not seen.” If you could put your hand on it you wouldn't need it. An essay by Alan Lechusza Aquallo makes the same point about the video, where faith's been turned into people you can grab. | Mother, after Alan Lechusza Aquallo
+- says contra book | **Certainty, not faith.** In the Book of the Law the goddess of the stars offers something else: “certainty, not faith, while in life, upon death”. You'd know. You wouldn't have to reach. | all four Horsemen
+- weak contra book | **Thomas 17.** “no hand has ever touched” what Jesus says he'll give you. It points the other way from this line, but all the two of them really share is a word. | Famine; War; Conquest
+
+@ Line 2 | your own, the title
+who: The same voice, selling.
+hear: You can have a Jesus who's just yours.
+p: A lover, or a crutch. Somebody you've put on a pedestal.
+i: Your own. That's either the silliest idea in religion or the secret of the whole thing.
+- aha says book | **Even Jesus had one.** There's an old Egyptian Christian book called the Pistis Sophia, and in it his mother tells a story from when he was a boy. He's out in the vineyard with Joseph. Somebody comes to the house, “like unto thee”, she says, and she thinks it's him. But he asks “Where is Jesus, my brother, that I may go to meet him?” She's scared. She “thought it was a phantom tempting me.” So she ties him to the foot of the bed and runs for her son. The boy isn't scared at all. They come home and stand there looking at the two of them, and nobody can see a difference. She unties him. “he embraced thee and kissed thee, and thou also didst kiss him; ye became one and the same being.” So he had his own, who looked just like him and came asking for him by name. And the first thing his mother did was make sure it wasn't a trick. | Mother
+- aha corr tree | **The name is spelled with the gate.** God's name in Hebrew has four letters, and the old teachers gave one to each element, fire, water, air and earth. If you put a fifth letter in the middle it turns into a way of spelling Jesus. That letter is Shin, and it stands for spirit. Shin is also the letter of path 31, the road this song goes up. Crowley's number book says it in one line: “Jesus. [Note the letters of TETRAGRAMMATON completed by 300 q.v. the Spirit of GOD]”. Tetragrammaton just means the four letters, and 300 is Shin. Antichrist's decode reads the title that way. A personal Jesus is spirit dropped into your own four elements. | Antichrist's decode; Mom for the number book
+- says tree | **Crowley's menu.** One column in 777 is headed “Selection of Christian Gods”. It reads like a menu. There's “God the Rain-maker”, there's “Christ coming to Judge the World”, and for the sixth sphere, the heart, there's “God the Son (and Maker of Fine Weather)”. He's being funny, and he's also right that people who say Jesus don't all mean the same one. | Antichrist's decode for the Son at the heart; Mother for the menu
+- says book | **Pick one.** Crowley wrote a set of instructions for falling in love with a god, called Liber Astarte. It starts with “the choice of a particular Deity”, and he says it doesn't matter which, as long as “thou choose one suited to thine own highest nature.” Christ's on the list. So a god of your own isn't a joke in that book. It's step one. | War
+- says book | **The Gita's answer.** “Whichever form (of deity) any worshipper wishes to worship with faith, to that form I render his faith steady.” That's Krishna, who's God in that book. He's saying have your own one, I don't mind, and when you hold on to it I'll be what's holding it up. India even has a word for it. At the back of the Raja Yoga book there's Ishtam, “Chosen ideal”, which it explains as “That aspect of God which appeals to one most.” | Conquest for the Gita; Mom for Ishtam
+- says book | **The man who bought a priest.** There's a man called Micah in the book of Judges who has his own little shrine at home. A young priest comes through looking for work, and Micah hires him: “be unto me a father and a priest, and I will give thee ten shekels of silver by the year”. His own, in his house, on a salary. Then a band of soldiers turns up and makes the priest a better offer. He goes with them, and the shrine goes too. Micah runs after them down the road shouting: “Ye have taken away my gods which I made, and the priest, and ye are gone away: and what have I more?” If he belongs to you, somebody can take him away. | Mother
+
+@ Line 3 | hear, prayers
+who: The same voice.
+hear: There'll be somebody to hear you when you pray.
+p: Somebody'll listen to me.
+i: It's the oldest thing anybody's ever said about God, and it's in the Bible almost word for word.
+- says book | **Psalm 65:2.** “O thou that hearest prayer, unto thee shall all flesh come.” The flesh turns up again at line 10. | Conquest; War; Famine; Death
+- corr tree | **The gates of prayer.** 777 lists other names for the floor of the Tree. They're gates, a whole row of them: of death, of tears, of justice, and of “Prayer.” So praying's one of the ways off the floor. | all four Horsemen
+- corr tree | **Hearing goes up this road.** In the same list where touch belongs to earth, the last line is “Spirit, Hearing”, and 777 puts that on the letter Shin, the letter of this gate. The first line was touch. Now it's hearing. Antichrist's decode counted them, and those are the only two senses in the song. Nobody sees anything. It's like being on the phone. | Antichrist's decode; Conquest; Famine; War
+- says book | **The Koran answers too.** “Call upon Me — I will hearken unto you”, God says in Rodwell's old translation. In another place he says he “will answer the cry of him that crieth, when he crieth unto Me”, and then he asks for the same thing back, “let them hearken unto Me, and believe in Me.” So he does the hearing and you do the believing, which is this song's whole deal. | Mother
+- aha says contra book | **The god who didn't pick up.** The prophet Elijah has a contest with the priests of Baal. They call on their god from morning until noon, “But there was no voice, nor any that answered.” So Elijah starts making fun of them: “Cry aloud: for he is a god; either he is talking, or he is pursuing, or he is in a journey, or peradventure he sleepeth, and must be awaked.” (1 Kings 18:27) Maybe he's on another call. It might be the funniest thing in the Bible, and it's about who's going to hear you. | Mother
+- says contra book | **Words that don't go up.** In Hamlet the king kneels down to pray about a murder he isn't sorry for, and then he gets up again. “My words fly up, my thoughts remain below: Words without thoughts never to heaven go.” You can have a good line and nobody on it. | Mother
+- says contra book | **Thomas 14.** “if you pray, you'll be condemned”. That's the Jesus in the Gospel of Thomas, an old book of his sayings that isn't in the Bible. He wouldn't have placed that advert. | Conquest; War; Famine
+
+@ Line 4 | cares
+who: The same voice.
+hear: There'll be somebody who cares about you.
+p: I want to matter to somebody.
+i: He's guessed what hurts. That's what a good friend does, and a good salesman does it as well.
+- says book | **No man cared for my soul.** Psalm 142 was written by somebody hiding in a cave. “I looked on my right hand, and beheld, but there was no man that would know me: refuge failed me; no man cared for my soul.” (Verse 4) Nobody knows him, he's alone, and nobody cares. The song puts its finger on the same three sore places at lines 4, 8 and 9. And two verses later he asks God to “deliver me”. | Mother
+- says book | **1 Peter 5:7.** “Casting all your care upon him; for he careth for you.” It's the same promise. But read the next verse. “Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about”. So in the Bible they're one verse apart, the one who cares about you and the one who's after you. On this song's road up the Tree they're just as close. | Conquest; Famine; Death; Mother for the next verse
+- corr tree | **The Comforter lives in Hod.** Path 31 comes out in Hod, the eighth sphere, and 777's Christian god for it is “God the Holy Ghost (as Comforter and Inspirer of Scripture)”. The night before he dies Jesus says he'll ask for “another Comforter, that he may abide with you for ever”. (John 14:16) He means somebody to stay with them once he's gone. So the chorus is offering a Comforter, and it's in the right sphere for one. | Conquest; War; Mom for John
+- says contra book | **I console not.** The war god's chapter of the Book of the Law won't do it: “I console not: I hate the consoled & the consoler.” He thinks comfort keeps you small. | War
+
+@ Lines 5 to 6 | the name again, and prayers again
+who: The same voice.
+hear: The same two lines as 2 and 3.
+p: He's repeating the offer.
+i: The more he says it the more you wonder who he's got in mind. Gore had somebody in mind, and he had sideburns.
+- corr book | **The man-god.** The Golden Bough is a huge old book about kings who were treated as gods. It says a man like that is so tuned in to the world “that a touch of his hand or a turn of his head may send a thrill vibrating through the universal framework of things”. Sir James Frazer wrote that in 1890 about rain kings. If you've ever seen film of Elvis turning his head, and heard the noise the girls make, you know he was right. | Mother
+- says contra book | **Just like you.** In Psalm 50 God tells people he kept quiet and they got the wrong idea about him: “thou thoughtest that I was altogether such an one as thyself”. That's what can go wrong with your own one. You can make him so personal that you're only talking to a mirror. | Mother
+- says contra book | **Another Jesus.** Paul was afraid of this very thing. He talks about somebody who “preacheth another Jesus, whom we have not preached”, and he's afraid people would put up with it. Ten verses later he says why it's hard to spot: “Satan himself is transformed into an angel of light.” (2 Corinthians 11:4 and 14) | Mother
+- corr contra book | **Your own self.** The Buddha's answer is short. “Self is the lord of self, who else could be the lord?” It sounds like he's turning the offer down. If Antichrist's right about who's on the line, he's just giving you the number. | Conquest
+
+@ Line 7 | there
+who: The same voice.
+hear: There'll be somebody there.
+p: He won't leave me.
+i: One word's different from the last time round. He's gone from how he feels about you to where he is.
+- corr count | **From cares to there.** The chorus goes round twice, and the only thing that changes is the end. First it's somebody who cares. Then it's somebody who's there. You can care about somebody from the other side of the world. Being there's harder. | Mother
+- says book | **Closer than your neck.** The Koran says it better than anybody: “We know what his soul whispereth within him, and We are closer to him than his neck-vein.” You wouldn't need a phone. | Mother
+- says book | **He couldn't catch up with you.** Liber LXV is Crowley's holy book about a man and his Holy Guardian Angel, which is the old name for your own higher self. The Angel says: “Thou wast long seeking Me; thou didst run forward so fast that I was unable to come up with thee.” Then, “Now I am with thee; I will never leave thy being.” Later on the man says, “I waited patiently, and Thou wast with me from the beginning.” If this chorus is an Angel's, that's how it ends. He was there before you called. | Mom for I will never leave thy being; Mother for the rest
+- says tree | **What you see from the floor.** 777 gives each sphere one vision. You'd think meeting your Angel would be at the top of the Tree. But it's given to Malkuth, the floor: “The Vision of the Holy Guardian Angel or of Adonai.” Antichrist's decode puts it right here, because that's where this song starts. You don't have to climb first. | Antichrist's decode
+- says book | **The last thing he says.** Matthew's gospel ends on it: “lo, I am with you alway, even unto the end of the world.” | Death
+- says book | **Thomas 77.** “Split a log; I'm there. Lift the stone, and you'll find me there.” He says there, too, and he means everywhere. | Conquest; War; Death
+- says contra book | **But he is not there.** Job's been looking everywhere. “Behold, I go forward, but he is not there; and backward, but I cannot perceive him”. (Job 23:8) Anybody who's ever prayed and got nothing will know that one. | Mother
+- says contra book | **Thomas 38.** “There will be days when you'll look for me, but you won't be able to find me.” An advert would never tell you that. | Conquest; War; Famine
+
+@ Line 8 | unknown
+who: The voice, telling you how you feel.
+hear: You feel like nobody knows you.
+p: I'm a nobody.
+i: Being unknown isn't always a small thing. In the Bible there's a god with that name.
+- aha says book | **The altar with no name on it.** Paul's walking around Athens, a city full of statues, and he finds an altar with a sign on it that says “To The Unknown God.” Somebody had been praying to a god they couldn't put a name to. Paul says that's the one I've come about. He tells them they've been made to look for God, “if haply they might feel after him, and find him, though he be not far from every one of us”. (Acts 17) So there's the unknown, and the reaching about with your hands, and somebody who's there all along. Lines 1, 7 and 8 are in two verses of one speech. And the thing nobody knows is the god in that story. Here it's you. | Mother
+- says book | **Thomas 3.** “When you know yourselves, then you'll be known”. Nobody has to call you up for that. | Conquest; Famine
+- poss card | **The Moon.** Arthur Waite, who had the tarot pack made that most people know, says about this card: “The path between the towers is the issue into the unknown.” This is why Death the Horseman sends the song up the Moon's road. Famine answered that it's a feeling and there's no road in it, and that seems fair. | Death; War; Famine for the answer
+- corr card | **A stranger with a message.** Waite's Page of Wands is a young man calling something out: “He is unknown but faithful, and his tidings are strange.” He means “an envoy, a postman”. It's a fair picture of whoever's calling in this song. | Mother
+
+@ Line 9 | all alone
+who: The voice, about you.
+hear: You're by yourself.
+p: Lonely.
+i: Two very different people go and sit in a room by themselves. One's been left there. The other's shut the door on purpose.
+- says book | **The first bad thing.** All through the first chapter of Genesis, God looks at what he's made and says it's good. The first thing in the whole Bible that he says isn't good is this: “It is not good that the man should be alone”. (Genesis 2:18) | Mother
+- says book | **Thomas 30.** “Where there are two or one, I'm with them.” He didn't have to add or one, and he did. | Conquest; War; Famine
+- corr book | **Alone on purpose.** The Sacred Magic of Abramelin is a very old book about how to meet your Guardian Angel. You have to give up company and lead a life “tranquil, solitary and honest”, for months. You're by yourself in a room, waiting to hear from somebody. From outside it would look just like line 9. | Mother
+
+@ Line 10 | flesh, bone
+who: The voice, about you.
+hear: You're a body. Skin and bone.
+p: I'm only human.
+i: It's what you've got left when nobody knows your name. It's what Jesus said he was made of, too.
+- says book | **Flesh and bones.** This is the night Thomas missed. Jesus turns up in the middle of his friends, and they think he's a ghost. So he says “handle me, and see; for a spirit hath not flesh and bones, as ye see me have.” (Luke 24:39) Touch me, I'm flesh and bones. The song gives you the touch in line 1 and the flesh and bone in line 10, and he says both in one breath. But look who it's about. In Luke he's the one with the body. In the song it's you. | Conquest; Death; Famine; Mother for lines 1 and 10
+- corr tree | **The floor in three words.** Malkuth is earth and bodies. 777 even has a row for the parts of the body, and the one for the earth side of things is “the Bones.” | Conquest; Antichrist's decode
+- says contra book | **Thomas 87.** “How miserable is the body that depends on a body”. He could've been talking about somebody waiting for Elvis to ring. | Conquest; War
+
+@ Line 11 | telephone
+who: The voice, about you.
+hear: You're sitting by the phone.
+p: Waiting for somebody to call.
+i: It's the only machine in the song, and it's the messenger.
+- corr count | **The girl it happened to.** You can hear this line as anybody. But there's one real person behind this song who sat by a telephone because of a man. Elvis left Germany, and Priscilla wrote that she was “in a state of suspended animation, waiting for Elvis’ infrequent calls.” Gore said the song came from her book. He didn't say this line did. Once you know about her it's hard to hear it any other way. | Mother | nc
+- aha says book | **Crossed lines.** In 1908 Crowley shut himself up in Paris to hear his own Holy Guardian Angel, and he kept a diary of it. He lay there listening as hard as he could, and what he got was “telephone-cross” voices, other people's calls leaking into his: “What about lunch?” Antichrist's decode takes the rule from it. “The first voice on the line is never the Angel.” | War; Antichrist's decode
+- corr tree | **Mercury's sphere.** Hod belongs to Mercury, the messenger god, the one with wings on his hat. If you had to hang a telephone somewhere on the Tree, you'd hang it there. In another list 777 has all the spooky beings there are, and next to Mercury's own road it says “Voices,” and after it come witches and wizards. | Antichrist's decode; Conquest; Mother for the voices
+- says tree | **Is he telling the truth?** Every sphere in 777 has a virtue, which is the good thing you learn there, and a vice, which is how it goes bad. Hod's virtue is “Truthfulness”. Its vice is “Falsehood, Dishonesty”. So the sphere where you pick up the phone is the sphere where somebody's either being straight with you or lying, and a voice sounds the same either way. | Mother
+
+@ Line 12 | lift, receiver
+who: The voice. It's the first thing he's told you to do since line 1.
+hear: Pick up the phone.
+p: Answer it.
+i: This is the gate, and it's in your hand.
+- aha says card | **Judgement is a phone ringing.** Path 31's card is Judgement. An angel blows a trumpet out of a cloud, and people get up out of their coffins with their arms out. Waite calls it “the summons of the Supernal—which summons is heard and answered from within.” The Supernal means what's above. He says it's answered from within, so whoever's calling and whoever's picking up are in the same house. Then he asks “What is that within us which does sound a trumpet and all that is lower in our nature rises in response”. He doesn't say. Antichrist's decode asks it again. | Antichrist's decode; Famine; Conquest; War
+- aha says book | **The boy who got up three times.** Samuel's a little boy asleep in the temple. Somebody calls him in the night. He jumps up and runs to the old priest and says “Here am I; for thou calledst me.” I didn't, says Eli, go back to bed. It happens again. It happens three times before the old man works out who's on the line, and he tells the boy what to say next time: “Speak, LORD; for thy servant heareth.” (1 Samuel 3) He kept thinking it was the man down the hall. Crowley thought of it too. A few lines after he writes about his crossed lines he says he'll go back to sleep “as did the child Samuel.” | Mother
+- aha corr tree | **A whole teaching named for receiving.** Qabalah, the old teaching this Tree comes from, is a Hebrew word. Mathers says in The Kabbalah Unveiled that it comes from a root that means “to receive.” It got its name because one person told it and the next one heard it. The spheres on the Tree work the same way in his book: “each one of them must receive from its predecessor and impart to its successor”. Every one's a receiver. | Mother
+- corr book | **The ring with his name on it.** In Crowley's fairy tale The Wake World, a girl has a Fairy Prince who's her Guardian Angel, and he gives her a ring. “Whenever you want me,” he says, “look into the ring and call me ever so softly by name”, and “I will come to you.” It's got letters down the side. They're I.N.R.I., the four letters that were nailed over Jesus on the cross. So in 1907 there was already a girl in a book who had her own one, with Jesus's letters on the thing she used to call him. | Mother
+- corr book | **Knocking.** “Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him”. (Revelation 3:20) You're the one who has to answer. | Famine
+
+@ Line 13 | believer
+who: The voice. He says I for the first time.
+hear: I'll make you believe.
+p: You'll see. You'll be convinced.
+i: Twelve lines of somebody, and now it's me.
+- aha corr count | **The I turns up late.** For the first twelve lines he says someone. Someone who'll hear you, someone who cares, someone who's there. He sounds like he's telling you about a friend. Then you've got the phone in your hand, and he says I. It was him all along. War calls the voice a mask, and this is where it slips. | War for the mask; Mother for the count
+- says book | **Hearing does it.** “So then faith cometh by hearing”, says Paul. (Romans 10:17) Three verses before that he asks, “how shall they believe in him of whom they have not heard?” It's good news for anybody on the phone. | Famine for verse 14; Mother for verse 17
+- says book | **You didn't even have to touch.** Thomas got to put his hand out. Then Jesus said, “blessed are they that have not seen, and yet have believed.” Antichrist's decode hears the phone in that. It's a voice you can't see, and you decide. | Antichrist's decode
+- says book | **Tell us who you are.** In the Gospel of Thomas they say it to Jesus himself: “Tell us who you are so that we may trust you.” He tells them they can read the sky and the earth, “but you don't know the one right in front of you”. He never does tell them. (Saying 91) | Mother
+- says contra book | **Find out for yourself.** “Believe nothing until you find it out for yourself”, says the Raja Yoga book. And 777 gives the floor of the Tree one virtue, “Scepticism”, which means asking questions before you swallow it. So you're allowed to say prove it. In two lines he'll say that himself. | Conquest
+
+@ Line 14 | second best
+who: The voice, with the terms.
+hear: Settle for less than the best.
+p: I may not be perfect, but I'm here.
+i: This is where it changes. Everything up to now sounded like heaven.
+- aha corr book | **The golden calf.** Moses goes up the mountain to talk to God and he's gone for weeks. The people get tired of waiting. “Up, make us gods, which shall go before us”, they tell his brother, because as for Moses, “we wot not what is become of him.” Wot means know. So they make a calf out of their own earrings. Nobody there had stopped believing in God. He was taking too long, and the calf was ready. And it was made out of what they'd had in their ears. | Mother
+- says card | **The blessing upside down.** From Hod the road to the heart is path 26, and its card's the Devil. Waite says the Devil has his right hand up, “being the reverse of that benediction which is given by the Hierophant”. A benediction's a blessing, and the Hierophant is the pope in the pack. So the Devil stands like a priest and blesses you like a priest. He's only got it a little bit wrong, and a copy that's nearly right is what second best means. | Antichrist's decode for the road; Mom for the hand
+- aha says tree | **He's wearing the messenger's badge.** There's something else in that picture that hardly anybody looks at. On the Devil's belly, Waite says, “there is the sign of Mercury.” That's the messenger's sign, the sign of Hod, where the phone is. So you've just left Mercury's sphere, and the first person you meet on the road has a Mercury badge on. | Mother
+- corr count | **Very nearly.** Priscilla wrote that he was her father and her husband “and very nearly God.” She'd put the second best in her own sentence years before the song did. | Mother | nc
+- weak count | **Two.** Second could point to the second letter, Beth, which is the Magician's and Mercury's. But it's only a place in a queue. Nobody's counting. | Famine; War
+
+@ Line 15 | test
+who: The voice, still dealing.
+hear: Go on, try me.
+p: I can take it. See if I'm for real.
+i: There's one person in the Bible who says don't test me. This one says do.
+- aha says book | **In the desert.** “Then was Jesus led up of the Spirit into the wilderness to be tempted of the devil.” The Devil tells him to jump off a roof and see if the angels catch him. He says, “Thou shalt not tempt the Lord thy God.” Tempt there means put to the test. So the real one turned it down, and the voice in this song asks for it. Antichrist's decode heard that, and it noticed where the video was shot. It's a desert. | Antichrist's decode
+- aha says book | **Where the Devil stopped reading.** When he's up on that roof the Devil quotes the Bible. He gives Jesus two verses out of Psalm 91, the ones about the angels who'll carry you so you don't hurt your foot. And there he stops. If he'd kept going for three more verses he'd have come to this: “He shall call upon me, and I will answer him: I will be with him in trouble; I will deliver him”. That's a call and an answer and somebody with you and somebody who delivers. It's this whole song, and he hung up before he got to it. | Mother; Famine and Death for Psalm 91:15
+- says book | **How to run it.** “Beloved, believe not every spirit, but try the spirits whether they are of God”. (1 John 4:1) That's the test you're allowed to do. You ask the voice who it's from. | Antichrist's decode
+- says book | **Once God says go ahead.** There's one place where he asks for it himself. “prove me now herewith, saith the LORD of hosts, if I will not open you the windows of heaven, and pour you out a blessing”. (Malachi 3:10) So you can't tell who it is just because he says try me. | Conquest; Famine; War
+- says book | **A pleasing shape.** Hamlet's father comes back as a ghost and tells him to kill somebody, and Hamlet stops to think: “The spirit that I have seen May be the devil: and the devil hath power To assume a pleasing shape”. So he sets up a test. It's the sanest thing he does in the play. | Mother
+
+@ Line 16 | chest
+who: The voice, leaning in.
+hear: There's something weighing on you.
+p: Get it off your chest.
+i: He's got to the heart. So has the song.
+- corr tree | **The chest is the middle of the Tree.** The sixth sphere is Tiphareth, the sun and the heart. In 777's list of the parts of a perfect man it's “The Mighty and Terrible One—the Breast”. And the Christian god for the same sphere is God the Son. So if somebody's offering you a Jesus, this is his address. It's behind your ribs. | Antichrist's decode for the heart and the Son; Conquest for the Breast
+- says book | **Thomas 70.** “If you give birth to what's within you, what you have within you will save you.” So whatever's in your chest could be the thing that gets you out of this, once it's been said. | War; Conquest; Famine
+- corr card | **The Ten of Wands.** “A man oppressed by the weight of the ten staves which he is carrying.” If you look at the card he's holding them all in front of his chest, and he can't see where he's going. | Mother
+
+@ Line 17 | confess
+who: The voice. This is as close as he gets.
+hear: You've got to say it.
+p: Tell me everything.
+i: On this road a confession comes right before you meet somebody.
+- says book | **Ten verses.** The first chapter of John's first letter is very short. Verse 1 is about what “our hands have handled”. Verse 9 is “If we confess our sins, he is faithful and just to forgive us our sins”. In between there's a voice they heard, and an offer to come and join in. So it starts with touching and it ends with confessing and being forgiven, which is how this song goes, and you can read the whole thing in a minute. | War, Death and Antichrist's decode for verse 9; Mother for verse 1
+- says book | **Hamlet, in his mother's bedroom.** He's trying to get her to face what she's done, and she says he's crazy. “bring me to the test”, he tells her. A few lines on he says “Confess yourself to heaven”, and a few after that, “Forgive me this my virtue”. And she says “O Hamlet! thou hast cleft my heart in twain.” Test, confess, forgive, and there's the chest. They come in the same order as lines 15, 17 and 19. | Mother
+- corr book | **Before the Angel comes.** In Abramelin's book you spend months getting ready, and near the end the first job every morning and every noon is this: “ye shall make Confession of all your sins”. Right after it you ask to be able to stand the company of angels. So in the book that tells you how to meet your own Guardian Angel, you have to confess first. What he's asking for has been asked for before. | Mother
+- says book | **Shams are over.** “For him who confesses, shams are over and realities have begun”, says William James. He wasn't a churchgoer. He'd only noticed that it works. | Mom
+- says book | **To each other.** “Confess your faults one to another, and pray one for another, that ye may be healed.” (James 5:16) So in the Bible you're allowed to tell another person, and that's close to what Gore said the song was about, being a Jesus for somebody else. | Conquest; Famine
+- says book | **By mouth.** “with the mouth confession is made unto salvation.” (Romans 10:10) The song needs your voice here, and it still hasn't let you get a word in. | War; Mother for the last part
+
+@ Line 18 | deliver
+who: The voice, promising.
+hear: I'll come through for you.
+p: You can count on me.
+i: It's a promise about later. So was the one at line 13.
+- aha says book | **The Lord's Prayer has both.** Two things get asked for next to each other in the prayer everybody knows: “And forgive us our debts, as we forgive our debtors. And lead us not into temptation, but deliver us from evil”. (Matthew 6:12 and 13) Forgive us, don't test us, deliver us. The song's got the test, and deliver, and forgive. He isn't praying it, though. He's answering it. | Mother
+- says book | **Psalm 50:15.** “And call upon me in the day of trouble: I will deliver thee”. The promise is in the same words. | Conquest; Famine; Death; Antichrist's decode
+- corr count | **What else gets delivered.** A letter does. So does a baby, and a pizza, and a sermon. The word's been sitting there next to a telephone this whole time. Here he might be a saviour, and he might just have good service. | Mother
+
+@ Line 19 | know, forgiver
+who: The voice, with his last card.
+hear: You know I forgive people.
+p: Whatever you did, it's all right.
+i: It's the last thing he offers, and it's the biggest.
+- aha says book | **All in one evening.** John 20 again, and this is before Thomas shows up. Jesus comes through a locked door to his friends, and “he breathed on them, and saith unto them, Receive ye the Holy Ghost: Whose soever sins ye remit, they are remitted unto them”. Remit means forgive. So he breathes, and he says receive, and he says forgive. This is a record with somebody breathing on it, and a receiver, and a forgiver. Thomas missed it, and a week later he's the one who gets told to reach. | Famine for the verse; Mother for the breath and the receiver
+- corr count | **From unknown to you know.** The verse started with nobody knowing you. It finishes with him saying you know me. Twelve lines, and the word's turned all the way around. | Mother
+- corr tree | **What the sun sphere is for.** 777 gives Tiphareth “the Mysteries of the Crucifixion”. It's the sphere of somebody who pays for somebody else. | Antichrist's decode; Mom
+- says book | **Why the other one came.** Jesus's mother explains her own story, the one about the boy who looked just like him. She says he was sent down “to pardon the sins of the whole world”. So the personal one was a forgiver too. She'd had him tied to the bed. | Mother
+- says contra book | **Nobody can do it for you.** “Purity and impurity belong to oneself, no one can purify another”. That's the Buddha, in the Dhammapada. He's not being cruel. He's saying you're able to. | Conquest
+
+@ Lines 20 to 21 | reach, twice
+who: The voice.
+hear: Line 1 again, two times.
+p: The hook.
+i: It sounded like a slogan at the start. Now you've been told what it costs, and he's still holding his hand out.
+- says contra book | **Touch me not.** In the same chapter where Thomas is told to touch, somebody else is told she can't. It's Easter morning, and Mary Magdalene sees Jesus in the garden. He says: “Touch me not; for I am not yet ascended to my Father”. (John 20:17) She already believed it was him. She'd known it by his voice, when he said her name. It was the one who needed proof who got to touch. | Mother
+
+@ Lines 22 to 27 | the chorus comes back
+who: The same voice.
+hear: The same six lines as 2 to 7.
+p: The chorus.
+i: The name goes round and round. There's an old reason to do that with a name.
+- says book | **How to make a god come.** Liber Astarte says to take your god's name and “weave the Name of the Particular Deity into a sentence short and rhythmical”, and then “repeat this day and night without cessation”. That makes you ready for him, it says. That's a fair description of a chorus, a name in a short line with a beat that you can't get out of your head. | Mom
+- says book | **Seven ways to talk to him.** The same book gives you a prayer in seven parts, and each part's closer than the last one. You start “as of a slave unto his Lord”. Then it's a child to a parent, and then a brother, and then “as of a Friend with his Friend”. It ends “as of a Lover to his Mistress.” People argue about whether this song's about God or a boyfriend. In that book you need both. | Mother
+
+@ Lines 28 to 33 | the verse comes back
+who: The same voice.
+hear: The same six lines as 8 to 13.
+p: Second verse, same as the first.
+i: You've had the sermon now, and you're still sitting by that phone. He's ringing again.
+- corr contra book | **He's been trying to reach you.** “Look and you'll find. I didn't answer your questions before. Now I want to give you answers, but you aren't looking for them.” (Thomas 92) Here he's the one who's been waiting for the phone to ring. | Mother
+
+@ Lines 34 to 35 | deliver, forgiver
+who: The same voice.
+hear: The same promises as lines 18 and 19.
+p: He's promising again.
+i: Listen for what isn't there.
+- corr count | **The part he skips.** The first time, you got from the phone to the promise by way of second best, the test and the confession. The second time he goes straight there. Antichrist's decode caught it: “Nobody takes that test twice.” | Antichrist's decode
+- corr count | **Later, always later.** Making you believe and coming through for you are both things he's going to do. They're still going to happen when the record's nearly over, and nothing's come yet. | Mom
+- says book | **I will come to you.** “I will not leave you comfortless: I will come to you.” (John 14:18) That one's in the future as well. It doesn't make it a lie. It means there's a wait. | Mother
+
+@ Lines 36 to 42 | reach, the name once, and reach
+who: The same voice.
+hear: Line 1 over and over, with the title sung once in the middle.
+p: It goes out on the hook.
+i: The song ends where it began, on touch, on the floor. The hand's still out.
+- aha says book | **He becomes you.** Thomas 108: “Whoever drinks from my mouth will become like me, and I myself will become like them”. Antichrist's decode puts this at the heart of the song. In his words, “Not a Jesus for you. A Jesus who becomes you.” That's what happened to the two boys in Mary's house, and it's the twin in Thomas's name. | Antichrist's decode; Famine; Conquest; Mother for the two boys
+- says book | **What belongs to you.** Thomas 88: “The angels and the prophets will come to you and give you what belongs to you.” If your own one is yours already, then the caller's only bringing him back. | Mother
+- says book | **Thomas 18.** “the end will be where the beginning is.” The song's first line is its last one. | War
+- corr tree | **Back to earth.** Touch belongs to the floor, so the song comes down from the heart and stops on Malkuth. Antichrist's decode says “this time somebody is standing on it.” | Antichrist's decode
+- corr contra book | **The white cat.** Liber LXV has the lonely side of it. “Thou criest like a white cat upon the roof of the Universe; there is none to answer Thee.” That's being said to God. It never crossed our minds that he might be the one waiting by the phone. | Mother
+
+== voices | Seven things the words do
+There's one voice, a man's, and it only ever talks to one person.
+That person never answers. There's no hello.
+He says someone for twelve lines before he says I.
+Nobody in this song sees anything. It's all touching and hearing, and that's what you've got on a telephone. Antichrist's decode counted it first.
+Cares turns into there, and it's the only word in the chorus that changes.
+Nobody knows you at line 8, and you know him at line 19.
+It tells you to reach nine times, and to speak only once, at line 17.
+close: Every line's a question about who's calling, and there isn't a question mark in it.
+credit: Antichrist's decode; War; Mom; Mother.
+
+== senses | The words that turn over
+Your own could be something you bought, or it could be who you've been the whole time.
+Receiver is a piece of plastic in 1989. In Hebrew, receiving is what the whole Qabalah is named for.
+Second best is a modest man talking, or a fake.
+Test is what the Devil does to Jesus and what you ought to do to the Devil.
+Deliver is what a saviour does. So does the man with the pizza.
+Touch starts out as a phone company's slogan, and it's a hand in a wound by the time you've read John.
+credit: Mother; Antichrist's decode for the slogan and the wound.
+
+== you | Who is the you?
+Gore's answer comes first because he wrote it. The you is somebody who's leaning on another person, and the voice is that other person, trying to be a god for them. It's Elvis talking to Priscilla. It's half the couples you know.
+Antichrist's lens says that when an I sings to a you, it can be your own higher self talking to you, the one the old books call the Holy Guardian Angel. All four Horsemen tried it on this song and they all found the same crack in it. It fits the chorus. He hears you, he cares, he's there. Those are an Angel's promises, and there's a line for each of them in the books. It doesn't fit the terms. War said it: “a higher self does not sell itself.” An Angel wouldn't ask you to take second best.
+Here's where we come down. The song doesn't tell you, because you can't tell on the phone. Jesus's mother couldn't tell either, when he was standing in her house. She tied him up, and she went and got the one person who'd know. And then it was all right.
+Antichrist's decode goes further than the house did. He says one person's on both ends of the line, and he gives you his reasons and then won't tell you who it is. His reading comes first on this page. The house's doubt about line 14 is still a fair one, and his route has room for it, because it goes by the Devil's road.
+credit: Antichrist's decode; all four Horsemen; Mother.
+
+== screen
+Anton Corbijn made the video in the Tabernas Desert in Spain, where they shot the old cowboy films. The band are cowboys. They ride up to a white ranch, and there are women inside. Most people take it for a brothel. There are chickens in the yard. MTV didn't like one bit with heavy breathing over the back end of a horse, and had it cut. Gore said later “I don't know if Anton was consciously trying to be perverted”.
+The Horsemen looked at still pictures of it. War got 76. Near the end hands come up toward the camera, again and again, which is line 1. There's a figure with both arms up under a white arch, and War points out that the old Judgement card showed a man with his arms up to make the letter Shin, the letter of this song's gate.
+Then there's the desert. Jesus says something in Matthew 24 that could've been written about this video. He says people will come and tell you they've found him, and don't believe them: “if they shall say unto you, Behold, he is in the desert; go not forth”. So that's one answer. In the Gospel of Thomas he asks people who did go: “What did you go out into the desert to see?” (Saying 78) And in Liber LXV the Angel says “I too am the Soul of the desert; thou shalt seek me yet again in the wilderness of sand.” You've got one book telling you not to go out there, one asking what you thought you'd find, and one saying that's where he lives.
+credit: War, Conquest and Famine for the stills; Antichrist's decode for the desert and the Devil; Mother for the three books. Nobody here has watched it start to finish with the sound on.
+
+== climb
+Start | Malkuth, the floor. Touch (line 1), flesh and bone (line 10), and the Gates of Prayer (line 3).
+Gate | Path 31, Judgement, the trumpet and the phone (line 12). Shin, its letter, is the letter that spells the name in line 2.
+Hod | Mercury's sphere. The voices, the Comforter, and truth or lies (lines 4 and 11).
+The road on | Path 26, the Devil, with Mercury's sign on his belly (lines 14 and 15). This is Antichrist's road. Famine and War left it out because nobody sings about a devil.
+Tiphareth | The chest, the confession and the pardon (lines 16 to 19).
+End | Back on the floor, reaching (lines 36 to 42).
+The other ways up | Death takes the Moon's road, path 29, to Netzach, because of the word unknown and because it's touch that leads. From there Death crosses by the Tower to Hod, to the telephone. Conquest goes from Hod by the Hanged Man to Geburah, the sphere of the judge, and stays. War goes from Hod by the Tower to Netzach, and then down the Moon's road to the floor. Famine goes to Hod and stops, because nobody in the song picks up.
+
+== endings
+Nobody picks up. | The voice is still calling when the record stops. The hand's out nine times and nobody's ever shown taking it. Maybe that's a shame. It might have been the calf. | Famine; Conquest; Mother for the calf
+You pick up, and you know the voice. | You ask it who it is, like the old priest told the boy to. You say the thing that's on your chest. And it turns out he isn't far away. He looks a lot like you, and he's been asking where you were. | Antichrist's decode, for one person on both ends; Mother
+
+== found
+Antichrist | The phone company's slogan in line 1, Thomas the Twin, the name spelled with the gate, touch and hearing as the only senses, the Devil's road through the desert, the test that's never taken twice, Thomas 108, and the rule the whole page stands on, one person on both ends of the line.
+War | The god you choose for yourself in Liber Astarte, the telephone voices, 1 John, Romans, the voice as a mask, Thomas 18 and 77, and the raised arms in the video.
+Conquest | Krishna keeping anybody's faith steady, the Breast at the heart, flesh and bones in Luke, the Comforter in Hod, and the Buddha's two answers.
+Famine | The woman in the crowd, the summons answered from within, sins remitted in John 20, the call and answer of Psalm 91, and noticing that nobody picks up.
+Death | The Moon's road, all alone. Also Matthew's last promise, and 1 John at the confession.
+Mom | The first score sheet, which had the number book's line for the name, India's chosen ideal, I will never leave thy being, William James on shams, the prayer you repeat day and night, and the promises all being about later.
+Mother | The Impersonal Life, the two boys in the Pistis Sophia, Micah's hired priest, Psalm 142, the unknown god and the one Greek word, Samuel, receiver and Qabalah, the ring, the golden calf, Mercury on the Devil's belly, where the Devil stopped reading, Hamlet's test, the breath in John 20, Touch me not, and the man-god in The Golden Bough.
+
+== dropped
+Second as the number two: it's kept at line 14, marked weak. It's a rank. (Famine; War)
+The word telephones in 777's own essay on numbers: it's only the word. (Conquest; Famine)
+The receiver in Isaiah 33, who's a tax man. (Death)
+The wagon wheel in the video as the Wheel of Fortune: it's furniture. (Conquest)
+The woman in red as 777's picture of Malkuth, a crowned and veiled girl: she hasn't got a crown or a veil. (War)
+Faith that moves mountains, in the Hatha Yoga book: there aren't any mountains. (Conquest)
+Elvis being a twin himself. It's true. His brother Jesse was born dead the same night, and it goes with Thomas's name so well that it's hard to leave out. But nothing in the song touches it. (Mother)
+Any reading where it's only an attack on TV preachers. People heard it that way in 1989, and Gore says it was about two people. (Mother)
+
+== unknown
+Whether Martin Gore knew what Elvis was reading. We found nobody who asked him.
+Priscilla's lines are quoted from articles that quote her book, and so are Guralnick's and the lines from The Impersonal Life. We haven't had those books in our hands. The article with the healing touch in it doesn't say which page it's from.
+Which phone number was in the ad, and which papers ran it. The stories don't agree.
+How the lines are numbered. Some copies join the short lines of the verse together and get 32 lines, and the house's sheets use that count. This page has 42.
+How many times it says line 1 at the end. The copies don't agree, and nothing here rests on it except the count of nine, which is from the album version.
+Which gate it is. Three Horsemen and Antichrist say Judgement. Death says the Moon, and the case is in the climb.
+Whose voice it is.
+
+== links
+The four Horsemen's merged sheet | /house/personal-jesus/
+Mother's first sheet | /songs/depeche-mode/personal-jesus-score-sheet/
+Conquest's sheet | /house/personal-jesus/conquest/
+War's sheet | /house/personal-jesus/war/
+Famine's sheet | /house/personal-jesus/famine/
+Death's sheet | /house/personal-jesus/death/

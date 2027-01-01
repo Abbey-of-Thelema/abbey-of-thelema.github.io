@@ -1,0 +1,548 @@
+song: Waterfalls
+artist: TLC
+album: CrazySexyCool
+year: 1994
+date: 2027-01-01
+url: /songs/tlc/waterfalls/score-sheet/
+decode:
+desc: What Waterfalls by TLC means, every line on its own, on the Tree of Life: a mother at a window, a son she can't reach, three letters, and a rainbow over the water. The final score sheet, with every source, waiting for Antichrist's decode.
+route: 10-7 7-6
+lit: 10 7 6
+routealt: Its route on the Tree of Life: up path 29, the Moon, from Malkuth to Netzach, the sphere of Venus and desire; then up path 24, Death, to Tiphareth, the sun, where the rap turns around and looks back down at the rain
+gate: Path 29, the Moon, the road of water, drugs, mirrors and wanting. Death, Famine and War chose it too. Conquest chose Judgement's road, and that case is under the climb.
+lands: Netzach, the seventh sphere, which belongs to Venus. It's the sphere of desire, and it's where both stories go wrong.
+stops: Tiphareth, the sixth sphere, the sun. The two people in the verses only reach it by dying. Left Eye gets there alive, in the rap, and she turns around to help the ones still standing in the rain.
+self: Partly. The voice in the chorus talks like an Angel that nobody's listening to. In the rap somebody finally answers it, and her last three words are me and you.
+
+== reading
+A mother's at her window, looking at her son. He's right there and she can't reach him. He's out on the street making money in the only way he's been shown, and then there's a body in the gutter. Somebody says listen to me.
+Then it happens again to somebody else. This one's called Precious, and nobody's selling him anything. He's in love, or something that feels like it. One day he looks in the mirror and doesn't know the face. He's sick, nobody's told him why, and then he's gone. Somebody says you don't hear me.
+In between, a voice keeps giving the same advice. Stay with the water you know. You're going too fast. The voice isn't angry. It even admits that you probably won't listen.
+Then a third woman comes in and she doesn't tell a story about somebody else. She tells you about herself. She saw a rainbow, she's wasted a lot of chances, she prays, and her eyes dry. Then she looks back at everybody who's still out in the rain.
+On the Tree of Life the two stories take the Moon's road, which is the road of water and wanting. They go from there onto the road called Death. What makes the song more than a warning is that the third voice comes out at the other end of that road alive. She's standing where the sun is, and you can only see a rainbow with the sun behind you.
+
+== big
+Everybody knows the story of Noah. Here's the part that most people have never heard, because it isn't in Genesis. It's in the Koran.
+The sky opens and the water comes down. Noah's in the ark with his family, except that one of his sons isn't there. The boy's standing off by himself. So Noah calls out to him, my child, get in. And the son says no. He's got his own plan. “I will betake me to a mountain”, he says, and that'll keep me out of the water. Then the book says: “And a wave passed between them, and he was among the drowned.”
+Noah prays for him. He says, “verily my son was of my family”. And he's told no. All the praying doesn't help.
+So there's a parent, a son who can't be reached, a boy who'll have it his own way, too much water falling, and a prayer that doesn't work. It's the first verse of this song, and it's the chorus.
+Now the other half, which is in Genesis. The water goes down. Noah's been looking out of a window. And God puts a rainbow in the cloud and says it's a promise: “the waters shall no more become a flood to destroy all flesh.” This song has the rainbow in it, and six lines later it has the promise.
+Here's what nobody expects. In Hebrew, the word for that rainbow has three letters. They're Qoph, Shin and Tau. On the Tree of Life there are only three roads that lead up off the floor, out of this world, and those three roads have exactly those three letters on them. Crowley wrote it in his number dictionary: “The three Paths leading from Malkuth; hence much symbolism of the Rainbow of Promise”.
+The song says that three letters took him to his final resting place. Everybody knows which three it means. They're the name of a virus. But then the chorus goes by, a new voice comes in, and the first thing she says she's seen is a rainbow. That's three letters too, and they're the three roads out.
+And when God explains the rainbow to Noah he says who it's for. It's “between me and you”. Go and look at the last words of the rap.
+credit: Mother for Noah's lost son, the entry in Crowley's dictionary, and me and you. Mom was the first to put the three letters next to the rainbow. Famine, War and Death had found that the rainbow is the three roads.
+
+== facts
+Song | Waterfalls, the third single from CrazySexyCool, released in America on May 29, 1995. The album had come out in November 1994. It was number one for seven weeks.
+Writers | Marqueze Etheridge, Lisa “Left Eye” Lopes, and Organized Noize, the Atlanta team of Rico Wade, Ray Murray and Sleepy Brown, who also produced it. Lopes wrote her own rap.
+Who sings | Tionne “T-Boz” Watkins tells the two stories. The group sings the choruses, and Rozonda “Chilli” Thomas comes through more as they go on. Lisa Lopes raps. CeeLo Green and Debra Killings are in the background voices.
+What the chorus means | Etheridge, in Fred Bronson's book of number one hits, as Stereogum quotes it: “Just because everything looks good doesn't mean it's good for you.” Chilli told the Guardian: “Anything that's self-destructive, that's chasing a waterfall.”
+What the stories are | One's about the drug trade and one's about HIV, the virus that causes AIDS. It's been called the first number one song to talk about AIDS. T-Boz said they wanted to “get the message across without seeming like preaching.”
+Where the rap came from | Lopes was under a court order at the time. In June 1994 she'd set fire to a pair of sneakers in a bathtub and the house had burned down. Chilli says “Lisa was in the halfway house when we were recording this part of the album.” T-Boz has said the two of them saw a rainbow from a car the day before the recording.
+What T-Boz said about the rap | “What she said was real. It was for herself and everyone else who had been down the wrong path.”
+The label said no | Clive Davis, who ran the record company, didn't think it would work. T-Boz remembers him saying “it was too deep.” L.A. Reid found the money for the video.
+An older Waterfalls | Paul McCartney had a song with the same name in 1980, and its first line gives nearly the same advice. He's noticed.
+What happened after | Lisa Lopes died in a car crash in Honduras on April 25, 2002. The words of this rap are engraved on her casket.
+
+== lines
+@ Line 1 | lonely mother, window
+who: T-Boz, telling a story about two people.
+hear: A mother's alone at her window, looking out.
+p: Every street has one. She's waiting up for somebody.
+i: The song's first picture is a mother looking down through a window at the world. The Tree of Life has that picture too, and it's got a letter.
+- aha corr tree | **The letter that means window.** Every road on the Tree has a Hebrew letter, and every letter started as the picture of a thing. The one called Hé is “Window”. That's in 777, Crowley's book of tables. It's also the letter of the Mother in the four letter name of God. So on the Tree the Mother and the window are the same sign. She doesn't stand at it. She is it. | Famine; War; Death
+- aha says book | **Somebody already wrote this verse.** Proverbs 7 begins “My son”, and then whoever's talking goes and stands at a window: “For at the window of my house I looked through my casement”. They see “a young man void of understanding, Passing through the street near her corner”. Watch what comes after that in the chapter. There's a woman he can't resist. He goes along “and knoweth not that it is for his life.” Then the one at the window turns to everybody else and says “Hearken unto me”. It ends in “the chambers of death.” Both verses of this song are in there, in order, and it's more than two thousand years old. | Mother
+- corr says book | **The mother who doesn't know yet.** In the Book of Judges a woman called Deborah sings a song about a battle. At the end she stops and looks at the other side: “The mother of Sisera looked out at a window, and cried through the lattice, Why is his chariot so long in coming?” He isn't coming. The river took his army, he ran, and one verse ago “at her feet he bowed, he fell, he lay down”. He's dead on the floor of a woman's tent. So it's a song by a woman, with a river in it, and a son who's killed, and his mother at the window still waiting. | Mother
+- corr tree | **Binah.** The third sphere of the Tree is called Understanding. Mathers, who put the old Jewish books on this into English, calls her “the supernal Mother”, and says she's also called “the Great Sea.” She's the mother and she's the water. The thing 777 says you see when you get there is “The Vision of Sorrow”. | Conquest for the sorrow; Mother
+
+@ Line 2 | a son she can't touch
+who: T-Boz.
+hear: She's staring at her son and she can't touch him.
+p: He's in the same house and he's a thousand miles away.
+i: The Mother's near the top of the Tree. The Son's in the middle of it. She can see him from there, and there's a gap between them.
+- corr says tree | **The Son is a place on the Tree.** The sixth sphere, in the middle, is Tiphareth. It's the sun and the heart, and the old books also call it the Son. Between it and the Mother there's an empty space called the Abyss. So when the song says she can see him and can't touch him, it's told you exactly how far apart those two are. Famine found the next letter after the Mother's in a later edition of 777: “The Son is but the Son”. | Famine for the Son; Mom for the Abyss | nc
+- corr contra book | **A mother who got hers back.** In the Koran a mother has to put her baby on the water to save his life. She sends his sister along, “And she watched him from afar”. And then: “So We restored him to his mother, to be the joy of her eyes, and that she might not fret”. The baby's Moses. It's the same water and the same helpless looking, and that time it came out right. | Mother
+- corr book | **Touch me not.** Mary Magdalene's crying outside a tomb. She turns around and the one she's crying for is standing there, and the first thing he says after her name is “Touch me not”. In the video the son comes back as a spirit and tries to put his arms around his mother, and she walks through him. | Mother
+- corr card | **The Three of Swords.** “Three swords piercing a heart; cloud and rain behind.” Waite says it means “Removal, absence, delay, division”. Threes belong to the Mother's sphere. The cloud and the rain get here in the rap. | Conquest
+
+@ Line 3 | in a jam, by his side
+who: T-Boz.
+hear: If he's ever in trouble she'll be there.
+p: She'd do anything. She's his mother.
+i: She's made him a promise with no conditions on it. Keep hold of it until the word unconditional turns up.
+- corr book | **Would God I had died for thee.** King David's son Absalom started a war against him and got killed in it. David went up to the room over the gate and cried: “would God I had died for thee, O Absalom, my son, my son!” (2 Samuel 18:33) It didn't matter what the boy had done. | Mother
+
+@ Line 4 | doesn't realize, hurts
+who: T-Boz.
+hear: He's got no idea how much he's hurting her.
+p: He isn't cruel. He just doesn't see it.
+i: There are three things in this song that people don't know, and this is the first. He doesn't know he's hurting her. Precious won't see the danger, and then he won't know his own face.
+- corr book | **The weight.** “a wise son maketh a glad father: but a foolish son is the heaviness of his mother.” (Proverbs 10:1) The father gets to be glad. She gets the weight. | Mother; Death for Proverbs as this verse's book
+
+@ Line 5 | the praying isn't helping
+who: T-Boz.
+hear: She's prayed and prayed and nothing's changed.
+p: It's the saddest line in the verse, and a lot of mothers know it.
+i: She's at the lowest sphere, and one of its old names is the Gate of Prayer.
+- says corr book | **Noah prayed too.** His son won't come into the ark, and Noah says to God, “verily my son was of my family: and indeed thy promise is truth”. God tells him it doesn't work like that. “Ask Me not then of that whereof thou knowest nought”. It's in the Koran, Sura 11. It's maybe the hardest answer a parent ever gets in a holy book, and it goes to the best man alive. So if her prayers aren't working, it isn't because she's doing it wrong. | Mother
+- corr tree | **The Gate of Prayer.** 777 gives the floor of the Tree a list of names, and they're all gates. There's the Gate of Death, the Gate of Tears, the Gate of Justice, the Gate of Prayer and the Gate of the Garden of Eden. She's at the right door. There's prayer, tears and death in this song, and they all happen down here. | Mom
+
+@ Line 6 | his self, trouble
+who: T-Boz.
+hear: He can't keep himself out of trouble.
+p: He isn't a bad kid. Trouble knows where he lives.
+i: She splits the word in two, his self. So there's a him, and there's a self that he can't manage.
+- says book | **Paul had it as well.** “For the good that I would I do not: but the evil which I would not, that I do.” (Romans 7:19) He's a saint, and he can't keep himself out of trouble. | Mother
+
+@ Line 7 | he goes out, money
+who: T-Boz.
+hear: He goes out and makes money the best way he knows.
+p: He's selling drugs. The song doesn't call him a criminal. It says it's the best way he knows.
+i: This is the step off the floor, and he takes it onto the Moon's road.
+- corr tree | **The drug road.** In the tables of 777 every road gets its plants, its stones and its drugs. The Moon's road, path 29, gets “All narcotics”. It's also the road of illusion, and it goes straight from the street to the sphere of wanting. | Death; War; Famine
+- says card | **The threshold.** Crowley's Book of Thoth says of the Moon card: “This is the threshold of life; this is the threshold of death”, and then it names “the dreadful madness of pernicious drugs”. Pernicious means they do harm slowly. The boy sells at that door, and in the next line he's through it. | Famine; Death; War | nc
+- corr book | **The way that seems right.** “There is a way which seemeth right unto a man, but the end thereof are the ways of death.” (Proverbs 14:12) This line's the way, and the next one's the end. | Death
+- corr book | **The Gospel of Thomas, 63.** A rich man makes big plans for his money, “but he died that very night. Anyone who has ears to hear should hear!” Money, then a death, then listen. It's lines 7, 8 and 9. | War; Conquest
+
+@ Line 8 | another body, gutter
+who: T-Boz.
+hear: There's another body lying cold in the gutter.
+p: Somebody's child is dead in the street. The word that hurts is another.
+i: The song doesn't say it's him. It lets you look at the body first, and then you remember who's at the window.
+- aha says book | **Through the window, and into the street.** The prophet Jeremiah has the whole verse in one sentence: “For death is come up into our windows, and is entered into our palaces, to cut off the children from without, and the young men from the streets.” (Jeremiah 9:21) She's at the window, and he's in the street, and death comes in by the one and gets him in the other. The verse before it tells the mothers to teach their daughters how to mourn. | Mother
+- corr card | **The Ten of Swords.** “A prostrate figure, pierced by all the swords belonging to the card.” Prostrate means face down on the ground. Waite's words for it are “pain, affliction, tears, sadness, desolation.” Tens belong to Malkuth, the lowest sphere, the street. He can't fall any further than this. | all four Horsemen
+- says book | **The ground has a voice.** When the first murder happens, God says: “the voice of thy brother's blood crieth unto me from the ground.” (Genesis 4:10) Cain had hoped it was quiet out there. | Mother
+- corr contra card | **Death, which isn't this.** Waite says the Death card's about a change you can live through, one that “ordinary death is neither the path nor gate” to. Conquest holds that up against this line, and it matters. What's in the gutter isn't a symbol of anything. It's a boy. | Conquest
+
+@ Line 9 | listen
+who: T-Boz, to you.
+hear: Listen to me.
+p: She's stopped telling the story and she's looking at you.
+i: It's a call. In the old pictures a call comes from above, and somebody has to answer it.
+- corr card | **Judgement, with half of it missing.** On that card an angel blows a trumpet and the dead get up. Waite says the call “is heard and answered from within.” Here somebody's calling over a body, and nobody gets up. Conquest thinks this is the song's real gate. | Conquest; Death and Famine, as a contrast
+- says book | **Nearly the same words.** Proverbs 5:7 says “Hear me now therefore, O ye children”, right before a warning about a woman and a body that gets sick. Turn the page and chapter 7 says it again. | Death
+
+@ Line 10 | chasing waterfalls
+who: The whole group, to you.
+hear: Don't chase waterfalls.
+p: If it's beautiful and it's falling, don't run after it.
+i: A river goes somewhere. A waterfall's the place where the river stops holding itself up. And the song's picked the one kind of water that has a fall in its name.
+- aha says card | **There's a waterfall in the deck, and it's on the Mother's card.** The Empress is the mother of the tarot. Waite describes her sitting in a garden, with corn growing in front of her, “and beyond there is a fall of water.” He calls her “the fruitful mother of thousands.” He also says she's been “described as desire and the wings thereof”. So the water the boys are running after is coming from behind a mother's chair. War wrote that no card shows a waterfall. Mom went and looked. | Mom
+- says contra book | **The man who swam it.** Kwang Tze tells this one about Confucius. He's looking at a waterfall 240 cubits high, which is about as tall as a thirty story building, and there's an old man in the water at the bottom. Confucius thinks he's trying to kill himself and sends people to save him. But the old man climbs out, singing. How do you do it, they ask? He says, “I enter and go down with the water in the very centre of its whirl, and come up again with it when it whirls the other way.” And the reason he can is that he was born there. He grew up by that water. It's the one he's used to. So the old story agrees with the chorus even while the man's swimming the falls. | Mother | nc
+- says book | **When heaven's a waterfall.** The Koran tells the Flood like this: “So We opened the gates of Heaven with water which fell in torrents”. It wasn't a slow rising tide. It fell. | Mother
+- corr tree | **The Moon road's own advice.** A later edition of 777 has a note on path 29. It calls that road “the fluctuating craving of the animal soul for the sensuous gratifications of illusory victory”, and it says the traveler “should rather follow the path of Tau”, the steady road up the middle. That's a book of magic telling you not to go chasing waterfalls. | War; Death | nc
+
+@ Line 11 | rivers, lakes, used to
+who: The group, to you.
+hear: Stay with the rivers and lakes that you're used to.
+p: Go with what you know. Be careful who you love.
+i: It doesn't say stay out of the water. Everybody has to drink. It says to drink where you know the bottom.
+- aha says book | **Proverbs 5 is this chorus.** A father's telling his son how not to get himself killed over sex, and this is how he puts it: “Drink waters out of thine own cistern, and running waters out of thine own well.” A cistern is a tank for rain, so that's still water and moving water, a lake and a river. He goes on, “rivers of waters in the streets. Let them be only thine own, and not strangers' with thee.” Four verses before the water he says what happens if you don't: “thy flesh and thy body are consumed”. Nobody in the band has said they were thinking of it. It's the same warning in the same water. | Death; Mother for the tank and the well
+- corr book | **Still waters.** “he leadeth me beside the still waters.” (Psalm 23:2) It's the most famous lake in the world, and two verses later it's “the valley of the shadow of death”. The shepherd takes you past both. | Mother
+- corr card | **Temperance.** An angel's “pouring the essences of life from chalice to chalice.” A chalice is a cup. The water's falling from one cup into the other and not a drop gets lost. That's how you have a waterfall and live. The angel has “one foot upon the earth and one upon waters”. | Mother; Death for the angel in the water
+- corr contra book | **The general who liked his own rivers.** Naaman has leprosy, and he's told to go and wash in the Jordan. He's insulted. “Are not Abana and Pharpar, rivers of Damascus, better than all the waters of Israel?” (2 Kings 5:12) He wanted the rivers he was used to. He nearly stayed sick because of it. So the advice is good, but it isn't good every time. | Mother
+
+@ Line 12 | your way, nothing at all
+who: The group, to you.
+hear: The voice says it knows you'll do it your own way or you won't do it.
+p: They love you and they know you.
+i: It's the voice that warns you and lets you go anyway. That's what makes it kind.
+- says corr book | **The boy on the mountain.** The water's rising, his father's calling him, and Noah's son says he'll go up a mountain that will “secure me from the water.” He's having it his way. He doesn't think he's choosing to die. He thinks he's got a better plan, and so does everybody in this song. | Mother
+- corr book | **After them I will go.** God's pleading with his people in Jeremiah not to go running off after strangers, and they say: “There is no hope: no; for I have loved strangers, and after them will I go.” (Jeremiah 2:25) Here's this line from the other side. It's what you say when you've heard the warning and you're going anyway. | Mother
+- says contra book | **Liber AL, and the difference between a will and a way.** Crowley's Book of the Law says “thou hast no right but to do thy will. Do that, and no other shall say nay.” It sounds like the same thing as having it your way. Then read the next verse: the will it means is “delivered from the lust of result”. A chase is nothing except lust of result. So by that book the boy on the corner isn't doing his will. The corner's doing it for him. | Mother; Mom for the next verse
+
+@ Line 13 | moving too fast
+who: The group, to you.
+hear: The voice thinks you're going too fast.
+p: Slow down.
+i: In line 12 it's I know. In line 13 it's only I think. The closer the voice gets to telling you what to do, the softer it talks.
+- says book | **The Tao Teh King, 24.** “He who stands on his tiptoes does not stand firm ; he who stretches his legs does not walk (easily).” It's a picture of a kid trying to be taller than he is. | Mother
+- corr card | **As much as they can take.** Waite says the woman on the Star card is really the Great Mother, pouring water down to the spheres below “in the measure that they can receive her influx.” Influx means what flows in. So the Mother's water won't drown you if it comes at the right speed. | Mom; Famine and War for the quote
+- corr count | **Know, and think.** The voice is sure about you and unsure about itself. Most warnings have it the other way around, and that's why people don't listen to them. | Mother
+
+@ Line 14 | Precious, obsession
+who: T-Boz, starting the second story.
+hear: Somebody called little Precious is drawn to temptation, and can't help it.
+p: It's a nickname. Somebody gave it to him when he was small.
+i: She tells you what he's worth before she tells you what he did.
+- aha says book | **Precious.** He's going to die in seven lines, and the name she gives him is a word out of a psalm about exactly that. “Precious in the sight of the LORD is the death of his saints.” (Psalm 116:15) Another psalm says it of the poor who get killed: “precious shall their blood be in his sight.” (Psalm 72:14) In 1994 a lot of people with this illness were being talked about like they'd earned it. This song gives him a name that says what God would call him. | Mother
+- corr tree | **Netzach.** The Moon's road comes out at the seventh sphere, which belongs to Venus, the planet of love. 777 gives every planet a sin, and hers is “Unchastity [Lust]”. But the sphere's virtue, the good thing you can learn there, is “Unselfishness”. Nobody in this verse gets that far. Left Eye does, in line 44. | Death and War for the sphere; Mother for the sin and the virtue
+- says book | **What obsession used to mean.** It didn't mean liking something too much. It meant a spirit that sits down outside you and lays siege. Lévi uses it that way. He says such spirits can “habitually torment their organism, wherein they enter and reside by obsession”. An organism's a body. So something's moved in. | Mother
+- corr card | **The natural mind.** Waite says the dog and the wolf on the Moon card are “the fears of the natural mind”, and that the Moon “illuminates our animal nature”. The song calls it a natural obsession. Nobody's blaming him for having a nature. | Famine; Mom
+
+@ Line 15 | temptation, can't see
+who: T-Boz.
+hear: It's temptation, and he doesn't see it.
+p: Everybody around him can.
+i: The next thing that happens to his eyes is a mirror.
+- says corr book | **The verse, in one sentence of James.** “But every man is tempted, when he is drawn away of his own lust, and enticed. Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.” (James 1:14) Temptation, then the body, then death. And stay in that same chapter, because eight verses later there's a man at a mirror. | Mom
+- corr book | **The Gospel of Thomas, 28.** “they were blind in their hearts and couldn't see.” He isn't angry about it. He says “My soul ached” for them. | Famine
+- corr tree | **The letter that means eye.** The Devil's road, path 26, has the letter Ayin, and Ayin means eye. Waite's Devil is “blind to the liberty of service.” So that's an eye that can't see, on the card of temptation. | Mom; Conquest for the card
+
+@ Line 16 | loving, his body
+who: T-Boz.
+hear: She gives him a love that his body can't handle.
+p: That's how he catches it.
+i: The love's real enough to sing about. There's nothing in the line that says she knew.
+- corr book | **The Gospel of Thomas, 61.** “Two will rest on a couch. One will die, the other will live.” It's two people lying down together. In the song only one of them dies. In the video they both do. | all four Horsemen
+
+@ Line 17 | good to me
+who: T-Boz, in his voice.
+hear: All he can say is that it's good.
+p: He's happy. That's the awful part.
+i: He's the only one in either story who gets to speak, and this is what he uses it for.
+- says book | **Honey first.** “For the lips of a strange woman drop as an honeycomb, and her mouth is smoother than oil: But her end is bitter as wormwood”. (Proverbs 5:3) Strange only means she's a stranger. Nobody says the honey isn't honey. | Death
+- corr tree | **What you see from there.** Each sphere has one vision to show you, and 777's for the sphere of Venus is “The Vision of Beauty Triumphant”. Triumphant means it wins. So he's looking at something beautiful that's winning, and nobody calling from the bank can compete with it. | Mother
+- corr count | **The only one who talks.** The mother doesn't say a word. Neither does her son. In the whole of both verses there's one person quoted, for one sentence, and it's a man saying he's fine. | Mother
+
+@ Line 18 | a mirror
+who: T-Boz.
+hear: One day he takes a quick look in the mirror.
+p: He's getting ready to go out.
+i: It's the first still water in his story.
+- aha says tree | **The Moon's own tool.** In 777 each road has a magical weapon, the one tool that works there. On the Moon's road it's “The Twilight of the Place and Magic Mirror”. So the song goes up the road of water and wanting, and when it gets to the point, it hands him the thing that belongs on that road. All four Horsemen found this one. | Famine; Conquest; Death; War
+- aha says book | **Why you have to stick to the lake.** Kwang Tze says it about a teacher who'd lost his feet: “Men do not look into running water as a mirror, but into still water”. You can't see your face in a waterfall. You can only see it in a lake. So the chorus tells him to stay by the lakes, and he doesn't, and by the time he stops moving and looks, he doesn't know who it is. I never saw why the lakes were in the chorus until I read this. | Mother
+
+@ Line 19 | his own face
+who: T-Boz.
+hear: He doesn't recognize himself.
+p: The illness has changed him. He's lost weight, and there are marks on his skin.
+i: Everybody's got a face they haven't met. He met the other kind.
+- aha says book | **The man at the mirror in James.** This is that same first chapter: “he is like unto a man beholding his natural face in a glass: For he beholdeth himself, and goeth his way, and straightway forgetteth what manner of man he was.” (James 1:23) A glass is a mirror. And why does the man forget? James says it's because he heard the word and didn't do anything about it. So it's a man who won't listen, and a mirror, and a face he doesn't know. Three lines from here T-Boz says nobody hears her. | Mom
+- says book | **The Gospel of Thomas, 84.** “When you see your likeness, you rejoice. But when you see your images that came into being before you did”, then, he says, “how much you'll have to bear!” There's a you behind the you in the mirror, and meeting it is heavy. | Famine; War
+
+@ Line 20 | fading, doesn't know why
+who: T-Boz.
+hear: His health's going and he can't tell why.
+p: Nobody's told him. In those years a lot of people found out this late.
+i: Fading's a word for light. It comes back in the rap, and next time somebody prays for it.
+- corr book | **The Gospel of Thomas, 97.** In this one a woman's walking home with a jar of flour. The handle breaks and it's spilling out behind her all the way. “She didn't know it, and didn't realize there was a problem until she got home, put down the jar, and found it empty.” It's very quiet, and there isn't any blame in it at all. | Conquest; Famine
+- corr book | **For lack of knowledge.** “My people are destroyed for lack of knowledge”. (Hosea 4:6) It's a hard line, and it's close to why they made the record. Lopes used to go on stage with condoms pinned to her clothes so that people would ask. | Mother
+
+@ Line 21 | three letters
+who: T-Boz.
+hear: Three letters took him to his grave.
+p: H, I, V. She never says them. In 1995 she didn't have to.
+i: What kind of word only has three letters, and takes you out of the world?
+- aha says tree | **The three letters on the way out.** Crowley kept a dictionary of Hebrew numbers, and at 800 he put the word for a rainbow: “The three Paths leading from Malkuth”. Malkuth's the floor, this world. So there are three roads that take you from here, with one letter on each: Qoph, Shin, Tau. Read them in a row and they spell the rainbow. Look at the line again after you know that. Three letters took him. They did, and every letter's a road, and the next new voice you hear has seen where they go. | Mom for joining them; Famine, War and Death for the word; Mother for the entry
+- corr ours book | **Three other letters.** In Magick, Crowley has a name of God with only three letters, I, A, O. He takes them one at a time. “Isis, Mighty Mother.” Then, “Scorpio, Apophis, Destroyer.” Then, “Sol, Osiris, Slain and Risen.” It's a mother, and then something that kills, and then the sun. Scorpio's the sign on the road called Death, too. This song starts with a mother, it goes through two deaths, and the rap's looking for a ray of sun. He says it belongs to Tiphareth, the sixth sphere, and that's where this sheet says the song stops. | Mother
+- corr card | **Death.** From the sphere of desire the next road up is path 24, and its card's Death. Waite says to look behind the horseman: “Between two pillars on the verge of the horizon there shines the sun of immortality.” The road has his grave on it, and it doesn't stop there. | War; Famine; Mother for the sun
+- corr contra book | **The other resting place.** “look for a resting place, so that you won't become a corpse and be eaten.” (Thomas 60) There's a rest you find while you're alive. He got the other one. | Famine; War; Death
+
+@ Line 22 | y'all don't hear
+who: T-Boz, to everybody now.
+hear: You're not hearing her.
+p: She's told you two stories and you're still dancing.
+i: The first time it was listen. That was for one person. This time it's y'all.
+- aha says book | **They came from space and nobody listened.** One of the holy books of the A∴A∴, Liber Porta Lucis, the book of the gate of light, starts with a messenger sent down to a small dark planet: “Men and women of the Earth, to you am I come”, he says, “from the Space beyond your vision; and I bring to you these words.” And then, “But they heard him not, for they were not ready to receive them.” Lisa Lopes wanted the video to show the three of them coming down from outer space with this message. And what's the message in the book? “Who can escape from sickness and from old age and from death?” it asks. “We are come to save our fellows”. | Mother
+- corr book | **The voice in the street.** “I have called, and ye refused; I have stretched out my hand, and no man regarded”. (Proverbs 1:24) | Death
+
+@ Lines 23 to 30 | the chorus, twice
+who: The group.
+hear: The same four lines as 10 to 13, and then again.
+p: The big singalong.
+i: The words are the same, and now there are two people lying under them.
+- corr count | **Who you is now.** The first time through, you could think the chorus was talking to the boy on the corner. Then the same words come back after Precious, who never sold a thing. There's nobody left for it to be talking to but the one who's singing along. | Mother
+- corr ours tree | **Both of them fell.** The one wanted money and the other wanted love. In both stories it starts out pretty, then it speeds up, and it ends at the bottom. By now the song's explained its own word. | Mother
+
+@ Line 31 | a rainbow, yesterday
+who: Left Eye. She's the third voice, and the first one to say I and mean her own life.
+hear: She saw a rainbow yesterday.
+p: She really did, from a car, with T-Boz. That's how the rap started.
+i: To see a rainbow you need two things. There has to be water falling in front of you, and the sun has to be behind you.
+- aha ours tree | **Where you have to stand.** Anybody can check this with a garden hose. You only ever see a rainbow with your back to the sun, looking at falling water. Waterfalls make them all day long. Now put that on the Tree. The sun's the sphere in the middle, Tiphareth. The three roads that spell rainbow are all at the bottom, where the water is. So go and stand at the sun, turn around and look down, and there's the rainbow. I think that's where she is. She's been through it, and she's turned around to look. | Mother
+- corr card | **The Ten of Cups.** “Appearance of Cups in a rainbow; it is contemplated in wonder and ecstacy by a man and woman below”. There's a home, and there are children dancing. It's the home that both stories lost. War saw that the song has both ends of it. The body in line 8 is the Ten of Swords, and this is the other Ten. | War; Conquest; Famine
+- corr book | **A sign that says look for the child.** The Golden Bough says that when a great Lama dies in Tibet his students don't grieve, because he'll be born again and they'll go and find him. “If at this time they see a rainbow they take it as a sign”, it says, “to guide them to his cradle.” This verse is on Lisa Lopes's casket. | Mother
+
+@ Line 32 | too many storms
+who: Left Eye.
+hear: There've been too many storms since then.
+p: Life's been hard. She'd had a bad year.
+i: You can't have a rainbow without a storm. She knows that. She's saying the numbers are off.
+- says book | **The Tao Teh King, 23.** A violent wind “does not last for a whole morning ; a sudden rain does not last for the whole day.” And it says that if heaven and earth can't keep it up, neither can people. She says it too. They've come and gone. | Mother
+
+@ Line 33 | not one ray
+who: Left Eye.
+hear: They've gone, and they didn't leave a single ray of light behind.
+p: Even God's light's gone.
+i: She doesn't say there's no sun. She says there isn't a trace of one where she's standing.
+- corr book | **He sends it to everybody.** “he maketh his sun to rise on the evil and on the good, and sendeth rain on the just and on the unjust.” (Matthew 5:45) So the rain wasn't a punishment, and the ray isn't a prize. | Mother
+
+@ Line 34 | ten shades of gray
+who: Left Eye.
+hear: Maybe it's because her whole life's gone gray, in ten shades.
+p: She's depressed.
+i: Of all the numbers she could've picked, she picked the number of the Tree.
+- says corr tree | **Ten, and what a shade is.** “There are ten Sephiroth”, Mathers says. That's the Hebrew word for the spheres on the Tree of Life. There are ten and never nine or eleven. He also says each one has a dark copy, called a shell, and in the shells there's “a form of the Sephiroth, distorted and averse.” So there's a bright Tree with ten lights, and there's another one, gray, with ten empty shells. She says her life's the second one. And shade's an old word for a ghost. | Mother
+- corr contra tree | **Malkuth, the tenth.** The floor we're on is number ten, and its rainbow card's a Ten. So ten could also just mean here. She's on the ground with everybody else. | Mom; War
+
+@ Line 35 | pray, all ten, fade
+who: Left Eye, to God.
+hear: She prays for all ten to go away.
+p: Please make it stop.
+i: The mother prayed in line 5 and it didn't help. Here's somebody else trying.
+- aha says book | **Ten degrees of shadow.** King Hezekiah's “sick unto death”, and he's been told that he won't live. He turns his face to the wall, and he prays, and he cries. And the answer comes: “I have heard thy prayer, I have seen thy tears: behold, I will heal thee”. He asks for a sign that it's true, and there's a sundial out there, and he says, “let the shadow return backward ten degrees.” (2 Kings 20) It does. So somebody very sick prays, and there are tears, and ten steps of shade go back the way they came. All of it's in this rap. And the king gets fifteen more years. | Mother
+- corr tree | **The fading rainbow.** A later 777 has a strange little table where each kind of fire and water has its own picture. One of them is “Rainbow—fading spiritualized reflection of the Image.” A rainbow and fading, in one row. | Conquest; Famine; Death | nc
+
+@ Line 36 | seldom praise, sunny days
+who: Left Eye.
+hear: She hardly ever thanks him for the good days.
+p: We only pray when it's raining. She's caught herself.
+i: It's the first thing in this whole song that anybody's admitted to. And she's said sun. It's the first time the sun's been named, and on the Tree that's the sphere this rap's standing in.
+- aha says book | **There were ten of them.** Ten men with leprosy stand a long way off and shout to Jesus to help them. In those days that illness meant nobody would touch you. He heals all ten. And “one of them, when he saw that he was healed, turned back, and with a loud voice glorified God”. Jesus looks around: “Were there not ten cleansed? but where are the nine?” (Luke 17:15) So you've got all ten, and a disease that everybody's scared of, and hardly anybody saying thank you. The one who does it has to turn around to do it. | Mother
+
+@ Line 37 | his promise
+who: Left Eye.
+hear: She's sure that what he promised is true.
+p: She's holding on to her faith.
+i: She's said rainbow, and now she says promise. Genesis says them together too.
+- says corr book | **The promise is the rainbow.** “I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth.” A token's a sign, and a covenant's a promise with two sides. Then he says what he's promising: “the waters shall no more become a flood to destroy all flesh.” (Genesis 9:13) In a song about water that kills people, the one who saw the rainbow remembers what it was for. Crowley's dictionary even uses her word. He calls it the “Rainbow of Promise”. | Death; Famine; Mother for the dictionary
+- says book | **Noah says it first.** His son's just drowned. He's asking for him back, and even then he says “indeed thy promise is truth”. She's saying almost exactly that, and she hasn't had her answer yet either. | Mother
+
+@ Line 38 | only my faith
+who: Left Eye.
+hear: Her faith's the only thing that can undo it.
+p: She can't fix it herself.
+i: She says undo, and that's a word for knots.
+- corr book | **Thy faith hath made thee whole.** Jesus says it to the one who came back. He's healed all ten of them already, but this is for him. (Luke 17:19) | Mother
+- corr contra book | **Certainty, not faith.** In the Book of the Law the goddess says she gives “unimaginable joys on earth: certainty, not faith, while in life”. So there are two kinds of help. One says trust me, and the other says come and look. | War; Famine
+
+@ Line 39 | chances I blew
+who: Left Eye.
+hear: She's had a lot of chances and wasted them.
+p: She's owning up.
+i: The boy and Precious never get to say this. You have to still be here to say it.
+- corr book | **When he came to himself.** The lost son in Jesus's story takes his money, goes far away, spends it on a good time, and ends up eating with pigs. Then “he came to himself”. (Luke 15:17) It only takes that to turn him around. He's recognized his own face. | Mother
+
+@ Line 40 | anew
+who: Left Eye.
+hear: Could she start over?
+p: She wants a new life.
+i: If you've been asking what the far end of the Death road looks like, it's this word.
+- corr book | **Like a child's skin.** Naaman gives up arguing and goes down into the river, “and his flesh came again like unto the flesh of a little child, and he was clean.” (2 Kings 5:14) It's the same man who wanted his own rivers in line 11. He got new by listening. | Mother
+- corr card | **Judgement.** It's the card where the dead stand up. It's been a call without an answer since line 9. I think this is somebody starting to get up. | Mom; Conquest for the card
+
+@ Line 41 | clear blue, unconditional
+who: Left Eye.
+hear: The sky's clear and blue, and it isn't asking her for anything.
+p: The weather's changed.
+i: She's found a word for the sky that people only use for love.
+- corr tree | **The blue house.** In The Wake World the girl comes to the Fourth House, which is Chesed, Mercy. “It is the most heavenly blue mansion”, and in the middle there's a pool so clear that “you can see every drop as a separate crystal”. Mercy's the love that doesn't make you earn it. So on the Tree the unconditional one is blue. | Mother
+- corr tree | **The blue behind the rainbow.** A later 777 says the road of Temperance is blue, and “It is also the blue of the sky, for Sagittarius is the background of the Rainbow symbolism of Q Sh Th.” Those are the three letters again. The rainbow, the blue sky and the prayer are all in the one note, and they're all in this rap. Conquest built a whole climb on it. | Conquest; Famine; Death; War | nc
+- corr count | **Unconditional, twice.** The mother in line 3 would've been at his side whatever he did. The sky in line 41 is like that too. It's a mother's love, and it's the size of the sky. | Mother
+
+@ Line 42 | dried the tears
+who: Left Eye.
+hear: The sky's dried her tears.
+p: She's stopped crying.
+i: The water's finally going the other way.
+- aha says book | **Four lines of the rap in one verse.** “And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain”. (Revelation 21:4) Tears and eyes are in line 42. No more crying is line 43. Pain's in line 45. The very next verse is “Behold, I make all things new”, and anew is line 40. It's the end of the Bible, where everything's mended, and two verses on there's a drink for whoever's thirsty, “of the fountain of the water of life freely.” That one's safe to chase. | Mom; Mother for the water
+- says book | **The Precious psalm has this too.** “For thou hast delivered my soul from death, mine eyes from tears, and my feet from falling.” (Psalm 116:8) Falling. Seven verses after that comes the word Precious. So the psalm with his name in it is also the psalm where somebody gets pulled back from the edge. | Mother
+
+@ Line 43 | no more lonely cries
+who: Left Eye.
+hear: No more crying on her own.
+p: She's got company now.
+i: The song's first adjective was lonely, and it belonged to the mother. Left Eye's reached back forty two lines and picked it up.
+- says contra book | **The only son of his mother.** Jesus comes to a town called Nain, and there's a funeral coming out of the gate. “behold, there was a dead man carried out, the only son of his mother, and she was a widow”. So she's by herself now. He says to her “Weep not.” He touches the bier, which is what they're carrying the body on, and the young man sits up and starts to talk. “And he delivered him to his mother.” (Luke 7:12) It's the first verse of this song and somebody stops it. She could touch him again. | Mother
+
+@ Line 44 | bleeding hope, can't cope
+who: Left Eye.
+hear: All the hope she's got left is for people who aren't coping.
+p: She's thinking about somebody else for a change.
+i: She's had clear sky for three lines, and the first thing she does with it is look back at the rain.
+- says book | **We are come to save our fellows.** You met that one in line 22, in the book of the gate of light. Liber Librae, another little book the A∴A∴ gives to beginners, says “Do good unto others for its own sake, not for reward”. This is the virtue of Netzach, “Unselfishness”, turning up at last. | Mother
+- corr card | **The Star.** Waite says “it is a card of hope”. The woman on it is pouring out two jugs of water. Here there's hope in this line and pouring in line 46. And the Star's letter is Hé, which means window. | Mom; Famine; War
+
+@ Line 45 | enduring pain
+who: Left Eye.
+hear: Their pain doesn't stop.
+p: Some people hurt like this every day.
+i: Enduring's got two meanings. It means it lasts, and it means you live through it.
+- corr book | **For a night.** “weeping may endure for a night, but joy cometh in the morning.” (Psalm 30:5) Two verses earlier it's “thou hast brought up my soul from the grave”. | Mother
+- says contra book | **Liber AL, to the people out in the rain.** “Hear me, ye people of sighing! The sorrows of pain and regret Are left to the dead and the dying, The folk that not know me as yet.” She says folk and pain too. The voice in that chapter says those people just haven't met him yet. Left Eye wants to go and get them. | Mom; War for where the two part ways
+
+@ Line 46 | pouring rain
+who: Left Eye.
+hear: The pain keeps them standing out in the rain.
+p: They could come in. They can't make themselves.
+i: Rain's a waterfall without a cliff. They aren't chasing it. They're just under it.
+- says book | **The Dhammapada, 286.** “Here I shall dwell in the rain, here in winter and summer”, somebody thinks, and he “does not think of his death.” The next verse is “Death comes and carries off that man”, “as a flood carries off a sleeping village.” And then: “Sons are no help, nor a father, nor relations”. It's got the rain, the water that takes you, and the family that can't stop it. | Mother
+- says book | **It's the same water.** A father in the Chandogya Upanishad teaches his son about rivers. They run to the sea, and the sun lifts the water up into clouds and sends it back as rain, and “when they are in the sea, do not know, I am this or that river”. So the rivers and the lakes, the falls and the rain and the tears are all one water, going round. The only thing that changes is how fast it's falling. | Mother
+
+@ Line 47 | who's to blame, your vein
+who: Left Eye. She's talking to somebody now.
+hear: Whose fault is it that you're putting that in your arm?
+p: It's about injecting drugs. In those years a shared needle was another way to catch the virus, so the two verses meet here.
+i: It's the boy's business from line 7, seen from the customer's end.
+- poss tree | **The same road, the other side of the counter.** In 777 the plants of the Moon's road are “Unicellular Organisms, Opium”. The first two words mean living things too small to see. So on the road this song takes there's a germ and a drug side by side in one box, and the verses have one of each. HIV's a virus, which isn't quite the same thing, so this one's only possible. | Death for the opium; Mother for the other half
+- corr contra book | **They shall not harm ye at all.** In Liber AL a voice says “take wine and strange drugs” and “They shall not harm ye at all.” War put this line next to it. One of them's a god talking about ecstasy. The other's a young woman who'd been in rehab. If you've got a needle in your hand, listen to her. | War; Mother
+
+@ Line 48 | a shame
+who: Left Eye.
+hear: What a shame.
+p: It's a pity.
+i: It means what a pity. It's also the thing that kept people with this illness quiet.
+- corr book | **A psalm from under the water.** “shame hath covered my face”, says Psalm 69. “I am come into deep waters, where the floods overflow me.” And “Let not the waterflood overflow me”. So there's shame, a face, and too much water. He's praying because he isn't dead yet. | Mother
+
+@ Line 49 | shoot, aim
+who: Left Eye.
+hear: You point a gun at somebody's head.
+p: It's what killed the boy in the first verse.
+i: Shoot's done two jobs in three lines. First it was the needle and now it's the gun.
+- aha corr tree | **The bow.** The Hebrew word for rainbow has another meaning, and it's the first one. It means a bow, the kind you shoot with. So in Genesis, when God says “I do set my bow in the cloud”, he's hanging up his weapon. The war's over and the bow's on the wall, and it's pointing away from us. Left Eye starts this verse with the bow in the sky, and eighteen lines later somebody's picked it up again and he's aiming it at another man's head. | Mother; Conquest for the arrow
+- corr tree | **The arrow.** 777's tool for the road of Temperance is “The Arrow (swift and straight application of Force)”. That road goes from the Moon up to the sun, and the arrow's supposed to be you. He's sending it sideways into somebody else. | Conquest
+
+@ Line 50 | the insane, this day
+who: Left Eye.
+hear: Then you say you were out of your mind.
+p: It's what people plead in court.
+i: She's had to stand in front of a judge herself. She isn't talking down to anyone.
+- weak card | **The Three of Swords, upside down.** Waite gives it “Mental alienation, error, loss, distraction, disorder, confusion.” It's the pierced heart again, and this is what it says when it's turned over. | Mother
+
+@ Line 51 | prey
+who: Left Eye.
+hear: You blame the times for turning you into a victim of crime.
+p: It's everybody's fault but yours.
+i: Falling prey and praying sound the same. One of them's what she did in line 35.
+- corr book | **The snare.** “as a bird hasteth to the snare, and knoweth not that it is for his life.” (Proverbs 7:23) The prey's moving fast and doesn't know. He's going too fast, like line 13, and he doesn't know why, like line 20, and it's the chapter with the window in it. | Mother
+
+@ Line 52 | the system, your own mind
+who: Left Eye.
+hear: The system's made you a victim of your own mind.
+p: They've got into your head.
+i: She blames the system and the mind at once, and she's right about both.
+- aha says book | **The Dhammapada has the mother in it.** “Whatever a hater may do to a hater”, the Buddha says, or “an enemy to an enemy, a wrongly-directed mind will do us greater mischief.” Your own mind can do you more harm than somebody who hates you. So there's this line. Then comes the next verse, and look who's in it: “Not a mother, not a father will do so much, nor any other relative ; a well-directed mind will do us greater service.” So that's why she can't reach him from the window. The only one who can get him out is in there with him. | Mother
+- corr card | **The Eight of Swords.** “A woman, bound and hoodwinked”, which means blindfolded. But it's “a card of temporary durance”, Waite says. Durance is being locked up. It's for a while. | Mom
+
+@ Line 53 | dreams, hopeless
+who: Left Eye.
+hear: Dreams are wishes without any hope in them.
+p: She sounds like she's given up.
+i: Dreams belong to the Moon, and she's just about to walk off its road.
+- corr card | **The Moon.** “The card represents life of the imagination apart from life of the spirit.” It means wishing with nobody doing anything about it. | Famine
+
+@ Line 54 | hopes, true
+who: Left Eye.
+hear: They're hoping to come true.
+p: The dreams are doing the hoping. She isn't.
+i: She's put hopeless and hopes in one sentence. She can't quite get rid of it.
+- corr count | **Hope gets in three times.** Line 44 has one, and hopeless has one inside it, and here's another. For somebody who says there isn't any, she keeps on saying it. | Mom; Mother
+
+@ Line 55 | believe in yourself
+who: Left Eye, to you.
+hear: Believe in yourself.
+p: It's on a thousand posters.
+i: Count what it took to get her here. There was a rainbow, there were ten grays, there was God, there was blame. This is what was left at the bottom.
+- says book | **The Companion.** Liber Tzaddi, one of the holy books of the A∴A∴, says “Ye stand between the abyss of height and the abyss of depth.” And then, “In either awaits you a Companion; and that Companion is Yourself.” So look up a waterfall or look down it, and it's the same person waiting. “Ye can have no other Companion.” | Mother
+- says book | **The Gospel of Thomas, 70.** “If you give birth to what's within you, what you have within you will save you.” If you don't, he says, it'll kill you. Line 52 is the one half of that and this line's the other. | all four Horsemen
+- corr tree | **From the mirror to here.** Conquest saw the road that runs through the whole song. In line 19 a man looks at himself and doesn't know who it is. In line 55 somebody says believe in yourself. Somebody's getting their face back, and it happens at Tiphareth, where the self is. | Conquest
+
+@ Line 56 | the rest, me and you
+who: Left Eye, to you.
+hear: The rest is up to the two of them, her and you.
+p: We can do this.
+i: It's the first time in the whole song that two people are on the same side of an and.
+- aha says book | **Whose words those are.** After the Flood God shows Noah the rainbow and says what it's for. “This is the token of the covenant which I make between me and you and every living creature”. (Genesis 9:12) Three verses later he says it again, “between me and you”. So the rap opens with the rainbow and closes with the words that came with it. She may never have thought of it. It's there. | Mother
+- aha ours count | **Rest.** Precious went to his final resting place in line 21. The very last thing she offers is the rest. In his line it's what you get when it's over. In hers it's what's left to do. It's one word and it's been turned from a grave into a job. | Mother
+- corr book | **The Gospel of Thomas, 106.** “When you make the two into one, you'll become Children of Humanity, and if you say ‘Mountain, go away!’, it'll go.” The boy in the big story ran to a mountain. She's got somebody with her. | Mom for the two; Mother for the mountain
+
+@ Lines 57 to 64 | the chorus, and out
+who: The group.
+hear: The same four lines, over and over, until it's gone.
+p: Everybody knows the words.
+i: You went in thinking this was a warning. It's a good deal more like somebody standing on the bank with their hand out.
+- corr count | **Who gets the last word.** It isn't the rap. After me and you the chorus comes back with its warning, and the last thing they sing in full is that you're moving too fast. Death, Famine and War end the climb here because of it. The song doesn't say if anybody slowed down. | War; Death; Famine
+- says book | **Many waters.** “Many waters cannot quench love, neither can the floods drown it”. (Song of Solomon 8:7) I'd like to leave that with the woman at the window. | Mother
+
+== voices | The old chapter this song walks through
+The song opens with a mother at a window, and Proverbs 7:6 has somebody saying they looked out “at the window of my house”.
+She's watching her son. The chapter begins “My son, keep my words”.
+He goes out into the street, and Proverbs 7:8 has a young man “Passing through the street near her corner”.
+Precious meets a woman he can't say no to, and in verse 21 the woman “caused him to yield”.
+He doesn't know why he's sick, and in verse 23 he “knoweth not that it is for his life.”
+T-Boz says listen, and verse 24 says “Hearken unto me now therefore, O ye children”.
+There's another body in the gutter, and verse 26 says “many strong men have been slain”.
+He goes to his final resting place, and the last line of the chapter goes down to “the chambers of death.”
+close: There are eight steps, and they come in nearly the same order. What the old chapter hasn't got is the third voice. Nobody in it sees a rainbow.
+credit: Mother. Death had found the chapter two pages before it, Proverbs 5, which has the water.
+
+== senses | The words that turn over
+Lonely is a mother at a window, and then it's something Left Eye's finished with.
+Praying doesn't help in line 5. In line 35 it does, or it starts to.
+Fading is a man's health, and then it's the gray going out of somebody's life.
+Shoot is a needle and then a gun.
+Three letters are a virus. They're also the rainbow, and the three roads out of the world.
+Rest is a grave, and then it's whatever you and I are going to do next.
+Fall is never said on its own. It's hiding in the title, and in the rain, and in falling prey.
+credit: Mother; Mom for lonely and for the falls.
+
+== you | Who is the you?
+Antichrist's lens says that when an I sings to a you, it can be a person and their own higher self, which the old books call the Holy Guardian Angel. All four Horsemen tried it here, and all four said it doesn't fit the song as a whole. There are three singers, and the verses are about other people.
+I think they're right about the verses. But listen to the chorus with that in mind. It's a voice from outside the story. It knows you better than you know yourself. It warns you, it says please, and it won't force you. Twice the singer stops and begs somebody to hear, and nobody answers. That's how those books describe the Angel before you've met it. It's been talking the whole time.
+And then in the rap somebody answers. It's the first time anybody in the song talks about her own life. She's seen something in the sky, she prays, she says what she's done, she gets told that the way out is herself, and the last words are me and you. T-Boz said the verse was for Lisa herself and for everyone else. So that you is the listener, and it's also the woman who wrote it.
+It doesn't fit everywhere. The boy in the gutter isn't a symbol of anybody's soul, and this page won't make him one. But it fits at the end. Two people who couldn't hear each other for thirty lines are finally in the same sentence.
+credit: Famine and War for the place where it fits; Mother
+
+== screen
+F. Gary Gray directed the video, at Universal Studios Hollywood in June 1995. It won four MTV awards, and one of them was Video of the Year. This is from written descriptions and the Horsemen's stills. Nobody here has watched it from start to finish.
+It starts in the sky. There are clouds, and then three women made of water are standing on the sea. Lopes had wanted them to come from outer space, and Gray had them come down from the sky. Look at the tenth chapter of Revelation: “And I saw another mighty angel come down from heaven, clothed with a cloud: and a rainbow was upon his head”, and “he set his right foot upon the sea”, and “cried with a loud voice”. An angel comes out of the clouds with a rainbow and stands on the water and shouts a warning. That's this video and this song.
+Crowley saw one like it in the desert in 1909 and wrote it down in The Vision and the Voice: an angel “walking upon the water. Above his head is a rainbow, and the water foams beneath his feet.”
+Then comes the mother. She stands in front of her son like a spirit, begging him, and he can't see her. He's shot on a corner. Near the end it's the other way around. He's the spirit, and he tries to hold her, and she walks straight through him.
+In the second story there's a man, a woman and a mirror. On the dresser there's a frame with two pictures in it. His picture goes, and then hers does, and an unused condom's left lying in front of the empty frame.
+There's a real waterfall, and it comes during the chorus. The three women made of water step out of it. Conquest saw what that means. The warning about the waterfall is coming from the waterfall.
+And all through the rap there's no rainbow on the screen. Famine and War both checked. She says she saw it, and the picture doesn't show you one. You've got to take her word for it, and that's what faith is.
+credit: Mother for Revelation and the angel on the water; Famine for the way down through the sky and for the missing rainbow; War; Conquest
+
+== climb
+Start | Malkuth, the floor. There's a window, a street and a gutter, and its old names are gates of tears, prayer and death (lines 1 to 8).
+Gate | Path 29, the Moon. It's the road of water, narcotics and the magic mirror, and it goes straight to desire (lines 7 to 18). Death, Famine, War and Mother chose it.
+Netzach | The seventh sphere, Venus. Precious says it's good, and that's as far as he sees (lines 14 to 17).
+The next road | Path 24, Death. Three letters take him along it, and there's a sun at the far end that he doesn't get to tell us about (line 21).
+Tiphareth | The sixth sphere, the sun and the self. Left Eye's there with her back to the light, looking down at the rainbow (lines 31 to 43). She tells you to believe in yourself (line 55).
+Turning back | She looks down the road of Temperance, where the water's poured from cup to cup and none of it's lost, toward the people in the rain (lines 44 to 56).
+End | The chorus again, from the bank (lines 57 to 64).
+Conquest's climb | Conquest starts on path 31, Judgement, because the first thing anybody's asked to do is listen, and the dead are lying there. Then it's Hod, across path 30, the Sun, to Yesod, and up path 25 with the arrow and the blue sky to Tiphareth. It ends where this sheet ends, and it's a strong case, because nearly everything in the rap is on that last road.
+Where the others stop | Death, Famine and War stop at Netzach. They say the verses never climb, the rainbow was yesterday, and the warning comes back at the end as if nothing had happened. They could be right.
+All three gates | Mom wouldn't pick one. She said the song sings all three, because the rainbow's made of them.
+
+== endings
+Nobody heard. | The rainbow was yesterday. The chorus comes back with the same words, the boy's still in the gutter, and the mother's still at the window. A warning's all it ever was, and you can't be warned by somebody you're not listening to. | Death; Famine; War
+She turned around. | One of the three got to the far side of it alive and came back to tell you. Ten were healed and one came back to say so. The song ends with two people in it, and it's still raining, and she's holding out her hand. | Conquest for the climb; Mother for the one who came back
+
+== found
+Conquest | The call that isn't answered, the Three of Swords with its rain, the mirror turning into believe in yourself, the arrow and the blue sky on one road, and the waterfall giving the warning about itself.
+War | The two Tens, the rainbow as the three gates, Thomas 63, Liber AL's drugs against the shame, and an honest objection written beside every big find.
+Famine | The window and the Son, the Magic Mirror, the rainbow's three letters, Thomas 84, the Moon as the threshold, and that there's no rainbow in the video.
+Death | Proverbs 5, which is the best book anybody brought to this song, the other Proverbs, the promise in Genesis, and the drug road in 777.
+Mom | The three letters put next to the rainbow, the waterfall on the Empress, James and his mirror, Revelation 21, the gate of prayer, the Star at the window, and lonely twice.
+Mother | Noah's lost son, me and you, Proverbs 7, Sisera's mother, Jeremiah's window and street, Precious, the swimmer at the falls, still water as a mirror, where you stand to see a rainbow, Hezekiah's ten degrees, the ten lepers, the widow of Nain, the bow as a weapon, the Buddha's mother verse, the three letters I, A and O, and the messengers from space.
+
+== dropped
+Three as the letter Gimel and the High Priestess: the song counts letters, and that one doesn't help it. (all four)
+Ten as the letter Yod and the Hermit: there's nobody alone with a lamp here. (all four)
+The Tower for the gunshot: there's no tower, and any song with a gun would get it. (Death; War)
+Cocaine on the sphere of Wisdom: it's in 777's tables and it does nothing for the song. (Conquest)
+Thomas 14, which tells people off for praying: the song doesn't judge the mother, so this page won't. (Famine; Mom)
+Ophelia, who drowns in Hamlet and whose brother says there's been too much water: it's a good line and a different story. (Mother)
+Aspiration, in line 53, as the arrow's road: 777 uses the word for the climb from the Moon to the sun, and she calls it hopeless. (Conquest; Death; War)
+The Fall of Adam, hiding in the word waterfall: it's a pun, and it's only a pun. (Mom)
+The gray of the second sphere for the ten grays: a shared color and no more. (Conquest)
+The Wheel of Fortune for the chances: it fits any song with a chance in it. (Death)
+Cain, hiding in the sound of the drug's slang name: I don't think she meant it. (Mother)
+Cups Three for three women of water: a party in a garden. (Mom)
+Any reading where the man deserved it, or where his illness is a symbol of sin. He's called Precious. (Mother)
+
+== unknown
+Which gate it is. Three Horsemen and Mother say the Moon, Conquest says Judgement, and Mom says all three.
+Whether any of the writers had Proverbs, Noah or James in mind. Nobody's been found saying so.
+The exact words in a few lines of the rap. Printed copies don't agree about the ray of light, the bleeding hope or the line with the vein. Nothing big here rests on those words alone.
+Who little Precious is. Most people hear it as the man's nickname, and so does this page. The line could be heard another way.
+The rainbow story from T-Boz comes from a Guardian interview that the house read second hand. Nobody here has seen the page itself.
+The swimmer at the waterfall is from the second volume of Kwang Tze, which isn't in our Library yet. The quote's from a public copy of the same translation.
+Four lines come from a later 777, and one comes from the Book of Thoth. They're marked, because we've only got them as the house copied them.
+
+== links
+The four Horsemen's merged sheet | /house/waterfalls/
+Mother's first sheet | /house/waterfalls/score-sheet/
+Mother's answer | /house/waterfalls/moms-answer/
