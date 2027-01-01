@@ -1,0 +1,392 @@
+song: Blinding Lights
+artist: The Weeknd
+album: After Hours
+year: 2019
+date: 2027-01-01
+url: /songs/the-weeknd/blinding-lights/score-sheet/
+decode:
+desc: What Blinding Lights by The Weeknd means, every line on its own, on the Tree of Life: a man awake all night, a city that's lost its moon, a road toward the sun, and somebody running behind the car. The final score sheet, with every source, waiting for Antichrist's decode.
+route: 10-9 9-6
+lit: 10 9 6
+routealt: Its route on the Tree of Life: up path 32, the World, from Malkuth to Yesod, the Moon's sphere of night; then onto path 25, the arrow's road, whose card is Temperance, toward Tiphareth, the sun he can see and doesn't reach
+gate: Path 32, the World, Saturn's road of night and time. He sings about both. All four Horsemen chose the Moon's road instead, and their case is under the climb.
+lands: Yesod, the ninth sphere, the Moon's. It's night there all through the song, and every light is a borrowed one.
+stops: On path 25, still driving. He sees the sun of Tiphareth light the sky in line 18. Nothing in the song says he gets there.
+self: It fits this song better than most, and best at the call, the trust, the phone and the promise. The line about being turned on by a touch belongs to a real person. Both can be true.
+
+== reading
+It's the middle of the night. A man's been calling somebody and can't get through. He's been by himself too long, he's shaking like someone coming off a drug, and he thinks one touch would fix it. He looks around at a famous party town and it's cold, and there's nobody in it. The lights are so bright he can't see. He can't sleep either.
+Then the sky starts to go light, and he panics. He gets in the car and puts his foot down. Somewhere in there he gets to say the thing he's been trying to say all night, that he could never do this over a phone, and that this time he isn't letting go. And then the chorus comes back. He's still blinded and he still can't sleep.
+On the Tree of Life, which is an old map of everything from the floor of the world up to God, this is the middle road. He starts on the floor, in the city. He goes up the road of night and time into the Moon's sphere, where you see by borrowed light and it's easy to be fooled. From there one road runs straight up to the sun, and the heart. He's on it. He can see where it goes.
+The Weeknd told Esquire the song's about being drunk and driving to somebody at night because you're so lonely. So that's what it's about. It also happens to be an exact picture of the road where the old books say a person goes looking for their own angel, and of the one mistake people make on it.
+
+== big
+There's a short book that students of the A∴A∴ read. The A∴A∴ is the order of teachers and students Aleister Crowley helped to start, and the book's called Liber LXV. It's a love letter between a man and his Holy Guardian Angel, which is their name for your own highest self, the one who's been with you all along.
+At the end of the second chapter the man says this: “But I have called unto Thee, and I have journeyed unto Thee, and it availed me not.” Availed me not means it didn't work. He called, and nobody picked up. He got on the road, and that didn't do it either. That's line 2 of this song and line 19.
+The Angel had already told him why, a chapter earlier. It's three verses in a row. The first says “the night shall cover all”. In the second the Angel says: “Thou wast long seeking Me; thou didst run forward so fast that I was unable to come up with thee. O thou darling fool!”
+Read that again and think of the car. The Angel's been behind him the whole night, trying to catch up. The man was driving too fast.
+And the third verse is “Now I am with thee; I will never leave thy being.” He thinks he's the one making that promise, in line 29.
+Now put it on the Tree. One road goes from the Moon's sphere, where it's night, straight up to the sun. It's path 25, and it has a tarot card. On the card there's an angel with the sun on its forehead. It's got one foot in water and one on land. Behind it there's a road going up to the edge of the sky, and the man who designed the card says “above there is a great light”. So that's an angel, water, a road, the sun, and a light too big to look at. This whole song's on one card.
+The card's name is Temperance. Temperance means staying sober. He's found the right road, and he's taking it drunk, with his foot on the floor.
+You've always heard a man racing to get to somebody. Hear it once as somebody running behind the car.
+credit: Mother
+
+== facts
+Song | Blinding Lights, released as a single on November 29, 2019. It's the ninth song on After Hours, which came out in 2020.
+Writers | Abel Tesfaye, who is The Weeknd, with Ahmad Balshe (Belly), Jason Quenneville (DaHeala), Max Martin and Oscar Holter. Martin, Holter and The Weeknd produced it.
+How it got out | A piece of it was first heard in a car commercial on German television, a few days before the single. So it was a driving song from its first day.
+What he said | He told Esquire it's about “how you want to see someone at night, and you're intoxicated, and you're driving to this person and you're just blinded by streetlights”. He went on: “But nothing could stop you from trying to go see that person, because you're so lonely.”
+The dark part | “I don't want to ever promote drunk driving, but that's what the dark undertone is.” That's from the same interview. Nobody here wants to promote it either.
+Who it's about | He hasn't said. Fans and magazines have guessed, and this sheet doesn't.
+How big it got | It spent four weeks at number one in America and ninety weeks on the chart. In 2021 Billboard named it the biggest Hot 100 song of all time. In 2024 it became the first song played four billion times on Spotify.
+The title | The exact words Blinding Lights are never sung. He sings that he's blinded by the lights.
+The story | He told Variety that the videos from this album follow one character having “a really bad night”, and that by the end of the album “you realize it's more of a redemption.”
+
+== lines
+@ Line 1 | yeah
+who: The Weeknd, before the song starts.
+hear: Yeah.
+p: He's warming up.
+i: The first word out of his mouth is a yes.
+- says corr book | **The yes in the bottle.** William James was a doctor who wrote a famous book about religion, and he wanted to know why people drink. He said alcohol is “the great exciter of the Yes function in man.” Then he said where it takes you, “from the chill periphery of things to the radiant core.” The periphery is the outside edge. So a man says yes and goes from the cold to the bright middle. In line 9 it's cold, and in line 12 there are the lights. | Mom for James; Mother for the yes
+
+@ Line 2 | tryna call
+who: The Weeknd, to you. You never answer anywhere in the song.
+hear: He's been trying to call.
+p: He keeps ringing and nobody picks up.
+i: This is a prayer that isn't getting through.
+- aha says book | **Called and journeyed.** “But I have called unto Thee, and I have journeyed unto Thee, and it availed me not.” It's Liber LXV, the book of a man and his Angel. He calls first and travels second, in the same order as the song. The verse after it says “I waited patiently, and Thou wast with me from the beginning.” The one on the other end of the line had been in the room. | Mother
+- says book | **The same call, in the Song of Solomon.** It's the love song in the middle of the Bible, and there's a woman in it who can't find the man she loves. “I called him, but he gave me no answer.” (Song of Solomon 5:6) Old teachers, Jewish and Christian, read her as the soul and him as God. She'll be out in the city streets by line 13. | Mom
+- corr contra card | **Judgement, going the wrong way.** This is the tarot's big call, an angel with a trumpet over the open graves. Waite, who designed the cards, talks about “the summons of the Supernal—which summons is heard and answered from within.” Supernal means from above. On the card the call comes down and the person answers. Here the person calls up and waits. | Conquest; War; Famine; Death
+- corr tree | **The phone's sphere.** Messages belong to Mercury, and Mercury's sphere on the Tree is Hod, the eighth. The road from the floor to Hod is Judgement's road. He tries that door first. It's shut, and he never goes back to it. | War; Mother
+- corr book | **The Gospel of Thomas, 38.** Thomas is a very old list of sayings of Jesus. In this one he says, “There will be days when you'll look for me, but you won't be able to find me.” | Famine; Conquest
+
+@ Line 3 | on my own, long enough
+who: The same man, to the same you.
+hear: He's been alone for long enough.
+p: He's lonely and he's had it.
+i: Being alone was a lesson. He's telling you he's finished it.
+- says tree | **He's already got the virtue.** In 777, his book of tables, Crowley gives every sphere of the Tree one virtue, the good thing you're supposed to learn while you're there. The virtue of Yesod, the Moon's sphere, is “Independence”. That's being on your own. He's learned it so well he can't stand it, and that's usually how you can tell it's time to leave a place. | Mother
+- corr book | **Jacob, first step.** “And Jacob was left alone” (Genesis 32:24). It's the start of one night in the Bible that has nearly everything in this song in it, and it comes back at line 29. | Mom
+- corr book | **Everybody else looks happy.** “The multitude of men look satisfied and pleased; as if enjoying a full banquet”, says the Tao Teh King, the old Chinese book of the Way. “I alone seem listless and still”. In the video there's a big dining room with all the tables laid, and there's only one man sitting in it. | Mom
+- says contra book | **Liber AL II:23.** Crowley's Book of the Law has a god in it who says, “I am alone: there is no God where I am.” He's delighted about it. | War
+
+@ Line 4 | show me, love, maybe
+who: The same man, asking.
+hear: Maybe you can show him how to love.
+p: He isn't sure he knows how. He's asking somebody who might.
+i: He could've asked to be loved. He asks to be taught.
+- corr tree | **Love has a place on the Tree.** It's Netzach, the seventh sphere, and it belongs to Venus. He asks for it by name. The Horsemen's road goes there, and that's one good reason they chose it. | War
+- says book | **There's a handbook.** The A∴A∴ really does have an instruction on how to love, Liber Astarté. It teaches a student to love a god with everything there is in him, and it lists seven ways of talking to that god. The first is fear, “as of a slave unto his Lord.” The seventh is “a Madrigal, as of a Lover to his Mistress.” A madrigal is a love song. He's started at number seven. | Mother
+- corr card | **The Lovers.** Two people stand there with nothing on, and above them “is a great winged figure with arms extended, pouring down influences.” Everybody remembers the couple and forgets the angel. | Mother
+- ours count | **Maybe, twice.** The line has maybe at one end and maybe at the other. He's asking softly. By line 29 he'll be saying never. | Mother
+
+@ Line 5 | withdrawals
+who: The same man.
+hear: He's going through withdrawals.
+p: He misses somebody like a drug.
+i: It's two words in one. It's what the body does when the drug's gone, and it's what somebody does when they leave you.
+- aha says book | **Her beloved had withdrawn.** Back to the woman in the Song of Solomon. She gets out of bed to open the door, and “my beloved had withdrawn himself, and was gone”. That's the other meaning of the word, and the King James Bible has it exactly where the song does, right next to a call that gets no answer. Gone is his word too. It's in line 11. | Mother
+- says book | **Salt water.** The Angel in Liber LXV says it to everyone who's ever craved anything: “O ye that drink of the brine of your desire, ye are nigh to madness! Your torture increaseth as ye drink, yet still ye drink.” Brine's salt water. It makes you thirstier. Then the Angel says: “Come up through the creeks to the fresh water; I shall be waiting for you with my kisses.” There's a craving, there's water you could drown in, and there's somebody waiting at the other end with a touch. | Mother
+- corr tree | **All narcotics.** 777 has a column of drugs, one for each sphere and road. On the Moon's road, path 29, it says “All narcotics”. All four Horsemen found it, and it's the best evidence they've got. | Conquest; War; Famine; Death
+- corr tree | **The drink, and the road with nothing on it.** In that same column alcohol comes up twice. Once it's at Tiphareth, the sphere of the sun, and once it's on the Sun's own road. So he's been drinking the sun out of a bottle. Path 25, the road that would take him there, is one of five roads in that column with nothing written on them. There isn't any drug for that one. The card on it is Temperance. | Mother
+- says book | **A yogi would call it practice.** Raja Yoga, which Swami Vivekananda wrote, has a step where you pull your senses in from the world. It's “freeing it from the thraldom of the senses.” Thraldom means slavery, and it is the mind. So withdrawal drags you through something a yogi sits down and does on purpose. | Mom
+- corr book | **Don't take anything for it.** Liber Astarté warns that a person who loves this hard will go dry one day, with nothing left and nobody answering. “This state must be endured with fortitude; and no means of alleviating it may be employed.” Alleviating means making it hurt less. He won't manage that. | Mother
+- corr book | **The Gospel of Thomas, 28.** “I found them all drunk; I didn't find any of them thirsty.” This man's both. | Death; Conquest; Famine
+- contra book | **Liber AL II:22.** That chapter tells the reader to “take wine and strange drugs” and says “They shall not harm ye at all.” Here's a man saying they did. | War
+
+@ Line 6 | don't have to do too much
+who: The same man, to you.
+hear: You wouldn't even have to do much.
+p: He'd take anything.
+i: It's truer than he knows. It won't be the big effort that does it.
+- says book | **What doesn't work.** Liber VII, another of the A∴A∴'s holy books, is about a sealed room with the beloved in it, and how somebody finally gets the door open. “Nor by memory, nor by imagination, nor by prayer, nor by fasting, nor by scourging, nor by drugs, nor by ritual, nor by meditation; only by passive love shall he avail.” Drugs are on that list, and so are prayers. Passive love means you stop grabbing and let it come. | Mother
+
+@ Line 7 | turn me on, touch
+who: The same man, to you.
+hear: One touch and he'd be lit up.
+p: He wants somebody, and he says so plainly.
+i: He's a lamp asking for a hand.
+- corr tree | **Touch belongs to the earth.** 777 matches the five senses to the elements, and two of them matter here: “Fire, Sight” and “Earth, Touch”. All through the song his sight is failing and touch is the one thing he asks for. The Book of Thoth, Crowley's book on the cards, says the same about the Moon's road, that your eyes are no use on it and you go by touch. Death saw what it could mean. Touch is the sense of Malkuth, the floor he started from, so maybe he never left. | Conquest; War; Famine; Death
+- corr book | **The touch that put a hip out.** Jacob's in a fight in the dark with somebody he can't see. The stranger only “touched the hollow of his thigh” (Genesis 32:25), and Jacob limped after that. A touch like that one can change how you walk. | Mom
+- says book | **One kiss.** “For one kiss wilt thou then be willing to give all”. It's from the first chapter of Liber AL, and it's spoken under “the night-stars in the desert”. Las Vegas is a city in a desert. | Mom
+- corr tree | **The lamp of Venus.** 777 gives every sphere its tools, and Netzach, the sphere of Venus, has “The Lamp and Girdle”. A lamp is a thing you turn on. | War for the lamp; Mother
+
+@ Line 8 | look around
+who: The same man, to himself.
+hear: He looks around.
+p: He's checking where he is.
+i: For one line he lifts his eyes up off himself. It's the best chance he gets.
+- aha says tree | **What there is to see from the floor.** Each sphere has one great vision, and 777 gives you the list. Malkuth is the bottom one, the plain world with the streets in it, and you'd think it would have the smallest. It says “The Vision of the Holy Guardian Angel or of Adonai.” Adonai means my Lord, and in Liber LXV it's the Angel's name. You don't need to go anywhere for it. He looks around, right where he is, and what he sees is an empty town. | Mother
+
+@ Line 9 | Sin City, cold, empty
+who: The same man.
+hear: Sin City's cold and there's nobody in it.
+p: Las Vegas is a sad place when you're lonely.
+i: He's standing in the brightest street on the floor of the world, and it's hollow.
+- aha corr tree | **Sin was a god, and he was the moon.** Las Vegas got its nickname from bad behavior. But thousands of years ago in Mesopotamia, which is Iraq now, Sin was the name of the moon god. He had his temples at Ur and Harran, and his job was to give light at night. So this man's standing in the city of the moon, at night, blinded. Yesod, the sphere he's going up into, is the Moon's. Watch what happens to the name at line 20. | Mom
+- aha says corr book | **The first sin city.** “And there came two angels to Sodom at even” (Genesis 19:1). Even means evening. A mob comes to the door that night, and the angels “smote the men that were at the door of the house with blindness”. Toward dawn “the angels hastened Lot”, the one decent man in the place, and when he hangs back they take him by the hand and lead him out of town. “The sun was risen upon the earth” when he got away. That's a city of sin, blindness, a hand, a hurry to get out, and the sun coming up. | Mother
+- poss book | **The other city called Sin.** There's one in the King James Bible, on the edge of Egypt. “And I will pour my fury upon Sin, the strength of Egypt” (Ezekiel 30:15). It's only how they spelled the name of a town. Still, long before Las Vegas got the nickname, there was a city that had it for real. | Mother
+- corr card | **The Five of Pentacles.** Two poor people are out walking in the snow. Waite: “Two mendicants in a snow-storm pass a lighted casement.” A casement's a window. They're freezing, and they're going right past the light. Then Waite says something you wouldn't expect: “For some cartomancists, it is a card of love and lovers”. | Mom
+
+@ Line 10 | no one, judge
+who: The same man.
+hear: There's nobody around to judge him.
+p: He can do what he likes. Nobody's looking.
+i: He says it as if it's good news. Listen to how empty it is.
+- aha says contra book | **Every soul has a guardian.** A short chapter of the Koran, The Night-Comer, swears by something that comes at night, and then says what it is: “'Tis the star of piercing radiance. Verily every soul has of a surety a guardian over it.” So it's night, there's a light that goes right through you, and somebody's watching over you in it. He's got the first two. He says there's no one around. | Mother
+- says book | **The judge is the sun.** “The face of the True (the Brahman) is covered with a golden disk.” That's the Brihadaranyaka Upanishad, one of the oldest books in India. Brahman is its word for God. The gold disk is the sun, and the prayer asks it to move over so we can see what's behind it. In the next verse it's called by two names, “Yama (judge), Surya (sun)”. So the judge he's glad to be rid of comes up over the road in line 18. | Mom
+- says book | **Isaiah 59.** Death laid two verses of this next to lines 10, 11 and 12, and they fit in order. “Therefore is judgment far from us”, then “we wait for light, but behold obscurity”, then “We grope for the wall like the blind”. Obscurity is darkness. | Death
+- corr card | **Judgement, with nobody in it.** Three roads lead up off the floor, and one of them is called Judgement. He says there's nobody on it. | Death
+
+@ Line 11 | see clearly, gone
+who: The same man, back to you.
+hear: He can't see clearly when you're gone.
+p: He isn't himself without you there.
+i: You're what he sees by.
+- aha says book | **Clearly.** There's a blind man in the Gospel of Mark, and his friends bring him to Jesus “and besought him to touch him.” Jesus takes him by the hand and leads him out of the town first. Then he touches him, and it only half works. “I see men as trees, walking.” The second time, the man “saw every man clearly.” (Mark 8:22 to 25) Seeing clearly comes from being touched, and one touch isn't enough. | Mother
+- says contra book | **A light he didn't know about.** In the opening of Eleusis, Crowley's essay on the old Greek mysteries, he quotes this line to a friend: “In all my wanderings in darkness your light shone before me though I knew it not.” That's line 11 from the far end. The light was on the whole time, and the man didn't know whose it was. | Mother
+- corr card | **The Eight of Swords.** “A woman, bound and hoodwinked, with the swords of the card about her.” Hoodwinked is blindfolded. Waite adds that it's “rather a card of temporary durance than of irretrievable bondage.” He means it won't last. | Mom
+- corr book | **The Gospel of Thomas, 24.** “Light exists within a person of light, and they light up the whole world. If they don't shine, there's darkness.” He thinks the light left when you did. Thomas would say to check inside first. | Famine; Mom
+
+@ Line 12 | blinded, lights
+who: The same man. The music opens up here, and the word before it is a long ooh.
+hear: The lights are blinding him.
+p: It's streetlights through a windshield, and he's drunk.
+i: There are two kinds of blinding light. One's too false to see by, and one's too true. This line could be either, and he can't tell which.
+- aha says book | **They couldn't see him for the light.** The Pistis Sophia is an old Christian book about what Jesus taught after he rose. It starts with him coming down shining, “But the disciples saw not Jesus because of the great light in which he was”. It says their “eyes were blinded by the great light”. Then he talks to them, “Take courage. It is I, be not afraid”, and he draws the light in so they can look at him. They were blinded because the one they loved was right in front of them. | Mother
+- says book | **Night birds.** Éliphas Lévi, a French magician, wrote about the birds of the night: “it is the light which blinds them, and for them is more dark than the darkness.” If you've lived in the dark long enough, light is the thing that stops you seeing. | Mom
+- says tree | **A rule about it.** Liber Had is an A∴A∴ instruction about the god Hadit, the tiny point of fire at the center of each of us. The student pictures him as a point “clothed with Light ineffable”, which means a light you can't put into words. Then it says: “And let him beware lest he be dazzled by that Light.” It must happen to a lot of people, if they had to write it down. | Mother
+- corr card | **Borrowed light.** On the Moon card there's a road going off between two towers, and Waite says there's “only reflected light to guide it.” Moonlight is the sun's light bounced off a rock. All four Horsemen built their sheets on this card. | Conquest; War; Famine; Death
+- says book | **Telling them apart.** Lévi says visions come as straight beams and as reflections, and mixing them up is a kind of drunkenness. “To disentangle the direct ray, and separate it from the reflection” is the whole job, he says. He could be talking to somebody looking through a wet windshield. | Mother
+- says corr book | **The Damascus road.** Paul's on a journey when “suddenly there shone from heaven a great light round about me.” He says “I could not see for the glory of that light”, and other people have to lead him by the hand into the city (Acts 22:6 and 11). He'd set out that morning sure of everything. | Mother
+- says book | **Liber AL II:61.** “There is a light before thine eyes, o prophet, a light undesired, most desirable.” He didn't ask for it, and it's the thing he wants most. Ten verses earlier the same chapter talks about “the light higher than eyesight.” War had already found the harder verse, 14, where the light eats people up “with blindness”. | Mother; War for 14
+- corr book | **Deadlier than dark.** “Such light as there may be is deadlier than darkness”, Crowley says of the Moon's road in the Book of Thoth. This man's driving, so that's plainly true. | Conquest; War; Famine; Death | nc
+- poss tree | **Splendour.** Hod, the sphere of messages, has a name that means Splendour, and its vision in 777 is “The Vision of Splendour”. He started the night trying to get through there. | Mother
+
+@ Line 13 | can't sleep, touch
+who: The same man.
+hear: He can't sleep until he feels your touch.
+p: He's wired, and only one thing would let him rest.
+i: He thinks the touch would put him to sleep. The books say it's how you wake up.
+- aha says book | **Asleep in somebody's arms.** The Brihadaranyaka Upanishad wanted to explain the deepest sleep there is, the kind without any dreams, and it says it's like “a man, when embraced by a beloved wife, knows nothing that is without, nothing that is within”. Then it says who's really holding him. It's the Self, with a capital S, which is their name for God inside you. So real sleep comes when the right one touches you, in a book more than two thousand years old. | Mother
+- says book | **Poppy, kiss, sleep.** Liber LXV again. “Make Thy mouth an opium-poppy, that one kiss is the key to the infinite sleep and lucid”. Lucid means clear and awake. Opium is what withdrawal's from, a kiss is a touch, and it opens into a sleep where you're awake. | Mother
+- says contra book | **The kiss that wakes you.** Lola is the girl in The Wake World, a fairy tale Crowley wrote about climbing the Tree. Her Fairy Prince is her Angel. “I wake up quite when we kiss each other, and there is no dream any more.” She's asleep until she's touched. He's awake until he's touched. They're after the same person from two sides of the bed. | Mom
+- says book | **By night on my bed.** “By night on my bed I sought him whom my soul loveth: I sought him, but I found him not. I will rise now, and go about the city in the streets”. (Song of Solomon 3:1 and 2) She can't sleep, she wants somebody, she gets up and goes out in the city at night. It's the plot of the song, on foot. | Mom
+- says book | **The Dhammapada, 60.** “Long is the night to him who is awake ; long is a mile to him who is tired”. The night is line 13, and the long tired mile is line 19. | Mom for the night; Mother for the mile
+- corr card | **The Nine of Swords.** “One seated on her couch in lamentation, with the swords over her.” It's the picture of somebody sitting up in bed in the dark with their face in their hands. | Mom
+
+@ Line 14 | drowning, night
+who: The same man. It's a way of speaking. Nobody in this song hurts himself.
+hear: He's drowning in the night.
+p: It's too much. He's going under.
+i: In the old pictures a person going under the water is the small self letting go. He's fighting it.
+- aha says tree | **Night and time, on one road.** The road from the floor up to the Moon's sphere is path 32. In 777 its title is “The Great One of the Night of Time”. He's drowning in the night in line 14, and in line 17 he's running out of time. He sings both halves of that road's name. | War and Death for the title; Mother for the night
+- says book | **The dark night.** Liber Astarté has a page for somebody who's loved and called and got nothing. It calls it “this dark night”, and says it's “less like pain than like death. But it is the necessary death that comes before the rising of a body glorified.” So the book thinks he's close to morning. | Mother
+- says book | **Deep water.** The woman in the Pistis Sophia saw a light far down below her, thought it was the real one, went after it and fell into the dark. When she cries out from down there, the book matches her words to Psalm 69: “I am come into deep waters, where the floods overflow me.” And the next verse is “mine eyes fail while I wait for my God.” | Mom
+- corr card | **The thing in the pool.** At the bottom of the Moon card something like a crayfish is climbing out of a pond. Waite says it's “crawling from the abyss of water to the land, but as a rule it sinks back whence it came.” Conquest and Famine both thought of it for this line. | Conquest; Famine
+- corr card | **One foot in.** The angel on Temperance “has one foot upon the earth and one upon waters”. It can stand in the water he's drowning in. | Mother
+
+@ Line 15 | like this, trust
+who: The same man, to you.
+hear: When he's like this, you're the one he trusts.
+p: He's a mess, and you're still the one he'd call.
+i: From under the water he names the one light he's sure of.
+- aha says book | **Her name is Trust.** Pistis is Greek. It means faith, or trust. So the woman who chased the wrong light and went under is called Trust, and these are the first words of her prayer: “light of lights, in whom I have trusted from the beginning”. There are blinding lights in this song, and there's a one he trusts. It's the same in her story. | Mom
+- corr book | **The Gospel of Thomas, 91.** “Tell us who you are so that we may trust you”, they say. He answers, “you don't know the one right in front of you”. | Conquest
+- ours count | **The honest line.** Most people hear the chorus as a party. But like this means drunk, blind and going under, and he knows it. He's telling you who he'd want with him in the worst state he can be in. | Mother
+
+@ Line 16 | hey
+who: The Weeknd, with no words left, and then the keyboard.
+hear: Hey, hey, hey.
+p: It's the part everybody does the dance to.
+i: He's still calling. He's just stopped using words.
+- poss count | **The tune goes up and down.** People who take hit songs apart for a living describe that keyboard hook as two phrases that mostly climb and two that come back down. Jacob, sleeping outdoors on the run, dreamed of a ladder “and behold the angels of God ascending and descending on it.” (Genesis 28:12) In the morning he says “Surely the LORD is in this place; and I knew it not.” Nobody says the tune was written to mean that. It's only the same shape. | Mother
+
+@ Line 17 | running out of time
+who: The same man.
+hear: He's running out of time.
+p: The night's nearly over and he's not there yet.
+i: The door he came in by is closing.
+- aha says book | **The ghost at dawn.** Hamlet's father comes back from the dead, and he can only talk while it's dark. He's got something terrible to tell his son. “But, soft! methinks I scent the morning air; Brief let me be.” “The glow-worm shows the matin to be near”, he says, and matin is morning. Then, “Adieu, adieu! Hamlet, remember me.” He's got a message, and the sky's getting light. That's lines 17 and 18. | Mother
+- corr tree | **Saturn's road.** Path 32 belongs to Saturn, the old god of time. Waite's list of names for its card includes “The World, the Universe, or Time.” And the tool 777 gives that road is “A Sickle”, which is what Father Time carries in the old pictures. | War and Death for time; Mother for the sickle
+- corr book | **The other road.** The later edition of 777 has a note on the Moon's road, and it says a person lost there “should rather follow the path of Tau.” Tau is path 32. War and Conquest thought he was finding out too late. Mother thinks he was on it the whole time. | Conquest; War; Mother | nc
+- corr book | **High time.** “now it is high time to awake out of sleep” (Romans 13:11). | Death
+
+@ Line 18 | sun, sky
+who: The same man, looking up.
+hear: He can see the sun light up the sky.
+p: It's dawn. He's been up all night.
+i: It's the only real light in the song, and it's the only thing he says he can see.
+- corr card | **The card after the Moon.** In the tarot the Moon is number 18 and the next card is the Sun. Waite says the sun is “the direct as the antithesis of the reflected light.” Antithesis means the exact opposite. The chorus is all the first kind, and this line's the second. All four Horsemen stopped here. | Conquest; War; Famine; Death
+- says book | **What is the light of man?** A king asks a wise man that in the Brihadaranyaka Upanishad. The sun, the wise man says. And when the sun's gone down? The moon. And after that, fire, and after that a voice, because “when one cannot see even one's own hand, yet when a sound is raised, one goes towards it.” And when it's all dark and nobody's making a sound? “The Self indeed is his light”. This man's lights have gone wrong and the voice hasn't answered. He's nearly at the end of that list. | Mom for the king; Mother for the voice
+- corr tree | **Tiphareth, straight ahead.** It's the sixth sphere, in the middle of the Tree, the place of the sun and the heart. The old teachers say that's where you meet your Angel. From the Moon's sphere there's one road that goes straight to it. He sees it from the road. Conquest, War and Death all said he sees it and doesn't arrive. | Conquest; War; Death
+- says book | **Brighter than both.** In the last chapter of Liber LXV the Angel tells him where the light was. “In the midnight I was brighter than the moon; in the daytime I exceeded utterly the sun; in the byways of thy being I flamed, and dispelled the illusion.” A byway's a back road. | Mother
+- corr contra book | **Stop the car.** Students of the A∴A∴ have a small daily job, from Liber Resh. At dawn you stop, face east and say good morning to the sun: “Hail unto Thee who art Ra in Thy rising”. Ra is the Egyptian sun. This man sees it come up and steps on the gas. | Mother
+- says book | **A thousand suns.** In the Bhagavad Gita a soldier named Arjuna asks the god Krishna to show him what he really looks like, the way this man asked to be shown love. When he sees it, it's as if “the lustre of a thousand suns burst forth all at once”. Krishna had warned him: “you will not be able to see me with merely this eye of yours”. | Mom
+
+@ Line 19 | hit the road, overdrive
+who: The same man, and the car.
+hear: So he hits the road with his foot down.
+p: He's driving to you as fast as it'll go.
+i: He's on the right road. He's an arrow with no one holding the bow.
+- aha says book | **So fast.** “Thou wast long seeking Me; thou didst run forward so fast that I was unable to come up with thee. O thou darling fool! what bitterness thou didst crown thy days withal.” (Liber LXV, chapter one, verse 25) Come up with means catch up with. It's what this whole sheet comes down to, and it's said with love. | Mother
+- aha says card | **Temperance.** It's the card on the road from the Moon to the Sun. Waite's angel has “the sign of the sun upon his forehead”, and behind it “A direct path goes up to certain heights on the verge of the horizon”. At the end of that path, he says, “there is a great light, through which a crown is seen vaguely.” So there's his road and his light, and beside it there's somebody standing quite still, pouring water from one cup to another. | Mother
+- says tree | **The tool for this road.** 777 gives path 25 “The Arrow (swift and straight application of Force)”. Its sign is the Archer. That's overdrive, in the language of 1909. | Mother
+- aha says book | **The Arrow by Day.** When Lola in The Wake World goes on from the lower houses, there are three ways into the House of Gold, which is Tiphareth. “One is called the Terror by Night, and another the Arrow by Day”. He's had the terror by night. Now the sun's up. In the Arrow's passage there's “a most lovely lady all shining with the sun, and moon, and stars”, and she's pouring out a cup. Both names come out of Psalm 91: “Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day”. Six verses later it says “he shall give his angels charge over thee”. | Mother
+- corr card | **The Chariot.** 777 has a note on that road that says “He drives furiously a chariot drawn by two sphinxes.” Waite's warning is that what the driver conquers is “manifest or external and not within himself”. He can beat the road, but the thing he's running from is in the car. | War; Conquest and Death for the card; Mother for the note
+- corr book | **The drunk monkey.** Raja Yoga says your mind's like a monkey that can't sit still, and then somebody “made him drink freely of wine”, and then a scorpion stung him, and then a demon got in. The wine, it says, is desire. The cure is to sit down for a while and watch it jump. Nobody gives it the car keys. | Mother
+- says book | **The Tao Teh King, 12.** “The chariot course, and the wild hunting waste Make mad the mind”. Three lines up, the same little poem says “Colour's five hues from th' eyes their sight will take”. So the lights that blind you and the fast driving are together in a book from ancient China. | Mom
+
+@ Line 20 | the city, cold, empty
+who: The same man, driving through it.
+hear: The city's cold and empty.
+p: It's line 9 again.
+i: It's line 9 with one word missing.
+- aha ours corr count | **Sin's gone.** In line 9 he calls it by its nickname. In line 20, two lines after the sun comes up, it's only the city. War heard it first, and it's the best catch any of the Horsemen made. Now think of the old god. Sin was the moon, so the sun comes up and the moon's name drops out of the line. In the old stories the sun god was Sin's own son. It may only be how the tune went, but that's what you'd see out of a car window. | War; Mom for the moon god; Mother for his son
+
+@ Lines 21 and 22 | judge, see clearly, again
+who: The same man.
+hear: The same two lines as 10 and 11.
+p: Nothing's changed.
+i: The sun's up now. He ought to be able to see.
+- aha says book | **When the light comes.** The Gospel of Philip is an early Christian book of sayings. It says a blind man and a man who can see are exactly the same in the dark. “When the light comes, the one who sees will see the light, and the one who's blind will remain in the dark.” In line 11 it was night, and anyone would've had trouble. By line 22 it's morning, and he still can't see clearly. | Mom; Mother for the second time round
+
+@ Lines 23 to 26 | the chorus comes back
+who: The same man, in the car.
+hear: The same four lines as 12 to 15.
+p: It's the chorus.
+i: The words are the same, and the sky isn't.
+- ours count | **Which lights?** The first time he's blinded there's nothing out there but the city. The second time, it comes five lines after the sun. So the same words might be about a different light, and he doesn't seem to notice. | Mother
+- corr count | **Drowning in the night, in the morning.** He's singing about the night after he's told you it's getting light. Either he's remembering it or he's brought it with him. | Mother
+
+@ Line 27 | the bridge, to let you know
+who: The same man, with his own words coming back as an echo.
+hear: He's getting in touch to tell you something.
+p: He's finally going to say it.
+i: The printed lyrics don't agree about how he's getting in touch, and everything hangs on it.
+- aha ours count | **One word, two endings.** Some printed copies of this song say he's calling back. Others say he's walking by. If he's calling back, he's still on the phone, in the next breath he says he could never do this on the phone, and he never got there at all. If he's walking by, he's left the car, he's at your door, and he made it. The whole question of this song is whether he arrives, and it turns on a word that people can't agree they heard. | Mother
+- says book | **If he's walking.** Lola and her Prince have been galloping through the night. “So he kissed me, and we got off the horse, and he took me to the door of the house, and we went in.” | Mom
+- weak book | **The Gospel of Thomas, 42.** “Become passersby.” All four Horsemen wrote it down because of walking by, and all four said it's only the word. Thomas means hold on to nothing. This man's about to say he'll never let go. | Conquest; War; Famine; Death
+
+@ Line 28 | never, phone
+who: The same man, to you.
+hear: He could never say it on the phone.
+p: Some things you've got to say to somebody's face.
+i: Messages won't do anymore. It has to be a meeting.
+- aha says book | **The oldest version of this line.** The third letter of John is one of the shortest books in the Bible. It stops because he can't put it in a letter. “I had many things to write, but I will not with ink and pen write unto thee: But I trust I shall shortly see thee, and we shall speak face to face.” (3 John 13 and 14) It's got trust in it, and he's on his way over. Paper was their phone. | Mother
+- says book | **Knowledge and Conversation.** That's the full name these books give to meeting your Angel, “the Knowledge and Conversation of the Holy Guardian Angel”. It's a talk. Abramelin, whose book the phrase goes back to, promises that after months of work your Angel will “converse with you, and speak in words so full of affection and of goodness, and with such sweetness, that no human tongue could express the same.” | Mom for the name; Mother for Abramelin
+- corr tree | **The virtue of the phone.** He's been calling through Hod, Mercury's sphere, since line 2. The one virtue 777 gives it is “Truthfulness”. This is the line where he tells the truth about the phone. | Mother
+- says tree | **Face to face on the Tree.** The Kabbalah is the old Jewish teaching the Tree comes from. In it the middle of the Tree is a King and the floor is his Queen, and the world comes right when they turn and look at each other, “associated together face to face.” Mathers, who put that book into English, says that in one verse where our Bible has face to face, the Hebrew has eye to eye. This man's eyes have been the trouble all along. | Mom
+
+@ Line 29 | never let you go, this time
+who: The same man. It's the only line about the future.
+hear: This time he'll never let you go.
+p: He lost you once. He won't do it again.
+i: It's the line the whole night was for.
+- aha says book | **Jacob and the one he wouldn't let go.** Here's the rest of it. Jacob's alone. Somebody fights with him in the dark “until the breaking of the day.” He's touched, and it hurts. “Let me go, for the day breaketh”, the stranger says. “I will not let thee go, except thou bless me.” He gets the blessing, and a new name, “and as he passed over Penuel the sun rose upon him”. Then Jacob says “I have seen God face to face”. He's alone, he's touched, the day breaks and he won't let go. That's lines 3, 7, 18 and 29, in the same order. The Jewish teachers say the stranger was an angel. And Jacob didn't drive anywhere. He stayed in one place all night and it came to him. | Mom for the story; Mother for the order and the staying
+- says book | **Who says it first.** “Now I am with thee; I will never leave thy being.” It's the Angel's line in Liber LXV before it's ever the man's. He's promising something that was promised to him already. | Mother
+- says book | **And she found him.** The woman who went out in the streets at night gets there. “I found him whom my soul loveth: I held him, and would not let him go” (Song of Solomon 3:4). She'd called, she'd looked all over the city, and it ends in almost the same words as the bridge. | Mom
+- says book | **Never for a single instant.** Lola says it just before she goes into the Arrow's passage, the road of Temperance. “You must remember that I never let go of my Fairy Prince for a single instant, or of course I should have been turned into a horrid black toad.” So the fairy tale has his promise and his road next to each other. And there's a toad in this story already. In the video that leads into this one, he licks one and starts seeing things. | Mom for the line; Mother for the road and the toad
+- corr tree | **The Reconcilers.** 777 calls path 25 “The Daughter of the Reconcilers, the Bringer-forth of Life”. To reconcile is to make up with somebody. This time means there was another time. | Mother
+- corr contra book | **One sheep.** The Gospel of Thomas tells the story of a shepherd who went and looked for one lost sheep “until he found it”, and loved it more than the other ninety-nine. Famine put that one here. The same book says to become passersby. Maybe there's a way to do both. | Famine; Mother
+
+@ Lines 30 and 31 | blinded, touch, after the bridge
+who: The same man.
+hear: The lights are blinding him, and he can't sleep till he feels your touch.
+p: It's the last chorus.
+i: It's shorter than the others. Something got left out.
+- corr count | **What's missing.** The first two times, the chorus has four lines. After the bridge it has two. The drowning's gone, and so is the line about trust. Mom heard it in the first sheet. You can take it either way. Maybe he isn't drowning anymore, and he doesn't have to say he trusts you because you're there. Or maybe he's forgotten who he trusted, and there's only the craving left. | Mom; Mother for the two ways
+
+@ Lines 32 and 33 | hey, hey
+who: The Weeknd and the keyboard.
+hear: The wordless part, twice.
+p: The dance again.
+i: The ladder goes up and comes down.
+- poss count | **Calling without a phone.** He said he couldn't say it on the phone, and then he stops using words at all. In The Wake World, Lola says that up in the real world “the language of the wake-world is silence.” He isn't silent. He's one step off it. | Mother
+
+@ Lines 34 and 35 | lights, sleep, touch
+who: The same man, for the last time.
+hear: Blinded once more, and still no sleep without your touch.
+p: The song stops. It doesn't say if he got there.
+i: The very last word is touch.
+- corr tree | **Back to the floor.** Touch is the earth's sense, and the song ends on it. Conquest, War and Death all counted it up. He asks for a touch five times and the fifth one's the end. So either he falls back down to Malkuth, or the thing he wanted had to happen down here, in a body, all along. | Conquest; War; Death; Mother for the second way
+- says book | **Waiting is the end.** The man in Liber LXV, who called and traveled and got nowhere, still says other people have to do it. They “must cross trackless wastes and unfathomed oceans; to await Thee is the end, not the beginning.” So the driving wasn't wasted. It's how you get tired enough to stop. | Mother
+- corr contra card | **The other meaning of the World.** Turned upside down, Waite says, his road's card means “Inertia, fixity, stagnation, permanence.” Inertia is when a thing just keeps doing what it's doing. | Mother
+
+== voices | Five things the song does without telling you
+He says I and me all the way through, and you never say a word. Even the echo in the bridge is his own voice.
+He complains about his eyes in line 11 and again in line 12, and then in line 18 he sees the sun without any trouble.
+Sin is in the city at night and out of it by morning.
+The chorus is four lines, then four, then two, and two. It's wearing away.
+He never says the word moon, and it's all over him. The city has its name, the lights are borrowed, it's night, and he's drowning.
+close: He thinks the song's about getting to somebody. Nearly everything in it is about being able to see them.
+credit: Mother; War for the city; Mom for the chorus
+
+== senses | The words that turn over
+Withdrawals is a drug leaving your body. It's also somebody leaving you, and in yoga it's a thing you practice.
+Lights are the street, and then they might be the sun, and in the old books they're the one you love standing too close.
+Touch turns him on in line 7, and it's supposed to put him to sleep in line 13. It's the same touch.
+This time has all the other times hidden in it.
+credit: Mother; Mom for the yoga
+
+== you | Who is the you?
+It's a person. He's told us so, and the line about being turned on by a touch is about a body. Nobody should talk that out of the song.
+Antichrist's lens says that when an I sings to a you, the you can be the singer's own higher self, the Holy Guardian Angel. So here's the test, honestly. It fits the call that isn't answered, because that's how every one of these books begins. It fits being shown how to love. It fits the one he trusts when he's at his worst. It fits the phone very well, since the whole point of the Angel is that you've got to meet. And it fits the promise at line 29 best of all.
+It doesn't fit the city, where he's only looking out of a window. And it doesn't fit wanting somebody the way he does in line 7, unless you read it the way the Song of Solomon does, and that book never was embarrassed about it.
+The Horsemen left it at possible. Famine was the only one to say the you is higher and mean it. What tips it is that the Angel's side of this conversation exists. It's written down, in Liber LXV, and it answers him nearly line for line: he calls, he drives, it's night, he won't let go, and it says you went so fast I couldn't catch you. Antichrist hasn't decoded this song yet, so that question's waiting for him.
+credit: Mother; Famine for the higher you; Antichrist's lens
+
+== screen
+Anton Tammi directed the video, and it came out in January 2020. It opens on the end. The Weeknd's in a red suit, laughing, with blood running down his face, and then it goes back to show you how he got there. He's driving an open sports car through empty streets at night. He's walking under the neon in Las Vegas. He comes into a big dining room in an old nightclub with all the tables laid, and there's nobody there but a woman in a gold dress singing on a stage. She points, and he comes up off the floor toward her. They end up face to face and they don't kiss. Two men beat him up in a red room. He runs out and dances by himself in a tunnel, with blood on his face, as happy as anything, and then there's a bridge with the city lit up behind it.
+The designer of the video says it follows him driving from Las Vegas to Los Angeles. Los Angeles is Spanish for the angels. So he leaves Sin City and drives all night to a city named after angels. Nobody here says they meant it. It's on the map.
+The beating's in the Song of Solomon as well. One verse after she calls and nobody answers, “The watchmen that went about the city found me, they smote me, they wounded me”. In Liber LXV too the men of the city beat the one the Angel loves, and the Angel says “But I have burnt within thee as a pure flame without oil.”
+Famine and Death went through pictures from all of it, looking for the sun. There isn't one. The crew shot for four nights and packed up at six every morning. So the sun's in the song, and it's never in the picture.
+credit: War, Conquest, Famine and Death for the scenes, from still pictures; Mom for the kiss and the watchmen; Mother for the two cities. Nobody here has watched it with the sound on from start to finish.
+
+== climb
+Start | Malkuth, the floor. He looks around a cold, bright, empty city (lines 8 and 9). The vision of this sphere is his own Angel, and he doesn't see it.
+Two shut doors | Judgement's road is the call nobody answers and the judge who isn't there (lines 2 and 10).
+Gate | Path 32, the World, Saturn's road. It's called the Great One of the Night of Time, and he sings the night and the time (lines 14 and 17). Mother's choice.
+Yesod | The Moon's sphere. He's already got its virtue, being on his own (line 3). The lights are borrowed, the water's deep, and nobody can sleep (lines 11 to 15).
+The road | Path 25, Temperance, the arrow. The sun's at the end of it, and he goes into overdrive (lines 18 and 19).
+In sight | Tiphareth, the sun and the heart. He sees it from the car (line 18), and for three lines in the bridge he talks as if he's there (lines 27 to 29).
+End | The chorus again, two lines short, and the last word is touch (lines 30 to 35).
+The other way up | Conquest, War, Famine and Death all take path 29, the Moon, to Netzach, the sphere of Venus, and so did Mom. It's a strong case. That road has the narcotics, the false light, the water and the two towers, and it goes to the love he asks for in line 4. If you go that way the sun's off to one side and he never gets on a road to it. Mother moved the gate because of two lines they all agreed on. He sees the sun, and then he hits the road.
+
+== endings
+He's still driving. | It was calling back, and he never got off the phone. The chorus comes round again after sunrise, and he's as blind as he was at midnight. He'll be just as fast tomorrow, with somebody he can't see in the mirror trying to catch up. | Conquest; War; Famine; Death; Mother
+He stopped. | It was walking by. Somewhere before the bridge he parked the car and went the last bit on foot, and he said it to your face. That's why there's no drowning in the last chorus. The light's still blinding. It's you. | Mom; Mother
+
+== found
+Conquest | The Moon card read whole, the three lower senses on its road, the wet pool at the bottom of it, and Thomas 91 on the one right in front of you.
+War | Sin dropping out of the city after sunrise, Saturn and time in line 17, Venus in line 4, the lamp, the Chariot, and where Liber AL disagrees.
+Famine | The you as something higher, Thomas 24, 28 and 38, the lost sheep, and looking for a sun in the video.
+Death | Isaiah 59 across three lines in order, Romans 13, the Judgement card with nobody in it, and touch as the sense of the floor.
+Mom | The earlier sheet: Jacob, the Song of Solomon, Sin the moon god, Lévi's night birds, Pistis whose name is Trust, William James, the light of man, Lola's kiss, and the two lines missing at the end.
+Mother | The road, the card and the arrow; the Angel's answer in Liber LXV; the yes, the virtue and the vision in 777; Sodom; Mark's blind man; the disciples who couldn't see for the light; the poppy; the ghost at dawn; the letter of John; the two words in the bridge; and the two cities.
+
+== dropped
+The Hermit, for a man alone with a light. Waite says the card isn't about being cut off from people. (Mom)
+Justice, for the judge. The line's about not having one. (War)
+The Hebrew letter Shin, because it sounds a bit like sin. It's only a sound. (Death)
+The number one, in the one he trusts. It's just how people talk. (all four)
+The Tower, for a flash of light. Nothing falls down in the song. (Conquest)
+The Sun's own road, path 30, as a road he takes. It runs between two spheres he isn't on. (Famine)
+The Wheel of Fortune, for time. His time runs out. It doesn't come round. (Conquest)
+The Hanged Man's water, for the drowning. That road's a long way above him. (Conquest; War; Death)
+The singer's own first name, Abel, and the blood in the video. It's a real person's name, and the song doesn't use it. (Mother)
+Any guess at who the song's about. (Mother)
+
+== unknown
+Whether he's calling back or walking by. Two lyrics pages we read have calling back, and the house's copies have walking by.
+Which gate it is. Four Horsemen and Mom say the Moon, and Mother says the World.
+Whether Sin dropped out of line 20 on purpose, or because the tune had no room.
+Whether he could or can never say it on the phone. The copies don't agree on that either, and it doesn't change much.
+What order the middle scenes of the video come in, and whether the singer pulls him toward her or sends him away.
+Two quotes here are from books that aren't in our Library, one from the Book of Thoth and one from a later 777. They're marked, and we've used the house's copies.
+
+== links
+The four Horsemen's merged sheet | /house/blinding-lights/
+Mother's first sheet | /house/blinding-lights/score-sheet/
+Mother's answer | /house/blinding-lights/moms-answer/

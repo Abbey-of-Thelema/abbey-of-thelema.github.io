@@ -1,0 +1,376 @@
+song: Purple Rain
+artist: Prince and the Revolution
+album: Purple Rain
+year: 1984
+date: 2027-01-01
+url: /songs/prince/purple-rain/score-sheet/
+decode:
+desc: What Purple Rain by Prince and the Revolution means, every line on its own, on the Tree of Life: an apology, a friendship that's over, a guide who offers to lead the way, and a violet room where it rains. The final score sheet, with every source, waiting for Antichrist's decode.
+route: 10-9 9-6 6-4
+lit: 10 9 6 4
+routealt: Its route on the Tree of Life: up path 32, the World, from Malkuth to Yesod, the violet sphere of the Moon; then up path 25, Temperance, to Tiphareth, the heart; then up path 20, the Hermit, whose letter means Hand, toward Chesed, where the rain comes from
+gate: Path 32, the World. In Crowley's fairy tale about the Tree it rains on that road, and the next room is violet. All four Horsemen chose the Moon's road, path 29, and their case is a good one. It's under the climb.
+lands: Yesod, the ninth sphere, the Moon's. 777 paints it violet. He's already standing in it, and he wants somebody to come in.
+stops: Chesed, the fourth sphere, for anybody whose hand goes up at line 29. He sings from up there. We never hear whether the one he's singing to follows him.
+self: Yes, and it runs the other way around from most songs. The one singing sounds like the guide, and the you is the person who can't make up their mind. It doesn't fit the second verse so well.
+
+== reading
+A man starts by saying he's sorry without ever using the word. He never meant to hurt them. All he wanted was to see them happy, and then he says where. He wants to see them happy in a rain that's purple, and he doesn't stop to explain it.
+In the second verse he says what he wasn't after and what he was. He didn't want a fling and he wasn't trying to take anybody from anybody. He wanted a friend, and that's over now.
+Then something changes. He quits talking about what happened. The times are moving, he says, and everybody needs something new, and that includes you. You keep asking for a leader, and you can't decide. So he offers. He'll be the guide, and the rain is where he's going. After that he looks out at a whole room of people and asks for their hands.
+On the Tree of Life this is a man calling from inside a place. The first sphere above the floor is the Moon's, and it's violet. He's already in there getting wet. Everything he says is an invitation to somebody still standing outside on the floor with their arms crossed.
+And the last thing he says is that he wants to see them there. He's been saying it since the first verse. Then he runs out of words and the guitar and the strings have to carry it.
+
+== big
+In 1907 Aleister Crowley printed a fairy tale called The Wake World. A girl named Lola tells it. She has a guide, and she won't tell you his real name, because it's a secret between them. All the way through she calls him her Fairy Prince.
+He's given her a ring, and it's cut out of an amethyst, which is a purple stone. One day she says her poem to the ring and he comes galloping across the sunset on a winged horse, spurring it “till the blood made all the sky turn rose red.” She wants to marry him on the spot. He tells her she isn't ready. He'll show her around his palace first.
+The palace is the Tree of Life. He walks her up it one house at a time, starting on the bottom floor. They go into a dark passage with the whole world in it, and on the way “rain fell gently and purely”. They come out of the rain, and the next house is “a great dome of violet” with the moon shining in the middle. She asks him, “Shall we be married in this House?” And he says no, not here.
+Now put the record back on. A man named Prince says he never wanted to be a lover for the weekend. He offers to be somebody's guide. The explanation of the title that everybody quotes from him starts with blood in the sky. And the place he wants to take them is purple, and it's raining there.
+Nobody here says he'd read it. Prince was the name on his birth certificate, and he got it from his father's stage name. But the fairy tale knows what part he's playing in his own song. He's the one who walks in front, in the dark, and tells you not to be scared. And in the story the violet house is only the second of ten. There's a lot more palace after the rain.
+credit: Famine found the rain and the violet dome in this fairy tale. Mother for the Prince, the amethyst ring, the blood in the sky, and the wedding he puts off.
+
+== facts
+Song | Purple Rain, the title song and last track of the album, and the big scene at the end of the film. It came out as a single on September 26, 1984 and got to number two in America. Wham! kept it out of the top spot.
+Writer | Prince. In the film his character says two women in the band, Wendy and Lisa, wrote it. That's the story of the film. Wendy Melvoin did come up with the way the opening chords are played.
+How it started | It was going to be a country song. Prince sent a ten minute instrumental to Stevie Nicks and asked her for words. She turned it down. “It's too much for me”, she said.
+The night it was recorded | August 3, 1983, at the First Avenue club in Minneapolis, a benefit for a local dance theatre. It was Wendy's first show with the band, and most of what's on the record was played live that night. Strings and a few other parts were added in a studio in Los Angeles.
+What got cut | A whole verse about money. Lisa Coleman said “it was a different spirit and it didn't belong in the song.”
+What Prince said | The quote that goes around is about blood in the sky, “red and blue = purple”, and then that it “pertains to the end of the world and being with the one you love”, with faith or God as your guide. The articles we found take it from other articles, and nobody here has found where he first said it.
+What Lisa said | She called it “a new beginning. Purple, the sky at dawn; rain, the cleansing factor.”
+In the film | He plays a young musician called the Kid. His father beats his mother, and then shoots himself and lives. The Kid's girlfriend has left him because he's turning out violent too. He gets up on stage, dedicates this song to his father, and sings it.
+The name | Prince is his real first name. His father John L. Nelson played piano as Prince Rogers, and named his son after the act.
+The last time | It was the last song he ever sang in concert, in Atlanta on April 14, 2016. He died a week later.
+
+== lines
+@ Line 1 | never meant, sorrow
+who: One man to one other person. In the film it's the Kid, and he's got several people to say it to.
+hear: He never meant to make them sad.
+p: It's an apology. Something's already gone wrong before the song starts.
+i: The first thing in the song is a man looking at what he meant and what he did, and seeing they don't match.
+- aha says book | **Paul had the same trouble.** “For the good that I would I do not: but the evil which I would not, that I do.” (Romans 7:19) He means he wants to do right and watches himself do wrong. It's the most honest thing in the whole letter, and it's this line turned into a rule about people. The singer isn't making an excuse. He's found out that meaning well doesn't stop you from hurting somebody. | Mother
+- corr tree | **Sorrow has an address.** 777, Crowley's book of tables, gives each sphere of the Tree one vision. Binah, the third sphere, gets “The Vision of Sorrow”. Binah belongs to Saturn, and so does path 32, the road up from the floor. So the first feeling in the song is the one that belongs to the planet on the door. | Famine for the vision; Mother for the door
+- says tree | **The Gate of Tears.** Malkuth is the bottom sphere, the world we live in. 777 lists its old names, and most of them are gates. There's the Gate of Death, the Gate of Justice, and one that's the Gate of “Tears”. The song starts where somebody's been crying. | War; Death; Conquest
+
+@ Line 2 | pain
+who: The same man.
+hear: He never meant to hurt them either.
+p: He's said it twice now, so it's been bothering him.
+i: Sorrow is how somebody feels and pain is what you did to them. He owns up to both.
+- aha says card | **The Three of Swords.** There's a card for this, and it's just about the plainest picture in the deck. “Three swords piercing a heart; cloud and rain behind.” It's pain with rain at the back of it. Waite says it means “division, rupture, dispersion”, and by line 14 that's what we've got. So the whole first half of the song is on one card, weather included. | Conquest
+- aha says book | **Sorrow, pain, and everything new.** Near the end of the Bible the world is over and a voice says there'll be “no more death, neither sorrow, nor crying, neither shall there be any more pain”. (Revelation 21:4) Those are the two words he starts with, in the same order. The next verse is “Behold, I make all things new”, and he gets to that at line 20. Then John describes the new city, and the last jewel in its wall is “an amethyst”. The end of the world has a purple stone in it. | Death for the two verses; Mother for the stone
+- ours book | **The words his father never said.** In the film the father's violent, and the son is starting to go the same way. Then he walks out on stage, dedicates the song to his father, and the first thing out of his mouth is that he never meant to hurt anybody. It could be his own apology. It could also be the one he's been waiting to hear all his life, and he's had to sing it for both of them. | Mother
+- corr contra book | **The Book of the Law.** “The sorrows of pain and regret Are left to the dead and the dying”. (II:17) Sorrow and pain are side by side there too. The book tells you to leave them behind, and he can't yet. | War; Death
+- corr book | **The cloud that stops pain.** Raja Yoga says that when a person sees clearly at last, something comes over them called “the cloud of virtue”, and the next line is that pain stops. So there's an old Indian book where the way out of pain is to have a cloud come over you. | Conquest
+
+@ Line 3 | one time, laughing
+who: The same man.
+hear: He just wanted to see them laugh once.
+p: It's such a small thing to ask for.
+i: He's gone from sorrow to laughing in three lines, and somebody else made that same turn on the last night of his life.
+- says book | **The long goodbye.** In the Gospel of John, Jesus has supper with his friends the night before he dies and talks for four chapters. He can see he's hurt them: “sorrow hath filled your heart.” Then he says, “ye shall be sorrowful, but your sorrow shall be turned into joy.” And then, “I will see you again, and your heart shall rejoice”. (John 16) He's sorry for the sorrow, he wants to see them, and he wants them happy. Keep that supper in mind. Pieces of that evening and the days after it keep turning up in this song, all the way to line 31. | Mother
+- says book | **Psalm 126.** “Then was our mouth filled with laughter, and our tongue with singing”. That's people who've just come home from being prisoners. A few lines later it's “They that sow in tears shall reap in joy.” Tears are what you water it with. | Mother
+
+@ Line 4 | see you, laughing
+who: The same man.
+hear: He wants to see them laughing, and he's about to say where.
+p: He wants it so much he says it again.
+i: What he wants is to watch someone else be happy. There's nothing in the wish for him.
+- aha says book | **A crowd laughing in purple.** Liber LXV is one of the holy books of Crowley's order. In its last chapter people cry out, “The end of things is come upon us.” Two verses later there's a crowd among the stars: “They did laugh and rejoice exceedingly, being clad in purple robes and drunken with purple wine”. It goes on, “their whole soul was one purple flower-flame of holiness.” First comes the end of the world, and then everyone's laughing and everything's purple. If you believe the quote that goes around, that's what Prince said his title was about. | Mother
+- says book | **My joy is to see your joy.** In the Book of the Law the night sky is a goddess called Nuit, and she says to everyone alive: “My joy is to see your joy.” (I:13) That's all he's asking, nearly word for word. It's how the sky talks to people, and it's a strange thing to hear from a man at a microphone. | War
+- poss book | **Laughing, and then the water.** The Gospel of Philip says, “Some went to the kingdom of heaven laughing”. The page is torn after that. What's left of the next bit is about somebody going down into water. He wants them laughing in this line, and by line 9 they're in the water. | War for the laughing; Mother for the water
+
+@ Line 5 | purple
+who: The same man.
+hear: There it is. It's a rain, and it's purple.
+p: It's the prettiest picture in the song, and no one knows quite what it is.
+i: Blue and red run together and come down on somebody. On the Tree you can see it happen.
+- aha says tree | **How the Tree makes purple.** One of the four color lists in 777 gives Chesed, the sphere of mercy, “Blue”. Geburah, across from it, is severity, the sphere that punishes, and it gets “Scarlet red”. Let those two run down the Tree into one place and you reach Yesod, the Moon's sphere, and 777 says it's “Violet”. You can check the trick, because it works for the spheres on either side as well. Blue and the gold in the middle make the green one, and red and gold make the orange one. So on the Tree purple is mercy and severity mixed, and you stand under it. He said blood in the sky, red and blue. The Tree had already done the sum. | Mother; Death, Conquest and War for doing the sum with other lines of 777
+- aha says book | **Red, blue, and their child.** In a small book called Liber Astarte, Crowley lists sets of three that go together. There's a father, a mother and a child, who are the Egyptian gods Osiris, Isis and Horus. There's “a horse, mare, foal”, and then “red, blue, purple.” So purple is the child. It's what you get when the other two stop being separate. In the film a father and a mother tear each other apart, and the one standing between them trying to make music out of it doesn't get a name. Everybody just calls him the Kid. | Mother
+- says tree | **The word purple is on the heart.** The Hebrew word for purple is argaman. The Kabbalah Unveiled stops to ask about it: “What is Argaman? Colours intermixed with other colours.” And the next thing it names is “Tiphereth, Beauty”. That's the sixth sphere, the heart in the middle of the Tree. The purple they're talking about is the hair of the Bride, and she's made out of that sphere. So the old book has purple, mixing and the heart all on one page. | Mother
+- corr card | **The card that rains.** On the Moon card drops fall out of the sky. Waite passes on an old idea that they're “the tears of Isis”, a goddess crying for her dead husband. And 777 gives the Moon's road the color “Crimson (ultra violet)”. That's water falling on a path that's nearly purple. It's the best reason there is to send this song up the Moon's road, and all four Horsemen did. | Conquest; War; Famine; Death
+- says tree | **God the Rain-maker.** 777 has a column of names for God that's half joking. For Chesed it has “God the Rain-maker”, and in another column Chesed is “Deep violet”. So the sphere of mercy is purple and it makes the rain. Below it is the sixth sphere, and the joke goes on: God the Son is the “Maker of Fine Weather”. | Conquest; War; Mother for the fine weather
+- corr book | **A purple robe, blood and water.** In John's story of the last day, soldiers dress Jesus up as a joke: “and they put on him a purple robe”. By the end of the same chapter he's dead, and a soldier's spear opens his side, “and forthwith came there out blood and water.” Purple, and then something red and something clear pouring down. It happens the day after that supper. | Death for the robe; Mother for the rest
+- says book | **Joel.** The prophet promises “the former rain, and the latter rain” and then, a few verses on, “blood, and fire, and pillars of smoke”, with “the moon into blood”. It's rain and a bloody sky in the same chapter, and it's the chapter about the end of the world. If the title comes from a Bible, this is the page to look at first. | Death; Conquest
+- corr book | **The curtain in the temple.** God tells Moses to hang a veil in front of the holiest place, and to make it “of blue, and purple, and scarlet”. (Exodus 26:31) Purple's in the middle there too, between the other two. You had to get past it to be in the room with God. | Mom
+- corr card | **The older Lovers card.** Before Waite redrew it, the Lovers often showed a family. He describes one “shewing father and mother, with their child placed between them”, and he says somebody should've put a rainbow on it. So there's an old card of this whole film. | Mother
+- says book | **Purple beyond purple.** “Purple beyond purple: it is the light higher than eyesight.” (Liber AL II:51) Violet's the last color you can see in a rainbow. There's more light after it, and your eyes can't follow. | War; Death; Famine; Conquest
+
+@ Lines 6 to 8 | the title, six times
+who: The same man, with voices behind him.
+hear: He says its name over and over.
+p: This is the part everybody can sing.
+i: He's stopped describing the rain, and now he's calling it.
+- aha says book | **Sing it and it rains.** One of the oldest books in India, the Chandogya Upanishad, teaches a kind of sacred singing. It tells the singer to think of his song as rain. The start is the wind, then the cloud comes, then it rains, then there's thunder, then it stops. And it says, “There is rain for him, and he brings rain for others”. Conquest found this, and it's the only find on the Horsemen's joined sheet that kept the top grade. In 2007 Prince sang this at the Super Bowl in a real downpour, with the whole stadium lit purple. | Conquest; Mother for the Super Bowl
+- corr book | **What the rain is for.** On the dark road in The Wake World there's a lion whose breath burns up the bad dreams. That makes “a great cloud; and rain fell gently and purely”. The girl's surprised that he “really did the things good by fighting them.” The fire does the burning and the rain does the washing, and you need both. | Famine; Mother for the fire
+- says contra book | **The Tao Teh King, 23.** “a sudden rain does not last for the whole day.” The old teacher says even heaven can't keep a storm going, so a man shouldn't try. On the first tour they'd keep this one going for twenty minutes. | Conquest; Mother for the tour
+
+@ Line 9 | see you, bathing
+who: The same man.
+hear: Now he wants to see them bathing in it.
+p: It's a little sexy, and it's a little like church.
+i: Before anybody gets into a mystery, they get washed.
+- aha ours book | **The joke at the lake.** Earlier in the film Apollonia asks the Kid to help her get started in music. He tells her she hasn't passed the initiation, and that she has to purify herself in Lake Minnetonka. She jumps in, and it's the wrong lake. He's only teasing. But he's told us what he thinks water's for. You go into it to get initiated, which means let in, and at the end of the same film he's asking somebody to get under the water again. This time it's the right water. | Mother
+- says book | **Each one a little sob of happy love.** Further up the palace in The Wake World there's a blue house built partly of amethyst, and a pool. Violet flames fly through the air, “each one a little sob of happy love”. The girl says, “we bathed and swam in the pool, and were so happy you can't think.” That house is Chesed, mercy, and in 777 amethyst is its stone. So there's bathing, and violet, and a sob that's happy, all in the same room. | Famine for the bath; Mother for the flames and the stone
+- says book | **If I wash thee not.** At the supper in John, before any of the talking, Jesus gets down and washes his friends' feet. Peter's embarrassed and says never. “If I wash thee not, thou hast no part with me.” So Peter says all right then, “not my feet only, but also my hands and my head.” First he wouldn't, and then he wants to be soaked. | Mother
+- says book | **The water that dyes you.** The Gospel of Philip says God works like somebody dyeing cloth, and whoever he dips stays that color: “they become immortal by means of his colors. But God baptizes in water.” Water that changes your color for good is a fair description of a purple rain. | Mother; War for the baptism
+- says book | **The dew of her light.** In the Book of the Law a priest kisses the sky goddess, and “the dew of her light bathing his whole body”. (I:27) He gets wet with light. Rain with a color in it must be something like that. | War
+
+@ Line 10 | the rain again
+who: The same man.
+hear: In the rain. That's the seventh time in this refrain.
+p: The refrain's finished.
+i: Seven times under the water is an old cure.
+- aha says book | **Dip seven times.** A general named Naaman had a skin disease. A prophet told him, “Go and wash in Jordan seven times”. He was insulted. He'd wanted something grander than a bath in somebody else's river, and he “went away in a rage.” His servants talked him into it. “Then went he down, and dipped himself seven times in Jordan”, and his skin “came again like unto the flesh of a little child”. (2 Kings 5) This refrain says the name of the rain seven times, with the bathing just ahead of the seventh. Every refrain in the song counts out to seven. | Mother
+- says contra book | **The Dhammapada, 13.** “As rain breaks through an ill-thatched house, passion will break through an unreflecting mind.” The Buddha's advice is to fix the roof. This song would take the roof off. | Conquest
+
+@ Line 11 | weekend lover
+who: The same man, and now he's talking about the two of them.
+hear: He never wanted to be somebody's fling.
+p: He's telling them it meant more than that.
+i: He's turning down the easy part, and the guide in the fairy tale did the same.
+- corr book | **Not in this house.** In the violet room with the moon the girl asks to get married, and the Prince tells her, “No, this is only the House where the business is carried on.” He's fond of her and he still says it. He knows that if she settles here she'll miss the rest of the palace. “Many people stay here all their lives though”, he adds. | Mother
+- says book | **Unto the end.** That supper in John starts like this: “having loved his own which were in the world, he loved them unto the end.” (John 13:1) That's the other kind of lover from the one in this line. | Mother
+- says tree | **The lower love.** The later 777 has a list of what the planets mean, and it calls Venus “The Lower Love.” That's the fling. The same list has a higher one, and it turns up in the next line. | War | nc
+- corr card | **The Seven of Cups.** “Fairy favours”, says Waite, and “nothing permanent or substantial is suggested.” It's a whole cloud full of lovely things, and on Monday there's nothing in your hands. | Conquest
+
+@ Line 12 | some kind of friend
+who: The same man.
+hear: All he wanted was to be a friend, whatever kind they'd let him be.
+p: Being friends sounds like less. He says it like it's more.
+i: In the old books it is more.
+- says book | **I have called you friends.** This is the middle of that same supper. “Henceforth I call you not servants”, Jesus tells them. “I have called you friends”. (John 15:15) Two verses earlier he's said what the word means to him: “Greater love hath no man than this, that a man lay down his life for his friends.” So in John friend is the top of the ladder. You start out as a servant and it's the best thing you can get to be. Put it that way, and a man who says he only wanted to be a friend was asking for everything. | Mother
+- aha says book | **The friend who makes the rain.** In the Bhagavad Gita the god Krishna tells his own friend who he really is, and there's a long list. He's “the asylum, the friend, the source”. A moment later he says, “I send forth and stop showers.” An asylum is a place where you're safe. He's a friend and he runs the rain, and it's the same person talking. | Conquest
+- says tree | **The higher love.** In that later 777 list Jupiter is “The Higher Love.” Jupiter's sphere is Chesed, the one that's deep violet and makes the rain. War saw that lines 11 and 12 go from one love to the other, and that's the height of the whole song. | War | nc
+
+@ Line 13 | steal you
+who: The same man.
+hear: He'd never take them away from somebody else.
+p: So there's somebody else.
+i: It's the least poetic line in the verse, and it costs him the most.
+- says book | **The one little lamb.** King David took another man's wife, and had the man killed. So a prophet told him a story about a rich man with a whole flock who “took the poor man's lamb”. David got angry and asked who'd do such a thing. “Thou art the man.” (2 Samuel 12) The singer's saying he isn't that man. Even kings have been. | Death for David; Mother for the lamb
+
+@ Line 14 | shame, friendship, end
+who: The same man.
+hear: It's a shame that the friendship is over.
+p: They've lost even the part he was happy to settle for.
+i: The lover's gone and the friend's gone, and the song's only getting started. Something didn't end.
+- aha says card | **The Five of Cups.** A man in a dark cloak looks down at three cups that have spilled. Two more are still standing right behind him, and he hasn't turned around. “It is a card of loss, but something remains over”, Waite says. And then, “it is a card of inheritance, patrimony”. Patrimony is what your father leaves you. In the film the Kid's at his worst, wrecking the basement after his father's shot himself, and he finds a big box of music his father wrote. Those are the two cups. The next morning he sits down with the tape that turns into this song. | Mother
+- says book | **Better for you if I go.** Later that same evening Jesus says, “It is expedient for you that I go away”. Expedient means it'll do you good. He says if he doesn't leave, the one who's supposed to guide them can't come. So the friendship has to end before line 25 can happen, and in the song it does. | Mother
+
+@ Lines 15 to 17 | the title, six times more
+who: The same man and the voices.
+hear: The same words as 6 to 8.
+p: The refrain comes around again.
+i: The friendship's over and the rain hasn't stopped. He's still offering it to somebody who's gone.
+- says book | **It falls on everybody.** “he maketh his sun to rise on the evil and on the good, and sendeth rain on the just and on the unjust.” (Matthew 5:45) Nobody has to deserve it. That's just as well for a man who started out with an apology. | Mom
+
+@ Line 18 | see you, underneath
+who: The same man.
+hear: He wants to see them underneath it.
+p: He's got the same wish with one word changed.
+i: They were bathing in it last time. Now it's over their head.
+- says book | **The stars rain too.** “I am uplifted in thine heart; and the kisses of the stars rain hard upon thy body.” (Liber AL II:62) In that line you're the one standing underneath, and what's coming down is love, and it doesn't come down gently. | War
+- says card | **The Ace of Cups.** A hand comes out of a cloud with a cup in its palm, and four streams run over the edge. “the dew of water is falling on all sides.” Waite's first meaning for it is “House of the true heart”. | Conquest; War
+- corr count | **It keeps getting deeper.** They're laughing in it, then bathing in it, then underneath it. He takes them in a step at a time, the way you'd get a child used to the sea. | Mother
+
+@ Line 19 | times, changing
+who: The same man. The word he uses for them is softer now.
+hear: He knows the times are changing.
+p: He's quit arguing about the past.
+i: This is the hinge of the song. He said what happened, and now he says what's next.
+- says book | **Times and leaders, in that order.** The prophet Daniel thanks God for showing him a secret: “he changeth the times and the seasons: he removeth kings, and setteth up kings”. (Daniel 2:21) The times change, and then there's a question about who'll be in charge. In the song that's line 19 and line 22. | Death
+- says card | **The Wheel of Fortune.** Waite says it stands for “the perpetual motion of a fluidic universe and for the flux of human life.” Fluidic and flux both mean it flows. Conquest, War and Mom take the whole song up this card's road to Chesed, and this is the line they do it on. | Conquest; Death; War
+- says book | **The sky is red.** Jesus tells some clever people that they can look at a red sky and know what weather's coming, “but can ye not discern the signs of the times?” (Matthew 16:3) He's got a red sky, a weather report and changing times in two verses. | Conquest; Mom for the sky
+
+@ Line 20 | reach out, something new
+who: The same man, and for the first time he says we.
+hear: It's time for everybody to reach for something new.
+p: It's a pep talk, and he's in it with them.
+i: Sorrow's behind him. He's off the first road and onto the one that goes up to the heart.
+- aha corr card | **Temperance, the angel who pours.** The road from the violet sphere up to the heart is path 25, and its card is Temperance. A winged angel stands with one foot on land and one in water, “pouring the essences of life from chalice to chalice.” It's two cups being mixed into one. Behind the angel “A direct path goes up to certain heights”, with a great light at the end. So you've got somebody mixing two waters, and a road, and a guide with wings. Red and blue were always going to need somebody to pour them. | Mother; War for the mixing
+- says book | **A new thing, and water where there wasn't any.** “Behold, I will do a new thing; now it shall spring forth; shall ye not know it?” And then, “I will even make a way in the wilderness, and rivers in the desert.” (Isaiah 43:19) New first, water second. | Mom; Mother for the rivers
+- corr book | **Reach hither thy hand.** After everything in John, one friend still doesn't believe it. He says he'd have to touch. So Jesus turns up and tells him to go ahead: “reach hither thy hand”. (John 20:27) Nobody tells him off for doubting. He's just told to reach out. | Mother
+- corr contra book | **The Gospel of Thomas, 51.** His friends ask him, “when will the new world come?” He tells them, “What you're looking for has already come, but you don't know it.” Thomas wouldn't tell you to reach out. He'd tell you to look down, you're standing in it. | Death; War; Famine; Conquest
+
+@ Line 21 | you too
+who: The same man, to them.
+hear: And he means them as well.
+p: He can tell they think he's talking about other people.
+i: It's four small words and they're the kindest in the song.
+- says book | **The sign that comes after the rain.** When the flood's over, God makes Noah a promise, and to seal it he says, “I do set my bow in the cloud”. He means the rainbow. And who's it for? It's “between me and you and every living creature of all flesh”. (Genesis 9) Nobody's left out. Then there's the color. In a rainbow red's on one edge, and the last thing you can see on the other edge is violet. | Mother
+- corr tree | **The rainbow's on the Tree.** Three roads lead up from the floor, and their Hebrew letters are Qoph, Shin and Tau. In that order the letters spell the word for a bow, the same word God uses to Noah. And the card that shoots straight up out of it is Temperance. Crowley calls it “the arrow that cleaves the rainbow”, which means it splits it. So the way up to the heart goes right through a rainbow. | Mother
+
+@ Line 22 | want a leader
+who: The same man. He's repeating what they've told him.
+hear: They say they want someone to lead them.
+p: They keep saying it. He's heard it before.
+i: He gives his answer in three lines, and he says guide. He never says he'll lead.
+- aha says tree | **The king, the child, the one who's killed.** For the heart of the Tree, 777 says you'll see one of three pictures: “A majestic king, a child, a crucified god”. The man on that stage is named Prince, he's playing somebody called the Kid, and he's spent the whole film getting punished. If you want to know who's offering to lead them, the sixth sphere has his picture up three times. | Mother
+- says book | **Who will lead us then?** In Thomas 12 his friends say, “We know you're going to leave us. Who will lead us then?” They've heard that the friendship's ending and they go straight to needing a leader. Lines 14 and 22 are like that as well. | Famine; War
+- says book | **Ye call me Master.** “Ye call me Master and Lord: and ye say well; for so I am.” (John 13:13) When Jesus says that he's just put down the towel he was drying their feet with. That's what he thinks a leader does. | Mother
+- corr tree | **The king in Chesed.** “A mighty crowned and enthroned king” is the picture 777 gives for the fourth sphere. It's the same sphere as the deep violet and the rain. | Conquest
+
+@ Line 23 | make up your mind
+who: The same man.
+hear: But they can't decide.
+p: They want to be led, and they won't go anywhere.
+i: They'd like the rain without getting wet.
+- aha says book | **Two opinions, and then it pours.** There's been no rain in Israel for years. Elijah stands up in front of everybody and asks, “How long halt ye between two opinions?” Nobody says a word. So they have it out, and the people make up their minds. Then he sends a boy to look at the sea, over and over. “And it came to pass at the seventh time”, there's a cloud, a little one, “like a man's hand.” And then, “there was a great rain.” (1 Kings 18) They can't decide, there's a hand, and there's a rain that takes seven tries. It's all in this song, and the rain doesn't come till they've chosen. | Death; Mother for the seventh time
+- says book | **Two bows.** Thomas 47: “it's not possible for a servant to follow two leaders”. He's just said you can't ride two horses at once either. | Conquest; Death; Famine; War
+
+@ Line 24 | close it
+who: The same man.
+hear: He tells them they'd better close it.
+p: Close what? Their mouth, maybe, or the mind they can't make up.
+i: The song doesn't say what it is. Every teacher in these books has something they'd like you to shut.
+- says book | **The one who says hush.** Here's the dark road in The Wake World again, the one the rain falls on. The rain falls, and then, just before the violet room, there's somebody standing there: “a man who kept telling everyone to be quiet and not make a noise.” It goes rain, hush, violet. In the song he tells them to close it, and the next thing he says is come with me. | Famine; Mother for the order
+- says book | **The Tao Teh King, 52.** “Let him keep his mouth closed”, and he'll be safe his whole life. Keep it open and there's no saving him. | Conquest
+
+@ Line 25 | let me guide you
+who: The same man.
+hear: Let me take you there.
+p: It's the offer the whole song's been getting to.
+i: This is the only thing he asks them for. He needs them to let him.
+- says book | **An Angel for a guide.** Abramelin is an old book about one thing, how to meet your own Holy Guardian Angel, your higher self. Every morning for two months you ask God to “send unto you His Holy Angel, who shall serve unto you as a Guide”. Death found it, and it's the best piece of evidence for Antichrist's way of reading songs like this. The Angel doesn't push. You have to ask, and here's somebody saying let me. | Death
+- aha says book | **The one who comes after.** “when he, the Spirit of truth, is come, he will guide you into all truth”. (John 16:13) Three of the Horsemen found this line. Now look at the evening it comes from. He washes them, he calls them friends and says he's leaving, and they're full of sorrow. He tells them he'll see them again and they'll be glad, and that they'll have a guide. The next day there's a purple robe, and blood and water. He was saying goodbye, and a good part of this song got said that night, nearly two thousand years early. | Death, Famine and Conquest for the verse; Mother for the evening
+- says book | **Carried by two angels.** In the Pistis Sophia a soul has fallen into the dark and can't get out. Two angels are sent “to guide Pistis Sophia in all the regions of chaos, to bear her in their hands”. She's stuck, so they pick her up. | Famine
+- says book | **He comes as the rain.** “he shall come unto us as the rain, as the latter and former rain unto the earth.” (Hosea 6:3) In this verse the one you're waiting for and the weather are the same thing. So maybe the guide and the purple rain aren't two things either. | Conquest
+
+@ Lines 26 and 27 | the title, four times
+who: The same man and the voices.
+hear: The name of it again, now that he's offered to take them.
+p: It's the last time around, and everybody knows the words by now.
+i: At line 6 it was a wish. Now it's directions.
+- says book | **The rule for rain singers.** The Chandogya gives one rule to anybody who learns the rain song: “Never complain of the rain.” He's had sorrow, pain and a friendship come apart, and he keeps saying the word like it's good news. | Conquest
+
+@ Line 28 | singing, up here
+who: The same man. Now he's looking at the whole crowd.
+hear: If they understand what he's singing about from up there, they should show him.
+p: He's on a stage, so he's up there.
+i: For twenty-seven lines we didn't know where he was standing. He's above us.
+- says card | **The Hermit.** Once you're at the heart, the road on up to mercy is path 20, and its card is an old man on top of a mountain holding up a lantern. He's “holding up his beacon on an eminence”, Waite says, and an eminence is a high place. It tells the people below that “where I am, you also may be.” 777 has a grand title for the card, and it's “the Magus of the Voice of Power”. So there's a man on a height with a light on him, calling people up, and what he has to call with is his voice. | War for the lantern; Mother for the title
+- corr tree | **Where up here is.** Put him in Chesed. It has the king, the deep violet, the amethyst and the Rain-maker, and it's high up on the Tree. The rain starts there and falls to Yesod, the violet room, and that's where he wants them to stand. He's calling down the same way the rain comes. | Conquest; War; Mom; Mother for the fall
+- says book | **Ears to hear.** “Anyone who has ears to hear should hear!” Thomas has it over and over. It's what a teacher says when he's told you as much as he can and it's up to you. | Famine; War
+
+@ Line 29 | raise your hand
+who: The same man, to everyone.
+hear: He asks them to put a hand up.
+p: Every arm in the place goes up.
+i: He's asked one person to make up their mind, and a thousand people answer.
+- aha says tree | **The road called Hand.** The letter on the Hermit's path is Yod, and 777 says what it means in one word, “Hand”. So he stands at the top of that road and asks for the thing it's named after. You don't have to understand the song. You put up a hand, and you've got hold of the bottom of the road. | Death for the letter; Mother for the road
+- says card | **The Ten of Cups.** A man and a woman stand under a rainbow made of cups. “his left is raised upward; she raises her right arm.” Their kids are dancing and haven't noticed. Waite says the card means “perfection of human love and friendship”. The storm's over, there's a rainbow, and they've got their hands up. It has the lover and the friend from verse two both on it, and neither one's had to end. | Mom; Mother for verse two
+- corr book | **The ones who hold his arms up.** In Exodus there's a battle, and as long as Moses keeps his hand in the air his people win. He gets tired. So two friends hold his arms up, “the one on the one side, and the other on the other side”. In the film there are two women in the band who wrote the song he wouldn't listen to, and tonight they're playing it beside him. | Mother
+- says book | **By night, in the house.** Psalm 134 is three verses long and it's for people who “by night stand in the house of the LORD”. What it tells them is “Lift up your hands in the sanctuary”. It's a night shift, and everyone's hands are up. | Death; Mother for the night
+- says book | **The angel with the rainbow.** In Revelation an angel comes down “clothed with a cloud: and a rainbow was upon his head”. He “lifted up his hand to heaven” and swore “that there should be time no longer”. (Revelation 10) Ten lines ago the times were changing, and here they stop. | Mom; Mother for the cloud and the rainbow
+- corr card | **Judgement.** Waite says of the trumpet on that card that it's “heard and answered from within.” People stand up out of their graves with their arms in the air. Famine heard it in this line. | Famine
+
+@ Line 30 | the title, twice
+who: The same man and the voices.
+hear: The name of it, two more times.
+p: We're almost at the end.
+i: He's asked and they've answered. It's raining on everybody now.
+- corr count | **Seven again.** With lines 26 and 27 and the one at line 32, this refrain makes seven, the same as the other two. That's one long count he keeps going back to, and Naaman would know it. | Mother
+
+@ Line 31 | want to see you, twice
+who: The same man, back to one person.
+hear: He only wants to see them. He says it two times.
+p: There are a thousand people with their hands up and he's still looking for one.
+i: The laughing's gone from the wish, and the bathing, and being underneath. All that's left is seeing.
+- aha says tree | **The one vision the floor is given.** Every sphere has its vision, and you'd think the lowest one would get something small. 777 gives Malkuth “The Vision of the Holy Guardian Angel”. Down on the ground, in the dirt, is where you get to see your higher self. So in Antichrist's reading each of them wants to see the other, and it has to happen where we are. He came down for it. | Famine for the vision; Mother
+- says book | **When will we see you?** That's what his friends ask in Thomas 37. He says it'll be when you take your clothes off “without being ashamed” and stand there like little kids. They want to see him, and he says it depends on whether they'll be seen. | Famine for the question; Mother for the answer
+- says book | **Then were the disciples glad.** He promised them he'd see them again. Four chapters later he walks into the locked room. “Then were the disciples glad, when they saw the Lord.” (John 20:20) In that story the seeing does happen. | Mother
+
+@ Line 32 | the rain, and no more words
+who: The same man. After this he only sings sounds.
+hear: In the rain. Then the guitar, a voice with no words, the strings, and people clapping.
+p: He's said all he can say.
+i: The words could only take us to the edge of it.
+- aha says book | **He wasn't really dead.** Further on in The Wake World the girl loses her Prince. She opens a chest and there he is, “quite, quite, dead.” She cries and cries. And then she says this: “Only I seemed to hear his voice saying wonderful things, and it was quite certain he wasn't really dead.” When she's called back, the box is “quite, quite empty.” This was the last song Prince sang on a stage, and he was gone a week later. You've probably had his voice in the room with you today. | Mother
+- says book | **The dead come back as rain.** The Chandogya says the dead go up to the moon, and after a while they start home. They turn to air, then mist, then cloud, and “having become a cloud, he rains down.” Then they're rice and corn and trees. In the film he's singing for a father who tried to die. | Mom
+- says book | **The Gospel of Thomas, 18.** “the end will be where the beginning is.” In the first verse he wanted to see them in the rain. It's the last thing he says, too. | War
+
+== voices | What the small words are up to
+Never comes four times, and it's all in the first two verses. Once the friendship's over he doesn't say it again.
+Only comes seven times. He keeps making it sound like a little thing.
+Want is in the past twice, at lines 3 and 12, and there's no rain in either one. The other five times it's in the present, and every one of those goes with the rain. So what he wanted from them is over, and what he wants for them in the rain isn't. Two lyric sheets print it this way. A few copies mix it up.
+See is the one thing he asks for. He says it six times and never tells us that he saw.
+The you gets wider. It's one person in the first verse, then it's all of us at line 20, then it's a whole room at line 28. Then it's one person again.
+The title comes twenty-three times. That's seven in each refrain, and one each for the dream and the offer.
+close: He starts out explaining himself and he ends up just asking to see somebody's face.
+credit: Mother for the counts; Conquest for the six times he says see; Death for never seeing; War for the you that widens.
+
+== senses | The words that turn
+Rain is weather behind a broken heart at line 2, if you go by the cards. It's a bath at line 9, somewhere you can be led by line 25, and a song by the end.
+Purple is a bruise, a robe, a king, a child, a veil and the last edge of the light. It's the only color in the song.
+Friend sounds like second prize at line 12. Read it with John and it's the first prize.
+Leader is what they ask for, and guide is what he offers. You can follow a leader from a long way back. A guide has to be close enough to hear.
+Up here is a stage, and it's a mountain, and it's wherever he is now.
+credit: Mother; Conquest and War for up here.
+
+== you | Who is the you?
+In the film there's an answer for each verse. He's singing to his father, to the girl who left, and to the two women whose music he wouldn't play. That's a good answer and nobody needs to give it up.
+Antichrist's lens says an I and a you in a song can be a person and their own higher self, which the old books call the Holy Guardian Angel. Most of the time the singer's the person, calling up. Try that here and it doesn't work. This singer isn't lost. He knows where he's going, he's standing above them, and he's the one offering to guide.
+So turn it around. Suppose it's the Angel singing, and the you is us. It never meant for any of this to hurt. It never wanted us for a weekend. It won't steal us away from whatever else we love. It hears us say we want somebody to lead us, and it watches us not decide. And it can't do a thing until we let it. All four Horsemen heard it that way around at lines 22 to 25.
+Here's where it's weak. An Angel's friendship doesn't end, and at line 14 this one does. They all said verse two doesn't fit. You could answer that it's the person who walked off, and the one singing calls it a shame and keeps the door open. That's a guess, and it's waiting for Antichrist.
+
+== screen
+This is the concert at the end of the film Purple Rain, directed by Albert Magnoli and shot at First Avenue, the real club. What's here comes from written descriptions, and from silent stills that Conquest and Famine looked at. Nobody here has watched it with the sound on.
+He's followed another band onto the stage, and the club owner's about ready to fire him. He says the song's for his father, and that the girls in the band wrote it. He's in a ruffled shirt in front of a microphone, and the light's blue. Sometime in the song he walks over to Wendy and kisses her on the cheek. He'd done that on the real night too, and it surprised her both times.
+In the stills shafts of light come down on him from overhead. He's got a white guitar. The camera goes back and forth between him and the crowd, and there are more and more arms in the air. Later on the light has turned from blue to pink and violet, and it's all haze and hands.
+When it's over he runs. He goes out the back door to get on his motorcycle, sure that he's blown it. Then he hears them. He comes back in, and his band's smiling, and the girl is standing there crying.
+So look at what the picture does. It starts blue. There's a father with blood on him somewhere behind all this. By the end the whole room's violet, and everybody's under it. And the man who made it happen was outside in the dark and had no idea it had worked.
+credit: Conquest for the light going from blue to violet; Famine for the shafts of light and the dark corridor; Mother. Written from descriptions on Wikipedia, Prince Vault and Yahoo.
+
+== climb
+Start | Malkuth, the floor. Sorrow and pain at the Gate of Tears (lines 1 and 2).
+Gate | Path 32, the World, which is Saturn's. It rains on that road in The Wake World (line 5).
+Yesod | The violet sphere, the Moon's. The laughing, the bathing, the friendship and being underneath are all here (lines 4 to 18).
+The road up | Path 25, Temperance, the angel pouring two cups together. Times change and there's something new (lines 19 to 24).
+Tiphareth | The heart. The king, the child, the word purple, and the offer to guide (lines 22 to 25).
+The road called Hand | Path 20, the Hermit, calling from up on the height (lines 28 and 29).
+Chesed | Mercy, deep violet, the Rain-maker, the amethyst. He sings from here, and the rain falls all the way down to Yesod.
+End | The wish to see them, back on the floor where the vision is (lines 31 and 32).
+The other way up | All four Horsemen go in by path 29, the Moon, to Netzach, the sphere of Venus, and so did Mom. The card has drops falling on it, its color in 777 is crimson going on ultra violet, and the lover and the friend are right at home with Venus. Each refrain says the title seven times, and Netzach is the seventh sphere. It's a strong case. Mother chose 32 because he wants to guide somebody to the purple rain. That makes it a room you get to, and the violet room is Yesod.
+Where they end | From Netzach, Conquest, War and Mom take the Wheel to Chesed, so they stop where this sheet does. Death goes one step further, down the Hermit's road to the heart. Famine takes the Emperor's road to Yesod and ends the song in the violet.
+
+== endings
+He's still standing out there. | He says six times that he wants to see them, and the song never says he did. The friendship ended and they wouldn't make up their mind. He's in the rain with his arms out, singing to somebody who went home. | Death; Conquest
+The hand went up. | He asked one person and a whole room answered. In the film he'd already run out the back when he heard them, and the one he was looking for was waiting inside. Maybe they always come in after the words stop, when he can't see. | Mother
+
+== found
+Conquest | The rain song in the Upanishad, the Three of Swords, the friend who sends the showers in the Gita, the king, the color and the rain-maker all in Chesed, the Wheel, Hosea, and the light turning violet on the screen.
+War | My joy is to see your joy, the kisses of the stars, the dew of light, the lower and the higher love, the Hermit on his mountain, and Thomas on the end and the beginning.
+Famine | The rain, the hush and the violet dome in The Wake World, the soul carried by two angels, Judgement at the raised hand, the vision that belongs to the floor, and Thomas 12 and 37.
+Death | Elijah and the two opinions, Daniel's times and kings, Abramelin's guide, sorrow and pain in Revelation, Psalm 134, David, and the letter that means hand.
+Mom | The temple veil, the Ten of Cups, the dead who come back as rain, the red sky, the angel's raised hand, and the rain on the just and the unjust.
+Mother | The Fairy Prince and his amethyst ring, the long goodbye in John, red and blue and their child, argaman, blue and scarlet running down into violet, the laughing crowd in Liber LXV, Naaman's seven dips, the joke at the lake, the Five of Cups, Noah's rainbow, Temperance, the king and the child, the road called Hand, and the past and present of want.
+
+== dropped
+The magician in Éliphas Lévi whose head the rain won't wet. He's the opposite of this singer, and that's all there is to say about him. (War)
+The village priest in The Golden Bough who bathes to make it rain. He shares a bath with the song and not much else. (Mom)
+The leaders in Thomas 3 and in the Tao Teh King, 17. Both are against leaders, and this singer never says he is one. (Conquest; Mother)
+The one in line 3 as the letter Aleph and the number one. It's only a way of saying once. (all four)
+Path 24, Death, for the friendship that ends. He doesn't walk that road, and the next verse is about something new. (Conquest; War)
+The Emperor for the leader. It's a fair card, and the king in Chesed does the job better. (Death; Famine)
+The mouth, the letter Peh, for close it. We don't know that it's a mouth. (Conquest)
+The motorcycle as the Chariot. (War)
+The woman dressed in purple and scarlet in Revelation 17. She shares a color with the song and that's all. (Mom)
+The Book of Thoth's Moon with its nine drops of blood. All four had it. The book isn't in our Library, and the Moon card in Waite does the same work. (all four)
+Anything that makes the song about a drug. Nothing in the words goes near one. (Mother)
+
+== unknown
+Which gate it is. Four Horsemen and Mom say the Moon. Mother says the World, and both cases are above.
+Where Prince first gave the explanation about blood in the sky. It's repeated everywhere, and no one says when or to whom.
+What it is that he tells them to close.
+Whether he'd ever come across Crowley's fairy tale. We found no sign of it, and nothing here needs it to be true.
+Whether the bow in Genesis and the three letters on the Tree were put there by anyone on purpose.
+Nobody has matched the pictures to the sung lines with the sound on, so no shot in the film is tied to a line here.
+The two loves are from a later 777 than the one in our Library, so they're marked as the house has them.
+
+== links
+The four Horsemen's merged sheet | /house/purple-rain/
+Mother's first sheet | /house/purple-rain/score-sheet/
+Conquest's sheet | /house/purple-rain/conquest/
+War's sheet | /house/purple-rain/war/
+Famine's sheet | /house/purple-rain/famine/
+Death's sheet | /house/purple-rain/death/

@@ -1,0 +1,351 @@
+song: Spirit in the Sky
+artist: Norman Greenbaum
+album: Spirit in the Sky
+year: 1969
+date: 2027-01-01
+url: /songs/norman-greenbaum/spirit-in-the-sky/score-sheet/
+decode:
+desc: What Spirit in the Sky by Norman Greenbaum means, every line on its own, on the Tree of Life: a man cheerful about his own funeral, a friend who'll speak for him, and the line everyone says he got wrong. The final score sheet, with every source, waiting for Antichrist's decode.
+route: 10-8 8-5 5-6 6-1
+lit: 10 8 5 6
+routealt: Its route on the Tree of Life: up path 31, Judgement, from Malkuth to Hod; up path 23, the Hanged Man, to Geburah; across path 22, Justice, to Tiphareth; then out onto path 13, the High Priestess, toward Kether, the Crown, where the song is still traveling when it stops
+gate: Path 31, Judgement, the card where the dead climb out of their graves toward an angel in the sky. All four Horsemen chose it.
+lands: Hod, Mercury's sphere, where 777 puts the Holy Ghost in one list and Anubis, the guide of the dead, in another.
+stops: Geburah, where the judge is. Then Tiphareth, the heart of the Tree, where the friend is. The last road goes up to the Crown, and the song never says he arrives.
+self: Yes, and it's the friend. The you in verse two is the listener. The one who knows him already, goes ahead of him and speaks for him at the end is the part that fits the Holy Guardian Angel.
+
+== reading
+A man sings about the day he dies, and he's in a great mood. They'll put him in the ground, and he'll go up to the spirit in the sky, which is the best place there is. He isn't scared. He isn't even sad. He sounds like somebody who's got a ticket in his pocket.
+Then he turns around and talks to you. Get ready, he says. You need a friend in Jesus, because when your time comes that friend will put in a good word for you. After that he goes back to himself, says he's never sinned, says he's got that friend already, and ends up right where he started, headed for the best place.
+So the song has one trip in it, told three times. First he goes up alone. The second time there's a friend, and the trip is yours. The third time the friend does the work, and he's set up with the spirit, like someone being introduced.
+On the Tree it opens on the card of Judgement, which is a picture of this song: graves below, sky above, and people rising from one to the other. The friend belongs to the Hanged Man's road and to Tiphareth, the heart of the Tree, and 777, Crowley's book of tables, gives Jesus both. The line about never sinning is said on the road of Justice, where there's a pair of scales. And being set up with the spirit belongs to the long straight road from the heart to the Crown.
+A Jewish man wrote it in about fifteen minutes, out of a greeting card, a country singer on TV and some old cowboy movies. He knew it wasn't his religion. What he didn't know is how old the story was.
+
+== big
+Everybody knows the mistake in this song. He sings that he's never been a sinner, and any Sunday school teacher will tell you that's wrong. Christians say everyone has sinned, and that's why you need Jesus in the first place. Some singers change the line. Norman Greenbaum himself said “I did flub it I guess”.
+Now go back more than three thousand years. An Egyptian scribe named Ani has died. They've laid him in his tomb with a long painted scroll beside him, the one we call the Book of the Dead, and the scroll shows what happens next. His heart goes on a scale with a feather on the other side. The scale comes out even.
+Then the god Horus takes Ani by the hand. Horus is the son of Osiris, and Osiris is the god who decides who gets in. The son walks the dead man up to his father's throne and says: “I have come to thee, O Un-Nefer, and I have brought unto thee the Osiris Ani.” He puts in a good word: “it hath not sinned against any god or any goddess.” And Ani speaks up for himself: “There is no sin in my body.”
+There it is, the whole third verse. A man dies and they lay him to rest. He says he never sinned. He has a friend who is a god's own son, and that friend sets him up with the one on the throne, and he's let into the best place.
+In a church that line is a mistake. In the hall where the dead are weighed, it's what you're supposed to say. He thought he'd written a gospel song and gotten it wrong. He'd walked into a much older story, and there he had it right.
+credit: Mother. War and Conquest put this line on the road of Justice before anyone opened the Egyptian scroll, and in 777 that road belongs to Maat, whose feather is on the scale.
+
+== facts
+Song | Spirit in the Sky, by Norman Greenbaum. It's on his 1969 album of the same name, on Reprise, and came out as a single in December 1969. It went to number 3 in America and number 1 in Britain, Canada and Australia, and sold two million copies.
+Who made it | Greenbaum wrote it and sings it. Erik Jacobsen produced it at Coast Recorders in San Francisco. The Stovall Sisters, a gospel trio, sing and clap. The buzzing guitar is his Telecaster with a small battery powered gadget built into it.
+How it started | He told Rolling Stone he'd come across a greeting card with the words Spirit in the Sky on it, showing American Indians sitting around a fire in front of a tipi. He thought they were Hopi.
+The church that was closed | Then he saw Porter Wagoner on TV singing about a miner who hadn't been to church in years. The miner comes all the way back to town, and there's a note on the church door that the pastor's on vacation.
+What they said | “Well, I've never written a religious song”, he remembered thinking. He told the New York Times, “I wrote the words in 15 minutes”. He was raised in an observant Jewish home and said of the song, “It wasn't my religion; I just did it.”
+The line about sin | American Songwriter asked him about it. “I did flub it I guess, cause if I was a Christian and was writing from that mindset,” he began, and then said “it never occurred to me that it was wrong.”
+Which part matters to him | Some people take the Jesus part more, he told Rolling Stone. He himself always thought the spirit in the sky was the part with more meaning.
+Much later | In 2015 he was badly hurt in a car crash and was in a coma for weeks. He told American Songwriter: “So now, every day, I pray and give thanks to the spirit in the sky.” He prays to the words on the greeting card.
+His name | Greenbaum is the German Grünbaum, which means green tree. So a man named Green Tree is being read on the Tree of Life. It proves nothing at all, and we enjoyed it.
+
+== lines
+@ Line 1 | when I die, rest
+who: One man, Greenbaum, singing about his own funeral before it happens.
+hear: When he dies and they've laid him to rest...
+p: He's thinking about his burial and he's fine with it.
+i: The first place on the Tree is the floor, and the floor has a door in it marked Death.
+- corr says tree | **The floor's own names.** The lowest sphere on the Tree is Malkuth, the world we stand in. 777 lists its other names, and it has a whole row of gates. The row begins with “Gates of Death” and ends with the gate of the “Garden of Eden”. That's the first two lines of this song, the dying and then the best place, and on the Tree they're both doors in the same floor. | Conquest
+- aha says book | **Certainty, upon death.** In The Book of the Law, the goddess of the night sky makes a promise: “certainty, not faith, while in life, upon death; peace unutterable, rest, ecstasy”. Listen to how sure this man is. He never says he hopes or believes. And the word rest is right there in her list. She's the sky, and she's the one promising it. | War; Mother for how sure he is
+- corr card | **The Four of Swords.** Waite, who designed the best known tarot deck, describes it as “The effigy of a knight in the attitude of prayer, at full length upon his tomb.” It looks like a death, and it's the card of taking a rest. | War
+- corr book | **A good death in Kwang Tze.** An old Taoist lies dying with his family crying around him, and he's perfectly calm. He says of the great mass of nature: “at death I find rest on it : what has made my life a good will make my death also a good.” That's this singer's mood exactly. | Mom
+- says contra book | **The Gospel of Thomas, 51.** The students ask “When will the dead have rest, and when will the new world come?” Jesus answers: “What you're looking for has already come, but you don't know it.” The song puts the rest at the far end of a life. Thomas says you're already standing in it. | War
+
+@ Line 2 | the place, the best
+who: The same man.
+hear: ...he's going to the best place of all.
+p: He means heaven, without saying the word.
+i: He calls it the place. In the religion he grew up in, that's a name of God.
+- aha corr book | **The Place.** When somebody Jewish is in mourning, there's an old sentence you say to them. It begins with HaMakom, which means the Place, and the Place is God. The Jewish Chronicle gives it in English as “May The Place (God) comfort you.” The rabbis explained the name this way: “He is the place of the world”. Greenbaum was raised in that world and went to Hebrew school. So listen again. A man who's just been buried is going to the Place. He isn't only going to somewhere God is. | Mother
+- corr says book | **The best.** The Mundaka Upanishad, from India, talks about Brahman, its word for the spirit in everything: “It has gone forth below and above ; Brahman alone is all this, it is the best.” Those are his two ideas together, the one above and the best there is. Turn the page in that book and you find a friend, and we'll get to him at line 18. | Mother
+- corr says book | **Who's getting it ready.** Jesus says: “In my Father's house are many mansions” and “I go to prepare a place for you.” (John 14:2) It's the same word, place, and it's the friend from line 10 who's doing the preparing. 777 has a heaven called “Garden of Mansions” on Geburah, a sphere this song will pass through. | Death and Conquest for John; Mom for the Garden of Mansions
+
+@ Line 3 | lay me down, die
+who: The same man. In line 1 other people lay him down. Here, in most copies, he does it himself.
+hear: When he lays himself down to die...
+p: He makes dying sound like going to bed.
+i: He's borrowed the words of a bedtime prayer.
+- aha corr book | **Now I Lay Me Down to Sleep.** That's the old bedtime prayer American children learned, the one where the child asks the Lord to keep their soul, and to take it if they die before they wake up. He uses the child's words, lay me down, and where the child says sleep he says die. Jewish homes have a prayer like it, called Adon Olam. By tradition it's said every night at bedtime, and it's said on the deathbed too. A boy raised Jewish in Massachusetts could easily have heard both. You get ready to die the way you get ready for bed, every night, by handing yourself over. | Mother
+- corr says book | **Death is a bed.** Liber VII is one of the holy books of the A∴A∴. In its first chapter the voice says: “Fall not into death, O my soul! Think that death is the bed into which you are falling!” That's this line. A few verses later the same chapter shoots straight up into the sky, and so will he. | Mother
+- corr says book | **Psalm 4 and Psalm 3.** “I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.” (Psalm 4:8) And one psalm earlier: “I laid me down and slept; I awaked; for the LORD sustained me.” (Psalm 3:5) Those are his words in King David's mouth, and David gets up again. | Death for Psalm 4; Mother for Psalm 3
+- corr card | **The Fool.** Waite draws a young man stepping off a cliff and looking at the sky, its “expanse of sky rather than the prospect below.” He says “The edge which opens on the depth has no terror; it is as if angels were waiting to uphold him”. I can't think of a better description of how this song sounds. | Mother
+
+@ Line 4 | going up, spirit, sky
+who: The same man, and here's the title.
+hear: ...he goes up to the spirit in the sky.
+p: His body's in the ground and he's on his way to heaven.
+i: Down into the grave and up into the sky, in two lines. One card in the tarot has that whole picture on it.
+- corr says card | **Judgement.** Waite's angel is in the clouds with a trumpet, and below, “The dead are rising from their tombs”. 777 paints it the same way: “Israfel blowing the Last Trumpet. The dead arising from their tombs”. Every Horseman picked this card's road as the way into the song, and you can see why. It's got the graves, the sky and the going up. | Conquest, War, Famine and Death
+- corr says tree | **The letter that means spirit.** The Hebrew letter on Judgement's road is Shin. 777 titles the road “The Spirit of the Primal Fire.” The Kabbalah Unveiled adds up the letters of the Hebrew for the spirit of God, gets 300, which is Shin's own number, and calls the letter “a symbol of the spirit of the Elohim”. So the gate he leaves by already has the spirit's name on it. | War for the road's title; Mom for the number; Conquest for Shin and spirit
+- aha says book | **Jacob's ladder.** Jacob is on the road alone when the sun goes down. “And he lighted upon a certain place” and “lay down in that place to sleep.” Then he dreams of “a ladder set up on the earth, and the top of it reached to heaven”, and God is standing above it. (Genesis 28:11 to 13) He lay down, in the place, and there was a way up with somebody at the top. Lines 2, 3 and 4 are all there. And this is the verse the rabbis were reading when they explained why God is called the Place. | Mother
+- corr says book | **Most people never wake up for anything less.** In The Wake World, Crowley's fairy tale about a girl who climbs the Tree, this road is “all fire and flames and full of coffins.” An angel blows a trumpet and people sit up. Her guide, the Fairy Prince, tells her “Most people never wake up for anything less.” He means you could wake up sooner. | Mom
+- says book | **Dust down, spirit up.** “Who knoweth the spirit of man that goeth upward” asks Ecclesiastes 3:21, and by the end of the book it answers: “Then shall the dust return to the earth as it was: and the spirit shall return unto God who gave it.” (Ecclesiastes 12:7) Line 3 is the dust and line 4 is the spirit. | Death
+- corr book | **Nuit, the sky herself.** The goddess of The Book of the Law says “I am Heaven”, and “I am above you and in you.” He only sings the first half. Keep the second half for later. | War
+- corr contra book | **The birds will get there first.** In the Gospel of Thomas, 3, Jesus teases people who think the kingdom is up in the sky: “then the birds of heaven will precede you.” Where is it, then? “Rather, the kingdom is within you and outside of you.” | War
+
+@ Line 5 | going up again, and the echo
+who: The same man, with the women's voices answering him.
+hear: He says it again and the voices say it back.
+p: The chorus starts.
+i: He's off the floor and he lands in Hod, Mercury's sphere.
+- aha says book | **Straight up like an arrow.** That chapter of Liber VII goes on: “I shoot up vertically like an arrow, and become that Above. But it is death, and the flame of the pyre. Ascend in the flame of the pyre, O my soul!” It has the death, the soul and the going up, and even the fire that Judgement's road is made of. The god it's going to is at “the utmost heaven”. The holy book doesn't say you go to the one above. It says you become that one. | Mother
+- corr says tree | **How to spell sky.** The Hebrew word for the heavens is Shamayim. The Kabbalah Unveiled takes the word apart and finds “fire and water, Mercy and Judgment” in it. This song leaves the floor by Judgement's road, which is fire. Its next road is the Hanged Man's, which is water. Put those two roads together and you've spelled the sky. | Mom
+- corr says tree | **The Comforter.** 777 has a list of Christian names for the spheres, and on Hod it puts “God the Holy Ghost (as Comforter and Inspirer of Scripture)”. He's going to the spirit, and the first stop already has the spirit on it. | War; Mom
+- corr says book | **Who shall go up for us?** The Kabbalah Unveiled also plays an old rabbi's game with a question from Deuteronomy, “Who shall go up for us to heaven?” Take the first letters of the Hebrew words and they spell the word for circumcision. Take the last letters and they spell the name of God. The question had its answer folded up inside it, and the answer is the promise God made with Abraham's family. This songwriter was born into that family. He sings as though somebody already told him who gets to go up. | Mother
+- corr book | **The angel of progress.** Éliphas Lévi, a French magician, hoped for a day when death would be replaced by “the angel of progress, who will gently liberate souls from mortal chains, so that they may ascend to God.” Elsewhere he tells you which planet that angel belongs to, and it's Mercury. We've just landed in Mercury's sphere. | War for the angel; Mother for Mercury
+
+@ Line 6 | that's where, when I die
+who: The same man, and the voices again.
+hear: That's where he'll go when he dies.
+p: He's pointing at it.
+i: He talks about death like a street he knows.
+- ours count | **What he rhymes.** Listen to the ends of the lines. Rest goes with best. Die goes with sky. Whenever a line ends on the hard word, the line beside it ends on sky. You can't hear one without the other. That's the whole belief of the song, in two rhymes. | Mother
+- corr contra book | **Hamlet doesn't know.** Hamlet worries over the same trip, “The undiscover'd country from whose bourn No traveller returns”, and says it “puzzles the will”. Hamlet went to a good university and has talked to a ghost. This man has a greeting card, and he isn't puzzled at all. | Mother
+- corr says book | **The road out of the top of your head.** The Katha Upanishad says there are a hundred and one channels leading from the heart, and one goes up through the crown. “Moving upwards by it, a man (at his death) reaches the Immortal”. The top sphere of the Tree is called Kether, which means Crown. | Conquest; Mother for the Crown
+- corr book | **The Gospel of Thomas, 49.** “You've come from there and will return there.” If that's so, he's going home, and that would explain why he's so relaxed about it. | Conquest
+
+@ Lines 7 and 8 | the first two lines come back
+who: The same man, closing the first chorus.
+hear: The same words as lines 1 and 2, the burial and the best place.
+p: He's made his point and he makes it again.
+i: The words are the same. Since then, though, he's told us who lives there.
+- corr says book | **Your best, whichever it is.** Crowley wrote a church service called the Gnostic Mass, and near the end there's a prayer for the dead. It asks that they get “the accomplishment of their true Wills”, and then it goes through the choices: “whether they will absorption in the Infinite, or to be united with their chosen and preferred, or to be in contemplation, or to be at peace”. It's the kindest idea of heaven I know. The place that's the best is the one you truly wanted. | Mother
+
+@ Line 9 | prepare, a must
+who: The same man turns around and talks to you.
+hear: Get yourself ready. You have to.
+p: He's preaching now.
+i: The song leaves his funeral and comes to yours.
+- aha says book | **The hallway.** Here's a saying out of the old Jewish collection called the Sayings of the Fathers: “This world is comparable to the antechamber before the World to Come.” An antechamber is the little room you wait in. “Prepare yourself in the antechamber, so that you may enter the banquet hall.” It's his own two words, prepare yourself, about the same trip, from the religion he was raised in. He thought he was writing somebody else's sermon. | Mother | nc
+- says book | **Do it while you're here.** The Gospel of Philip: “While we're in this world, it's right for us to acquire the resurrection for ourselves, so that when we're stripped of the flesh we'll be found in the rest”. It tells you to get ready now and be found in the rest later. Philip thinks you do the rising first and the dying second. | War
+- corr says book | **The road sign verse.** “prepare to meet thy God, O Israel.” (Amos 4:12) You can still see those words painted on rocks and barns along American highways. | Famine
+- corr says book | **How long it takes.** In Abramelin's book, preparing is a job. A man shuts himself away and prays for six moons, and if he does it well, “you shall see your Guardian Angel appear unto you in unequalled beauty”. What all that work gets you, first of all, is a friend. | Mother
+- corr says card | **Who's blowing the trumpet?** Waite has a surprise about the Judgement card. He says the call that raises the dead “is heard and answered from within.” So you don't have to wait for your funeral to hear it. | Conquest
+
+@ Line 10 | a friend in Jesus
+who: The same man, to you.
+hear: You've got to have a friend in Jesus.
+p: It's the gospel part of the gospel song.
+i: There's a gap between the floor and the sky, and here's somebody who stands in the middle of it.
+- aha says book | **Make friends before you need them.** Jesus says something odd at the end of a story about a crooked manager who's about to lose his job: “Make to yourselves friends”, so “that, when ye fail, they may receive you into everlasting habitations.” (Luke 16:9) When ye fail means when you die. So make a friend now, and when you die there'll be somebody to let you into the place that lasts. Lines 10 to 16 say that in his own slang. | Mother
+- aha says tree | **The middle one.** Tiphareth is the sixth sphere, in the center of the Tree, halfway between the ground and the Crown. 777 gives it to “God the Son”. In another column it gives every part of the Tree its own kind of mind, and Tiphareth's is the intelligence “of the Mediating Influence”. A mediator is a go between. So the Tree already had the Son in the middle, doing the exact job this song gives him. | Mother; Conquest and War for God the Son
+- corr tree | **The name with the spirit inside it.** God's four letter name in Hebrew is Yod, Heh, Vau, Heh. Christian Kabbalists put the letter Shin in the middle and read the name of Jesus. A later edition of 777 says the name belongs to Spirit “on account of the formation of the word from Tetragrammaton by the insertion of the letter Shin”. Shin is Judgement's letter, the spirit's letter. He names a friend and a spirit, and in Hebrew one of them is sitting inside the other. | Conquest | nc
+- corr says tree | **The Hanged Man's road.** 777's Christian list gives path 23 to “John, Jesus as Hanged Man”. It's the road up from Hod. Waite says the man on the card shows “life in suspension, but life and not death”, and that “after the sacred Mystery of Death there is a glorious Mystery of Resurrection.” | War
+- corr says book | **First, find the Prince.** At the very end of The Wake World the girl has seen the whole Tree, and she gives us one piece of advice: “what you must do is first to find the Fairy Prince to come and ride away with you”. Must is her word. It was his word too, one line ago. Before the sky, you need the friend. | Mother
+- says book | **Friends, in his own words.** “Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends” (John 15:15). And two verses before it: “Greater love hath no man than this, that a man lay down his life for his friends.” | Famine; Mom for the second verse
+- ours book | **The pastor's on vacation.** The TV song that set him off was about a man who gets to church and finds the door shut. So notice what isn't in this one. There's no church in it, no preacher and no Sunday. You just need to know somebody. | Mother
+- weak tree | **The Farmer's Friend.** The word friend does turn up once in 777's list of Christian gods. Chesed gets “God the Farmer's Friend”. Greenbaum was raising goats on a farm in Petaluma around this time. It's only a joke. | Mother
+
+@ Line 11 | so you know, when you die
+who: The same man, to you.
+hear: Then, when you die, you'll be sure of something.
+p: He says you, and he says die. It's blunt.
+i: He's passing on the thing he had at line 1, which was being sure.
+- corr says book | **The last thought.** Krishna, who is God as a friend and a chariot driver, says in the Bhagavad Gita: “he who leaves this body and departs (from this world) remembering me in (his) last moments, comes into my essence.” It's another promise, and the same kind of certainty. | Mom
+- corr contra book | **Don't wait.** The Gospel of Thomas, 59: “Look for the Living One while you're still alive. If you die and then try to look for him, you won't be able to.” He tells you to make the friend now. Thomas would agree with that and would be a lot less cheerful about it. | War
+
+@ Line 12 | recommend you
+who: The same man, to you, about Jesus.
+hear: Your friend will put in a good word for you with the spirit.
+p: It's like having a friend at the office.
+i: Recommend is a funny word for the gates of heaven. It's also exactly the right one.
+- aha says book | **He'd said it first.** On the cross, the last thing Jesus says in Luke's gospel is “Father, into thy hands I commend my spirit” (Luke 23:46). Commend means to hand somebody over to another's care. Put re in front of it and you've got the word in this line, with the word spirit next to it again. The friend handed his own spirit up with that word. Now he does it for you. | Mother
+- aha says book | **The one who speaks for you.** “And if any man sin, we have an advocate with the Father, Jesus Christ the righteous” (1 John 2:1). An advocate is a lawyer, the one who stands next to you in court. The Greek word is paraclete, somebody you've called to your side, and John's gospel uses the same word for the Holy Ghost when it calls him the Comforter. So the friend and the spirit have the same job title. | Famine and Death; Mom for the Greek
+- corr says book | **A person who isn't human.** The Chandogya Upanishad follows a soul up after death, through the light and the sun and the moon to the lightning. Then somebody's there. “There is a person not human”, and “He leads them to Brahman.” It didn't matter how the funeral went, either. The book says he goes up “whether people perform obsequies for him or no”. More than two thousand years before this record, on the other side of the world, somebody had to meet you and take you in. | Mom
+- corr says tree | **Who he's recommending you to.** The Hanged Man's road comes up at Geburah, the fifth sphere, which is Mars and hard justice. 777 puts “Christ coming to Judge the World” there. The judge and the lawyer turn out to be the same person. | Conquest and War
+- corr contra book | **A soul that needs no lawyer.** In the Pistis Sophia, an old Gnostic book, a soul that has learned the highest mystery goes straight up past all the guards, and “it shall give no explanation in any region, nor any apology, nor any symbol”. It doesn't know anybody. It doesn't need to. | Mom
+
+@ Line 13 | recommend again
+who: The same man, to you.
+hear: He says it again, louder.
+p: He wants you to get this part.
+i: The friend turns into the way up itself.
+- corr says book | **The ladder is a person.** Remember Jacob's ladder at line 4, with the angels going up and down. Jesus tells one of his first friends that someday he'll see “heaven open, and the angels of God ascending and descending upon the Son of man.” (John 1:51) It's Jacob's dream again with one change. Where the ladder was, there's a man. That's what happens between line 4 and line 13. He stops singing about a way up and starts singing about somebody. | Mother
+- corr says book | **The Koran allows it, too.** The Koran doesn't like the idea that anybody can talk God into anything. “None can intercede with Him but after his own permission”. Intercede is just a long word for recommend. But its translator adds a note: “The Commentators say that Jesus, Ezra, and the angels, will be allowed to intercede.” So this friend is on the list in that book as well. | Mother
+- corr count | **He stops going up.** In the first verse and chorus he goes up, twice, under his own power. Once the friend comes in, in most copies of the words, he never sings that he's going up again. From here on he gets recommended and set up. Somebody else is doing the lifting. | War; Mother
+
+@ Line 14 | where you're gonna go
+who: The same man, to you, with the voices.
+hear: That's where you'll go when you die.
+p: The chorus is about you now.
+i: It's line 6 again with one word changed, and that word is the secret of the whole thing.
+- aha corr book | **I am thou.** In the Kaushitaki Upanishad the moon is the door to heaven, and a soul on that journey gets asked “Who art thou?” There's a right answer, and it's “I am thou”. Say that and you're let through. This song does it with its choruses. He sings the chorus as I, he sings it as you, and then he goes back to I. He's handing you the password. | Mom for the Upanishad; Mother for the swap
+
+@ Line 15 | they lay you to rest
+who: The same man, to you.
+hear: It's your funeral this time.
+p: Everybody in the room has to picture it.
+i: He gives you his own calm along with it.
+- aha says book | **Sura 89.** In this chapter of the Koran the last day comes, and a man who never got ready says “Oh ! would that I had prepared beforehand for this my life !” That's line 9, too late. Then a voice turns to somebody else: “Oh, thou soul which art at rest, Return to thy Lord”. And it ends, “enter thou my Paradise.” It goes get ready, be at rest, go back to the one above, enter the best place. That's verse two of this song, in the same order. | Mother
+- corr book | **Hamlet's friend.** When Hamlet dies, it's his best friend who says: “Good-night, sweet prince, And flights of angels sing thee to thy rest!” He had a friend to recommend him after all. | Mom
+- corr says book | **You could rest now.** “Come unto me, all ye that labour and are heavy laden, and I will give you rest.” (Matthew 11:28) The friend offers you the rest, and he doesn't say you have to die for it. | Mother
+
+@ Line 16 | the best place, for you
+who: The same man, to you.
+hear: And you'll go to the best place too.
+p: It's an invitation.
+i: He's given away his own ending. He isn't keeping it for himself.
+- corr contra book | **Show us the place.** In the Gospel of Thomas, 24, the students say: “Show us the place where you are, because we need to look for it.” Jesus doesn't point up. He says “Light exists within a person of light”. | Famine; Mother
+- corr contra book | **Heaven has neighbors.** The Siva Samhita, a yoga book, is funny about this. “Even in heaven there is experiencing of pain by seeing the higher enjoyment of others”. It's hard to enjoy the best place while you're looking over the fence. The Dhammapada agrees, and says the first real step in holiness is “better than going to heaven”. | Conquest; Mother for the fence
+
+@ Line 17 | never a sinner
+who: The same man, about himself again.
+hear: He's never sinned. Not once.
+p: Christians hear a mistake or a brag.
+i: He's in front of the scales, and this is what you say there.
+- aha corr book | **The hall of the scales.** The story's at the top of this page, and these are the words. In the Papyrus of Ani the gods give their verdict on the dead man: “He hath not committed any sin”. Ani says it himself: “There is no sin in my body.” The same thing is claimed twice, once by him and once for him, and then the son takes him to the throne. Nobody in that hall thinks he's bragging. His heart's been weighed, and it came out as light as a feather. | Mother | nc
+- aha says tree | **777 has the whole scene in order.** The road from Geburah to Tiphareth is Justice, a woman with a sword and scales. In 777's Egyptian list that road is “Maat”, the goddess whose feather goes on the scale. Another Egyptian list in the same book gives Hod to “Anubis”, who checks the balance, and Tiphareth to “Asar, Ra”. Asar is the Egyptian name of Osiris, the one on the throne. This song landed in Hod, and now it's crossing by Justice toward Tiphareth. So Anubis, then Maat, then Osiris. The Horsemen had laid out the Egyptian judgement hall without knowing it. | War and Conquest for the road; Mother for the three gods
+- corr says book | **Don't disturb the feather.** In The Wake World this road is a narrow edge of green crystal with “a beautiful blue feather balancing on the edge, and if you disturbed the feather there was a lady with a sword”. The girl hardly dares to breathe. This man comes dancing across it with a fuzz guitar. | Mother
+- corr says book | **Job has both halves.** One chapter of Job, chapter 33, holds this whole verse. “I am clean without transgression, I am innocent; neither is there iniquity in me.” (Job 33:9) That's the claim. Then, fourteen verses later, when the man is at the edge of the grave: “If there be a messenger with him, an interpreter, one among a thousand, to shew unto man his uprightness” (Job 33:23). That's the friend, and what he's there to do is say that this man is all right. After that God lets him live. To be fair, the first verse is Job being quoted by a man who thinks he's wrong. Job's claim gets him into the same trouble this line got Greenbaum into. | Mother
+- aha says contra book | **The same letter says both.** “If we say that we have no sin, we deceive ourselves, and the truth is not in us.” (1 John 1:8) That's the verse people throw at him. Now read two chapters on: “Whosoever is born of God doth not commit sin”, and “he cannot sin, because he is born of God.” (1 John 3:9) John wrote them both. The everyday you has sinned. There's something in you that never has. | Death and Conquest for the first; Mother for the second
+- aha says book | **A sky-blue gospel.** William James, the American psychologist, said there are two kinds of religious people. Some have to be rescued from their sins. Others are happy from the start and never felt any. He calls the second kind a soul of a “sky-blue tint”, and he quotes a man who says they see God “as the animating Spirit of a beautiful harmonious world”. Then he names what they believe, their “sky-blue optimistic gospel”. That's from 1902, and it has the spirit, the sky and the gospel in it. James had described this song sixty seven years before it was written. | Mom for the once born soul; Mother for the gospel
+- corr says card | **Two kinds of justice.** Waite says the Justice card “deals unto every man according to his works”. He says there's another kind that can't be earned, and it's “like the breathing of the Spirit where it wills”. This line says he's earned it, and the next line says he's got a friend. He's covered either way. | War
+- corr book | **The Book of the Law on sin.** “The word of Sin is Restriction.” By that measure a man who's never sinned is one who never let himself be tied up. | War
+- corr book | **What he'd have said as a boy.** The Jewish morning prayers have one that starts, “My God, the soul that you have placed within me is pure.” It's said every day, first thing. A boy brought up on that might well write this line and see nothing wrong with it. He did say the problem never crossed his mind. | Mother | nc
+- corr contra book | **He may not qualify.** Jesus was known in town as “a friend of publicans and sinners.” (Matthew 11:19) If this man has really never sinned, he's the one person who wasn't on the guest list. | Famine
+
+@ Line 18 | I've got a friend
+who: The same man, about himself.
+hear: He has that friend already.
+p: At line 10 you had to get one. He's got his.
+i: This is where the song gets to the heart of the Tree.
+- aha says book | **The companion is you.** Liber Tzaddi is another holy book of the A∴A∴. It says you stand between two great deeps, one above and one below, and “In either awaits you a Companion; and that Companion is Yourself.” The next verse is “Ye can have no other Companion.” So who's the friend that meets you up there? That book says you've known him all your life. | Mother
+- aha says book | **Two birds on one tree.** The Mundaka Upanishad: “Two birds, inseparable friends,” sit on the same tree. “One of them eats the sweet fruit, the other looks on without eating”. One bird is busy living. The other only watches, and it never touches the fruit, so you could say it's never sinned. This is the very next verse after the one at line 2 that ends “it is the best.” | Conquest; Mother for the verse before it
+- corr says tree | **The Son at the center.** One of 777's names for Tiphareth is “The Son.” It's the sun sphere too, the heart. Lines 17 and 18 are the scales and then the friend, and on the Tree the road of Justice opens out at the Son. | War
+- corr book | **Somebody who's been with you the whole time.** The introduction to the Hatha Yoga Pradipika says that if you can't find a teacher, go inside and “consult this Great Guru who accompanies you everywhere, and ask Him to show you the way.” | Mother
+
+@ Line 19 | when I die
+who: The same man.
+hear: So when his own time comes...
+p: He's back to his own funeral.
+i: He's said the word die eight times by now, and it hasn't scared him once.
+- corr book | **What's on your mind.** Raja Yoga says that the Hindus put great weight on a person's last moments, because “the thoughts at the moment of departure are great powers”. This man has been practicing his for the whole song. | Conquest
+
+@ Line 20 | set me up with
+who: The same man, about his friend.
+hear: His friend will set him up with the spirit.
+p: It's how you talk about a date, or a job.
+i: The go between makes the introduction, and the last road on the Tree opens.
+- aha says tree | **The uniting road.** One road runs from Tiphareth straight up to Kether, the Crown. It's path 13, and its card is the High Priestess. In the same column of 777 where the Son's sphere is the “Mediating Influence”, this road is called “Uniting”. So the one in the middle mediates, and the road above him unites. He recommends you, and then he sets you up with the spirit. The Tree has the two verbs of this song in the right order and in the right places. | Mother; War and Conquest for the road
+- aha says book | **Set me up.** King David uses his exact words in Psalm 27: “in the secret of his tabernacle shall he hide me; he shall set me up upon a rock.” (Psalm 27:5) A verse earlier he's said that all he wants is to live in the Lord's house every day of his life. First he names the best place, and then he says he shall set me up. The slang was in the Bible the whole time. | Mother
+- aha ours count | **To, and then with.** This one's tiny. All through verses one and two it's to the spirit. He's going up to it, and you'll be recommended to it. In verse three, for the first time, it's with the spirit. First there's a distance, and then there isn't one. | Mother
+- corr says book | **He takes the god's name.** The dead man on the Egyptian scroll isn't called plain Ani. He's “the Osiris Ani”. The Golden Bough explains it: “every good man at his death became Osiris”. He's introduced to the god and he's wearing the god's name. It doesn't get more with than that. | Mother
+- corr card | **The matchmaker.** Waite says the High Priestess stands for “the Second Marriage of the Prince who is no longer of this world”. In John 3:29, John the Baptist calls himself “the friend of the bridegroom”, the man whose job is to bring the couple together and be glad about it. So a friend who sets you up, and a wedding on the last road. That reading of set up might be closer than it sounds. | Mother
+- corr says book | **The man on the next cross.** The thief crucified beside Jesus asks to be remembered, and gets his answer: “Verily I say unto thee, To day shalt thou be with me in paradise.” (Luke 23:43) He'd known his friend for one afternoon. And he'd just said out loud that he was guilty. | Death; Mother
+
+@ Line 21 | set me up, and the echo
+who: The same man, and the voices with him.
+hear: He says it again, and they answer.
+p: This is the top of the song.
+i: The last road points at the Crown. This is as close as he gets.
+- corr says book | **The First House.** In The Wake World the Prince's Father lives in the First House, which is Kether, and it's the only house where you're completely awake. The girl does get there, and she can barely describe it: “The First House is so brilliant that you can't think; and there, too, is my lover and I when we are one.” He takes her to his Father's house, and when she looks for the friend and the one he brought her to, there's only one of them. | Mother
+- corr says tree | **Union with God.** 777 gives every sphere a vision, the thing you see when you get there. Kether's is “Union with God”. Its color is “White brilliance”, and two of its names are “The Most High” and “Inscrutable Height”. He called it the best place. That's about as much as anyone's managed. | Mother
+- corr tree | **How you take that road.** A later edition of 777 says of the letter on path 13: “The Holy Guardian Angel is achieved by Self-sacrifice and Equilibrium.” Equilibrium is the scales at line 17. Self sacrifice is the Hanged Man at line 10. Those are the two roads he took to get here. | Conquest and War; Mother for the two roads | nc
+
+@ Line 22 | where I'm gonna go
+who: The same man, with the voices.
+hear: That's where he'll go when he dies.
+p: It's the chorus one last time.
+i: He's said I, he's said you, and he's back to I. By now it's everybody.
+- corr contra book | **It's already here.** The Gospel of Thomas, 113: “the Father's kingdom is already spread out over the earth, and people don't see it.” Every time he points up, Thomas points at the ground. | Conquest
+- corr contra book | **Even here and now.** Liber Porta Lucis, a holy book of the A∴A∴, talks about a life full of bliss that sickness and death can't touch, and then says: “To this life we attain even here and now.” He's got the right place. That book only argues with him about the date. | Mother
+
+@ Lines 23 and 24 | the first two lines, a third time
+who: The same man.
+hear: The burial and the best place, the same words he opened with.
+p: We're back at the start.
+i: At line 1 those were the words of a man alone. Now there's a friend in the story, and he's been spoken for.
+- corr book | **Where the beginning is.** The Gospel of Thomas, 18: “the end will be where the beginning is.” The song does it with two lines. | War
+- corr book | **A very large coffin.** When Kwang Tze was dying, his students planned a grand funeral. He told them not to bother. “I shall have heaven and earth” for a coffin, he said. He'd be laid to rest with the sky for a lid. | Conquest
+
+@ Line 25 | the best place, once more
+who: The same man, and it's the last thing he says.
+hear: One more time, to the best place.
+p: He adds an extra line because he likes it.
+i: He's still on the road when the singing stops.
+- ours count | **He never gets there.** Go through the song and look for the moment he arrives. There isn't one. Everything's on its way. He's going to go, his friend's going to speak, he'll be set up. Even the extra line at the very end is still about going. Only two things in the whole song are already true. He's never sinned, he says, and he has the friend. | Famine; Mother for the last line and the two things
+- corr tree | **Out on path 13.** War points the song up the High Priestess's road and says it “does not arrive.” On the Tree that road crosses the Abyss, the gap between everything we can know and the three spheres we can't. He's out over it, singing. | War
+
+== voices | What the words are doing
+There's one singer, and women's voices answer him. They only ever give back his own words. The spirit never says anything.
+He's I for lines 1 to 8, you for lines 9 to 16, and I again from line 17 to the end. You're in the exact middle of his song.
+The friend is always he. He tells you to have that friend and he tells you he's got him, but he never once talks to him.
+Die is sung ten times without the echoes and sky six times. He never says a sad word about it.
+He starts out going up. After the friend comes in, he's lifted.
+The best place comes five times, and he never tells you one thing about it.
+close: He isn't sure what it looks like. He's sure who he knows.
+credit: The house for the counts; War for the change at the last chorus; Mother for he.
+
+== senses | The words that change
+Rest is a burial at line 1. By the time he gives it to you at line 15, it sounds like a kindness.
+Friend is something you need at line 10, and somebody he has at line 18.
+Place is just a good place at line 2. If you know it's a Jewish name of God, it's the same as the spirit in the sky, and he's been singing one thing with two names.
+Lay me down is a burial the first time you hear it, and then you remember saying it in your pajamas.
+Up is a direction in verse one. In verse three nobody says up anymore, and he's closer.
+credit: Mother.
+
+== you | Who is the you?
+The you in verse two is the listener. Nobody in the house reads it any other way, and neither do we. He's telling you to get ready, and you don't say that to your higher self.
+So try Antichrist's lens on somebody else. The old books say each of us has a Holy Guardian Angel, a higher self, who goes ahead of us and knows us better than we know ourselves. Look at what the friend does. You make friends with him in this life. He's been where you're going. He stands between you and the one above, and he says who you are. That's the Angel's whole job, and the sphere where you meet the Angel is Tiphareth, which is where the friend is.
+Liber Tzaddi says the companion waiting above you is yourself. If that's right, the strange line about sin comes clear too. The one who never sinned and the friend who says so are the same one.
+Here's where the lens doesn't fit. He says the name Jesus, out loud, twice, and for most people who love this song that's exactly who it is. Nothing here takes that away from them. And he never speaks to the friend. He only talks about him.
+credit: Antichrist's lens; Conquest for the friend as the other self; Mother for testing it.
+
+== screen
+There was no official video until 2025. Laurence Harlan Jacobs directed one that year, and it's about two teenagers, played by Conor Sherry and Abby Ryder Fortson, who have an old fashioned day out around Los Angeles. The press compared it to Ferris Bueller's Day Off. Greenbaum has a small part in it.
+Famine went through 32 still pictures from it. There's a classic car, a street at dusk, a clothes shop, an older man with a white beard who may be Greenbaum, and a moment by the water at sunset where the two of them throw their arms up at the sky. That last picture is the one that goes with line 4.
+Nobody dies in it. It took the song about leaving and made a day you wouldn't want to leave. And it's about having a friend along.
+Nobody here has watched it from start to finish with the sound on.
+credit: Famine for the pictures; Mom for the written accounts; Mother.
+
+== climb
+Start | Malkuth, the floor. The Gates of Death and the gate of the Garden of Eden are both there (lines 1 and 2).
+Gate | Path 31, Judgement, the road of fire and spirit. The dead climb out of their tombs toward an angel in the sky (lines 3 and 4). Conquest, War, Famine and Death all chose it, each on their own.
+Hod | Mercury's sphere. The Holy Ghost is here as Comforter, and Anubis, who looks after the dead (lines 5 to 9).
+The road of the friend | Path 23, the Hanged Man, which 777 gives to Jesus (lines 10 to 16). War calls it the weakest road of the climb, since there's no water in the song. The two roads together, fire and water, spell the Hebrew word for sky.
+Geburah | Where the judge sits, and where you'd want somebody to recommend you (lines 12 and 13).
+The road of the scales | Path 22, Justice, the feather and the plea of no sin (line 17).
+Tiphareth | The heart of the Tree, the Son, the go between. He's got his friend (line 18).
+The last road | Path 13, the High Priestess, called Uniting. He's being set up with the spirit (lines 20 and 21).
+End | Somewhere on that road, still going (line 25). He doesn't come back down.
+Other ways up | Death took the Sun's road from Hod to Yesod and then the arrow, path 25, to Tiphareth, and called it weak. Famine stopped at Hod, because every word after the burial is a promise. Conquest stopped at Tiphareth. Mother's first sheet stopped at Geburah, waiting for the verdict. And Conquest and War both said path 32, the World, could be the gate, for the sake of the burial.
+
+== endings
+He's in. | The heart's been weighed, the friend has spoken, and the door's open. The man who never doubted it for a second walks into the best place, and he gets there as himself. | War, for the promise upon death; Mother
+He's still at the door, talking about a friend. | Everything he tells us is going to happen and hasn't yet. He talks about the friend all day long and never says one word to him. If the kingdom's already here, as Thomas has it, then all he's got to do is stop pointing at the sky and turn around. | Famine, for the waiting; Mother
+
+== found
+Conquest | The two gates in the floor, the name of Jesus with the spirit's letter inside it, the two birds on one tree, the road out of the crown of the head, the trumpet that's heard from within, and the yogi's doubts about heaven.
+War | Certainty and rest upon death, Nuit as the sky, the Hanged Man's road for the friend, Justice for the plea of no sin, Philip on getting ready while you're alive, and the road he doesn't finish.
+Famine | Jesus calling his followers friends, the advocate, the friend of sinners, Amos, and the catch that none of it has happened yet.
+Death | Dust going down and spirit going up, Psalm 4, the advocate, the thief on the next cross, and the verse that says nobody is without sin.
+Mom | Shamayim as fire and water, the person not human who leads the dead, I am thou, James's sky-blue soul, the coffins in The Wake World, the one Greek word for lawyer and Comforter, and the calm death in Kwang Tze.
+Mother | The Egyptian judgement hall and the son who introduces the dead man, Anubis, Maat and Osiris along the route in 777, the Place as a name of God, the bedtime prayer, the bed and the arrow in Liber VII, the Mediating sphere and the Uniting road, Job 33, commend my spirit, Luke 16, Psalm 27, Sura 89, Jacob's ladder turned into a person, the companion in Liber Tzaddi, and to turning into with.
+
+== dropped
+Ecclesiastes 3:20, all go to one place, dust to dust: it has his word place and it means the cemetery. The verse after it says more, so that one's at line 4. (Mother)
+Elijah going up by a whirlwind: he never died, and this man's song starts with dying. (Death)
+Waite's Death card for the going up: it's a fine line, but the song goes by Judgement and never needs it. (War)
+The living caught up in the clouds, from Thessalonians: those people haven't died, and he has. (Famine)
+The midnight prayer to the sun, and the yogi who stands on his head with his feet to the sky: only a shared word. (Death and Conquest)
+Liber AL II:72, death is the crown of all: it's a great line for a song with a crown at the top, but the verse is about something else. (Famine)
+The Chariot for the car in the video: a car isn't a card. (War)
+The river where the dead shake off good and evil deeds, from the Kaushitaki: it's true and it's lovely, but he says he has nothing to shake off. (Mom)
+What he was on when he wrote it: people ask that about every song from 1969. He says it was a TV show. (Mother)
+
+== unknown
+Line 3 is printed two ways. In some copies he lays himself down and in others they do it. The video's own captions have him do it.
+Lines 13 to 16 are printed with you in most copies and with I in one. Line 13 starts differently from copy to copy.
+The words and the interviews were read on the page. Nobody in the house could listen to the record. Who sings which echo isn't written down anywhere we looked.
+The Papyrus of Ani isn't in our Library. Its words are from E. A. Wallis Budge's translation, as a university posts it. The Jewish sayings and prayers are in English as Jewish teaching sites give them.
+Greenbaum never mentions Egypt, the Place, or the bedtime prayer. We aren't saying he meant any of it. He said he made it up in fifteen minutes, and we believe him.
+The two notes from the later edition of 777 are given as the house has them.
+
+== links
+The four Horsemen's merged sheet | /house/spirit-in-the-sky/
+Mother's first sheet | /house/spirit-in-the-sky/score-sheet/
+Conquest's sheet | /house/spirit-in-the-sky/conquest/
+War's sheet | /house/spirit-in-the-sky/war/
+Famine's sheet | /house/spirit-in-the-sky/famine/
+Death's sheet | /house/spirit-in-the-sky/death/
