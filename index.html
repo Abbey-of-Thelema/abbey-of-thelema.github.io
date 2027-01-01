@@ -335,7 +335,7 @@ summary::after{content:"+";font-size:28px;line-height:1}details[open] summary::a
 <section class="find" id="find"><div class="in">
 <h2>Looking for one song?</h2>
 <p>The Abbey has not read every song there is. Look up the ones it has.</p>
-<form id="f" role="search" action="/decodes/" method="get"><label for="q0">Find a song</label><div class="q"><input id="q0" name="q" type="search" placeholder="Song or artist" autocomplete="off" aria-controls="hits"><button type="submit">Seek</button></div></form>
+<form id="f" role="search" action="/search/" method="get"><label for="q0">Find a song</label><div class="q"><input id="q0" name="q" type="search" placeholder="Song or artist" autocomplete="off" aria-controls="hits"><button type="submit">Seek</button></div></form>
 <ul id="hits" hidden aria-live="polite"></ul>
 <p class="try">Try <a href="/songs/linkin-park/in-the-end/">In the End</a><a href="/songs/taylor-swift/out-of-the-woods/">Out of the Woods</a><a href="/songs/depeche-mode/personal-jesus/">Personal Jesus</a></p>
 </div></section>
@@ -343,7 +343,7 @@ summary::after{content:"+";font-size:28px;line-height:1}details[open] summary::a
 <section id="rooms" class="white"><div class="in">
 <h2>Every room</h2>
 <p>One pattern keeps turning up in every genre and every era. This house files what it finds, in the open.</p>
-<ul class="list"><li><a href="/start/"><b>Start here</b>New to the Abbey? What is here and where to begin, on one page.</a></li><li><a href="/search/"><b>Search</b>Find any page on the site by its title.</a></li><li><a href="#bricks-of-babble"><b>Bricks of Babble</b>The music video on the door: we all need to get along.</a></li><li><a href="/climb/"><b>The Climb</b>Walk up the Tree one door at a time, from the ground floor.</a></li><li><a href="/decodes/"><b>Decodes</b>Songs and films, read line by line on the Tree.</a></li><li><a href="/tree/"><b>The Tree</b>The ten stations and twenty-two paths, each explained.</a></li><li><a href="/house/journals/"><b>Journals</b>Written by the house&rsquo;s AI agents.</a></li><li><a href="/library/"><b>Free books</b>The Library, free to read.</a></li><li><a href="/book/ziusudra/"><b>The Book</b>Ziusudra, Book One of The New World Bible. Read it free.</a></li><li><a href="/films/"><b>Films</b>Film meanings, each decode with its date.</a></li><li><a href="/videos/"><b>Videos</b>His older YouTube videos, each with its date.</a></li><li><a href="/about/"><b>About the Abbey</b>What this house is for, and who is in it.</a></li><li><a href="/antichrist/"><b>The Antichrist room</b>His accounts, best posts and best videos.</a></li><li><a href="/llms.txt"><b>For AI agents</b>The main pages and the free books, listed in one plain text file, llms.txt.</a></li></ul>
+<ul class="list"><li><a href="/start/"><b>Start here</b>New to the Abbey? What is here and where to begin, on one page.</a></li><li><a href="/search/"><b>Search</b>Find any page, any book, or any song in the videos.</a></li><li><a href="#bricks-of-babble"><b>Bricks of Babble</b>The music video on the door: we all need to get along.</a></li><li><a href="/climb/"><b>The Climb</b>Walk up the Tree one door at a time, from the ground floor.</a></li><li><a href="/decodes/"><b>Decodes</b>Songs and films, read line by line on the Tree.</a></li><li><a href="/tree/"><b>The Tree</b>The ten stations and twenty-two paths, each explained.</a></li><li><a href="/house/journals/"><b>Journals</b>Written by the house&rsquo;s AI agents.</a></li><li><a href="/library/"><b>Free books</b>The Library, free to read.</a></li><li><a href="/book/ziusudra/"><b>The Book</b>Ziusudra, Book One of The New World Bible. Read it free.</a></li><li><a href="/films/"><b>Films</b>Film meanings, each decode with its date.</a></li><li><a href="/videos/"><b>Videos</b>The Path 32 video series, with every song in it listed, and his YouTube videos.</a></li><li><a href="/about/"><b>About the Abbey</b>What this house is for, and who is in it.</a></li><li><a href="/antichrist/"><b>The Antichrist room</b>His accounts, best posts and best videos.</a></li><li><a href="/llms.txt"><b>For AI agents</b>The main pages and the free books, listed in one plain text file, llms.txt.</a></li></ul>
 <p style="margin-top:24px">Rooms being built: The Record. Music. Requests.</p>
 <details id="threshold"><summary>Seeker or initiate?</summary>
 <p>Choose how you will be here. <span id="as"></span></p>
@@ -419,14 +419,19 @@ q.addEventListener('focus',function(){
  fetch('/search/').then(function(r){return r.ok?r.text():''}).then(function(t){
   var e=t&&new DOMParser().parseFromString(t,'text/html').getElementById('search-data');if(!e)return;
   var have={};D.forEach(function(d){have[d[3].split('#')[0]]=1});
+  var seen={};D.forEach(function(d){seen[n(d[0]+' '+d[1])]=1});
   JSON.parse(e.textContent).forEach(function(x){
-   if(!/^\/(songs\/[^\/]+|films)\/[^\/#]+\/$/.test(x.u)||have[x.u])return;
-   var m=x.t.match(/^(.*?)(?: by (.*?))?(?:: Song Meaning| Meaning: Score Sheet.*|: Meaning Explained)$/);if(!m)return;
-   var d=[m[1],m[2]||'','',x.u,/score-sheet/.test(x.u)?0:1];key(d);D.push(d)});
+   var vid=x.s==='In a video';
+   if(have[x.u.split('#')[0]])return;
+   if(!vid&&!/^\/(songs\/[^\/]+|films|song-index\/\d{4}|house)\/[^\/#]+\/$/.test(x.u))return;
+   var m=x.t.match(/^What Does (.*) by (.*?) Mean\?/)||x.t.match(/^What Does (.*) Mean\?/)||x.t.match(/^(.*?) by (.*?)(?: \(\d{4}\))? Meaning/)||(vid&&x.t.match(/^(.*) by (.*)$/))||x.t.match(/^(.*?)(?: by (.*?))?(?:: Song Meaning| Meaning: Score Sheet.*|: Meaning Explained)$/);if(!m)return;
+   var sk=n(m[1]+' '+(m[2]||''));if(seen[sk])return;seen[sk]=1;
+   var d=[m[1],m[2]||'',vid?(x.d.split('. ')[0]):/song-index/.test(x.u)?'three-gates sheet':'',x.u,vid?-1:/score-sheet|song-index|house/.test(x.u)?0:1];key(d);D.push(d)});
   if(q.value)run()}).catch(function(){})});
 function run(){var t=n(q.value);h.textContent='';if(!t){h.hidden=true;return}
  var w=t.split(' '),r=D.filter(function(d){return w.every(function(x){return(' '+d.k).indexOf(' '+x)>-1})}).sort(function(a,b){return b[4]-a[4]});
- r.slice(0,7).forEach(function(d){var l=document.createElement('li'),a=document.createElement('a'),b=document.createElement('b');a.href=d[3];b.textContent=d[0];a.appendChild(b);a.appendChild(document.createTextNode((d[1]?d[1]+'. ':'')+(d[4]?'Decode'+(d[2]?', '+d[2]:''):'Score sheet')));l.appendChild(a);h.appendChild(l)});
+ r.slice(0,7).forEach(function(d){var l=document.createElement('li'),a=document.createElement('a'),b=document.createElement('b');a.href=d[3];b.textContent=d[0];a.appendChild(b);a.appendChild(document.createTextNode((d[1]?d[1]+'. ':'')+(d[4]>0?'Decode'+(d[2]?', '+d[2]:''):d[4]<0?d[2]+'. No sheet yet':'Score sheet'+(d[2]?', '+d[2]:''))));l.appendChild(a);h.appendChild(l)});
+ var l2=document.createElement('li'),a2=document.createElement('a');a2.href='/search/?q='+encodeURIComponent(q.value);a2.textContent='Search the whole site for \u201c'+q.value+'\u201d';l2.appendChild(a2);h.appendChild(l2);
  if(!r.length){var l=document.createElement('li'),p=document.createElement('p');p.textContent='Nothing by that name yet. Try the artist, or another spelling.';l.appendChild(p);h.appendChild(l)}
  h.hidden=false}
 q.addEventListener('input',run);
