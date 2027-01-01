@@ -7,7 +7,8 @@ Data:  tools/video-songs/part-1-5.txt   "# chapter|start|what it teaches", then 
                                          start|title|artist|year|what its line says  (~ after a start = not checked; no start = not timed yet)
        tools/video-songs/pages.txt      every page the site has for a song. Add a line when a song gets its page, run again.
 The header, the menus and the footer are taken from song-index/2026/index.html, so they stay in step with the site.
-When the house's own list for a part comes in: rewrite that part's txt from it, give it start times, set timed=True below, run again.
+The songs are Hermes's lists of the finished videos (Jan 1, 2027). A start can hold several times, "0:11 1:03", and no start means no time was kept.
+This script owns every "In a video" line in search/index.html, one line a song. If another job has changed them, run it again.
 After it: master.py for the csv and the gap list; the page's dates in sitemap.xml."""
 import os, re, sys, json, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -15,27 +16,30 @@ import master as M
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + '/'
 T = R + 'tools/video-songs/'
 X = 'https://x.com/IAO_AntiChrist/status/'
-SCRIPT = 'This list follows the script the video was built from, until the house’s own list of the finished video is in. So there are no times yet, and the order can be a little off.'
+LOST = 'The song list is the house’s own list for the finished video. The finished video’s times weren’t kept, so there are no times here yet, and the order can be a little off.'
 P = {
- '1-1': dict(n='1.1', name='The Clock', watch=('X', X + '2136017318559752635'), made='Jan 1, 2027',
-    lede='Heard a song in the video? Find it here. These are all {n} songs, in order, each with one plain line on what it says about the clock, and what’s holding you.',
-    about='what its line says about the clock', note=SCRIPT),
- '1-2': dict(n='1.2', name='The Box', watch=('YouTube', 'https://www.youtube.com/watch?v=V5YOZejqB3g'), made='Jan 1, 2027',
-    lede='Heard a song in the video? Find it here. These are all {n} songs, in order, each with one plain line on what it says about the box.',
-    about='what its line says about the box', note='This list follows the build orders for the video, until the house’s own list of the finished video is in. So there are no times yet, and the order can be a little off.'),
+ '1-1': dict(n='1.1', name='The Clock', watch=('X', X + '2136017318559752635'), made='Jan 1, 2027', timed=True,
+    lede='Heard a song in the video? Find it here. These are all {n} songs, each with about when it comes in and one plain line on what it says about the clock, and what’s holding you.',
+    about='about when each one comes in, the artist, the year, and what its line says about the clock',
+    note='The song list is the house’s own list for the finished video. Its times were pieced together from what was left of the build files, so each one is close, not exact, and a few songs have no time yet.'),
+ '1-2': dict(n='1.2', name='The Box', watch=('YouTube', 'https://www.youtube.com/watch?v=V5YOZejqB3g'), made='Jan 1, 2027', timed=True,
+    lede='Heard a song in the video? Find it here. These are all {n} songs, in the order they come in, each with its times and one plain line on what it says about the box.',
+    about='the time each one comes in, the artist, the year, and what its line says about the box',
+    note='The songs and the times come from the house’s record of the finished video, which runs 21 minutes. A time can be a second or two off.'),
  '1-3': dict(n='1.3', name='The Door', watch=('X', X + '2136647200277254229'), made='Jan 1, 2027',
     lede='Heard a song in the video? Find it here. These are all {n} songs, in order, each with one plain line on what it says about the door.',
-    about='what its line says about the door', note=SCRIPT + ' Seven songs in the script were left out of the finished video, and they’re left out here too.'),
+    about='what its line says about the door', note=LOST),
  '1-4': dict(n='1.4', name='The Ring', watch=('X', X + '2136932223907504455'), made='Jan 1, 2027',
     lede='Heard a song in the video? Find it here. These are all {n} songs, in order, each with one plain line on what it says about the ring.',
-    about='what its line says about the ring', note=SCRIPT),
+    about='what its line says about the ring', note=LOST),
  '1-5': dict(n='1.5', name='The World', watch=('X', X + '2137431323883000311'), made='Dec 29, 2026', timed=True,
     lede='Heard a song in the video? Find it here. These are all {n} songs, in the order they come in, each with its time and one plain line on what it says about the world.',
     about='the time each one comes in, the artist, the year, and what its line says about the world',
     note='The times and years were read off the song labels in the finished chapters of the video, which runs 56 minutes. A time can be a second or two off. Ring of Fire has no label, so its time is close, not checked.'),
- '1-6': dict(n='1.6', name='3 Gates Out of the Kingdom', made='Jan 1, 2027',
-    lede='Heard a song in the video? Find it here. The script draws on {m} songs, and they’re all here, in order, each with one plain line on what it says. Two of Antichrist’s own songs play whole.',
-    about='what its line says about the calling, the water, the dream and the Sun', note='This list follows the script and the house’s timed tables, until the house’s own list of the finished video is in. The video runs two hours and doesn’t use every song in the script, so a song here may not be in it. There are no times yet.'),
+ '1-6': dict(n='1.6', name='3 Gates Out of the Kingdom', made='Jan 1, 2027', timed=True, order='by chapter',
+    lede='Heard a song in the video? Find it here. These are all {m} songs in it, with every time each one plays and one plain line on what it says. Two of Antichrist’s own songs play whole, and they’re here too.',
+    about='every time it plays, the artist, the year, and what its line says about the calling, the water, the dream and the Sun',
+    note='The songs and the times come from the house’s build list for the finished video, which runs just under two hours. Many songs play two or three times, so each one sits in the chapter that teaches it, with every time it plays. If you’re watching the video in pieces, the times count from the start of the first piece.'),
 }
 e = lambda s: html.escape(s, quote=False)
 q = lambda s: html.escape(s, quote=True)
@@ -71,7 +75,7 @@ def page(key):
         ch[-1][1].append(f)
     songs = [s for c in ch for s in c[1]]; N = len(songs); own = sum(s[2] == 'Antichrist' for s in songs)
     def row(f):
-        t, title, by, yr, says = f; near = t.endswith('~'); t = t.strip('~')
+        t, title, by, yr, says = f; near = t.endswith('~'); t, *again = t.replace('~', '').split() or ['']
         s = SONGS[M.key(title, by)]; a, sheet = links(s)
         b = ''.join(f'<a href="{u}">{e(x)}</a>' + (f' <span>({e(n)})</span>' if n else '') for u, x, n in a)
         b = f'<p class="vs-go">{b}</p>' if b else ''
@@ -80,20 +84,21 @@ def page(key):
         more = [x for x in s['parts'] if x != v['n']]
         also = f' · also in {parts(more)}' if more else ''
         at = f'<span class="vs-at">{"about " if near else ""}{t}</span>' if timed else ''
+        again = f'<p class="vs-wait">Plays again at {again[0] if len(again) == 1 else ", ".join(again[:-1]) + " and " + again[-1]}.</p>' if timed and again else ''
         return (f'<li id="{sid(title, by)}"{" class=has" if a else ""} data-hay="{q((title + " " + by).lower().replace("’", chr(39)))}">{at}'
-                f'<div class="vs-b">{ti}<span class="vs-by">{e(by)} · {yr}{also}</span><p class="vs-says">{e(says)}</p>{b}</div></li>')
+                f'<div class="vs-b">{ti}<span class="vs-by">{e(by)} · {yr}{also}</span><p class="vs-says">{e(says)}</p>{again}{b}</div></li>')
     sec, toc = [], []
     for c, ss in ch:
         cid = 'c-' + re.sub(r'[^a-z0-9]+', '-', c[0].lower().replace('’', '')).strip('-')
-        toc.append(f'<li><a href="#{cid}">{e(c[0])}</a> <span>{c[1] if timed else str(len(ss)) + (" song" if len(ss) == 1 else " songs")}</span></li>')
+        toc.append(f'<li><a href="#{cid}">{e(c[0])}</a> <span>{c[1] if timed and c[1] else str(len(ss)) + (" song" if len(ss) == 1 else " songs")}</span></li>')
         rows = ''.join(row(s) + '\n' for s in ss)
-        sec.append(f'<section class="vs-ch" id="{cid}"><h2>{e(c[0])}</h2><p class="vs-l">{f"Starts at {c[1]}. " if timed else ""}{e(c[2])}</p>\n<ul class="vs-list{"" if timed else " vs-plain"}">\n{rows}</ul></section>')
+        sec.append(f'<section class="vs-ch" id="{cid}"><h2>{e(c[0])}</h2><p class="vs-l">{f"Starts at {c[1]}. " if timed and c[1] else ""}{e(c[2])}</p>\n<ul class="vs-list{"" if timed else " vs-plain"}">\n{rows}</ul></section>')
     have = [(s, *links(SONGS[M.key(s[1], s[2])])) for s in songs]; have = [h for h in have if h[1]]
     ns = sum(h[2] for h in have); nd = len(have) - ns
     hv = ''.join(f'<li><a href="{h[1][0][0]}">{e(h[0][1])}</a>, {e(h[0][2])}</li>' for h in have)
     hs = f'{ns} of the {N - own} {"has" if ns == 1 else "have"} a score sheet you can read now.' + (f' {nd} more {"has" if nd == 1 else "have"} a decode, a brief sheet, or work you can see so far.' if nd else '') + ' The rest are waiting for theirs.'
     title = f'Every Song in Path 32, Part {v["n"]}: {v["name"]} | Abbey of Thelema'
-    desc = (f'All {N} songs in Antichrist’s video Path 32, Part {v["n"]}, {v["name"]}, in the order they play: {v["about"]}.' if timed else
+    desc = (f'All {N} songs in Antichrist’s video Path 32, Part {v["n"]}, {v["name"]}, {v.get("order", "in the order they play")}: {v["about"]}.' if timed else
             f'Every song in Antichrist’s video Path 32, Part {v["n"]}, {v["name"]}: {N - own} songs in order, with the artist, the year, and {v["about"]}.')
     v['desc'] = desc
     shell = open(R + 'song-index/2026/index.html', encoding='utf-8').read()
@@ -112,7 +117,7 @@ def page(key):
            "itemListElement": [{"@type": "ListItem", "position": k + 1, "item": {"@type": "MusicRecording", "name": s[1], "byArtist": {"@type": "MusicGroup", "name": s[2]}}} for k, s in enumerate(songs)]}]
     head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', '', head, flags=re.S)
     head = head.replace('</head>', ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld) + '</head>')
-    head = head.replace('<link rel="stylesheet" href="/assets/song-index.css">', '<link rel="stylesheet" href="/assets/video-songs.css?v=2">')
+    head = head.replace('<link rel="stylesheet" href="/assets/song-index.css">', '<link rel="stylesheet" href="/assets/video-songs.css?v=3">')
     w = v.get('watch')
     watch = f'<p class="vs-go" style="margin:0 0 18px"><a href="{w[1]}" target="_blank" rel="noopener">Watch Part {v["n"]} on {w[0]}</a></p>\n' if w else ''
     sib = ''.join(f'<li>{"<b>" if k == key else f'<a href="/videos/path-32/part-{k}/">'}{o["n"]}{" ·" if o["name"][0].isdigit() else ""} {e(o["name"])}{"</b>" if k == key else "</a>"}</li>' for k, o in P.items())
@@ -173,3 +178,11 @@ new = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', 
 s = s[:m.start(2)] + new + s[m.end(2):]
 s, n = re.subn(r'All [\d,]+ pages, books and video songs are listed', f'All {len(data):,} pages, books and video songs are listed', s); assert n == 1
 open(f, 'w', encoding='utf-8').write(s); print('search', len(keep), 'pages and books', len(inv), 'songs', len(data))
+# ---- the song counts on the Videos page and in the Antichrist room, and the lines in llms.txt
+COUNT = {k: sum(1 for l in open(T + f'part-{k}.txt', encoding='utf-8') if l.strip() and l[0] != '#') for k in P}
+for g in ('videos/index.html', 'antichrist/index.html', 'llms.txt'):
+    t = old = open(R + g, encoding='utf-8').read()
+    for k, v in P.items():
+        t = re.sub(rf'(href="/videos/path-32/part-{k}/"[^>]*>ALL )\d+( SONGS)', rf'\g<1>{COUNT[k]}\2', t)
+        t = re.sub(rf'(\(https://abbeyofthelema\.com/videos/path-32/part-{k}/\): ).*', lambda m: m[1] + v['desc'], t)
+    if t != old: open(R + g, 'w', encoding='utf-8').write(t); print('updated', g)

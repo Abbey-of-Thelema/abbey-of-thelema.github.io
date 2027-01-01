@@ -1,38 +1,36 @@
 # The opening||Songs you already know, each with a clock, a trumpet, or a fight in it.
-|The Man Comes Around|Johnny Cash|2002|Somebody is coming, and a trumpet says so first.
-|Roar|Katy Perry|2013|She stops biting her tongue and finds her own voice.
-|Bulls on Parade|Rage Against the Machine|1996|The bull is the animal in the title.
-|Hero|Chad Kroeger ft. Josey Scott|2002|Everybody is waiting for a hero to come down and save them.
-|In the End|Linkin Park|2000|The clock runs, he tries hard, and trying hard isn’t what gets him out. The song that carries the whole part.
-|TiK ToK|Kesha|2009|The clock is right in the title.
-|Saturn|SZA|2024|She’s stuck in a pattern, she names Saturn, and she floats up off the ground.
+0:00|The Man Comes Around|Johnny Cash|2002|Somebody is coming, and a trumpet says so first.
+1:05|Bulls on Parade|Rage Against the Machine|1996|The bull is the animal in the title.
+1:55|TiK ToK|Kesha|2009|The clock is right in the title.
+1:59|Saturn|SZA|2024|She’s stuck in a pattern, she names Saturn, and she floats up off the ground.
+2:55 3:48 5:16 5:20 5:53|In the End|Linkin Park|2000|The clock runs, he tries hard, and trying hard isn’t what gets him out. The song that carries the whole part.
 # The clock||Seventy years of people dancing to the same clock.
-|Material Girl|Madonna|1984|Before you climb, you have to see where you stand. She stands in a material world.
-|Rock Around the Clock|Bill Haley and His Comets|1954|They dance all the way around the clock.
-|4 Minutes|Madonna ft. Justin Timberlake and Timbaland|2008|Four minutes left, and you can hear the clock ticking.
+1:29|Material Girl|Madonna|1984|Before you climb, you have to see where you stand. She stands in a material world.
+1:46 1:55|Rock Around the Clock|Bill Haley and His Comets|1954|They dance all the way around the clock.
+1:50 1:55|4 Minutes|Madonna ft. Justin Timberlake and Timbaland|2008|Four minutes left, and you can hear the clock ticking.
 |9 to 5|Dolly Parton|1980|The clock that owns your day is in the title.
 |3AM|Matchbox Twenty|1997|This one even tells you the hour.
 |Does Anybody Really Know What Time It Is?|Chicago|1970|A clock tells you the hour. It can’t tell you how many you have left.
-|Too Much Time on My Hands|Styx|1981|He has all the time in the world, and it weighs on him.
+2:43|Too Much Time on My Hands|Styx|1981|He has all the time in the world, and it weighs on him.
 # Holding on||The clock is running, so they grab on. Everybody does.
-|Time in a Bottle|Jim Croce|1972|He wants to put time in a bottle and spend it with somebody.
-|Time|Pink Floyd|1973|He runs after the sun, and the sun goes down anyway.
+3:02|Time in a Bottle|Jim Croce|1972|He wants to put time in a bottle and spend it with somebody.
+3:33|Time|Pink Floyd|1973|He runs after the sun, and the sun goes down anyway.
 # Owned||What if you aren’t holding on to time? What if it’s holding on to you?
-|Man in the Box|Alice in Chains|1990|He’s in the box, and he asks a “you” to come and save him.
-|Chained to the Rhythm|Katy Perry|2017|Everybody is dancing, and the chain is in the title.
-|Bullet with Butterfly Wings|The Smashing Pumpkins|1995|He rages, and he’s still in the cage.
-|Clocks|Coldplay|2002|Walls and clocks in one line. Both halves of Saturn.
+3:59|Man in the Box|Alice in Chains|1990|He’s in the box, and he asks a “you” to come and save him.
+4:12|Chained to the Rhythm|Katy Perry|2017|Everybody is dancing, and the chain is in the title.
+4:16|Bullet with Butterfly Wings|The Smashing Pumpkins|1995|He rages, and he’s still in the cage.
+4:36|Clocks|Coldplay|2002|Walls and clocks in one line. Both halves of Saturn.
 # Trying harder||Pushing on the door is what keeps it shut.
-|Paint It Black|The Rolling Stones|1966|He sees a red door, and then he looks inside himself.
-|Elastic Heart|Sia|2015|Two people fight in one cage. It could be one person.
-|The Chain|Fleetwood Mac|1977|The chain in this one never breaks by force.
+4:40 4:45|Paint It Black|The Rolling Stones|1966|He sees a red door, and then he looks inside himself.
+5:08|Elastic Heart|Sia|2015|Two people fight in one cage. It could be one person.
+5:36|The Chain|Fleetwood Mac|1977|The chain in this one never breaks by force.
 # Into the water||The second step is the Moon. She has no light of her own. She shows you yours.
-|Stressed Out|Twenty One Pilots|2015|He wishes he could turn time back to when he was a kid.
-|If I Could Turn Back Time|Cher|1989|The title says it. Everybody stops here to look back.
-|Landslide|Fleetwood Mac|1975|She sees herself reflected in the snow.
-|Man in the Mirror|Michael Jackson|1987|He looks in the mirror and calls the man in it “him,” not “me.”
-|The Whole of the Moon|The Waterboys|1985|I only see a piece of it. You see the whole thing.
-|Kryptonite|3 Doors Down|2000|The world floats off to the Moon, and he thinks it has something to do with you.
-|Talking to the Moon|Bruno Mars|2010|He talks up at the Moon, hoping somebody talks back.
+6:07|Stressed Out|Twenty One Pilots|2015|He wishes he could turn time back to when he was a kid.
+6:12|If I Could Turn Back Time|Cher|1989|The title says it. Everybody stops here to look back.
+6:25|Landslide|Fleetwood Mac|1975|She sees herself reflected in the snow.
+6:31|Man in the Mirror|Michael Jackson|1987|He looks in the mirror and calls the man in it “him,” not “me.”
+6:45|The Whole of the Moon|The Waterboys|1985|I only see a piece of it. You see the whole thing.
+7:02|Kryptonite|3 Doors Down|2000|The world floats off to the Moon, and he thinks it has something to do with you.
+7:20 7:27|Talking to the Moon|Bruno Mars|2010|He talks up at the Moon, hoping somebody talks back.
 # The end||The box comes back, and it’s the title of the next part.
 |Another Brick in the Wall, Part 2|Pink Floyd|1979|The wall. Part 1.2 starts from this song.

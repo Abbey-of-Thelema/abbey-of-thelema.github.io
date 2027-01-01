@@ -28,7 +28,8 @@ def load():
     for l in open(T + 'pages.txt', encoding='utf-8'):
         l = l.rstrip('\n')
         if l and l[0] != '#':
-            t, a, k, u, w = l.split('|'); songs[key(t, a)]['pages'].append((k, u, w))
+            t, a, k, u, w = l.split('|'); x = songs.get(key(t, a))  # a song cut from the finished video keeps its line here
+            if x: x['pages'].append((k, u, w))
     return songs
 def state(s):
     k = {x[0] for x in s['pages']}
@@ -36,8 +37,8 @@ def state(s):
     if 'mother' in k: return 'Mother’s first sheet and ' + ('all four Horsemen' if 'merged' in k else 'one Horseman')
     if 'merged' in k: return 'all four Horsemen'
     if 'one' in k: return 'one Horseman'
-    if 'coming' in k: return 'sheet written Jan 1, page not up yet'
     if 'started' in k: return 'started, one Horseman, in progress'
+    if 'house' in k: return ('his decode; ' if 'decode' in k else '') + 'a sheet in the house’s files, not on the site'
     if 'decode' in k: return 'his decode, no sheet'
     if 'brief' in k: return 'brief sheet only'
     if 'watched' in k: return 'video watched, no sheet'
@@ -53,7 +54,7 @@ if __name__ == '__main__':
                         *['yes' if h in who else '' for h in HORSE], g('mother'), g('final'), g('brief'), g('started') or g('watched')])
     c = collections.Counter(state(s) for s in S); nosheet = [s for s in S if not any(x[0] in SHEET for x in s['pages'])]
     with open(out + 'GAP-LIST-NO-SHEET-2027-01-01.txt', 'w', encoding='utf-8') as f:
-        f.write(f'PATH 32 · SONGS WITH NO SCORE SHEET ON THE SITE · January 1, 2027\n\n{len(S)} songs in Parts 1.1 to 1.6, each counted once. {len(S) - len(nosheet)} have a score sheet. {len(nosheet)} don’t, and they’re listed here in video order.\nA note in brackets says what the site already has. Part 1.5 was read off the finished video. The others follow the scripts and orders until the house’s own lists are in, and 1.6 lists every song its script draws on, so some may not be in the finished video.\n')
+        f.write(f'PATH 32 · SONGS WITH NO SCORE SHEET ON THE SITE · January 1, 2027\n\n{len(S)} songs in Parts 1.1 to 1.6, each counted once. {len(S) - len(nosheet)} have a score sheet. {len(nosheet)} don’t, and they’re listed here in video order.\nA note in brackets says what the site already has. The songs are from Hermes’s lists of the finished videos (Jan 1, 6:57 AM Phoenix). “A sheet in the house’s files” is his word; those files have not been opened here.\n')
         last = ''
         for n, s in enumerate(nosheet, 1):
             p = s['parts'][0]

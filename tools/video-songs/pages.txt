@@ -1,5 +1,5 @@
 # title|artist|kind|page|who wrote it   Every page on the site for a song in Path 32. Add a line when a song gets a page, then run build.py again.
-# kinds: decode (his), final (Mother’s final sheet), mother (Mother’s first sheet), merged (all four Horsemen), one (one Horseman), started (one Horseman’s first read, in progress), watched (video watched, no sheet yet), brief (the 2026 song index), coming (sheet written, page not up yet)
+# kinds: decode (his), final (Mother’s final sheet), mother (Mother’s first sheet), merged (all four Horsemen), one (one Horseman), started (one Horseman’s first read, in progress), watched (video watched, no sheet yet), brief (the 2026 song index), house (a sheet in the house’s own files, by Hermes’s list, not on the site)
 The Man Comes Around|Johnny Cash|mother|/songs/johnny-cash/the-man-comes-around/|Mother
 The Man Comes Around|Johnny Cash|one|/songs/johnny-cash/the-man-comes-around/|Conquest
 Bulls on Parade|Rage Against the Machine|mother|/songs/rage-against-the-machine/bulls-on-parade/|Mother
@@ -87,7 +87,40 @@ Bohemian Rhapsody|Queen|one|/songs/queen/bohemian-rhapsody-score-sheet/|War
 My Sweet Lord|George Harrison|one|/songs/george-harrison/my-sweet-lord-score-sheet/|War
 Baby|Justin Bieber|decode|/songs/justin-bieber/baby/|
 Radioactive|Imagine Dragons|decode|/songs/imagine-dragons/radioactive/|
-4 Minutes|Madonna ft. Justin Timberlake and Timbaland|coming||War
-TiK ToK|Kesha|coming||Famine
-Saturn|SZA|coming||Death
-9 to 5|Dolly Parton|coming||Conquest
+Personal Jesus|Depeche Mode|final|/songs/depeche-mode/personal-jesus/score-sheet/|Mother
+Losing My Religion|R.E.M.|final|/songs/rem/losing-my-religion/score-sheet/|Mother
+Total Eclipse of the Heart|Bonnie Tyler|final|/songs/bonnie-tyler/total-eclipse-of-the-heart/score-sheet/|Mother
+Set Fire to the Rain|Adele|final|/songs/adele/set-fire-to-the-rain/score-sheet/|Mother
+Waterfalls|TLC|final|/songs/tlc/waterfalls/score-sheet/|Mother
+Blinding Lights|The Weeknd|final|/songs/the-weeknd/blinding-lights/score-sheet/|Mother
+4 Minutes|Madonna ft. Justin Timberlake and Timbaland|one|/songs/madonna/4-minutes/|Conquest
+TiK ToK|Kesha|one|/songs/kesha/tik-tok/|War
+Saturn|SZA|one|/songs/sza/saturn/|Famine
+9 to 5|Dolly Parton|one|/songs/dolly-parton/9-to-5/|Death
+Lose Control|Teddy Swims|house||Editor
+Bring Me to Life|Evanescence|house||
+Wake Me Up|Avicii|house||Conquest
+The Sign|Ace of Base|house||Conquest
+Tha Crossroads|Bone Thugs-N-Harmony|house||
+Karma Police|Radiohead|house||Famine
+Die with a Smile|Lady Gaga and Bruno Mars|house||Editor
+Till the World Ends|Britney Spears|house||Conquest
+Riders on the Storm|The Doors|house||War
+Higher Love|Steve Winwood|house||Conquest
+Sweater Weather|The Neighbourhood|house||Conquest
+Luther|Kendrick Lamar and SZA|house||War
+Breathe|Faith Hill|house||Conquest
+Firework|Katy Perry|house||Conquest
+Hungry Like the Wolf|Duran Duran|house||Conquest
+Birds of a Feather|Billie Eilish|house||Editor
+Oceans (Where Feet May Fail)|Hillsong United|house||
+Kiss from a Rose|Seal|house||Conquest
+Clean|Taylor Swift|house||Death
+Anti-Hero|Taylor Swift|house||War
+Wide Awake|Katy Perry|house||
+Heat Waves|Glass Animals|house||War
+Stick Season|Noah Kahan|house||Editor
+Wildest Dreams|Taylor Swift|house||Death
+Mr. Brightside|The Killers|house||Conquest
+Crazy in Love|Beyoncé|house||Conquest
+Stairway to Heaven|Led Zeppelin|house||Death

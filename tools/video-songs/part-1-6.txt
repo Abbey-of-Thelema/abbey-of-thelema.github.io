@@ -1,423 +1,394 @@
 # Part A: The opening||Somebody calls, and somebody goes under. The Moon, the water and the voice, all in a few minutes.
-|As It Was|Harry Styles|2022|The bell is ringing, and nobody comes to help.
-|Lose Yourself|Eminem|2002|The clock has run out on him.
-|Another Brick in the Wall, Part 2|Pink Floyd|1979|The brick in the wall, back from the earlier parts.
-|Lonely|Akon|2005|He’s so lonely that it’s his name now.
-|Call Me Maybe|Carly Rae Jepsen|2011|She missed him before she ever met him.
-|Hello|Adele|2015|She asks if you can hear her.
-|Payphone|Maroon 5 ft. Wiz Khalifa|2012|He’s at a pay phone, trying to call home.
-|SOS|Rihanna|2006|The signal a sinking ship sends. Somebody please help.
-|Let Her Go|Passenger|2012|You see her when you close your eyes and fall asleep.
-|Can’t Fight the Moonlight|LeAnn Rimes|2000|You can’t fight the moonlight. It gets to your heart.
-|Stand by Me|Ben E. King|1961|The land is dark, and the Moon is the only light.
-|Kryptonite|3 Doors Down|2000|He walks around the world to ease a troubled mind.
-|Clarity|Zedd ft. Foxes|2012|A clock ticks until the glass breaks, and he drowns in her again.
-|Stitches|Shawn Mendes|2015|He has a feeling he’s going under.
-|Can You Feel My Heart|Bring Me the Horizon|2013|He can’t drown his demons, because they know how to swim.
-|Faded|Alan Walker|2015|He lets go and sinks into the silence of the sea.
-|Girl Crush|Little Big Town|2014|She wants to drown in another woman’s perfume.
-|Carry On|fun.|2012|If you’re lost, alone, or sinking, carry on.
-|Rain On Me|Lady Gaga & Ariana Grande|2020|She’d rather be dry, but she’s alive, so let it rain.
-|Dark Horse|Katy Perry ft. Juicy J|2013|She asks if you’re ready for a perfect storm.
-|She Will Be Loved|Maroon 5|2004|He’ll stand outside in the pouring rain for her.
-|Midnight Rain|Taylor Swift|2022|He was the sunshine, and she was the rain at midnight.
-|Stick Season|Noah Kahan|2022|The weather scares him, because he sees her when it rains.
-|Turning Tables|Adele|2011|She walked through a hundred storms to get away.
-|How Far I’ll Go|Auli’i Cravalho|2016|The line where the sky meets the sea is calling her.
-|The Fate of Ophelia|Taylor Swift|2025|She hears somebody calling her, and he pulls her up out of the water.
+0:00 0:11 1:03 19:34|Hello|Adele|2015|She asks if you can hear her.
+0:01 1:12 1:18:59|Call Me Maybe|Carly Rae Jepsen|2011|She missed him before she ever met him.
+0:03 0:17 7:52 43:21|Can’t Fight the Moonlight|LeAnn Rimes|2000|You can’t fight the moonlight. It gets to your heart.
+0:04 9:33 31:08 1:32:12|Clarity|Zedd ft. Foxes|2012|A clock ticks until the glass breaks, and he drowns in her again.
+1:21|Payphone|Maroon 5 ft. Wiz Khalifa|2012|He’s at a pay phone, trying to call home.
+1:30|SOS|Rihanna|2006|The signal a sinking ship sends. Somebody please help.
+4:40 1:22:40|Lose Yourself|Eminem|2002|The clock has run out on him.
+4:49 42:07|Another Brick in the Wall, Part 2|Pink Floyd|1979|The brick in the wall, back from the earlier parts.
+4:58 41:58|As It Was|Harry Styles|2022|The bell is ringing, and nobody comes to help.
+5:07 32:22|Lonely|Akon|2005|He’s so lonely that it’s his name now.
+8:01 1:20:40 1:51:25|Stand by Me|Ben E. King|1961|The land is dark, and the Moon is the only light.
+8:10 43:02|Let Her Go|Passenger|2012|You see her when you close your eyes and fall asleep.
+9:33 50:51 1:30:40|Faded|Alan Walker|2015|He lets go and sinks into the silence of the sea.
+14:35 51:55 1:09:55 1:11:15|The Fate of Ophelia|Taylor Swift|2025|She hears somebody calling her, and he pulls her up out of the water.
+15:06 1:09:46 1:45:27|Carry On|fun.|2012|If you’re lost, alone, or sinking, carry on.
+18:02 1:08:51|How Far I’ll Go|Auli’i Cravalho|2016|The line where the sky meets the sea is calling her.
+30:04 53:45|Kryptonite|3 Doors Down|2000|He walks around the world to ease a troubled mind.
+39:12 1:21:35|Stitches|Shawn Mendes|2015|He has a feeling he’s going under.
+39:21|Midnight Rain|Taylor Swift|2022|He was the sunshine, and she was the rain at midnight.
+50:41 1:21:44 1:51:36|Can You Feel My Heart|Bring Me the Horizon|2013|He can’t drown his demons, because they know how to swim.
+51:00|Rain On Me|Lady Gaga & Ariana Grande|2020|She’d rather be dry, but she’s alive, so let it rain.
+51:09|Dark Horse|Katy Perry ft. Juicy J|2013|She asks if you’re ready for a perfect storm.
+51:18|She Will Be Loved|Maroon 5|2004|He’ll stand outside in the pouring rain for her.
+51:27 1:21:54|Stick Season|Noah Kahan|2022|The weather scares him, because he sees her when it rains.
+51:37 1:30:49 1:47:27|Turning Tables|Adele|2011|She walked through a hundred storms to get away.
 # Part A: What you’ve learned||The clock, the wall, the box, the door, the ring and the world, from the first five parts.
-|Clocks|Coldplay|2002|The clock and the walls, from the earlier parts.
-|Wonderwall|Oasis|1995|The wall, from the earlier parts.
-|Man in the Box|Alice in Chains|1990|The box, from the earlier parts.
-|Knockin’ on Heaven’s Door|Guns N’ Roses|1992|The door, from the earlier parts.
-|7 rings|Ariana Grande|2019|The ring, from the earlier parts.
-|What a Wonderful World|Louis Armstrong|1967|The world, from Part 1.5.
+12:10 1:22:12|Knockin’ on Heaven’s Door|Guns N’ Roses|1992|The door, from the earlier parts.
+29:45 1:30:58|Clocks|Coldplay|2002|The clock and the walls, from the earlier parts.
+29:55 1:45:46|What a Wonderful World|Louis Armstrong|1967|The world, from Part 1.5.
+1:04:51 1:45:37|Wonderwall|Oasis|1995|The wall, from the earlier parts.
+1:22:03|Man in the Box|Alice in Chains|1990|The box, from the earlier parts.
 # Part A, Chapter 1: Saturn’s gate||The door the series already walked. Cold, shut in, out of time.
-|In the End|Linkin Park|2000|The clock that started the whole series, counting down the day.
-|When Doves Cry|Prince|1984|He’s alone in a world that’s gone cold.
-|I Want to Know What Love Is|Foreigner|1984|He was cold to the people who loved him, and the time is gone.
-|I Hate This Part|Pussycat Dolls|2008|It’s cold outside, and it’s colder between the two of them.
-|Sweater Weather|The Neighbourhood|2012|It’s too cold out there, and the sweater is all they have.
-|Cold as Ice|Foreigner|1977|The door closes, and she leaves the world behind.
-|I’m With You|Avril Lavigne|2002|It’s a cold night, and she’s waiting for somebody to take her home.
-|Circles|Post Malone|2019|The seasons turn, and the love goes cold.
-|Good Riddance (Time of Your Life)|Green Day|1997|Time grabs him by the wrist and tells him where to go.
-|The Pretender|Foo Fighters|2007|He’s on a wheel that never ends, and he won’t give in.
-|Someone You Loved|Lewis Capaldi|2018|He’s going under, and this time nobody is there to save him.
+0:02 0:14 4:30 1:22:30 1:51:15|In the End|Linkin Park|2000|The clock that started the whole series, counting down the day.
+5:16 22:38 1:22:21|When Doves Cry|Prince|1984|He’s alone in a world that’s gone cold.
+5:26 19:15|Out of Time|The Weeknd|2022|The title says it. The clock beat him to her.
+5:35 31:36|I Hate This Part|Pussycat Dolls|2008|It’s cold outside, and it’s colder between the two of them.
+5:44|Sweater Weather|The Neighbourhood|2012|It’s too cold out there, and the sweater is all they have.
+5:53 31:45|Cold as Ice|Foreigner|1977|The door closes, and she leaves the world behind.
+6:02|I’m With You|Avril Lavigne|2002|It’s a cold night, and she’s waiting for somebody to take her home.
+6:12 54:41|Circles|Post Malone|2019|The seasons turn, and the love goes cold.
+6:21 32:31|Good Riddance (Time of Your Life)|Green Day|1997|Time grabs him by the wrist and tells him where to go.
+6:30 1:19:08|The Pretender|Foo Fighters|2007|He’s on a wheel that never ends, and he won’t give in.
+6:39 42:16 54:31|Someone You Loved|Lewis Capaldi|2018|He’s going under, and this time nobody is there to save him.
 # Part A, Chapter 2: The calling||The second door. Something calls you: a phone, a voice, a name.
-|Bring Me to Life|Evanescence|2003|She asks somebody to call her name and bring her out of the dark.
-|Like a Prayer|Madonna|1989|She hears somebody call her name, and it feels like home.
-|Personal Jesus|Depeche Mode|1989|Pick up the phone, and somebody is there.
-|Smooth|Santana ft. Rob Thomas|1999|He hears his name called in every breath.
-|Into the Unknown|Idina Menzel|2019|A voice keeps calling her, and she tries not to hear it.
-|Hey Brother|Avicii|2013|However far from home he is, he’ll hear the call.
-|Telephone|Lady Gaga ft. Beyoncé|2010|Somebody is calling, and she can’t hear a thing.
-|Call Out My Name|The Weeknd|2018|Say his name, and he’s on his way.
-|Spectrum (Say My Name)|Florence + the Machine|2012|Say my name. It’s in the title.
-|Toxic|Britney Spears|2004|She’s calling, and she knows it’s no good for her.
-|Calling All Angels|Train|2003|The title is the whole prayer.
-|Jesus, Take the Wheel|Carrie Underwood|2005|She lets go of the wheel and asks somebody else to drive.
-|Human|The Killers|2008|The call came down the line, and he went.
-|bury a friend|Billie Eilish|2019|Something is under the bed, and she’s trying to wake up.
-|Birds of a Feather|Billie Eilish|2024|She’ll stay until she’s dead and buried.
-|Demons|Imagine Dragons|2013|Somebody already dug the grave.
-|Ain’t No Grave|Johnny Cash|2010|The trumpet sounds, and no grave can hold him down.
+1:40 1:05:56 1:51:04|Bring Me to Life|Evanescence|2003|She asks somebody to call her name and bring her out of the dark.
+1:49 19:25|Like a Prayer|Madonna|1989|She hears somebody call her name, and it feels like home.
+1:58 22:47 1:22:49|Personal Jesus|Depeche Mode|1989|Pick up the phone, and somebody is there.
+2:07|Smooth|Santana ft. Rob Thomas|1999|He hears his name called in every breath.
+2:16|Into the Unknown|Idina Menzel|2019|A voice keeps calling her, and she tries not to hear it.
+2:26 52:13|Hey Brother|Avicii|2013|However far from home he is, he’ll hear the call.
+2:35 22:56|Telephone|Lady Gaga ft. Beyoncé|2010|Somebody is calling, and she can’t hear a thing.
+2:44|Call Out My Name|The Weeknd|2018|Say his name, and he’s on his way.
+2:53 1:23:35|Toxic|Britney Spears|2004|She’s calling, and she knows it’s no good for her.
+3:02 1:45:55|Calling All Angels|Train|2003|The title is the whole prayer.
+3:12 53:27|Ain’t No Grave|Johnny Cash|2010|The trumpet sounds, and no grave can hold him down.
+12:41 31:54 1:10:13|Jesus, Take the Wheel|Carrie Underwood|2005|She lets go of the wheel and asks somebody else to drive.
+12:50 20:29|Human|The Killers|2008|The call came down the line, and he went.
+12:59 42:25|bury a friend|Billie Eilish|2019|Something is under the bed, and she’s trying to wake up.
+13:09 52:04|Birds of a Feather|Billie Eilish|2024|She’ll stay until she’s dead and buried.
+13:18 31:17|Demons|Imagine Dragons|2013|Somebody already dug the grave.
 # Part A, Chapter 3: The Moon’s road||The third door. Night, moonlight, and a road in the dark.
-|Blinding Lights|The Weeknd|2019|The streets are cold and empty, and the lights are too bright to see by.
-|Hungry Like the Wolf|Duran Duran|1982|He hunts through the forest by moonlight.
-|Abracadabra|Lady Gaga|2025|A spell, sung in the dark under the moon.
-|3AM|Matchbox Twenty|1997|Leave all of it behind and go to the Moon.
-|Summertime Sadness|Lana Del Rey|2012|She’s dancing in the dark, in the pale moonlight.
-|She Wolf|Shakira|2009|The Moon is the teacher, and she’s the student.
-|To the Moon & Back|Savage Garden|1996|He’d fly her to the Moon and back.
-|Turn Off the Light|Nelly Furtado|2001|She runs her life by the Moon.
-|A Thousand Miles|Vanessa Carlton|2002|She’d walk a thousand miles to see him tonight.
-|Dance the Night|Dua Lipa|2023|Her heart could be on fire, and you won’t see it on her face.
-|Disturbia|Rihanna|2008|Something is wrong in the city tonight, and the dark looks like the light.
-|Airplanes|B.o.B ft. Hayley Williams|2010|He pretends the planes in the night sky are shooting stars.
-|Because of You|Kelly Clarkson|2005|She cries in the middle of the night, and keeps it to herself.
-|When I’m Gone|3 Doors Down|2002|He asks to be held when he’s scared, and loved when he’s gone.
-|Away from the Sun|3 Doors Down|2002|He finds himself all the way down, far from the sun.
-|Riders on the Storm|The Doors|1971|Everybody is born into this house, and thrown in.
+7:42|Blinding Lights|The Weeknd|2019|The streets are cold and empty, and the lights are too bright to see by.
+8:19 42:35|Hungry Like the Wolf|Duran Duran|1982|He hunts through the forest by moonlight.
+8:28 19:43|Abracadabra|Lady Gaga|2025|A spell, sung in the dark under the moon.
+8:38 42:44|Moonlight|Kali Uchis|2023|She wants to be alone with somebody under the moonlight.
+8:47 42:53 1:32:58|Summertime Sadness|Lana Del Rey|2012|She’s dancing in the dark, in the pale moonlight.
+8:56 1:10:23|She Wolf|Shakira|2009|The Moon is the teacher, and she’s the student.
+9:05 32:49|To the Moon & Back|Savage Garden|1996|He’d fly her to the Moon and back.
+9:14 32:59|Turn Off the Light|Nelly Furtado|2001|She runs her life by the Moon.
+9:24 18:11 1:31:07|Dance the Night|Dua Lipa|2023|Her heart could be on fire, and you won’t see it on her face.
+9:24 39:31 1:22:58|Disturbia|Rihanna|2008|Something is wrong in the city tonight, and the dark looks like the light.
+13:39 1:44:05|A Thousand Miles|Vanessa Carlton|2002|She’d walk a thousand miles to see him tonight.
+13:49 23:05|Airplanes|B.o.B ft. Hayley Williams|2010|He pretends the planes in the night sky are shooting stars.
+13:58 1:19:17|Because of You|Kelly Clarkson|2005|She cries in the middle of the night, and keeps it to herself.
+14:07 32:03|When I’m Gone|3 Doors Down|2002|He asks to be held when he’s scared, and loved when he’s gone.
+14:16 1:44:51|Away from the Sun|3 Doors Down|2002|He finds himself all the way down, far from the sun.
+14:25 1:33:07|Riders on the Storm|The Doors|1971|Everybody is born into this house, and thrown in.
 # Part A, Chapter 4: The traveler||The one who leaves. The word planet means “wanderer” in Greek.
-|The Wanderer|Dion|1961|The name of everybody on this road. He goes around and around.
-|7 Years|Lukas Graham|2015|He’s been around the world, and he’s still roaming.
-|Wagon Wheel|Darius Rucker|2013|He hears her calling his name, all the way down the road.
-|Wild World|Cat Stevens|1970|It’s a wild world, and she’s about to walk out into it.
-|The Nights|Avicii|2014|His father tells him to go far past the shore.
-|St. Elmo’s Fire (Man in Motion)|John Parr|1985|She drives alone past the street where he lives.
-|Am I Wrong|Nico & Vinz|2013|He’s walking a road nobody else is on, and it’s home.
-|Drive|Incubus|2000|When he takes the wheel himself, he finds his light.
-|Learn to Fly|Foo Fighters|1999|He’s looking for a sign of life up there.
-|Welcome to the Black Parade|My Chemical Romance|2006|She knows a galaxy, and she’ll take you there.
-|Drops of Jupiter|Train|2001|She’s back from the sky, and he asks what she saw on the way.
-|Learning to Fly|Tom Petty and the Heartbreakers|1991|He’s learning to fly, and he has no wings.
-|Use Somebody|Kings of Leon|2008|He’s out on the road, and he could use somebody.
-|Around the World|Daft Punk|1997|Around and around the world, and nothing else is said.
-|Faithfully|Journey|1983|The highway runs on into the midnight sun.
-|Fix You|Coldplay|2005|Lights will guide you home.
-|Boulevard of Broken Dreams|Green Day|2004|He walks a lonely road, and it’s the only one he knows.
+14:56|The Wanderer|Dion|1961|The name of everybody on this road. He goes around and around.
+15:15 32:13|7 Years|Lukas Graham|2015|He’s been around the world, and he’s still roaming.
+15:24|Wagon Wheel|Darius Rucker|2013|He hears her calling his name, all the way down the road.
+15:33 1:06:14|Wild World|Cat Stevens|1970|It’s a wild world, and she’s about to walk out into it.
+15:42 23:15 1:46:04|The Nights|Avicii|2014|His father tells him to go far past the shore.
+15:52|drivers license|Olivia Rodrigo|2021|She’s out on the road alone, driving past the home she can’t go into.
+16:01|Am I Wrong|Nico & Vinz|2013|He’s walking a road nobody else is on, and it’s home.
+16:10 43:11|Drive|Incubus|2000|When he takes the wheel himself, he finds his light.
+16:19|Learn to Fly|Foo Fighters|1999|He’s looking for a sign of life up there.
+16:28|Levitating|Dua Lipa|2020|She calls him moonlight and starlight, and they leave the ground.
+16:38 1:20:31|Drops of Jupiter|Train|2001|She’s back from the sky, and he asks what she saw on the way.
+16:47 1:44:32|Learning to Fly|Tom Petty and the Heartbreakers|1991|He’s learning to fly, and he has no wings.
+16:56 44:43|Use Somebody|Kings of Leon|2008|He’s out on the road, and he could use somebody.
+17:05|Around the World|Daft Punk|1997|Around and around the world, and nothing else is said.
+17:14|Faithfully|Journey|1983|The highway runs on into the midnight sun.
+17:24|Fix You|Coldplay|2005|Lights will guide you home.
+17:33 1:06:23|Boulevard of Broken Dreams|Green Day|2004|He walks a lonely road, and it’s the only one he knows.
 # Part A, Chapter 5: Who’s drowning?||Whatever door they take, here is the next thing in the song. Water.
-|Astronaut in the Ocean|Masked Wolf|2019|The deep, and a mind gone numb in it.
-|Head Above Water|Avril Lavigne|2018|She’s in over her head, and she asks God to keep her up.
-|Going Under|Evanescence|2003|She’s going under, and drowning is what wakes her up.
-|Love Song|Sara Bareilles|2007|Her head is under the water, and they keep telling her to breathe easy.
-|Take a Bow|Madonna|1994|The world is a stage, which is a line from Shakespeare. The show is over.
-|Ophelia|The Lumineers|2016|He’s had Ophelia on his mind since the flood.
-|Love Story|Taylor Swift|2008|Romeo and Juliet, and this time nobody has to be alone.
-|Always|Bon Jovi|1994|He’s drowning in the flood, and he’s still singing to her.
-|I Knew You Were Trouble|Taylor Swift|2012|She saw it coming, and she ends up on the cold, hard ground.
-|Riptide|Vance Joy|2013|He’s scared of the water, and she runs right down to the riptide.
-|Tragedy|Bee Gees|1979|He drowns slowly, in a world of tears.
-|My All|Mariah Carey|1998|She’s drowned in somebody who isn’t there.
-|The Monster|Eminem ft. Rihanna|2013|He tells somebody to stop holding their breath for him.
-|Lose Control|Teddy Swims|2023|He’s falling apart right in front of her.
-|No Air|Jordin Sparks and Chris Brown|2008|He’s out where the water is deep, and there’s no air.
-|Believer|Imagine Dragons|2017|He wished his feelings would drown, and the pain made him a believer.
-|What Was I Made For?|Billie Eilish|2023|She used to float, and now she falls.
-|Swimming Pools (Drank)|Kendrick Lamar|2012|A pool full of liquor, and he dives in.
-|Waterfalls|TLC|1995|She warns them about the water they’re chasing.
-|Umbrella|Rihanna|2007|The rain comes down harder, and somebody holds the umbrella.
-|November Rain|Guns N’ Roses|1992|Nothing lasts, not even the cold rain in November.
-|It Will Rain|Bruno Mars|2011|If she leaves, it rains every day.
-|Through the Rain|Mariah Carey|2002|She can make it through the rain.
-|How Deep Is Your Love|Bee Gees|1977|He asks how deep it goes.
-|Un-Break My Heart|Toni Braxton|1996|She’s been left out in the rain.
-|Hurricane|Luke Combs|2016|He was doing fine until she blew in like a storm.
-|Californication|Red Hot Chili Peppers|2000|Even a tidal wave couldn’t save the world from it.
-|Kiss from a Rose|Seal|1994|A tower stands alone on the sea.
-|Shallow|Lady Gaga and Bradley Cooper|2018|They’re far out past the shallow end now.
-|Swim|BTS|2026|Deep, deep water, and the word is swim.
-|Islands in the Stream|Kenny Rogers and Dolly Parton|1983|Two people on an island, with the water all around.
-|Cold Water|Major Lazer ft. Justin Bieber and MØ|2016|Somebody is drowning, and he jumps in too.
-|Alive and Kicking|Simple Minds|1985|The title is the answer. Still alive, and still fighting.
-|Before You Go|Lewis Capaldi|2019|He wishes he’d known there was a storm inside that person.
-|Ain’t No Love in Oklahoma|Luke Combs|2024|He drives straight into the storm.
-|It’s Not My Time|3 Doors Down|2008|He isn’t ready to go under yet.
-|Make You Feel My Love|Adele|2008|When the rain blows in your face, somebody is there to hold you.
-|Sunday Morning|Maroon 5|2004|They bend like branches in a storm, and they don’t break.
-|The Rose|Bette Midler|1980|Love is a river in this one, and it can drown you.
-|Fight Song|Rachel Platten|2015|A small boat on a big ocean can still make waves.
-|Don’t Dream It’s Over|Crowded House|1986|He tries to catch a flood in a paper cup.
-|Numb|Linkin Park|2003|He’s caught in the undertow.
-|Easy on Me|Adele|2021|She can’t bring herself to swim.
-|Clean|Taylor Swift|2014|She nearly drowned, and that’s when she could breathe again.
+11:28 52:23 1:33:16|Head Above Water|Avril Lavigne|2018|She’s in over her head, and she asks God to keep her up.
+18:20|The Rose|Bette Midler|1980|Love is a river in this one, and it can drown you.
+18:57 23:49 54:13|Astronaut in the Ocean|Masked Wolf|2019|The deep, and a mind gone numb in it.
+23:59|Going Under|Evanescence|2003|She’s going under, and drowning is what wakes her up.
+24:08 1:23:07|Love Song|Sara Bareilles|2007|Her head is under the water, and they keep telling her to breathe easy.
+24:17 41:30|Take a Bow|Madonna|1994|The world is a stage, which is a line from Shakespeare. The show is over.
+24:26|Ophelia|The Lumineers|2016|He’s had Ophelia on his mind since the flood.
+24:35 1:20:22|Love Story|Taylor Swift|2008|Romeo and Juliet, and this time nobody has to be alone.
+24:45|Always|Bon Jovi|1994|He’s drowning in the flood, and he’s still singing to her.
+24:54|I Knew You Were Trouble|Taylor Swift|2012|She saw it coming, and she ends up on the cold, hard ground.
+25:03 43:30|Riptide|Vance Joy|2013|He’s scared of the water, and she runs right down to the riptide.
+25:12 1:20:49|Tragedy|Bee Gees|1979|He drowns slowly, in a world of tears.
+25:21|My All|Mariah Carey|1998|She’s drowned in somebody who isn’t there.
+25:31 43:57|The Monster|Eminem ft. Rihanna|2013|He tells somebody to stop holding their breath for him.
+25:40 44:07|Lose Control|Teddy Swims|2023|He’s falling apart right in front of her.
+25:49|No Air|Jordin Sparks and Chris Brown|2008|He’s out where the water is deep, and there’s no air.
+25:58|Believer|Imagine Dragons|2017|He wished his feelings would drown, and the pain made him a believer.
+26:07 1:31:17|What Was I Made For?|Billie Eilish|2023|She used to float, and now she falls.
+26:17|Swimming Pools (Drank)|Kendrick Lamar|2012|A pool full of liquor, and he dives in.
+26:26 32:40|Waterfalls|TLC|1995|She warns them about the water they’re chasing.
+26:35|Umbrella|Rihanna|2007|The rain comes down harder, and somebody holds the umbrella.
+26:44 1:06:33|November Rain|Guns N’ Roses|1992|Nothing lasts, not even the cold rain in November.
+26:53|It Will Rain|Bruno Mars|2011|If she leaves, it rains every day.
+27:03 52:59|Through the Rain|Mariah Carey|2002|She can make it through the rain.
+27:12 44:16|Un-Break My Heart|Toni Braxton|1996|She’s been left out in the rain.
+27:21 1:06:05 1:47:45|Californication|Red Hot Chili Peppers|2000|Even a tidal wave couldn’t save the world from it.
+27:30 33:26|Kiss from a Rose|Seal|1994|A tower stands alone on the sea.
+27:39|Shallow|Lady Gaga and Bradley Cooper|2018|They’re far out past the shallow end now.
+27:49 52:41|Swim|BTS|2026|Deep, deep water, and the word is swim.
+27:58 1:32:30 1:44:14|Before You Go|Lewis Capaldi|2019|He wishes he’d known there was a storm inside that person.
+28:07 44:25|Make You Feel My Love|Adele|2008|When the rain blows in your face, somebody is there to hold you.
+28:16 52:50|Sunday Morning|Maroon 5|2004|They bend like branches in a storm, and they don’t break.
+28:25|Fight Song|Rachel Platten|2015|A small boat on a big ocean can still make waves.
+28:35|Don’t Dream It’s Over|Crowded House|1986|He tries to catch a flood in a paper cup.
+28:44 53:36|Numb|Linkin Park|2003|He’s caught in the undertow.
+28:53|Easy on Me|Adele|2021|She can’t bring herself to swim.
+29:02|Clean|Taylor Swift|2014|She nearly drowned, and that’s when she could breathe again.
+30:13|Ain’t No Love in Oklahoma|Luke Combs|2024|He drives straight into the storm.
+39:49|Islands in the Stream|Kenny Rogers and Dolly Parton|1983|Two people on an island, with the water all around.
+1:05:01|How Deep Is Your Love|Bee Gees|1977|He asks how deep it goes.
+1:18:22|It’s Not My Time|3 Doors Down|2008|He isn’t ready to go under yet.
+1:42:42|Alive and Kicking|Simple Minds|1985|The title is the answer. Still alive, and still fighting.
 # Part A, Chapter 6: Asleep||The Moon’s world is a dream, and a dream can lie.
-|Here Without You|3 Doors Down|2003|She isn’t there, except in his dreams.
-|Wildest Dreams|Taylor Swift|2014|She asks to be seen one more time, even in a dream.
-|Delicate|Taylor Swift|2017|She wonders if he dreams about her when he sleeps.
-|Far Away|Nickelback|2005|He keeps dreaming she’ll be with him.
-|New Rules|Dua Lipa|2017|She talks in her sleep, and she’s trying to wake up from him.
-|Mr. Brightside|The Killers|2003|He’s falling asleep, and that’s when the pictures start.
-|Unwell|Matchbox Twenty|2003|He isn’t crazy. He’s just a little unwell.
-|Oops!... I Did It Again|Britney Spears|2000|She’s dreaming and wishing for a hero. Change every “you” to “me” and sing it again.
-|...Baby One More Time|Britney Spears|1998|She’s lonely, and there’s a word at the front of it, “baby,” that Part B comes back to.
-|Everytime|Britney Spears|2004|She tries to fly and falls, because her wings are gone.
-|Circus|Britney Spears|2008|Every eye is on her, in the center of the ring.
-|Till the World Ends|Britney Spears|2011|Keep dancing until the world ends.
-|Sweet Dreams (Are Made of This)|Eurythmics|1983|Everybody is looking for something, and it’s all a sweet dream.
-|Losing My Religion|R.E.M.|1991|He thought he saw something. It was only a dream.
-|Higher|Creed|1999|He only gets there when he’s dreaming.
-|Fireflies|Owl City|2009|He can’t sleep, and the night fills up with light.
-|everything i wanted|Billie Eilish|2019|She dreamed she fell, and when she woke up, somebody was there.
-|Paradise|Coldplay|2011|She shuts her eyes, and dreams of a better place.
-|Heat Waves|Glass Animals|2020|He thinks about her late at night, and the heat bends what he sees.
-|Counting Stars|OneRepublic|2013|He’s losing sleep, and he counts the stars.
-|Teenage Dream|Katy Perry|2010|The dream is the sweet face of this chapter.
-|Dream On|Aerosmith|1973|It opens at a mirror, with the lines on his face.
-|Just a Dream|Nelly|2010|He opens his eyes, and it was only a dream.
-|My Immortal|Evanescence|2003|A face haunts her dreams, and she can’t send it away.
-|Bitch|Meredith Brooks|1997|She’s the light and the dark, and she says so.
-|Crazy in Love|Beyoncé|2003|She hopes he’ll save her right now.
-|Wake Me Up|Avicii|2013|He was asleep, and the whole time he was finding himself.
-|Stay|Shakespears Sister|1992|She tells him he can go into the dream, and has to face it alone.
-|Mockingbird|Eminem|2004|He sings his daughter to sleep and says it will all be a dream one day.
-|The Logical Song|Supertramp|1979|At night, when the world’s asleep, he asks who he is.
-|Wide Awake|Katy Perry|2012|She was asleep in it, and now she’s awake.
-|Wake Me Up When September Ends|Green Day|2005|He asks to sleep through September. He wrote it about losing his father.
-|Pneuma|Tool|2019|The title is an old Greek word for breath, and for spirit.
-|How Will I Know|Whitney Houston|1985|She wakes from dreaming and asks if it was real.
-|Just Like Heaven|The Cure|1987|He was asleep for days, and woke up alone.
-|Animal I Have Become|Three Days Grace|2006|He begs somebody to wake him out of the nightmare.
-|I Don’t Want to Miss a Thing|Aerosmith|1998|He fights sleep, so he won’t miss a thing.
-|Anti-Hero|Taylor Swift|2022|She wakes up screaming from a dream.
+18:29 38:15 1:09:00|How Will I Know|Whitney Houston|1985|She wakes from dreaming and asks if it was real.
+20:47 37:38|Wake Me Up|Avicii|2013|He was asleep, and the whole time he was finding himself.
+20:57 38:06|Mockingbird|Eminem|2004|He sings his daughter to sleep and says it will all be a dream one day.
+30:22|Higher|Creed|1999|He only gets there when he’s dreaming.
+30:31|Dream On|Aerosmith|1973|It opens at a mirror, with the lines on his face.
+30:41|Bitch|Meredith Brooks|1997|She’s the light and the dark, and she says so.
+30:50|Stay|Shakespears Sister|1992|She tells him he can go into the dream, and has to face it alone.
+31:27 36:43 1:32:21|Circus|Britney Spears|2008|Every eye is on her, in the center of the ring.
+33:08 1:01:14|Here Without You|3 Doors Down|2003|She isn’t there, except in his dreams.
+33:17 1:01:41|Far Away|Nickelback|2005|He keeps dreaming she’ll be with him.
+33:35 38:34|Anti-Hero|Taylor Swift|2022|She wakes up screaming from a dream.
+36:15|Oops!... I Did It Again|Britney Spears|2000|She’s dreaming and wishing for a hero. Change every “you” to “me” and sing it again.
+36:24 41:39 1:39:41|...Baby One More Time|Britney Spears|1998|She’s lonely, and there’s a word at the front of it, “baby,” that Part B comes back to.
+36:34|Everytime|Britney Spears|2004|She tries to fly and falls, because her wings are gone.
+36:52|Till the World Ends|Britney Spears|2011|Keep dancing until the world ends.
+37:01|Sweet Dreams (Are Made of This)|Eurythmics|1983|Everybody is looking for something, and it’s all a sweet dream.
+37:10|Teenage Dream|Katy Perry|2010|The dream is the sweet face of this chapter.
+37:20|Just a Dream|Nelly|2010|He opens his eyes, and it was only a dream.
+37:29|My Immortal|Evanescence|2003|A face haunts her dreams, and she can’t send it away.
+37:47|Wide Awake|Katy Perry|2012|She was asleep in it, and now she’s awake.
+37:56|Wake Me Up When September Ends|Green Day|2005|He asks to sleep through September. He wrote it about losing his father.
+38:15 1:05:47 1:23:44 1:32:39|Just Like Heaven|The Cure|1987|He was asleep for days, and woke up alone.
+38:24 1:31:26|Animal I Have Become|Three Days Grace|2006|He begs somebody to wake him out of the nightmare.
+38:24 40:07|I Don’t Want to Miss a Thing|Aerosmith|1998|He fights sleep, so he won’t miss a thing.
+39:40|Midnight Sky|Miley Cyrus|2020|She’s alone under the midnight sky, and she belongs to nobody.
+39:58|Heat Waves|Glass Animals|2020|He thinks about her late at night, and the heat bends what he sees.
+43:48 1:01:50|New Rules|Dua Lipa|2017|She talks in her sleep, and she’s trying to wake up from him.
+1:01:23|Wildest Dreams|Taylor Swift|2014|She asks to be seen one more time, even in a dream.
+1:01:32 1:23:26|Delicate|Taylor Swift|2017|She wonders if he dreams about her when he sleeps.
+1:01:59 1:19:26|Mr. Brightside|The Killers|2003|He’s falling asleep, and that’s when the pictures start.
+1:02:08|Unwell|Matchbox Twenty|2003|He isn’t crazy. He’s just a little unwell.
+1:02:17|Crazy in Love|Beyoncé|2003|She hopes he’ll save her right now.
+1:05:10|Fireflies|Owl City|2009|He can’t sleep, and the night fills up with light.
+1:05:19|everything i wanted|Billie Eilish|2019|She dreamed she fell, and when she woke up, somebody was there.
+1:05:28|Counting Stars|OneRepublic|2013|He’s losing sleep, and he counts the stars.
+1:05:37|The Logical Song|Supertramp|1979|At night, when the world’s asleep, he asks who he is.
+1:42:51|Losing My Religion|R.E.M.|1991|He thought he saw something. It was only a dream.
+1:43:00|Paradise|Coldplay|2011|She shuts her eyes, and dreams of a better place.
 # Part A, Chapter 7: Who are they calling?||Save me. Wake me. Say my name. Come back.
-|Jesus Walks|Kanye West|2004|He asks God to show him the way.
-|Uptown Funk|Mark Ronson ft. Bruno Mars|2014|Say his name. You know who he is.
-|Will You Be There|Michael Jackson|1991|He asks somebody to lift him up, and stay.
-|You Sang to Me|Marc Anthony|2000|Somebody sang to him, and he didn’t hear it at first.
-|The Voice|The Moody Blues|1981|The title says what he hears.
-|Silent All These Years|Tori Amos|1992|She had a voice the whole time, and nobody heard it.
-|Peace|Depeche Mode|2009|The title is what he’s asking for.
-|Heaven Is a Place on Earth|Belinda Carlisle|1987|She was lost at sea, and she heard a voice.
-|Don’t Blame Me|Taylor Swift|2017|She asks the Lord to save her.
-|Don’t Let Me Down|The Chainsmokers ft. Daya|2016|She needs a miracle, and she asks him not to let go.
-|Say My Name|Destiny’s Child|1999|The title is the whole ask.
-|We Belong Together|Mariah Carey|2005|She asks him to come back.
-|Every Breath You Take|The Police|1983|Somebody is watching, every breath and every step.
-|Love Me Like You Do|Ellie Goulding|2015|You’re the light, and you’re the night too.
-|E.T.|Katy Perry ft. Kanye West|2010|An angel or a devil. She can’t tell which one came for her.
-|Wicked Game|Chris Isaak|1989|He never dreamed he’d meet somebody like this, or lose them.
-|Angels|Robbie Williams|1997|Somebody is watching over him, and he calls it an angel.
-|Apologize|Timbaland ft. OneRepublic|2007|She says sorry like an angel, and it’s too late.
-|Perfect|Ed Sheeran|2017|He says he has met an angel, in person.
-|I Knew I Loved You|Savage Garden|1999|He loved her before they ever met.
-|Wherever You Will Go|The Calling|2001|He’ll go wherever you go, to watch over you and guide you.
-|A Thousand Years|Christina Perri|2011|She has loved him for a thousand years, and she’ll love him for a thousand more.
-|Hero|Mariah Carey|1993|The hero she’s looking for is inside.
+11:37 20:11|Angels|Robbie Williams|1997|Somebody is watching over him, and he calls it an angel.
+18:39 1:51:58|Hero|Mariah Carey|1993|The hero she’s looking for is inside.
+19:52 46:17|Every Breath You Take|The Police|1983|Somebody is watching, every breath and every step.
+20:01 46:45|Wicked Game|Chris Isaak|1989|He never dreamed he’d meet somebody like this, or lose them.
+20:20 47:31|A Thousand Years|Christina Perri|2011|She has loved him for a thousand years, and she’ll love him for a thousand more.
+34:58 46:54|Apologize|Timbaland ft. OneRepublic|2007|She says sorry like an angel, and it’s too late.
+40:26|You Sang to Me|Marc Anthony|2000|Somebody sang to him, and he didn’t hear it at first.
+40:35|Heaven Is a Place on Earth|Belinda Carlisle|1987|She was lost at sea, and she heard a voice.
+43:39 47:03|Perfect|Ed Sheeran|2017|He says he has met an angel, in person.
+44:53 45:49 54:22|Don’t Let Me Down|The Chainsmokers ft. Daya|2016|She needs a miracle, and she asks him not to let go.
+45:22 1:46:13|Jesus Walks|Kanye West|2004|He asks God to show him the way.
+45:31|Uptown Funk|Mark Ronson ft. Bruno Mars|2014|Say his name. You know who he is.
+45:40|Will You Be There|Michael Jackson|1991|He asks somebody to lift him up, and stay.
+45:59|Say My Name|Destiny’s Child|1999|The title is the whole ask.
+46:08|We Belong Together|Mariah Carey|2005|She asks him to come back.
+46:26 1:23:16|Love Me Like You Do|Ellie Goulding|2015|You’re the light, and you’re the night too.
+46:35 1:06:42|E.T.|Katy Perry ft. Kanye West|2010|An angel or a devil. She can’t tell which one came for her.
+47:12|I Knew I Loved You|Savage Garden|1999|He loved her before they ever met.
+47:21 1:06:51 1:33:25|Wherever You Will Go|The Calling|2001|He’ll go wherever you go, to watch over you and guide you.
+1:43:19|The Voice|The Moody Blues|1981|The title says what he hears.
+1:43:28|Silent All These Years|Tori Amos|1992|She had a voice the whole time, and nobody heard it.
+1:43:37|Peace|Depeche Mode|2009|The title is what he’s asking for.
 # Part A, Chapter 8: The face in the water||Mirrors, eyes and reflections. Somebody is looking at a face.
-|Mirrors|Justin Timberlake|2013|Somebody was there the whole time, on the other side of the glass.
-|Man in the Mirror|Michael Jackson|1987|He starts with the face in the glass.
-|When You Love a Woman|Journey|1996|He sees his whole world in somebody’s eyes.
-|Reflection|Christina Aguilera|1998|She looks in the glass, and doesn’t see who she is inside.
-|Reflection|TOOL|2001|The Moon is in this one, and she has no light of her own.
-|Mirror|Lil Wayne ft. Bruno Mars|2011|He talks to the man in the mirror.
-|Crawling|Linkin Park|2000|He stands beside his own reflection, and he doesn’t want to.
-|Human|Rag’n’Bone Man|2016|Look in the mirror, and tell him what you see. He’s only human.
-|Unpretty|TLC|1999|Look in the mirror, and ask who’s in there.
-|Reflections|The Neighbourhood|2018|He sees himself in somebody else’s eyes.
-|mirrorball|Taylor Swift|2020|She shows you every version of yourself.
-|Papercut|Linkin Park|2000|There’s a face inside him, and it wakes up when he shuts his eyes.
+21:24 49:06|Papercut|Linkin Park|2000|There’s a face inside him, and it wakes up when he shuts his eyes.
+47:53 1:51:47|Mirrors|Justin Timberlake|2013|Somebody was there the whole time, on the other side of the glass.
+48:02|Man in the Mirror|Michael Jackson|1987|He starts with the face in the glass.
+48:11|Reflection|Christina Aguilera|1998|She looks in the glass, and doesn’t see who she is inside.
+48:20|Mirror|Lil Wayne ft. Bruno Mars|2011|He talks to the man in the mirror.
+48:30 1:20:58|Crawling|Linkin Park|2000|He stands beside his own reflection, and he doesn’t want to.
+48:39|Human|Rag’n’Bone Man|2016|Look in the mirror, and tell him what you see. He’s only human.
+48:48 1:19:36|Unpretty|TLC|1999|Look in the mirror, and ask who’s in there.
+48:57|mirrorball|Taylor Swift|2020|She shows you every version of yourself.
+1:18:31 1:52:09|When You Love a Woman|Journey|1996|He sees his whole world in somebody’s eyes.
 # Part A: The Sun is missing||One thing has been gone all night.
-|Ain’t No Sunshine|Bill Withers|1971|The Sun is missing. It’s right there in the title.
-|The End of the World|Skeeter Davis|1962|He calls her the sunflower, the one that turns to the light.
-|Cry Me a River|Justin Timberlake|2002|She was his sun and his earth, and now she’s gone.
-|Opalite|Taylor Swift|2025|After the storm, the sky changes color.
-|I Was Just Polite|Antichrist|2026|His own song, played whole between the two halves. It follows Lola from house to house.
+11:46 1:45:00|Ain’t No Sunshine|Bill Withers|1971|The Sun is missing. It’s right there in the title.
+49:27|Sunflower|Post Malone and Swae Lee|2018|A sunflower turns to face the Sun. That’s what he calls her.
+49:37 1:30:21|Cry Me a River|Justin Timberlake|2002|She was his sun and his earth, and now she’s gone.
+49:46|Opalite|Taylor Swift|2025|After the storm, the sky changes color.
+55:30|I Was Just Polite|Antichrist|2026|His own song, played whole between the two halves. It follows Lola from house to house.
 # Part B: The opening||Still asleep, still under. Then the light comes in.
-|How to Save a Life|The Fray|2005|He says to pray, and somebody is listening.
-|Yellow|Coldplay|2000|The stars shine, and they shine for you.
-|Since U Been Gone|Kelly Clarkson|2004|She got out, and now she can breathe.
-|Stronger (What Doesn’t Kill You)|Kelly Clarkson|2011|What was supposed to break her made her find herself.
-|Happy|Pharrell Williams|2013|The sunshine is on him, and he’s taking a break from everything else.
-|What Makes You Beautiful|One Direction|2011|She lights up his world, and she’s the only one who doesn’t know it.
-|Can’t Stop the Feeling!|Justin Timberlake|2016|The sunshine was in his pocket the whole time.
-|You Belong with Me|Taylor Swift|2008|He’s looking at somebody else, and she was there all along.
-|Best Day of My Life|American Authors|2013|He had a dream, and today is the best day.
-|Into You|Ariana Grande|2016|She’s ready for it to stop being talk.
-|Boom Clap|Charli XCX|2014|The sound a heart makes, and there’s a halo in the line.
-|Maria Maria|Santana ft. The Product G&B|1999|A street corner love song with fire in it.
-|ocean eyes|Billie Eilish|2016|She falls into a pair of eyes as deep as the ocean.
-|My Songs Know What You Did in the Dark|Fall Out Boy|2013|He stands in the dark and says to light it up.
-|Mine|Bazzi|2017|She’d stand out in any room, and he wants her to be his.
-|Heavy Is the Crown|Linkin Park|2024|Fire under the crown, and the weight of wearing it.
-|Fire and the Flood|Vance Joy|2015|The fire and the water are the same person.
-|Smoke on the Water|Deep Purple|1972|The place burned down, and the smoke lay on the water.
+19:06 1:02:26 1:47:36|How to Save a Life|The Fray|2005|He says to pray, and somebody is listening.
+41:49 1:02:53|Stronger (What Doesn’t Kill You)|Kelly Clarkson|2011|What was supposed to break her made her find herself.
+1:02:35|Yellow|Coldplay|2000|The stars shine, and they shine for you.
+1:02:44 1:10:04 1:18:50|Since U Been Gone|Kelly Clarkson|2004|She got out, and now she can breathe.
+1:03:02|Happy|Pharrell Williams|2013|The sunshine is on him, and he’s taking a break from everything else.
+1:03:11|What Makes You Beautiful|One Direction|2011|She lights up his world, and she’s the only one who doesn’t know it.
+1:03:20|Can’t Stop the Feeling!|Justin Timberlake|2016|The sunshine was in his pocket the whole time.
+1:03:29|You Belong with Me|Taylor Swift|2008|He’s looking at somebody else, and she was there all along.
+1:03:38|Best Day of My Life|American Authors|2013|He had a dream, and today is the best day.
+1:03:47|Into You|Ariana Grande|2016|She’s ready for it to stop being talk.
+1:03:56|Boom Clap|Charli XCX|2014|The sound a heart makes, and there’s a halo in the line.
+1:04:05|ocean eyes|Billie Eilish|2016|She falls into a pair of eyes as deep as the ocean.
+1:04:14|My Songs Know What You Did in the Dark|Fall Out Boy|2013|He stands in the dark and says to light it up.
+1:04:23|Heavy Is the Crown|Linkin Park|2024|Fire under the crown, and the weight of wearing it.
+1:04:32|Smoke on the Water|Deep Purple|1972|The place burned down, and the smoke lay on the water.
+1:25:42|Fire and the Flood|Vance Joy|2015|The fire and the water are the same person.
 # Part B, Chapter 1: The way out of the water||In the play, nobody comes for Ophelia. In the song, somebody does.
-|Pray for Me|The Weeknd & Kendrick Lamar|2018|The flood is at the door, and he asks who will pray for him.
-|Walk on Water|Eminem|2017|He says that if he walked on water, he’d drown.
-|Hold Back the River|James Bay|2014|They’re caught against the tide.
-|Waves|Mr. Probz|2013|The waves take him, and he’s drowning slowly.
-|Count On Me|Bruno Mars|2010|If you’re stuck out on the sea, he’ll sail the world to find you.
-|Hymn for the Weekend|Coldplay|2016|Somebody came down and brought a flood with them.
-|One Last Breath|Creed|2002|He calls out to heaven to save him.
-|Chandelier|Sia|2014|She’s holding on for dear life, and she asks for help.
-|Absolutely (Story of a Girl)|Nine Days|2000|She cried enough to drown the world, and she’s still smiling.
-|Locked Out of Heaven|Bruno Mars|2012|The water has something holy in it, and he’s born again.
-|Jumpin’ Jack Flash|The Rolling Stones|1968|He was drowned and washed up, and he lived.
-|Sail to the Moon|Radiohead|2003|Somebody builds an ark.
-|Beautiful Day|U2|2000|The bird with a leaf in its beak. The flood is over.
-|He’s Got the Whole World in His Hands|Laurie London|1957|Somebody has the whole world in his hands.
-|Never Let Me Go|Florence + the Machine|2011|The arms of the ocean are around her.
-|All of Me|John Legend|2013|He’s underwater, and he’s breathing fine.
-|All You Wanted|Michelle Branch|2002|She’s watched somebody going under, and she knows what they need.
-|Lift Me Up|Rihanna|2022|The title is what she asks for.
-|Breathe|Faith Hill|1999|All she has to do is breathe.
-|Pyramid Song|Radiohead|2001|He jumps in the river, and everybody he’s loved is there.
-|Float On|Modest Mouse|2004|Whatever comes, they’ll float through it.
-|Every Breaking Wave|U2|2014|Every sailor knows the sea can be a friend or an enemy.
-|Ocean|Martin Garrix ft. Khalid|2018|An ocean between two people won’t keep them apart.
-|breathin|Ariana Grande|2018|She’s underwater in her own head, and she keeps breathing.
-|Little Talks|Of Monsters and Men|2011|One of them is scared, and the ship will carry them both to shore.
-|Oceans (Where Feet May Fail)|Hillsong United|2013|She asks to be called out on the water, where she can’t stand on her own.
-|Dweller on the Threshold|Van Morrison|1982|A song named for the guard at the door.
-|Send My Love (To Your New Lover)|Adele|2016|She lets go of every ghost.
-|Hanging by a Moment|Lifehouse|2000|He’s falling for somebody, and he lets go of everything else.
-|Break Free|Ariana Grande ft. Zedd|2014|This is where she gets free.
-|Thank U|Alanis Morissette|1998|She let go of it, and that was the moment she got more than she could handle.
-|What I’ve Done|Linkin Park|2007|He lets go of everything he’s done.
-|Live Like You Were Dying|Tim McGraw|2004|He found out he was dying, and he started to live.
-|Unwritten|Natasha Bedingfield|2004|She lets go, and the rest of the page is blank.
-|Let It Go|Idina Menzel|2013|She’s done holding it back.
+20:38 1:12:09|Chandelier|Sia|2014|She’s holding on for dear life, and she asks for help.
+21:06 1:12:45|Beautiful Day|U2|2000|The bird with a leaf in its beak. The flood is over.
+21:15 54:50 1:14:33|Oceans (Where Feet May Fail)|Hillsong United|2013|She asks to be called out on the water, where she can’t stand on her own.
+29:11 40:17 53:55|Waves|Mr. Probz|2013|The waves take him, and he’s drowning slowly.
+30:59|He’s Got the Whole World in His Hands|Laurie London|1957|Somebody has the whole world in his hands.
+33:45 1:14:24|Little Talks|Of Monsters and Men|2011|One of them is scared, and the ship will carry them both to shore.
+40:53|Let It Go|Idina Menzel|2013|She’s done holding it back.
+44:34 1:12:27|Locked Out of Heaven|Bruno Mars|2012|The water has something holy in it, and he’s born again.
+51:46 1:31:44|Pray for Me|The Weeknd & Kendrick Lamar|2018|The flood is at the door, and he asks who will pray for him.
+52:32 1:12:00|One Last Breath|Creed|2002|He calls out to heaven to save him.
+53:09 1:11:24|Walk on Water|Eminem|2017|He says that if he walked on water, he’d drown.
+1:07:00 1:11:33|Hold Back the River|James Bay|2014|They’re caught against the tide.
+1:11:42 1:31:35|Count On Me|Bruno Mars|2010|If you’re stuck out on the sea, he’ll sail the world to find you.
+1:11:51 1:44:23|Hymn for the Weekend|Coldplay|2016|Somebody came down and brought a flood with them.
+1:12:18|Absolutely (Story of a Girl)|Nine Days|2000|She cried enough to drown the world, and she’s still smiling.
+1:12:36|Jumpin’ Jack Flash|The Rolling Stones|1968|He was drowned and washed up, and he lived.
+1:12:54|Never Let Me Go|Florence + the Machine|2011|The arms of the ocean are around her.
+1:13:03|All of Me|John Legend|2013|He’s underwater, and he’s breathing fine.
+1:13:12|All You Wanted|Michelle Branch|2002|She’s watched somebody going under, and she knows what they need.
+1:13:21|Lift Me Up|Rihanna|2022|The title is what she asks for.
+1:13:30|Breathe|Faith Hill|1999|All she has to do is breathe.
+1:13:39|Pyramid Song|Radiohead|2001|He jumps in the river, and everybody he’s loved is there.
+1:13:48|Float On|Modest Mouse|2004|Whatever comes, they’ll float through it.
+1:13:57|Every Breaking Wave|U2|2014|Every sailor knows the sea can be a friend or an enemy.
+1:14:06|Ocean|Martin Garrix ft. Khalid|2018|An ocean between two people won’t keep them apart.
+1:14:15|breathin|Ariana Grande|2018|She’s underwater in her own head, and she keeps breathing.
+1:14:42|Send My Love (To Your New Lover)|Adele|2016|She lets go of every ghost.
+1:14:51|Hanging by a Moment|Lifehouse|2000|He’s falling for somebody, and he lets go of everything else.
+1:15:00|Break Free|Ariana Grande ft. Zedd|2014|This is where she gets free.
+1:15:09|Thank U|Alanis Morissette|1998|She let go of it, and that was the moment she got more than she could handle.
+1:15:18|What I’ve Done|Linkin Park|2007|He lets go of everything he’s done.
+1:43:09|Sail to the Moon|Radiohead|2003|Somebody builds an ark.
 # Part B, Chapter 2: Total eclipse of the heart||An eclipse is the Moon getting between you and the Sun. Read the title slowly.
-|Total Eclipse of the Heart|Bonnie Tyler|1983|A man’s voice tells her, over and over, to turn around. An eclipse is the Moon between you and the Sun.
-|Pocketful of Sunshine|Natasha Bedingfield|2008|She carries the sunshine with her, where nobody can take it.
-|Don’t Let the Sun Go Down on Me|Elton John|1974|He asks for the sun not to go down on him.
-|Eclipse|Pink Floyd|1973|Everything under the sun is fine, until the Moon gets in front of it.
-|Diamonds|Rihanna|2012|There’s light to be found out on the sea.
-|We Found Love|Rihanna|2011|They found love in a place with no hope, and a light comes through the door.
-|One Sweet Day|Mariah Carey and Boyz II Men|1995|Somebody is shining down from heaven.
-|Lighters|Bad Meets Evil ft. Bruno Mars|2011|Hold up your light and let it shine.
-|Hey Jude|The Beatles|1968|It was up to you the whole time.
-|Landslide|Fleetwood Mac|1975|She climbed a mountain, and she turned around.
-|Spinning Around|Kylie Minogue|2000|She’s turning around, and she’s somebody new.
-|The House That Built Me|Miranda Lambert|2010|She goes back to the old house to find herself.
-|Higher Love|Steve Winwood|1986|Look inside your heart. He’ll look inside his.
-|Scars to Your Beautiful|Alessia Cara|2016|There’s a light inside you, and it shines.
-|Disappear|INXS|1990|Somebody put the light inside him.
-|Good Days|SZA|2020|The good days are in her own mind.
-|Where Is the Love?|The Black Eyed Peas|2003|Take control of your own mind, and the love is there.
-|Change the World|Eric Clapton|1996|The love is inside him, and he wants her to see it.
-|Lose You to Love Me|Selena Gomez|2019|She had to lose him to find herself.
-|The Scientist|Coldplay|2002|All the numbers in the world aren’t as loud as the heart.
+18:48 1:23:53|The Scientist|Coldplay|2002|All the numbers in the world aren’t as loud as the heart.
+21:33 1:17:35|The House That Built Me|Miranda Lambert|2010|She goes back to the old house to find herself.
+21:43 1:18:02|Disappear|INXS|1990|Somebody put the light inside him.
+33:54|Where Is the Love?|The Black Eyed Peas|2003|Take control of your own mind, and the love is there.
+35:07 1:16:14|Don’t Let the Sun Go Down on Me|Elton John|1974|He asks for the sun not to go down on him.
+35:17 1:46:23|Change the World|Eric Clapton|1996|The love is inside him, and he wants her to see it.
+40:44 1:46:32|Lose You to Love Me|Selena Gomez|2019|She had to lose him to find herself.
+53:18 1:17:44|Higher Love|Steve Winwood|1986|Look inside your heart. He’ll look inside his.
+1:07:09 1:16:59|Lighters|Bad Meets Evil ft. Bruno Mars|2011|Hold up your light and let it shine.
+1:09:09 1:15:56|Total Eclipse of the Heart|Bonnie Tyler|1983|A man’s voice tells her, over and over, to turn around. An eclipse is the Moon between you and the Sun.
+1:16:05|Pocketful of Sunshine|Natasha Bedingfield|2008|She carries the sunshine with her, where nobody can take it.
+1:16:23|Eclipse|Pink Floyd|1973|Everything under the sun is fine, until the Moon gets in front of it.
+1:16:32 1:45:18|Diamonds|Rihanna|2012|There’s light to be found out on the sea.
+1:16:41 1:30:31|We Found Love|Rihanna|2011|They found love in a place with no hope, and a light comes through the door.
+1:16:50 1:24:02|One Sweet Day|Mariah Carey and Boyz II Men|1995|Somebody is shining down from heaven.
+1:17:08|Hey Jude|The Beatles|1968|It was up to you the whole time.
+1:17:17|Landslide|Fleetwood Mac|1975|She climbed a mountain, and she turned around.
+1:17:26 1:19:45|Spinning Around|Kylie Minogue|2000|She’s turning around, and she’s somebody new.
+1:17:53 1:45:09|Scars to Your Beautiful|Alessia Cara|2016|There’s a light inside you, and it shines.
 # Part B, Chapter 3: Fire and rain||Burning on one side, drowning on the other.
-|Set Fire to the Rain|Adele|2011|Nobody can set rain on fire. Only a picture can.
-|Fire and Rain|James Taylor|1970|He’s seen the fire and he’s seen the rain.
-|Rolling in the Deep|Adele|2010|A fire and the deep, in one chorus.
-|Dancing in the Dark|Bruce Springsteen|1984|A fire needs a spark, and he’s in the dark.
-|Girl on Fire|Alicia Keys|2012|She’s on fire, and nobody is putting her out.
-|Sunny Came Home|Shawn Colvin|1997|She comes home and strikes a match.
-|King of Anything|Sara Bareilles|2010|She isn’t drowning, so quit trying to save her.
-|Say You Won’t Let Go|James Arthur|2016|He asks you not to let go.
-|Prisoner|Miley Cyrus ft. Dua Lipa|2020|She’s locked up in somebody else, and she wants to be let go.
-|Savin’ Me|Nickelback|2005|He asks if he’s worth saving.
-|Wanna Be|GloRilla & Megan Thee Stallion|2024|She doesn’t want to be saved.
-|Don’t Wake Me Up|Chris Brown|2012|He’s dreaming of somebody, and he wants to stay asleep.
-|Daylight|Taylor Swift|2019|She’s been asleep for twenty years, and now she’s awake.
+1:09:18 1:25:51|Say You Won’t Let Go|James Arthur|2016|He asks you not to let go.
+1:24:48|Set Fire to the Rain|Adele|2011|Nobody can set rain on fire. Only a picture can.
+1:24:57|Fire and Rain|James Taylor|1970|He’s seen the fire and he’s seen the rain.
+1:25:06|Rolling in the Deep|Adele|2010|A fire and the deep, in one chorus.
+1:25:15|Dancing in the Dark|Bruce Springsteen|1984|A fire needs a spark, and he’s in the dark.
+1:25:24|Girl on Fire|Alicia Keys|2012|She’s on fire, and nobody is putting her out.
+1:25:33|Sunny Came Home|Shawn Colvin|1997|She comes home and strikes a match.
+1:26:00|Savin’ Me|Nickelback|2005|He asks if he’s worth saving.
 # Part B, Chapter 4: The Tower, the chain and the sting||Three scary cards, and none of them is a punishment.
-|Viva la Vida|Coldplay|2008|He was a king, and his castle stood on sand.
-|Free Fallin’|Tom Petty|1989|He falls, and he means to.
-|Wrecking Ball|Miley Cyrus|2013|She put him up in the sky, and it all came down.
-|Skyfall|Adele|2012|Let the sky fall. They’ll face it together.
-|Halo|Beyoncé|2008|The walls she built came down, and she didn’t put up a fight.
-|Breakaway|Kelly Clarkson|2004|Out of the dark and into the sun.
-|Always Remember Us This Way|Lady Gaga|2018|She couldn’t find the light by herself. Somebody else brought it.
-|New Divide|Linkin Park|2009|Lightning all around him.
-|Burn It Down|Linkin Park|2012|The one who wore the crown lost the right to it.
-|Bad Day|Daniel Powter|2005|A new low, and a smile on top of it.
-|Uprising|Muse|2009|They rise up and take the power back.
-|Out of the Woods|Taylor Swift|2014|They’re lost in the trees, with a chain still around her neck.
-|Can’t Get You Out of My Head|Kylie Minogue|2001|She can’t get you out of her head.
-|Chained to the Rhythm|Katy Perry|2017|Everybody is dancing, and everybody is chained.
-|Chains|Nick Jonas|2014|Somebody has him in chains.
-|Your Love Is My Drug|Kesha|2010|She says it straight. Love is her drug.
-|Can’t Feel My Face|The Weeknd|2015|He can’t feel a thing, and he can’t quit it.
-|The Chain|Fleetwood Mac|1977|They never break the chain.
-|Die with a Smile|Lady Gaga and Bruno Mars|2024|If the world was ending, this is who he’d want beside him.
-|Live and Let Die|Paul McCartney and Wings|1973|The title says it. Something lives and something dies.
-|Last Kiss|Pearl Jam|1999|He lost her on the road, and he wants to see her again.
-|I Would Die 4 U|Prince|1984|He’s not a woman, not a man. He’s the one who would die for you.
-|Die For You|The Weeknd|2016|He’ll say it plainly. He’d die for you.
-|Grenade|Bruno Mars|2010|He’d do anything for her, even that.
-|Bohemian Rhapsody|Queen|1975|He tells his mother that somebody is dead.
+21:52 1:26:43|Wrecking Ball|Miley Cyrus|2013|She put him up in the sky, and it all came down.
+22:01 1:27:01|Halo|Beyoncé|2008|The walls she built came down, and she didn’t put up a fight.
+22:10 1:27:28|New Divide|Linkin Park|2009|Lightning all around him.
+22:19 1:28:58|The Chain|Fleetwood Mac|1977|They never break the chain.
+34:03 1:26:25|Viva la Vida|Coldplay|2008|He was a king, and his castle stood on sand.
+34:12 1:26:52|Skyfall|Adele|2012|Let the sky fall. They’ll face it together.
+35:26 1:27:10|Breakaway|Kelly Clarkson|2004|Out of the dark and into the sun.
+35:35 1:27:37|Burn It Down|Linkin Park|2012|The one who wore the crown lost the right to it.
+1:07:19 1:27:46|Bad Day|Daniel Powter|2005|A new low, and a smile on top of it.
+1:07:46 1:29:07|Die with a Smile|Lady Gaga and Bruno Mars|2024|If the world was ending, this is who he’d want beside him.
+1:08:14 1:27:55|Uprising|Muse|2009|They rise up and take the power back.
+1:09:27 1:28:40|Your Love Is My Drug|Kesha|2010|She says it straight. Love is her drug.
+1:18:40 1:28:04|Out of the Woods|Taylor Swift|2014|They’re lost in the trees, with a chain still around her neck.
+1:21:08 1:28:31|Chains|Nick Jonas|2014|Somebody has him in chains.
+1:26:34|Free Fallin’|Tom Petty|1989|He falls, and he means to.
+1:27:19|Always Remember Us This Way|Lady Gaga|2018|She couldn’t find the light by herself. Somebody else brought it.
+1:28:13|Can’t Get You Out of My Head|Kylie Minogue|2001|She can’t get you out of her head.
+1:28:22|Chained to the Rhythm|Katy Perry|2017|Everybody is dancing, and everybody is chained.
+1:28:49|Can’t Feel My Face|The Weeknd|2015|He can’t feel a thing, and he can’t quit it.
+1:29:16|Live and Let Die|Paul McCartney and Wings|1973|The title says it. Something lives and something dies.
+1:29:25|Last Kiss|Pearl Jam|1999|He lost her on the road, and he wants to see her again.
+1:29:34|I Would Die 4 U|Prince|1984|He’s not a woman, not a man. He’s the one who would die for you.
+1:29:43 1:46:59|Die For You|The Weeknd|2016|He’ll say it plainly. He’d die for you.
+1:46:50|Bohemian Rhapsody|Queen|1975|He tells his mother that somebody is dead.
 # Part B, Chapter 5: The arrow||The way up the middle is both at once. Most people stop on one side.
-|Lean On|Major Lazer and DJ Snake ft. MØ|2015|Hold on to somebody while the waves roll over.
-|Shivers|Ed Sheeran|2021|An arrow goes into his heart.
-|Stairway to Heaven|Led Zeppelin|1971|She’s buying her way up to heaven, and there’s more than one road.
-|I Have a Dream|ABBA|1979|She has a dream, and a song to get her through.
-|Truly Madly Deeply|Savage Garden|1997|The mountain and the sea, in one chorus.
-|It’s Time|Imagine Dragons|2012|The road to heaven goes through miles of cloud. Don’t look back.
-|Say It Right|Nelly Furtado|2006|The light and the dark, and she can’t say she doesn’t love both.
-|Shake It Out|Florence + the Machine|2011|It’s always darkest before the dawn.
-|Drag Me Down|One Direction|2015|He’s the fire and the river both.
-|The Game of Love|Santana ft. Michelle Branch|2002|A little laughing and a little pain, and that’s the game.
-|Unconditionally|Katy Perry|2013|The bad days and the good days, and she takes all of it.
+34:21 1:35:45|Shake It Out|Florence + the Machine|2011|It’s always darkest before the dawn.
+54:04 1:34:51|Shivers|Ed Sheeran|2021|An arrow goes into his heart.
+1:07:28 1:35:09|I Have a Dream|ABBA|1979|She has a dream, and a song to get her through.
+1:07:37 1:35:18|Truly Madly Deeply|Savage Garden|1997|The mountain and the sea, in one chorus.
+1:08:23 1:35:54 1:46:41|Drag Me Down|One Direction|2015|He’s the fire and the river both.
+1:19:54|Unconditionally|Katy Perry|2013|The bad days and the good days, and she takes all of it.
+1:24:12 1:32:49 1:34:42|Lean On|Major Lazer and DJ Snake ft. MØ|2015|Hold on to somebody while the waves roll over.
+1:35:00|Stairway to Heaven|Led Zeppelin|1971|She’s buying her way up to heaven, and there’s more than one road.
+1:35:27|It’s Time|Imagine Dragons|2012|The road to heaven goes through miles of cloud. Don’t look back.
+1:35:36|Say It Right|Nelly Furtado|2006|The light and the dark, and she can’t say she doesn’t love both.
 # Part B, Chapter 6: Two charges||Two things people say about these songs, and what’s on the record.
-|25 or 6 to 4|Chicago|1970|It looks like a riddle. The man who wrote it says it’s the time on the clock.
-|Blackbird|The Beatles|1968|He had real people in mind, and he made it a bird so anybody could use it.
-|I’m the Problem|Morgan Wallen|2025|He’s being sarcastic. Listen to how he says it.
-|Old Town Road|Lil Nas X|2018|He takes his horse down an old road, and nobody can tell him a thing.
-|Starships|Nicki Minaj|2012|Starships are for flying. It says so.
-|In My Head|Jason Derulo|2009|It’s all happening inside his own head.
-|Roundabout|Yes|1971|He’ll go around, and he’ll be the road too.
-|Some Nights|fun.|2012|He asks himself what he stands for.
-|Escape (The Pina Colada Song)|Rupert Holmes|1979|They were looking for somebody new, and they found each other.
-|Me, Myself and I|G-Eazy and Bebe Rexha|2015|He’s by himself, and he says that’s three of him.
-|Here I Go Again|Whitesnake|1987|He’s on his own again, on the only road he knows.
-|Meant to Be|Bebe Rexha ft. Florida Georgia Line|2017|Nobody knows where the road goes, and they get in the car anyway.
-|Fast Car|Tracy Chapman|1988|The midnight sky is the road she’s on.
-|Thunder|Imagine Dragons|2017|He was the lightning before the thunder.
-|Shape of My Heart|Sting|1993|He plays cards to find the answer, and it isn’t about the money.
-|My Sweet Lord|George Harrison|1970|He says he wants to see the Lord, and he says it in two religions.
-|Die Another Day|Madonna|2002|She’s out to destroy her own ego.
-|Aerials|System of a Down|2001|We’re one in the river, and we’re one again after the fall.
-|The Missing Frame|AFI|2006|A flood behind him, and a fire inside him.
-|Ramble On|Led Zeppelin|1969|The Moon lights his way, and he goes on looking for her.
-|Put Your Lights On|Santana ft. Everlast|1999|He tells everybody in the dark to put their lights on.
-|The Fool on the Hill|The Beatles|1967|They all think he’s a fool, and he sees the whole world turn.
-|Quicksand|David Bowie|1971|He names the Golden Dawn, and then a man named Crowley.
+1:36:20|25 or 6 to 4|Chicago|1970|It looks like a riddle. The man who wrote it says it’s the time on the clock.
+1:36:31|Blackbird|The Beatles|1968|He had real people in mind, and he made it a bird so anybody could use it.
+1:36:40|Old Town Road|Lil Nas X|2018|He takes his horse down an old road, and nobody can tell him a thing.
+1:36:49|Starships|Nicki Minaj|2012|Starships are for flying. It says so.
+1:36:58|In My Head|Jason Derulo|2009|It’s all happening inside his own head.
+1:37:07|Roundabout|Yes|1971|He’ll go around, and he’ll be the road too.
+1:37:17|Some Nights|fun.|2012|He asks himself what he stands for.
+1:37:26|Escape (The Pina Colada Song)|Rupert Holmes|1979|They were looking for somebody new, and they found each other.
+1:37:35|Me, Myself and I|G-Eazy and Bebe Rexha|2015|He’s by himself, and he says that’s three of him.
+1:37:44|Here I Go Again|Whitesnake|1987|He’s on his own again, on the only road he knows.
+1:37:53|Meant to Be|Bebe Rexha ft. Florida Georgia Line|2017|Nobody knows where the road goes, and they get in the car anyway.
+1:38:03|Thunder|Imagine Dragons|2017|He was the lightning before the thunder.
+1:38:12|Shape of My Heart|Sting|1993|He plays cards to find the answer, and it isn’t about the money.
+1:38:21|My Sweet Lord|George Harrison|1970|He says he wants to see the Lord, and he says it in two religions.
+1:38:30|Die Another Day|Madonna|2002|She’s out to destroy her own ego.
+1:38:39|Aerials|System of a Down|2001|We’re one in the river, and we’re one again after the fall.
+1:38:49|The Missing Frame|AFI|2006|A flood behind him, and a fire inside him.
+1:38:59|Put Your Lights On|Santana ft. Everlast|1999|He tells everybody in the dark to put their lights on.
+1:39:09|The Fool on the Hill|The Beatles|1967|They all think he’s a fool, and he sees the whole world turn.
+1:39:18|Quicksand|David Bowie|1971|He names the Golden Dawn, and then a man named Crowley.
 # Part B, Chapter 7: The king and the child||Why so many of them say “baby.”
-|Born to Be My Baby|Bon Jovi|1988|The word is “baby,” and it’s in the title.
-|Always Be My Baby|Mariah Carey|1995|The same word again. He’ll always be hers.
-|Baby|Justin Bieber|2010|He says the word over and over.
-|Ice Ice Baby|Vanilla Ice|1990|The word, twice as cold.
-|Baby Boy|Beyoncé ft. Sean Paul|2003|He’s on her mind, day and night.
-|There Goes My Baby|Usher|2010|The word again, walking by.
-|Baby Love|The Supremes|1964|The word again, from 1964.
-|Joy to the World|Three Dog Night|1970|He says what he’d do if he was king of the world.
-|Heaven|Warrant|1989|He doesn’t need to be a king, if he can be one little girl’s hero.
-|Royals|Lorde|2013|They’ll never be royals, and she wants to be your ruler anyway.
-|Beggin’|Måneskin|2017|He had everything once, and now he’s begging.
-|Take Me to Church|Hozier|2013|He gives his life over at the altar, like a sacrifice.
-|Adore You|Harry Styles|2019|He’d walk through fire, just to adore her.
-|Iris|Goo Goo Dolls|1998|He’d give up forever to touch her.
-|Can You Feel the Love Tonight|Elton John|1994|The king and the wanderer, and they both feel it.
+35:44 1:39:50|Born to Be My Baby|Bon Jovi|1988|The word is “baby,” and it’s in the title.
+41:03|Can You Feel the Love Tonight|Elton John|1994|The king and the wanderer, and they both feel it.
+41:12|Iris|Goo Goo Dolls|1998|He’d give up forever to touch her.
+1:07:55|Adore You|Harry Styles|2019|He’d walk through fire, just to adore her.
+1:08:32 1:40:53|Heaven|Warrant|1989|He doesn’t need to be a king, if he can be one little girl’s hero.
+1:20:03 1:41:02|Royals|Lorde|2013|They’ll never be royals, and she wants to be your ruler anyway.
+1:39:59|Always Be My Baby|Mariah Carey|1995|The same word again. He’ll always be hers.
+1:40:08|Baby|Justin Bieber|2010|He says the word over and over.
+1:40:17|Ice Ice Baby|Vanilla Ice|1990|The word, twice as cold.
+1:40:26|Baby Boy|Beyoncé ft. Sean Paul|2003|He’s on her mind, day and night.
+1:40:35|There Goes My Baby|Usher|2010|The word again, walking by.
+1:40:44|Baby Love|The Supremes|1964|The word again, from 1964.
 # Part B, Chapter 8: Here comes the Sun||Who pulled them out.
-|Here Comes the Sun|The Beatles|1969|The long, cold, lonely winter is over, and here comes the Sun.
-|Reach Out I’ll Be There|Four Tops|1966|If you can’t go on, reach out. Somebody is there.
-|Love Train|The O’Jays|1972|People all over the world, on one train.
-|You Are the Sunshine of My Life|Stevie Wonder|1972|She’s the sunshine, and she’s inside his heart.
-|On the Way Down|Ryan Cabrera|2004|She’s done hiding, and she’s going up.
-|Ordinary|Alex Warren|2025|She makes an ordinary day holy.
-|We Are Young|fun. ft. Janelle Monáe|2011|They’re going to burn brighter than the sun.
-|Ray of Light|Madonna|1998|She feels like she just got home, and she’s faster than light.
-|Get Lucky|Daft Punk ft. Pharrell Williams|2013|The bird that burns up and comes back.
-|Because You Loved Me|Celine Dion|1996|She was lifted up when she couldn’t reach.
-|Don’t You Worry Child|Swedish House Mafia ft. John Martin|2012|His father told him heaven had a plan for him.
-|Beautiful|Christina Aguilera|2002|She’s beautiful, whatever they say.
-|Bridge Over Troubled Water|Simon and Garfunkel|1970|Somebody lies down over the water, so you can walk across.
-|Radioactive|Imagine Dragons|2012|He wakes up in the ash, and a new age starts.
-|A New Day Has Come|Celine Dion|2002|It was dark, and a new day came.
-|Firework|Katy Perry|2010|There’s a spark in you. Light it.
+34:31 1:10:32|A New Day Has Come|Celine Dion|2002|It was dark, and a new day came.
+34:40 1:33:35 1:48:36|Golden|HUNTR/X|2025|She’s done hiding, and now she gets to shine.
+34:49 1:49:21|Don’t You Worry Child|Swedish House Mafia ft. John Martin|2012|His father told him heaven had a plan for him.
+41:21 1:31:53|Firework|Katy Perry|2010|There’s a spark in you. Light it.
+54:59 1:08:05 1:49:30|Beautiful|Christina Aguilera|2002|She’s beautiful, whatever they say.
+1:09:37 1:33:44 1:49:03|Ray of Light|Madonna|1998|She feels like she just got home, and she’s faster than light.
+1:10:41 1:20:12 1:49:12|Get Lucky|Daft Punk ft. Pharrell Williams|2013|The bird that burns up and comes back.
+1:21:17 1:48:09 1:52:19|Here Comes the Sun|The Beatles|1969|The long, cold, lonely winter is over, and here comes the Sun.
+1:43:46|You Are the Sunshine of My Life|Stevie Wonder|1972|She’s the sunshine, and she’s inside his heart.
+1:43:55|Because You Loved Me|Celine Dion|1996|She was lifted up when she couldn’t reach.
+1:47:09 1:48:18|Reach Out I’ll Be There|Four Tops|1966|If you can’t go on, reach out. Somebody is there.
+1:48:27|Love Train|The O’Jays|1972|People all over the world, on one train.
+1:48:45|Ordinary|Alex Warren|2025|She makes an ordinary day holy.
+1:48:54|We Are Young|fun. ft. Janelle Monáe|2011|They’re going to burn brighter than the sun.
+1:49:39|Bridge Over Troubled Water|Simon and Garfunkel|1970|Somebody lies down over the water, so you can walk across.
 # Part B: The look back||He gets there, and he turns around.
-|Home|Phillip Phillips|2012|If you get lost, you can always be found.
-|From a Distance|Bette Midler|1990|From far enough away, everybody is one band.
-|The World I Know|Collective Soul|1995|He climbs up high, and looks down at the world below.
-|Major Tom (Coming Home)|Peter Schilling|1983|He’s floating far out, and he’s coming home.
-|Nowhere Man|The Beatles|1965|He’s nobody from nowhere, and he’s a little like you and me.
-|Let It Be|The Beatles|1970|When it’s darkest, his mother comes to him with an answer.
-|Bless the Broken Road|Rascal Flatts|2004|Every wrong road led him to the right one.
-|Can’t Fight This Feeling|REO Speedwagon|1984|He’s bringing the ship back in to shore.
-|See You Again|Wiz Khalifa ft. Charlie Puth|2015|It’s been a long road from where they started, and he’ll tell you about it when he sees you.
-|Lights|Ellie Goulding|2011|The lights are calling her home.
-|Bricks of Babel|Antichrist|2026|His own song, played whole at the end.
+22:29|See You Again|Wiz Khalifa ft. Charlie Puth|2015|It’s been a long road from where they started, and he’ll tell you about it when he sees you.
+1:08:41 1:54:39|Nowhere Man|The Beatles|1965|He’s nobody from nowhere, and he’s a little like you and me.
+1:21:26 1:54:21|The World I Know|Collective Soul|1995|He climbs up high, and looks down at the world below.
+1:32:03 1:55:06|Can’t Fight This Feeling|REO Speedwagon|1984|He’s bringing the ship back in to shore.
+1:44:41 1:54:57|Bless the Broken Road|Rascal Flatts|2004|Every wrong road led him to the right one.
+1:47:18 1:54:03|Home|Phillip Phillips|2012|If you get lost, you can always be found.
+1:54:12|From a Distance|Bette Midler|1990|From far enough away, everybody is one band.
+1:54:30|Major Tom (Coming Home)|Peter Schilling|1983|He’s floating far out, and he’s coming home.
+1:54:48|Let It Be|The Beatles|1970|When it’s darkest, his mother comes to him with an answer.
+1:55:32|Bricks of Babel|Antichrist|2026|His own song, played whole at the end.
