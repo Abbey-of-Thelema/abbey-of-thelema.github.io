@@ -115,7 +115,7 @@ def page(key):
     head = head.replace('<link rel="stylesheet" href="/assets/song-index.css">', '<link rel="stylesheet" href="/assets/video-songs.css?v=2">')
     w = v.get('watch')
     watch = f'<p class="vs-go" style="margin:0 0 18px"><a href="{w[1]}" target="_blank" rel="noopener">Watch Part {v["n"]} on {w[0]}</a></p>\n' if w else ''
-    sib = ''.join(f'<li>{"<b>" if k == key else f'<a href="/videos/path-32/part-{k}/">'}{o["n"]} {e(o["name"])}{"</b>" if k == key else "</a>"}</li>' for k, o in P.items())
+    sib = ''.join(f'<li>{"<b>" if k == key else f'<a href="/videos/path-32/part-{k}/">'}{o["n"]}{" ·" if o["name"][0].isdigit() else ""} {e(o["name"])}{"</b>" if k == key else "</a>"}</li>' for k, o in P.items())
     main = f'''<main id="main" class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> &gt; <span aria-current="page">Path 32, Part {v["n"]}</span></nav>
 <article class="sheet vs">
