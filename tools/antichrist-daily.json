@@ -1,8 +1,14 @@
 {
  "_note": "Newest first. Edit by hand, then run: python3 tools/antichrist-daily.py",
  "first": "2026-11-27",
- "last": "2026-12-29",
+ "last": "2026-12-31",
  "days": {
+  "2026-12-31": [
+   {
+    "video": "1NRy3dkYGt0",
+    "text": "Path 32, Part 1.6A, Saturn&rsquo;s Gate. &ldquo;Did you ever notice that so many songs open one of three gates?&rdquo; The Calling, Saturn and the Moon. It closes with his own music video, &ldquo;I Was Just Polite.&rdquo;"
+   }
+  ],
   "2026-12-29": [
    {
     "link": "https://www.youtube.com/@ChristopherAlyreFleming/streams",
@@ -229,6 +235,14 @@
   ]
  },
  "videos": [
+  {
+   "id": "1NRy3dkYGt0",
+   "title": "Antichrist: 3 Gates out of The Kingdom",
+   "date": "2026-12-31",
+   "len": "34:42",
+   "kind": "video",
+   "series": 1
+  },
   {
    "id": "XBEK3_h44i0",
    "title": "Antichrist: 2nd Son",
