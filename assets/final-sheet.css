@@ -27,3 +27,5 @@ main .sheet h3.tier{font-family:"Cinzel",Georgia,serif;font-size:21px;line-heigh
 .sheet details.rest{padding:14px 14px 2px}
 .sheet details.rest summary{min-height:32px;padding-bottom:8px}
 .sheet details.rest .card{border-width:1px 0 0;border-radius:0;box-shadow:none;padding:16px 2px 4px}
+.sheet .card>p.lyric.sung{font-size:25px;line-height:1.25;margin:2px 0 6px;text-wrap:balance}
+.sheet h2.sec+.note{margin-bottom:14px}

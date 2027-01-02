@@ -109,7 +109,7 @@ def build(path):
         for f in e['f']:
             g, k, li = find(f); out += li; ranked.append((6 if 'weak' in g else min(map(RANK.index, g)), li)); n['all'] += 1; n['aha'] += 'aha' in g; n['books'] += 'says' in g
         if f2: out = ''.join(li for _, li in sorted(ranked, key=lambda x: x[0]))
-        one = (f'<div class="card" id="{slug(ln)}">\n<p class="ln">{E(ln.strip())}</p>\n<p class="lyric">{"“" + E(e["sung"]) + "”" if e.get("sung") else E(kw.strip())}</p>\n'
+        one = (f'<div class="card" id="{slug(ln)}">\n<p class="ln">{E(ln.strip())}</p>\n<p class="lyric{" sung" if f2 else ""}">{"“" + E(e["sung"]) + "”" if e.get("sung") else E(kw.strip())}</p>\n'
                   f'<p class="who">Who: {rich(e["who"])}</p>\n' + (f'<p class="hear">{rich(e["hear"])}</p>\n' if e.get('hear') else '') +
                   f'<div class="pi"><span class="lab">Profane</span><span>{rich(e["p"])}</span><span class="lab">Initiate</span><span>{rich(e["i"])}</span></div>\n'
                   + (f'<ol class="finds">\n{out}</ol>\n' if out else '') + '</div>\n')
