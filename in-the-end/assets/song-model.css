@@ -19,10 +19,11 @@
 .sm-fold>label{display:flex;align-items:center;justify-content:center;min-height:52px;margin:12px 0 0;padding:0 18px;border-radius:10px;background:#e2b84a;color:#1a0d2e;font-family:var(--stele);font-weight:800;font-size:16px;letter-spacing:.06em;cursor:pointer}
 .sm-fold>label .less{display:none}
 .sm-fold>input:focus-visible~label{outline:3px solid #fff3c4;outline-offset:3px}
-.sm-fold>input:not(:checked)~.posted-text{max-height:620px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
+.sm-fold>input:not(:checked)~.posted-text{position:relative;max-height:620px;overflow:hidden}
+.sm-fold>input:not(:checked)~.posted-text::after{content:"";position:absolute;left:0;right:0;bottom:0;height:190px;background:linear-gradient(rgba(251,247,236,0),#fbf7ec 88%);pointer-events:none}
 .sm-fold>input:checked~label .more{display:none}
 .sm-fold>input:checked~label .less{display:inline}
-@media print{.sm-fold>input:not(:checked)~.posted-text{max-height:none;-webkit-mask-image:none;mask-image:none}.sm-fold>label{display:none}}
+@media print{.sm-fold>input:not(:checked)~.posted-text{max-height:none}.sm-fold>input:not(:checked)~.posted-text::after{display:none}.sm-fold>label{display:none}}
 .sm-box{margin:0 0 30px;padding:20px 18px 18px;border:1px solid #e2b84a;border-radius:14px;background:#120a22;box-shadow:0 8px 24px rgba(0,0,0,.45);scroll-margin-top:120px}
 #decode{scroll-margin-top:120px}
 .sm-box h2{margin:0 0 6px}
