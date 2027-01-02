@@ -98,30 +98,32 @@ def build(path):
         elif s.startswith('- '): cur['f'].append(s)
         else:
             k, _, v = s.partition(':'); assert k in ('who', 'hear', 'p', 'i', 'sung'), s; cur[k] = v.strip()
-    # optional entry line, "sung: a few of the words as she sings them". Entries that have it go first, in song order,
-    # with the sung words on top. The rest fold into one closed box under them.
+    # optional entry line, "sung: a few of the words as she sings them". When a sheet has any, the page shows
+    # only those entries, with the sung words on top: no lyric on screen, no reading on the page (Antichrist, Jan 2, 2027).
+    # The rest stay in this file until they have both. Head line "hide: voices senses" leaves those sections off too.
     top, rest = '', ''
+    only = any('sung' in e for e in entries)
     for e in entries:
+        if only and 'sung' not in e: continue
         ln, _, kw = e['t'].partition('|'); out = ''
         for f in e['f']:
             g, k, li = find(f); out += li; n['all'] += 1; n['aha'] += 'aha' in g; n['books'] += 'says' in g
-        one = (f'<div class="card" id="{slug(ln)}">\n<p class="ln">{E(ln.strip())}</p>\n<p class="lyric">{"“" + E(e["sung"]) + "”" if e.get("sung") else E(kw.strip())}</p>\n'
+        one = (f'<div class="card" id="{slug(ln)}">\n{"" if only else f'<p class="ln">{E(ln.strip())}</p>' + chr(10)}<p class="lyric">{"“" + E(e["sung"]) + "”" if e.get("sung") else E(kw.strip())}</p>\n'
                   f'<p class="who">Who: {rich(e["who"])}</p>\n<p class="hear">{rich(e["hear"])}</p>\n'
                   f'<div class="pi"><span class="lab">Profane</span><span>{rich(e["p"])}</span><span class="lab">Initiate</span><span>{rich(e["i"])}</span></div>\n'
                   f'<ol class="finds">\n{out}</ol>\n</div>\n')
         if e.get('sung'): top += one
         else: rest += one
-    strong = sum(1 for e in entries if e.get('sung'))
-    lines = top + (f'<details class="rest"><summary>The other {len(entries) - strong} entries, still being worked on</summary>\n{rest}</details>\n' if top and rest else rest)
-    lead = (f'These {strong} have the most under them, in the order she sings them. Her words are on top. Then what anyone hears, then what the Tree hears.' if top else
+    lines = top or rest
+    lead = (f'The words from the song are on top. Then what anyone hears, then what the Tree hears.' if top else
             'Each line is shown by its number and a key word or two, so you can follow along with the lyrics.')
     sec('The reading', card(paras(S['reading'][1])), 'reading', 'Reading')
     ls, c = split_credit(S['big'][1]); sec('The big A-HA', card(paras(ls) + c, ' bigone'), 'big')
     dl = lambda ls: '<dl class="facts">' + ''.join('<dt>%s</dt><dd>%s</dd>\n' % tuple(rich(x.strip()) for x in s.split(' | ', 1)) for s in ls) + '</dl>\n'
     sec('The song', card(dl(S['facts'][1])), 'facts')
-    sec('Line by line', f'<p class="note">{lead}</p>\n' + lines, 'lines')
+    sec('What she sings, and what\'s under it' if only else 'Line by line', f'<p class="note">{lead}</p>\n' + lines, 'lines', 'The lyrics' if only else None)
     for k in ('voices', 'senses', 'you', 'screen'):
-        if k not in S: continue
+        if k not in S or k in h.get('hide', '').split(): continue
         t, ls = S[k]; ls, c = split_credit(ls)
         if k == 'voices':
             cl = [x[6:].strip() for x in ls if x.startswith('close:')]; ls = [x for x in ls if not x.startswith('close:')]
@@ -153,7 +155,7 @@ def build(path):
     hero = (f'<div class="hero"><span class="tag">Final score sheet</span><h1>{E(song)}</h1><p class="by">{E(artist)} · {E(h["album"])} ({h["year"]})</p>\n{state}\n'
         f'<div class="glancebox">{tree(h["route"], h["lit"], h["routealt"])}<dl class="facts"><dt>Way in</dt><dd>{rich(h["gate"])}</dd><dt>Where it goes</dt><dd>{rich(h["lands"])}</dd>'
         f'<dt>Where it stops</dt><dd>{rich(h["stops"])}</dd><dt>The higher self</dt><dd>{rich(h["self"])}</dd></dl></div>\n'
-        f'<p class="lede" style="margin-top:14px">All four Horsemen scored this song. Mother worked from their sheets, checked the quotes against the books in our Library and wrote this one: {n["all"]} finds, line by line, {n["aha"]} of them A-HAs.</p>\n'
+        f'<p class="lede" style="margin-top:14px">All four Horsemen scored this song. Mother worked from their sheets, checked the quotes against the books in our Library and wrote this one: {n["all"]} finds{f", each one under the words from the song it came from" if only else ", line by line"}, {n["aha"]} of them A-HAs.</p>\n'
         '<p class="lab">The grades</p><div class="key">' + ''.join(f'<span class="pill {k}">{v}</span>' for k, v in LABEL.items()) + '</div>\n'
         '<p class="note"><b>The book says it</b> means those words are in that book. Tying them to the song is always our reading. <b>Profane</b> is what anyone hears. <b>Initiate</b> is what the Tree hears.</p></div>\n')
     jump = '<nav class="jump" aria-label="On this page">' + ''.join(f'<a href="#{i}">{E(t)}</a>' for i, t in nav) + '</nav>\n'
