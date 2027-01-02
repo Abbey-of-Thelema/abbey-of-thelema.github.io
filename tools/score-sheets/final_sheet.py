@@ -115,6 +115,7 @@ def build(path):
         if e.get('sung'): top += one
         else: rest += one
     lines = top or rest
+    used = {g for e in entries if 'sung' in e for f in e['f'] for g in f[2:].split(' | ')[0].split()[:-1]}  # no empty grade buttons
     lead = (f'The words from the song are on top. Then what anyone hears, then what the Tree hears.' if top else
             'Each line is shown by its number and a key word or two, so you can follow along with the lyrics.')
     sec('The reading', card(paras(S['reading'][1])), 'reading', 'Reading')
@@ -156,7 +157,7 @@ def build(path):
         f'<div class="glancebox">{tree(h["route"], h["lit"], h["routealt"])}<dl class="facts"><dt>Way in</dt><dd>{rich(h["gate"])}</dd><dt>Where it goes</dt><dd>{rich(h["lands"])}</dd>'
         f'<dt>Where it stops</dt><dd>{rich(h["stops"])}</dd><dt>The higher self</dt><dd>{rich(h["self"])}</dd></dl></div>\n'
         f'<p class="lede" style="margin-top:14px">All four Horsemen scored this song. Mother worked from their sheets, checked the quotes against the books in our Library and wrote this one: {n["all"]} finds{f", each one under the words from the song it came from" if only else ", line by line"}, {n["aha"]} of them A-HAs.</p>\n'
-        '<p class="lab">The grades</p><div class="key">' + ''.join(f'<span class="pill {k}">{v}</span>' for k, v in LABEL.items()) + '</div>\n'
+        '<p class="lab">The grades</p><div class="key">' + ''.join(f'<span class="pill {k}">{v}</span>' for k, v in LABEL.items() if not only or k in used) + '</div>\n'
         '<p class="note"><b>The book says it</b> means those words are in that book. Tying them to the song is always our reading. <b>Profane</b> is what anyone hears. <b>Initiate</b> is what the Tree hears.</p></div>\n')
     jump = '<nav class="jump" aria-label="On this page">' + ''.join(f'<a href="#{i}">{E(t)}</a>' for i, t in nav) + '</nav>\n'
     text = re.sub(r'<[^>]+>', ' ', ''.join(body))
