@@ -5,7 +5,8 @@ year: 1983
 date: 2027-01-01
 url: /songs/bonnie-tyler/total-eclipse-of-the-heart/score-sheet/
 decode:
-video: **On video.** Antichrist's first reading of this song is a [Short on his YouTube channel](https://www.youtube.com/watch?v=5cCdyrU4wqg). The song is also in [Part 1.6 of Path 32](/videos/path-32/part-1-6/#s-totaleclipseoftheheart-bonnietyler), at 1:09:09 and again at 1:15:56.
+video: **On video.** Antichrist's first reading of this song is a [Short on his YouTube channel](https://www.youtube.com/watch?v=5cCdyrU4wqg). The song is also in [Part 1.6 of Path 32](/videos/path-32/part-1-6/#s-totaleclipseoftheheart-bonnietyler), about 1 hour 9 minutes in and again at about 1 hour 16.
+share: /assets/share/songs/total-eclipse-window.jpg | Bonnie Tyler in white at a tall window at night, with candles in front of her, from the music video for Total Eclipse of the Heart
 desc: What Total Eclipse of the Heart by Bonnie Tyler means, every line on its own, on the Tree of Life: a voice calling in the dark, a shadow on the heart, and the one moment you can see the crown of the sun. The final score sheet, with every source, waiting for Antichrist's decode.
 route: 10-9 9-6
 lit: 10 9 6

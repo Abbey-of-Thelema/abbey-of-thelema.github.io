@@ -161,12 +161,20 @@ def build(path):
     page = re.sub(r'<title>.*?</title>', lambda m: f'<title>{E(title)}</title>', page)
     page = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m[1] + html.escape(title), page)
     page = re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*', lambda m: m[1] + desc, page)
+    # optional head line, "share: /assets/share/songs/x.jpg | what the picture shows": the song's own 1200x630 share picture
+    share = SITE + '/assets/share/abbey-of-thelema.jpg'
+    if h.get('share'):
+        pic, alt = [x.strip() for x in h['share'].split('|', 1)]
+        assert (ROOT / pic.strip('/')).exists(), pic
+        share = SITE + pic
+        page = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m[1] + share, page)
+        page = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', lambda m: m[1] + html.escape(alt), page)
     old = SITE + '/songs/queen/bohemian-rhapsody-score-sheet/'
     page = page.replace(f'<link rel="canonical" href="{old}">', f'<link rel="canonical" href="{full}">').replace(f'og:url" content="{old}"', f'og:url" content="{full}"')
     ld = [{'@context': 'https://schema.org', '@type': 'Article', 'headline': f'{song} by {artist} meaning: the final score sheet, line by line',
            'about': {'@type': 'MusicRecording', 'name': song, 'byArtist': {'@type': 'MusicGroup', 'name': artist}, 'datePublished': h['year']},
            'author': {'@type': 'Organization', 'name': 'Abbey of Thelema'}, 'publisher': {'@type': 'Organization', 'name': 'Abbey of Thelema', 'url': SITE + '/'},
-           'inLanguage': 'en', 'mainEntityOfPage': full, 'url': full, 'description': h['desc'], 'image': SITE + '/assets/share/abbey-of-thelema.jpg'},
+           'inLanguage': 'en', 'mainEntityOfPage': full, 'url': full, 'description': h['desc'], 'image': share},
           {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
            {'@type': 'ListItem', 'position': 1, 'name': 'Song meanings', 'item': SITE + '/songs/'},
            {'@type': 'ListItem', 'position': 2, 'name': 'Score sheets', 'item': SITE + '/score-sheets/'},
