@@ -82,7 +82,7 @@ def find(s):
     pills = ''.join(f'<span class="pill {g}">{LABEL[g]}</span>' for g in grades)
     nc = ' Quoted as the house has it. The book isn\'t in our Library.' if len(p) > 3 and p[3] == 'nc' else ''
     return grades, kind, (f'<li class="find" data-g="{" ".join(grades)}"><div class="row">{pills}<span class="kind">{KIND[kind]}</span></div>'
-            f'<p>{rich(p[1])} <span class="cred">({rich(p[2])}.{nc})</span></p></li>\n')
+            + (f'<p>{rich(p[1])}</p></li>\n' if p[2] == '-' else f'<p>{rich(p[1])} <span class="cred">({rich(p[2])}.{nc})</span></p></li>\n'))  # "-" = the sheet's own author, no name needed
 
 def build(path):
     h, secs = parse(path); S = {k: (t, ls) for k, t, ls in secs}
@@ -97,23 +97,33 @@ def build(path):
         if s.startswith('@ '): cur = {'t': s[2:], 'f': []}; entries.append(cur)
         elif s.startswith('- '): cur['f'].append(s)
         else:
-            k, _, v = s.partition(':'); assert k in ('who', 'hear', 'p', 'i', 'sung'), s; cur[k] = v.strip()
+            k, _, v = s.partition(':'); assert k in ('who', 'hear', 'p', 'i', 'sung', 'fold'), s; cur[k] = v.strip()
     # optional entry line, "sung: a few of the words as she sings them". Entries that have it go first, in song order,
     # with the sung words on top. The rest fold into one closed box under them.
-    top, rest = '', ''
+    # optional head line, "form: 2" (the song page model, Jan 2, 2027): every entry must have its sung words, the A-HA lines
+    # lead, each card starts with its strongest find, "fold: yes" puts an entry in the closed box, and "line 9" is a link to it.
+    f2 = h.get('form') == '2'; RANK = ['aha', 'says', 'corr', 'ours', 'contra', 'poss', 'weak']
+    top, more, rest = '', '', ''
     for e in entries:
-        ln, _, kw = e['t'].partition('|'); out = ''
+        ln, _, kw = e['t'].partition('|'); out = ''; ranked = []
         for f in e['f']:
-            g, k, li = find(f); out += li; n['all'] += 1; n['aha'] += 'aha' in g; n['books'] += 'says' in g
+            g, k, li = find(f); out += li; ranked.append((6 if 'weak' in g else min(map(RANK.index, g)), li)); n['all'] += 1; n['aha'] += 'aha' in g; n['books'] += 'says' in g
+        if f2: out = ''.join(li for _, li in sorted(ranked, key=lambda x: x[0]))
         one = (f'<div class="card" id="{slug(ln)}">\n<p class="ln">{E(ln.strip())}</p>\n<p class="lyric">{"“" + E(e["sung"]) + "”" if e.get("sung") else E(kw.strip())}</p>\n'
-                  f'<p class="who">Who: {rich(e["who"])}</p>\n<p class="hear">{rich(e["hear"])}</p>\n'
+                  f'<p class="who">Who: {rich(e["who"])}</p>\n' + (f'<p class="hear">{rich(e["hear"])}</p>\n' if e.get('hear') else '') +
                   f'<div class="pi"><span class="lab">Profane</span><span>{rich(e["p"])}</span><span class="lab">Initiate</span><span>{rich(e["i"])}</span></div>\n'
-                  f'<ol class="finds">\n{out}</ol>\n</div>\n')
-        if e.get('sung'): top += one
-        else: rest += one
-    strong = sum(1 for e in entries if e.get('sung'))
-    lines = top + (f'<details class="rest"><summary>The other {len(entries) - strong} entries, still being worked on</summary>\n{rest}</details>\n' if top and rest else rest)
-    lead = (f'These {strong} have the most under them, in the order she sings them. Her words are on top. Then what anyone hears, then what the Tree hears.' if top else
+                  + (f'<ol class="finds">\n{out}</ol>\n' if out else '') + '</div>\n')
+        if e.get('fold') or not e.get('sung'): rest += one
+        elif f2 and not any(f[2:].startswith('aha') for f in e['f']): more += one
+        else: top += one
+    if f2:  # every entry must show the words it rests on
+        bare = [e['t'] for e in entries if not e.get('sung')]; assert not bare, f'no sung words on: {bare}'
+        lead = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', r'<a href="\2">\1</a>', rich(h['lead']))
+        lines = top + f'<h3 class="tier">{rich(h["more"])}</h3>\n' + more + f'<details class="rest"><summary>{rich(h["rest"])}</summary>\n{rest}</details>\n'
+    else:
+        strong = sum(1 for e in entries if e.get('sung'))
+        lines = top + (f'<details class="rest"><summary>The other {len(entries) - strong} entries, still being worked on</summary>\n{rest}</details>\n' if top and rest else rest)
+        lead = (f'These {strong} have the most under them, in the order she sings them. Her words are on top. Then what anyone hears, then what the Tree hears.' if top else
             'Each line is shown by its number and a key word or two, so you can follow along with the lyrics.')
     sec('The reading', card(paras(S['reading'][1])), 'reading', 'Reading')
     ls, c = split_credit(S['big'][1]); sec('The big A-HA', card(paras(ls) + c, ' bigone'), 'big')
@@ -131,7 +141,7 @@ def build(path):
     sec('The climb', card(dl(S['climb'][1])), 'climb')
     out = '<p class="note">The song holds both. We don\'t pick one for you.</p>\n'
     for s in S['endings'][1]:
-        a, b, c = [x.strip() for x in s.split(' | ')]; out += card(f'<h3>{rich(a)}</h3><p>{rich(b)}</p><p class="cred">({rich(c)})</p>\n')
+        a, b, c = [x.strip() for x in s.split(' | ')]; out += card(f'<h3>{rich(a)}</h3><p>{rich(b)}</p>' + ('' if c == '-' else f'<p class="cred">({rich(c)})</p>') + '\n')
     sec('Two endings', out, 'endings')
     ul = lambda ls: '<ul class="plain">' + ''.join(f'<li>{rich(x)}</li>\n' for x in ls) + '</ul>\n'
     sec('Who found what', card(dl(S['found'][1])), 'found')
@@ -150,12 +160,21 @@ def build(path):
     vid = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', r'<a href="\2">\1</a>', rich(h['video'])) if h.get('video') else ''
     vid = vid.replace('<a href="http', '<a rel="noopener" href="http')
     if vid: state += f'\n<p class="state"><span>{vid}</span></p>'
+    # optional head line, "lede:", for a sheet that wasn't built from the four Horsemen's sheets
+    lede = rich(h.get('lede') or 'All four Horsemen scored this song. Mother worked from their sheets, checked the quotes against the books in our Library and wrote this one: {all} finds, line by line, {aha} of them A-HAs.').replace('{all}', str(n['all'])).replace('{aha}', str(n['aha']))
     hero = (f'<div class="hero"><span class="tag">Final score sheet</span><h1>{E(song)}</h1><p class="by">{E(artist)} · {E(h["album"])} ({h["year"]})</p>\n{state}\n'
         f'<div class="glancebox">{tree(h["route"], h["lit"], h["routealt"])}<dl class="facts"><dt>Way in</dt><dd>{rich(h["gate"])}</dd><dt>Where it goes</dt><dd>{rich(h["lands"])}</dd>'
         f'<dt>Where it stops</dt><dd>{rich(h["stops"])}</dd><dt>The higher self</dt><dd>{rich(h["self"])}</dd></dl></div>\n'
-        f'<p class="lede" style="margin-top:14px">All four Horsemen scored this song. Mother worked from their sheets, checked the quotes against the books in our Library and wrote this one: {n["all"]} finds, line by line, {n["aha"]} of them A-HAs.</p>\n'
+        f'<p class="lede" style="margin-top:14px">{lede}</p>\n'
         '<p class="lab">The grades</p><div class="key">' + ''.join(f'<span class="pill {k}">{v}</span>' for k, v in LABEL.items()) + '</div>\n'
         '<p class="note"><b>The book says it</b> means those words are in that book. Tying them to the song is always our reading. <b>Profane</b> is what anyone hears. <b>Initiate</b> is what the Tree hears.</p></div>\n')
+    if f2:
+        at = {}
+        for e in entries:
+            ln = e['t'].partition('|')[0].strip(); q = list(map(int, re.findall(r'\d+', ln)))
+            for x in range(q[0], q[-1] + 1): at[x] = slug(ln)
+        link = lambda m: re.sub(r'\d+', lambda d: f'<a class="to" href="#{at[int(d[0])]}">{d[0]}</a>', m[0])
+        body = [re.sub(r'\blines? \d+(?:(?:, | and | to )(?:line )?\d+)*(?![^<]*</summary)', link, x) for x in body]
     jump = '<nav class="jump" aria-label="On this page">' + ''.join(f'<a href="#{i}">{E(t)}</a>' for i, t in nav) + '</nav>\n'
     text = re.sub(r'<[^>]+>', ' ', ''.join(body))
     cites = [(s, t) for pat, s, t in BOOKS if re.search(pat, text)]
@@ -188,10 +207,18 @@ def build(path):
            {'@type': 'ListItem', 'position': 2, 'name': 'Score sheets', 'item': SITE + '/score-sheets/'},
            {'@type': 'ListItem', 'position': 3, 'name': f'{song} score sheet', 'item': full}]}]
     page = re.sub(r'(<script type="application/ld\+json">.*?</script>\s*)+', lambda m: ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld), page, count=1, flags=re.S)
-    page = page.replace('<link rel="stylesheet" href="/assets/sheet.css">', '<link rel="stylesheet" href="/assets/sheet.css">\n<link rel="stylesheet" href="/assets/final-sheet.css?v=3">')
+    page = page.replace('<link rel="stylesheet" href="/assets/sheet.css">', '<link rel="stylesheet" href="/assets/sheet.css">\n<link rel="stylesheet" href="/assets/final-sheet.css?v=' + ('4' if f2 else '3') + '">')
     page = page.replace('/songs/queen/bohemian-rhapsody-score-sheet.svg', url.rstrip('/') + '.svg').replace('Visits to this page since December 19, 2026', 'Visits to this page since ' + since(h.get('date', '2026-12-29')))
     left = [m for m in re.findall(r'bohemian-rhapsody-score-sheet[^"]*', page.replace(main, ''))]
     assert not left, left
+    # optional head line, "count: hidden": the visit is still counted, the number isn't shown (the house's vote, Jan 2, 2027)
+    if h.get('count') == 'hidden':
+        px = 'alt="" width="1" height="1" aria-hidden="true" decoding="async" loading="eager" fetchpriority="low" referrerpolicy="no-referrer"'
+        def quiet(m):
+            own = re.search(r'https://hits\.sh/[^"]*?\.svg\?[^"]*', m[0])[0]
+            return ('<p class="pagevisits" style="position:absolute;width:1px;height:1px;margin:0;overflow:hidden;opacity:0;pointer-events:none">'
+                    f'<img src="{own}" {px}><img class="sitevisit" src="https://hits.sh/abbeyofthelema.com.svg?view=total" {px}></p>')
+        page = re.sub(r'<p class="pagevisits".*?</p>', quiet, page, flags=re.S)
     out = ROOT / url.strip('/') / 'index.html'; out.parent.mkdir(parents=True, exist_ok=True); out.write_text(page)
     print(f'{url}  entries {len(entries)}  finds {n["all"]}  A-HA {n["aha"]}  says {n["books"]}  library {len(cites)}  {len(page)//1024} KB  words {len(text.split())}')
 
