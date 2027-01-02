@@ -1,56 +1,74 @@
 User-agent: *
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: Claude-User
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: Applebot
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: DuckDuckBot
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: CCBot
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /x-drafts/
 
 User-agent: meta-externalagent
 Allow: /
+Disallow: /x-drafts/
 
 # AI agents: a plain list of every song page, score sheet and Library book is at
 # https://abbeyofthelema.com/llms.txt
