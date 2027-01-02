@@ -49,7 +49,8 @@ Bonnie Tyler | She died in Portugal in July 2026. She was 75.
 who: Rory Dodd, calling. Nobody's answered yet.
 hear: He tells somebody to turn around.
 p: Look at me.
-i: The song opens with a voice that isn't the singer's. Somebody's being called by somebody they have their back to.
+i: The letter on the Moon card is Qoph, and Qoph means the back of the head. That's what you say turn around to. The trumpet on the Judgement card is calling her, and she's got her back to it.
+sung: Turn around
 - aha corr tree | **The back of the head.** Every letter of the Hebrew alphabet is also the name of a thing. The letter Qoph is the “Back of Head”, says 777, and it belongs to the road of the Moon. So what do you say to the back of a head? All four Horsemen found this one, and nobody who's heard it can unhear it. | Conquest; War; Famine; Death
 - aha ours tree | **How you watch an eclipse.** While the Sun's only partly covered you have to keep your back to it. You let the light come over your shoulder through a pinhole onto a card. “With the Sun at your back, you can then safely view the projected image”, NASA says. Then the Moon covers it completely and for a few minutes it's safe to look. What does the person next to you say? Turn around. | Mother
 - corr card | **Judgement.** An angel blows a trumpet and people stand up out of their coffins. Waite, who wrote the book on these cards, calls it “the summons of the Supernal—which summons is heard and answered from within.” A summons is a call you have to answer. War and Death both said the song starts here. | War; Death
@@ -67,7 +68,8 @@ i: He said turn around and she told him how she feels. That's how it'll go for t
 who: The same woman.
 hear: He's the one who doesn't turn up.
 p: He doesn't visit.
-i: He tells her to turn round. She says he never comes round. They're both waiting for the other one to move.
+i: An eclipse is somebody who didn't show up. That's what the Greek word means. She's singing the title already.
+sung: never coming round
 - aha corr count | **What eclipse means.** The word's Greek. It comes from a verb for leaving your usual place and not showing up, and the dictionary gives the old meaning as an abandonment, a forsaking. So the title's in line 3 already. Somebody didn't come. | Mother
 - corr book | **Thomas 38.** “There will be days when you'll look for me, but you won't be able to find me.” It's Jesus, warning his friends about a day like this one. The Gospel of Thomas is a book of his sayings that was dug up in Egypt in 1945. | War
 - says book | **Song of Solomon 5:6.** “I sought him, but I could not find him; I called him, but he gave me no answer.” In the Bible's own love song she does the calling and he's the one who's silent. Here it's turned the other way. He calls 23 times and she doesn't answer the question. | Death
@@ -91,7 +93,8 @@ i: Lonely was about him. Tired is about her.
 who: The same woman.
 hear: What's wearing her down is her own crying. She's heard enough of it.
 p: She's been crying alone for a long time.
-i: It's so quiet in there that she can hear it.
+i: Tears is one of the names 777 gives the lowest circle on the Tree. That's Malkuth, the floor, where we all start. She's standing at the gate called Tears.
+sung: the sound of my tears
 - says tree | **The gate called Tears.** 777 gives the lowest sphere a list of names, and they're gates: “Gates of Death”, then “Shadow of Death”, then “Tears”. That's the floor of the Tree, where she's standing. Two of its names are in this song, tears here and the shadow later on. | Mom; Death saw the names first
 - corr card | **What the Moon cries.** On the old Moon card drops fall out of the sky. An early writer on the cards “identified the lunar dew with the tears of Isis”, Waite says. She's the Egyptian goddess who lost her husband and wept the Nile full. | Conquest
 - corr card | **The Nine of Swords.** “One seated on her couch in lamentation, with the swords over her.” It's a woman sitting up in bed in the dark with her face in her hands. The Nines belong to the ninth sphere, the Moon's. | Conquest; Mom for the sphere
@@ -114,7 +117,8 @@ i: The feelings are getting stronger. Nervous is halfway from tired to terrified
 who: The same woman.
 hear: She's afraid the best years are behind her.
 p: She thinks she's too old, or too late.
-i: This is the fear of Saturn, the slow planet, the one that rules time.
+i: This is Saturn, the planet that rules time. Saturn rules the World card, and that's the first road up off the floor.
+sung: the best of all the years
 - aha says book | **A tale that is told.** Psalm 90:9 says, “we spend our years as a tale that is told.” Here are the years, going by. Wait until line 46 and she'll say the four words that every tale starts with. She's turned her own life into one of those stories you tell in the past tense. | Mother
 - corr tree | **The door that belongs to time.** Path 32, the World, is Saturn's road out of the floor. 777 calls its card “The Great One of the Night of Time.” Count the time words in this song: every now and then, years, tonight, forever, once upon a time. Night and time are nearly all it talks about. | Mother; Mom for Saturn
 
@@ -129,7 +133,8 @@ i: Three times she's only talked. This time she looks.
 who: Bonnie Tyler.
 hear: She says she's scared to death, but only a bit, and only sometimes.
 p: You can't be a little bit terrified. She's playing it down.
-i: This is fear at a doorway, just before you see who's there.
+i: This is the Moon card. Waite's word for it is terror. You're on a road at night, and the only light you've got is reflected.
+sung: a little bit terrified
 - says card | **The Moon's own word.** Waite gives the Moon card “darkness, terror, deception”. In the picture a dog and a wolf howl at it, and he says they're “the fears of the natural mind in the presence of that place of exit, when there is only reflected light to guide it.” Conquest and Famine hear the whole song standing on this card. | Conquest; War; Famine
 
 @ Line 12 | the look
@@ -146,7 +151,8 @@ i: She's turned. It's the first thing in the song she sees instead of feels.
 who: Rory Dodd.
 hear: He calls again, and this time he has a name for her.
 p: It's a pet name.
-i: Now he says who he's calling. He could mean she has bright eyes. He could be warning her about what she'll see.
+i: The sky has two bright eyes, the Moon and the Sun. In an eclipse one of them shuts the other.
+sung: bright eyes
 - corr tree | **Two bright eyes in the sky.** 777 lists the parts of a perfect body and gives each to an Egyptian god. “Hathor—the Left Eye” is on the Moon's row, path 13. “Hathor—the Right Eye” is on the Sun's, path 30. So the two bright eyes of heaven are the Moon and the Sun, and an eclipse is the day one closes the other. | Death found the eye; Mom for the pair
 - says book | **Liber AL II:61.** That's the Book of the Law, the book Crowley said was dictated to him in Cairo in 1904. “There is a light before thine eyes, o prophet, a light undesired, most desirable.” It's there and he doesn't want to look. | War
 
@@ -185,7 +191,8 @@ i: A new kind of feeling. The first four wanted comfort. This one wants out.
 who: The same woman.
 hear: At night her mind goes looking for trouble.
 p: She wants more than this.
-i: The only dream in the song, and it puts her in the Moon's house.
+i: She's off the floor now. She's in Yesod, the Moon's circle, one step up the Tree. That's where dreams are.
+sung: dream of something wild
 - corr tree | **Yesod.** It's the ninth sphere, one step up from the floor. It belongs to the Moon, and it's where dreams are. She's left the earth and got this far. | Mom; Antichrist called the night the Foundation, which is what Yesod means
 - says book | **The Wake World.** Crowley wrote a fairy tale about a sleepy girl who's led through the spheres by her Fairy Prince. To reach the Moon's house they go down a dark passage where “We saw all the strange dreams and awful shapes of fear”. Then it opens out, “and in the centre the moon shone.” Terror, then the dream, then the Moon. She's coming through them in that order. | Mom; Famine
 
@@ -207,7 +214,8 @@ i: She's stopped fighting for a minute.
 who: The same woman.
 hear: He's holding her, and she's gone small.
 p: She feels safe with him.
-i: It's the softest picture in the song, and it belongs to the sphere of the heart.
+i: A child is one of the pictures 777 gives for the heart. That's Tiphareth, the Sun's circle in the middle of the Tree. For one line she's being held there.
+sung: like a child in your arms
 - corr tree | **The child in the heart.** 777 gives each sphere a picture. For Tiphareth, the Sun and the heart, it's “A majestic king, a child, a crucified god”. She's the child here. The sun goes dark over the crucified one, and that's coming at line 53. The king is whoever's holding her. | War; Mom
 - says book | **Held, so as not to fall apart.** The Tao Teh King, chapter 10: “When the intelligent and animal souls are held together in one embrace, they can be kept from separating.” Do that well and you can become “as a (tender) babe.” So there's an embrace, and a baby, and it's the cure for coming apart. Six lines ago she was in pieces. Now she's being held. | Conquest for the chapter; Mother for the order
 
@@ -312,7 +320,8 @@ i: Everyone who's ever been sure of somebody has said it.
 who: The same woman.
 hear: The two of them could ride this as far as the track goes.
 p: As far as it goes.
-i: It sounds like a train. It's an alphabet too.
+i: The last letter of the Hebrew alphabet is Tau, and it's the letter on the World card. The end of the line is the same door she came in by.
+sung: the end of the line
 - corr tree | **The last letter.** Hebrew has twenty-two letters, and every road on the Tree has one. At the end of the line is Tau, and Tau is path 32, the World, the road she came in by. So where she wants to finish with him is the gate she started from. | Mom; Mother for the circle
 - says book | **Thomas 18.** They ask Jesus how it'll all end. He says, “Have you discovered the beginning so that you can look for the end? Because the end will be where the beginning is.” | Mom
 
@@ -320,7 +329,8 @@ i: It sounds like a train. It's an alphabet too.
 who: The same woman.
 hear: She feels his love hanging over her, day and night.
 p: He's always with her. Or she can't get out from under him.
-i: This is the line the whole song leans on. It can be a comfort or it can be a curse, and she doesn't say which.
+i: A shadow on the heart is an eclipse. The heart is the Sun's circle on the Tree, and the Moon is standing in front of it.
+sung: like a shadow on me
 - aha corr book | **The shadow on the heart.** Steinman said he was writing for Nosferatu. At the end of that film the vampire climbs the stairs to a woman's room and you only see his shadow. He comes in, and “the shadow of his hand covered her heart”, as one account of the film puts it. So there's a picture from 1922 of somebody's love as a shadow on a woman's heart. And she let him in on purpose. An old English version of the title cards says only a woman with a pure heart can break the spell, one who “will keep the vampire by her side until after the cock has crowed.” She holds him till morning, the sun comes in at the window, and he's gone. It costs her her life. In line 35 she's asking to be held, and held on to. | Mother; Conquest and War for the vampire lead
 - aha says book | **The boy and the eagle.** Liber LXV: a pale sad boy's lying on marble in the sunlight, crying, with his lute lying next to him. An eagle comes down “and overshadowed him. So black was the shadow that he was no more visible.” That's a total eclipse, with a boy in the sun's place. Then the writer hears the lute playing. Out of the dark there's music. And he says, “let Thy shadow be over me!” He asks for it. | Mother
 - says book | **Luke 1:35.** An angel tells a frightened girl, “The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee”. It's love from above, and it lands on her as a shadow. The angel had already told her not to be afraid. | Mom
@@ -340,7 +350,8 @@ i: In the dark means two things in English, and she means both.
 who: The same woman, and now it's we.
 hear: Home is a barrel of gunpowder, and the two of them keep striking sparks.
 p: This could blow up any minute. That's half the fun.
-i: After all that dark, there's fire. And they're the ones making it.
+i: This is the Tower card. Lightning hits a house and the people inside go flying. She says she lives there.
+sung: living in a powder keg
 - corr card | **The Tower.** Lightning hits a building and the people in it go flying. Every Horseman heard this card here. Waite calls it “the ruin of the House of Life”. She doesn't say they're near the powder. They live in it. | Conquest; War; Famine; Death
 - aha says book | **What you do in an eclipse.** The Golden Bough says that when the sun went dark the Ojibwe people thought it was dying. “So they shot fire-tipped arrows in the air, hoping thus to rekindle his expiring light.” Sparks, sent up at a covered sun, to get it lit again. And the sign of path 25, the road straight up from the Moon to the Sun, is the Archer. Its letter's the one Liber LXV means by the arrow. So if you ask what she's doing down there in the dark, giving off sparks, it's that. | Mother
 - corr tree | **Children in a fortress.** Antichrist heard the Tower here, and he heard the crowned and conquering child. They turned out to be on one line of a later 777, under the Tower's letter: “The Crowned and Conquering Children emerging from the Womb. The Fortress of the Most High.” | Antichrist; Mom for the line | nc
@@ -395,7 +406,8 @@ i: She's right, too. Nobody has ever done anything about an eclipse. You wait.
 who: The same woman.
 hear: The name of the song. Her heart's been covered over, all of it.
 p: Her heart's gone dark.
-i: On the Tree the heart is the Sun. So she's giving you an address.
+i: The heart is the Sun's circle on the Tree. The Moon is right under it, and you're right under that. Look up and the Moon's in the way. When it's total, the crown shows around the edge.
+sung: a total eclipse of the heart
 - aha says tree | **Where it happens.** “Tiphareth the heart”, says 777, and Tiphareth is the Sun. Below it on the same straight line is the Moon, and below that is you. Death saw that the three of them line up. The rest of it, with the crown, is told at the top of this page. | Death; Conquest; War; Mother
 - aha says book | **Crowley on a solar eclipse.** There's a chapter in The Book of Lies, which is a book of riddles, and Famine brought it in. “Thought is the shadow of the eclipse of Luna. Samadhi is the shadow of the eclipse of Sol.” Luna's the Moon and Sol's the Sun. Samadhi is the yoga word for two becoming one. So when the Moon gets darkened, that's only thinking. When the Sun does, that's union. And he goes on, “Both eclipses are darkness; both are exceeding rare; the Universe itself is Light.” | Famine for the chapter; Mother for what it does here
 - says book | **A dark heart, and the moon getting free.** From the Upanishads, some of the oldest holy books in India: “From the dark (the Brahman of the heart) I come to the nebulous”. Brahman is their word for God. So the dark place in the heart is where God is. The speaker shakes everything off “as the moon frees herself from the mouth of Rahu.” Rahu's the monster that swallows the sun and the moon, and that's their word for an eclipse. Heart, dark and eclipse, and it's a prayer about getting out. | Mother
@@ -414,7 +426,8 @@ i: She puts two words together here that one old book puts together in its first
 who: The same woman.
 hear: What's left is love, with the lights off.
 p: The good part's gone and she's left loving somebody she can't see.
-i: Read it slowly, though. The light went out. The love didn't.
+i: The sun's crown is there all day, and you can't see it until the sun goes dark. The dark is what shows it to you.
+sung: love in the dark
 - aha says book | **Liber VII.** “Excellent is Thy love, Oh Lord! Thou art revealed by the darkness”. That's the whole turn of this page in one line from a holy book. It sounds like a contradiction. Then you think about the sun's crown, which nobody can see until the sun goes out. | Mother
 
 @ Line 52 | nothing to say
@@ -506,7 +519,8 @@ i: In the next breath she'll sing the name of the road they're on.
 who: Bonnie Tyler.
 hear: She's looked through everything there is and come back with nobody.
 p: Nobody anywhere.
-i: If you stop there for a second it's the loneliest line in the song. Then she finishes it.
+i: The Universe is the other name of the World card, the road she came up. She's looked along the whole of it, and there's nobody like him.
+sung: the universe
 - aha says book | **Liber VII, nearly word for word.** “There is none other beside Thee in the whole Universe of Love.” Nobody else in the whole universe. One of them's a holy book from 1909 and the other's a power ballad, and they're saying it to the same kind of you. | Mother
 - corr tree | **The road's other name.** Path 32's card is the World, and in 777 it's “The Universe”. She sings it once, here. The Horsemen all marked this weak, as only a word, and on its own it would be. With Saturn's time in every verse and the end of the line in the chorus, it's the third thing pointing at the same door. | Antichrist; Mom; Mother
 
@@ -571,7 +585,8 @@ i: That's three in a row, with nothing after it to say it's over.
 who: The calling voice, and again that printed copy has no brackets.
 hear: The call with her name on it, twice, and then the bare call.
 p: It fades out with him still calling. Or with her.
-i: The song ends on the words it began with, and we never hear her answer.
+i: Look at the Judgement card again. The child in the middle has its back to you because it already turned to face the angel. That's the turn this song keeps asking for.
+sung: Turn around, bright eyes
 - corr card | **What the child on the card's doing.** Three people are standing up in their coffins on Judgement, a man, a woman and “between them their child, whose back is turned.” War and Death saw that and thought of someone who hasn't turned round yet. Mom looked at the picture again. The child's back is to us because it's facing the angel. It's the one who already turned. So the card that starts this song also shows how it could end. | War; Death; Mom for the picture
 
 @ Lines 98 to 103 | oohs and ahs

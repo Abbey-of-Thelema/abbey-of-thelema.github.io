@@ -97,21 +97,29 @@ def build(path):
         if s.startswith('@ '): cur = {'t': s[2:], 'f': []}; entries.append(cur)
         elif s.startswith('- '): cur['f'].append(s)
         else:
-            k, _, v = s.partition(':'); assert k in ('who', 'hear', 'p', 'i'), s; cur[k] = v.strip()
-    lines = ''
+            k, _, v = s.partition(':'); assert k in ('who', 'hear', 'p', 'i', 'sung'), s; cur[k] = v.strip()
+    # optional entry line, "sung: a few of the words as she sings them". Entries that have it go first, in song order,
+    # with the sung words on top. The rest fold into one closed box under them.
+    top, rest = '', ''
     for e in entries:
         ln, _, kw = e['t'].partition('|'); out = ''
         for f in e['f']:
             g, k, li = find(f); out += li; n['all'] += 1; n['aha'] += 'aha' in g; n['books'] += 'says' in g
-        lines += (f'<div class="card" id="{slug(ln)}">\n<p class="ln">{E(ln.strip())}</p>\n<p class="lyric">{E(kw.strip())}</p>\n'
+        one = (f'<div class="card" id="{slug(ln)}">\n<p class="ln">{E(ln.strip())}</p>\n<p class="lyric">{"“" + E(e["sung"]) + "”" if e.get("sung") else E(kw.strip())}</p>\n'
                   f'<p class="who">Who: {rich(e["who"])}</p>\n<p class="hear">{rich(e["hear"])}</p>\n'
                   f'<div class="pi"><span class="lab">Profane</span><span>{rich(e["p"])}</span><span class="lab">Initiate</span><span>{rich(e["i"])}</span></div>\n'
                   f'<ol class="finds">\n{out}</ol>\n</div>\n')
+        if e.get('sung'): top += one
+        else: rest += one
+    strong = sum(1 for e in entries if e.get('sung'))
+    lines = top + (f'<details class="rest"><summary>The other {len(entries) - strong} entries, still being worked on</summary>\n{rest}</details>\n' if top and rest else rest)
+    lead = (f'These {strong} have the most under them, in the order she sings them. Her words are on top. Then what anyone hears, then what the Tree hears.' if top else
+            'Each line is shown by its number and a key word or two, so you can follow along with the lyrics.')
     sec('The reading', card(paras(S['reading'][1])), 'reading', 'Reading')
     ls, c = split_credit(S['big'][1]); sec('The big A-HA', card(paras(ls) + c, ' bigone'), 'big')
     dl = lambda ls: '<dl class="facts">' + ''.join('<dt>%s</dt><dd>%s</dd>\n' % tuple(rich(x.strip()) for x in s.split(' | ', 1)) for s in ls) + '</dl>\n'
     sec('The song', card(dl(S['facts'][1])), 'facts')
-    sec('Line by line', '<p class="note">Each line is shown by its number and a key word or two, so you can follow along with the lyrics.</p>\n' + lines, 'lines')
+    sec('Line by line', f'<p class="note">{lead}</p>\n' + lines, 'lines')
     for k in ('voices', 'senses', 'you', 'screen'):
         if k not in S: continue
         t, ls = S[k]; ls, c = split_credit(ls)
