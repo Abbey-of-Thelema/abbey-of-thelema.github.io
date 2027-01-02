@@ -1,8 +1,19 @@
 {
  "_note": "Newest first. Edit by hand, then run: python3 tools/antichrist-daily.py",
  "first": "2026-11-27",
- "last": "2026-12-31",
+ "last": "2027-01-01",
  "days": {
+  "2027-01-01": [
+   {
+    "link": "https://x.com/IAO_AntiChrist/status/2139028376522224124",
+    "label": "The Abbey of Thelema: a free place to look closer at the songs you love",
+    "text": "His article on what the Abbey is and how to use it. &ldquo;One match between a song and the map could be chance. Many exact matches, in order, make a case. I&rsquo;ll show you the map and let you be the jury.&rdquo; <a href=\"/antichrist/the-abbey-of-thelema/\">Read it here</a>."
+   },
+   {
+    "video": "RCoWzip7wIY",
+    "text": "Path 32, Part 1.6, the whole of it: two hours. In his words, &ldquo;once you see the pattern, you can&rsquo;t unsee it.&rdquo; <a href=\"/videos/path-32/part-1-6/\">All 373 songs in it, with times</a>."
+   }
+  ],
   "2026-12-31": [
    {
     "video": "1NRy3dkYGt0",
@@ -235,6 +246,14 @@
   ]
  },
  "videos": [
+  {
+   "id": "RCoWzip7wIY",
+   "title": "371 Songs, One Occult Pattern. You Can't Unsee It… Hail Antichrist!",
+   "date": "2027-01-01",
+   "len": "2:02:29",
+   "kind": "video",
+   "series": 1
+  },
   {
    "id": "1NRy3dkYGt0",
    "title": "Antichrist: 3 Gates out of The Kingdom",

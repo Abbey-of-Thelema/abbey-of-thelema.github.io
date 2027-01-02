@@ -105,9 +105,16 @@ put('videos/index.html', 'videos', '\n' + '\n'.join(card(v, '') for v in [v for 
 
 # the YouTube index
 f = 'videos/youtube/index.html'
-put(f, 'uploads', ''.join(
+yv = lambda vs: ''.join(
     f'<li class="yv" data-hay="{html.escape(v["title"].lower())}"><a href="{W(v["id"])}" rel="noopener"><img src="{T(v["id"])}" alt="" width="320" height="180" loading="lazy" decoding="async"><span class="yv-t">{e(v["title"])}</span></a>'
-    f'<span class="yv-m">{nice(v["date"])}{" &middot; Short" if v["kind"] == "short" else ""}</span></li>' for v in D['videos']))
+    f'<span class="yv-m">{nice(v["date"])}{" &middot; Short" if v["kind"] == "short" else ""}</span></li>' for v in vs)
+new = [v for v in D['videos'] if v['date'][:4].isdigit() and int(v['date'][:4]) > 2026]
+put(f, 'uploads', yv([v for v in D['videos'] if v not in new]))
+# every year after 2026 gets its own shelf, above 2026
+Y = sorted({v['date'][:4] for v in new}, reverse=True)
+n = lambda y: sum(v['date'][:4] == y for v in new)
+put(f, 'newer', '\n'.join(f'<section class="yr" id="y{y}"><h2>{y} <span class="yr-n">{n(y)} video{"" if n(y) == 1 else "s"}</span></h2><ul class="yvs">{yv([v for v in new if v["date"][:4] == y])}</ul></section>' for y in Y))
+put(f, 'chips', ''.join(f'<a href="#y{y}">{y} <span>{n(y)}</span></a>' for y in Y))
 s = open(R + f, encoding='utf8').read()
 ids = re.findall(r'<li class="yv"[^>]*><a href="[^"]*v=([\w-]+)"', s)
 assert len(ids) == len(set(ids)), 'a video is in the index twice'
