@@ -1,0 +1,22 @@
+{
+ "page": "/songs/linkin-park/in-the-end/",
+ "song": "In the End", "artist": "Linkin Park",
+ "picture": {"file": "/assets/share/songs/linkin-park-in-the-end.jpg", "width": 1200, "height": 630,
+  "alt": "A man walks alone across cracked ground at sunset while a dead tree grows up beside him, from the In the End music video",
+  "credit": "Still: the official video,", "credit_link": "https://www.youtube.com/watch?v=eVTXPUF4Oz4", "credit_name": "Linkin Park on YouTube"},
+ "line": {"words": "Watch it count down to the end of the day, the clock ticks life away",
+  "link": "https://www.youtube.com/watch?v=RCoWzip7wIY&t=297s", "say": "Hear it in Part 1.6, at 4:57"},
+ "videos": [
+  {"part": "1.1", "name": "The Clock", "times": [
+    {"at": "2:27", "link": "https://x.com/IAO_AntiChrist/status/2136017318559752635?t=147", "says": "Time flying by, the pendulum and the ticking clock are Saturn’s countdown. That’s path 32, the first road up the Tree. The I and the you are a man talking with his Holy Guardian Angel."}]},
+  {"part": "1.4", "name": "The Ring", "times": [
+    {"at": "1:55", "link": "https://x.com/IAO_AntiChrist/status/2136932223907504455?t=115", "says": "It comes back to sum up Part 1.1 in one picture: time. It’s the clock that started the series."}]},
+  {"part": "1.6", "name": "3 Gates Out of the Kingdom", "times": [
+    {"at": "0:36", "link": "https://www.youtube.com/watch?v=RCoWzip7wIY&t=36s", "says": "In the opening, as the sound of Saturn’s gate. The card is the World."},
+    {"at": "4:57", "link": "https://www.youtube.com/watch?v=RCoWzip7wIY&t=297s", "says": "Right after the door of Saturn opens. The clock ticking life away is Saturn holding you to time."},
+    {"at": "1:51:44", "link": "https://www.youtube.com/watch?v=RCoWzip7wIY&t=6704s", "says": "In the climax. Saturn’s wall only holds while you look outward for time."}]}
+ ],
+ "mother": {"link": "/songs/linkin-park/in-the-end/score-sheet/", "short": "Every line, 76 finds", "says": "Every line of the song, one at a time: what anyone hears, what the Tree hears, and the book and quote behind it. 76 finds, 14 of them A-HAs, and one big one."},
+ "horsemen": {"short": "On the way", "intro": "Each one reads the whole song alone, with their own books. A sheet goes up here when it’s finished and checked.",
+  "Conquest": {"state": "writing"}, "War": {"state": "writing"}, "Famine": {"state": "writing"}, "Death": {"state": "checking"}}
+}

@@ -1,0 +1,294 @@
+song: In the End
+artist: Linkin Park
+album: Hybrid Theory
+year: 2000
+date: 2027-01-02
+url: /songs/linkin-park/in-the-end/score-sheet/
+decode: /songs/linkin-park/in-the-end/
+count: hidden
+share: /assets/share/songs/linkin-park-in-the-end.jpg
+sharealt: A man walks alone across cracked ground at sunset while a dead tree grows up beside him, from the In the End music video
+desc: What In the End by Linkin Park means, line by line on the Tree of Life: two voices that turn out to be one person, Saturn's clock, the Tower in the chorus, and the one thing he never says. Mother's score sheet, with every source.
+lede: The model sheet. Mother wrote it in November 2026, and every score sheet since has been built on its shape: {all} finds, line by line, {aha} of them A-HAs, and the big one right below. This one is hers alone. The Horsemen's own sheets go beside it as each one is finished and checked.
+route: 10-9 7-8 6-9
+lit: 10 9 8 7 6
+routealt: Its route on the Tree of Life: up path 32, the World, from Malkuth to Yesod; Hod and Netzach, the two voices, with path 27, the Tower, between them; then path 25, the arrow, from Yesod to Tiphareth
+gate: Path 32, the World card. Saturn's door, the door of time.
+lands: Tiphareth, the heart, told as the Passion in verse two.
+stops: Your call. It reaches the heart and comes all the way home, or the chorus keeps swinging it back down.
+self: The “you.” Two voices, one person, and the you is his own higher self.
+
+== reading
+Two voices, one person. They swing between trying and falling until they finish each other's sentences, trade places, and say the same thing. The song starts at One and ends on matter.
+The route starts in Malkuth and goes out through Tav, Saturn's door. Then Yesod, memory. Then Hod and Netzach, the two voices, with the Tower between them. Then Samekh's arrow, pushed as far as it goes. Then Tiphareth, told as the Passion in verse two. Kether is named but never said. The last word brings it back to Malkuth.
+
+== big
+The lyric has no fire word and no water word. It has only air (flying, the window) and earth (below, falling, property, matter).
+The voices are the missing elements. In the Golden Dawn's grades, Hod is the grade of Water and Netzach is the grade of Fire. Mike raps from Hod, so he's the water. Chester sings from Netzach, so he's the fire.
+Art (Temperance) is the card that mixes fire and water, and its path, Samekh, runs straight up the middle between them. The lyric never makes the hybrid because the two voices do. The album is called Hybrid Theory.
+credit: This is Antichrist's catch. The grades are the Golden Dawn's, and the tie is his reading.
+
+== facts
+Song | In the End, track 8 on Hybrid Theory (2000). Sent to US radio September 11, 2001, in stores October 9, 2001. It reached number 2 on the Billboard Hot 100.
+Writers | Joseph Hahn, Brad Delson, Mike Shinoda, Robert Bourdon and Chester Bennington. Produced by Don Gilmore.
+Who sings | Mike Shinoda raps the verses. Chester Bennington sings the chorus and the bridge.
+
+== lines
+@ Lines 1 and 2 | starts, why
+who: Mike, to the listener.
+p: A rap verse that opens on a mystery.
+i: The song starts at the top of the Tree. It names the One before it falls into time.
+- ours count | **The handoff.** The first two lines hand the word “one” to each other: the first line ends on it and the second begins with it. | -
+- ours tree | **Kether, the One.** The top of the Tree, where everything starts. | -
+- corr book | **The Emerald Tablet**, in Newton's translation: “the miracles of one only thing,” and “all things have their birth from this one thing.” | -
+- corr book | **The Gospel of Thomas, 18.** The disciples ask how their end will be. Jesus asks whether they've found the beginning: “For where the beginning is, there will the end be.” The song is called In the End, and its first key word is one. | -
+- poss weak book | **The Cloud of Unknowing.** Not knowing why: the mystics' cloud, where the One is reached by not-knowing. | -
+
+@ Line 3 | try
+who: Mike, to “you,” meaning the listener and himself.
+p: Effort doesn't guarantee anything.
+i: Trying for the result is the trap. Will is not effort.
+- aha says book | **Liber AL, chapter one, verse 44.** “For pure will, unassuaged of purpose, delivered from the lust of result, is every way perfect.” | -
+- ours count | **The answer comes first.** The song gives away its answer in the third line, before the struggle even starts. The chorus only repeats what he has already told us. That's Thomas 18 again: the end was in the beginning. | -
+- ours weak tree | **Matter.** The word first appears here, and Malkuth is the sphere of matter. It's wordplay, and it gets its full weight on the last line. | -
+
+@ Line 4 | explain
+who: Mike, to the listener.
+p: He wrote this to make sense of it later.
+i: The mind builds the rhyme, and its meaning is held back until it's earned.
+- corr tree | **Hod, Splendour.** The sphere of Mercury, the god of words. A man who designs a rhyme is speaking from Hod. | -
+- weak card | **The Magician.** Mercury's card. He lays out his tools and designs the work. | -
+- corr book | **1 Peter 5:6.** “In due time” is a Bible phrase. “Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time.” Humbled first, raised after: the fall and the rise of this song. | -
+- ours count | **The lesson waits.** The teaching waits until the student is ready. | -
+
+@ Line 5 | pendulum
+who: Mike, to the listener.
+p: Time is precious, and it's slipping away.
+i: The first picture in the song is the door out of this world, and the law that keeps you swinging until you go through it.
+- aha corr book | **The Kybalion, the Principle of Rhythm.** “Everything flows, out and in; everything has its tides; all things rise and fall; the pendulum-swing manifests in everything; the measure of the swing to the right is the measure of the swing to the left; rhythm compensates.” | -
+- says card | **The World (the Universe).** Tav, path 32, the door from Malkuth up to Yesod. In 777 its planet is Saturn, the lord of time. | -
+- ours count | **Father Time.** He is Saturn, and he is drawn with wings and an hourglass. Time that flies is Saturn with wings. | -
+- weak card | **Waite's World.** His meanings for the card include “voyage” and “flight.” It's wordplay. | -
+- ours tree | **The swing and the climb.** The pendulum swings between the two outer pillars of the Tree. The climb goes straight up the middle, where the swing can't reach. | -
+
+@ Line 6 | clock
+who: Mike, to the listener.
+p: Life is running out.
+i: Saturn's clock is the gate. The day has to end before anything rises.
+- aha says card | **The Golden Dawn's secret title for the World card** is “The Great One of the Night of Time.” The line counts the day down into night: the night of time. | -
+- corr count | **Saturn eats his children.** The clock that ticks life away is the old god of time. | -
+- ours tree | **The end of the day is the sun going down.** The Sun is Tiphareth, and its going down is the god's death, which comes back in verse two. | -
+
+@ Line 7 | below
+who: Mike, to the listener.
+p: He didn't see it coming.
+i: This is the Fool's step off the edge. Every journey starts by not looking down.
+- aha corr card | **The Fool.** Waite's Fool walks to the edge of a cliff looking up, not down: “The edge which opens on the depth has no terror.” Not looking below is the Fool's whole picture. | -
+- corr card | **The Moon.** Waite's meanings for it include “deception” and “error.” The unreal world in this line is the Moon's world of illusion. | -
+- ours weak count | **Out the window.** The moment slipping out of the house, out of the body. | -
+- corr card | **The way back.** Waite says the sun behind the Fool knows “whence he came, whither he is going, and how he will return by another path after many days.” The return comes back at line 23. | -
+
+@ Line 8 | hold
+who: Mike, to “you.”
+p: He lost someone he loved.
+i: He clung to what he had and lost what he was.
+- corr card | **The Four of Pentacles.** A figure clutching his coin. Waite: “The surety of possessions, cleaving to that which one has.” Trying to hold on. | -
+- ours count | **“You” leaves.** Read with the lens, “you” is the higher self, and he wasted everything watching it go. That's the fall: the soul loses sight of its angel. | -
+- ours count | **Not knowing.** He lost it before he understood what it was. | -
+
+@ Line 9 | inside (the “I” line)
+who: Mike.
+p: He bottled it up, and it fell apart anyway.
+i: What's buried inside is the treasure. The mind can't dig it out by force.
+- corr card | **The Ten of Swords.** Waite's picture is a man face down with ten swords in his back, and Crowley's title for it is “Ruin.” The Tens sit at Malkuth, and Swords are the mind. The mind's verse ends in Ruin. | -
+- poss book | **The alchemists' motto on Crowley's Art card.** Visit the interior of the earth, and by rectifying you will find the hidden stone. What's kept inside is where the stone is. | -
+- corr book | **The Gospel of Thomas, 3.** The kingdom is inside you, and it is outside you. | -
+- ours tree | **Yesod, the Foundation.** The storehouse. | -
+
+@ Line 10 | memory
+who: Mike, and then Chester finishes the sentence.
+p: A lead-in to the chorus.
+i: The mind runs out of words, and the heart completes the thought. Two voices, one breath.
+- corr tree | **Yesod, the Moon, memory.** Dion Fortune calls Yesod “the Treasure House of Images.” | -
+- aha ours count | **The sentence doesn't end.** Mike stops mid-thought, and Chester's chorus finishes it. One voice starts the sentence and the other finishes it, so they are one speaker. | -
+
+@ Line 11 | far
+who: Chester, finishing Mike's sentence.
+p: He gave it everything.
+i: The tower of effort goes up first, because it's the one that has to come down.
+- corr tree | **Netzach, Victory.** The sphere of Venus: feeling. This is the heart's voice. 777 gives Netzach's vision as “Beauty Triumphant.” | -
+- corr card | **The Tower going up.** Genesis 11:4: “let us build us a city and a tower, whose top may reach unto heaven.” Trying hard and getting far is building toward heaven by effort. | -
+- ours count | **The swing upward.** How far it rose is how far it will fall (line 5). | -
+
+@ Line 12 | matter
+who: Chester.
+p: None of it counted.
+i: The result was never the point.
+- ours book | **Liber AL I:44 again**, and now it's the heart saying it. | -
+- ours book | **Thomas 18.** This is the end the disciples asked about. | -
+- weak tree | **Matter is Malkuth.** Wordplay, with its full weight on the last line. | -
+
+@ Line 13 | fall
+who: Chester.
+p: He crashed and lost everything.
+i: The fall is required. You lose it all to find it.
+- corr card | **The Tower.** Peh, path 27, Mars. Lightning, the crown thrown off, two figures falling. | -
+- aha ours tree | **The Tower is the gate.** Its path runs between Hod and Netzach, Mike's sphere and Chester's. It crosses the arrow path that runs from Yesod up to Tiphareth. You can't reach the heart of the Tree until the Tower falls. So the fall isn't the failure. It's the gate. The geometry is the Tree's own. | -
+- corr book | **Matthew 16:25.** “whosoever will lose his life for my sake shall find it.” | -
+- corr book | **The Easter hymn's “O happy fault.”** Felix culpa, the fortunate fall. The fall had to happen for the rising to happen. | -
+- says tree | **777 on Tiphareth's power.** “The Vision of the Harmony of Things (also the Mysteries of the Crucifixion).” Losing it all is the crucifixion half. | -
+
+@ Line 14 | matter
+who: Chester.
+p: The same line as line 12.
+i: The heart says it twice.
+
+@ Lines 15 and 16 | One, try (second time)
+who: Mike.
+p: The hook again.
+i: The One is the beginning of every round.
+- ours count | **The circle has turned.** The second verse starts with the one thing again. | -
+- ours count | **The answer again.** It comes before the second struggle, the same as line 3. | -
+
+@ Line 17 | remind
+who: Mike, now talking to himself.
+p: He's telling himself how hard he worked.
+i: The two halves begin to blend. The teacher is talking to himself.
+- aha ours count | **The rhyme turns inward.** In line 4 he built it to explain to us. Here he builds it to remind himself. The audience has become himself. | -
+- aha ours count | **The voices mix.** Mike uses the chorus's own words about trying hard inside his verse. The rap is starting to speak the heart's lines. | -
+- corr card | **Art (Temperance).** Samekh, path 25. The angel pours between two cups and mixes them into one, and the mixing is happening inside the song. | -
+
+@ Line 18 | property
+who: Mike, to “you.”
+p: Someone treated him like he belonged to them.
+i: Time and matter own whoever lives only in them. The mocking is the first station of the cross.
+- corr card | **The Devil.** Ayin, path 26, Capricorn, and Capricorn is ruled by Saturn, the same clock from lines 5 and 6. Two figures are chained at the Devil's feet. Waite calls it “the chain and fatality of the material life.” Owned like property. | -
+- aha corr book | **Matthew 27:29.** The soldiers “mocked him, saying, Hail, King of the Jews!” Verse two opens the Passion, and the mocking comes first. | -
+
+@ Line 19 | fought
+who: Mike, to “you.”
+p: They fought all the time.
+i: The mind and the heart fight until they learn they're one.
+- corr weak card | **The Five of Swords**, which Crowley calls “Defeat.” Waite's picture is a man gathering swords from two beaten figures. The Fives sit at Geburah, Severity, and Swords are the mind. | -
+- ours count | **The two halves** at war with each other. | -
+- poss weak card | **The Lovers.** The sign of Gemini, the twins. The Golden Dawn's title for the card is “The Children of the Voice.” Two voices born of one. | -
+
+@ Line 20 | surprised
+who: Mike.
+p: He can't believe it lasted.
+i: The climb went further than the climber thought it could.
+- ours count | **The mixing again.** Mike uses the chorus's words about getting far inside his verse. | -
+
+@ Line 21 | before
+who: Mike.
+p: Everything's different now.
+i: The old self is gone.
+- corr weak card | **Death (XIII).** Nun, path 24: change past the point of return. Not a body dying; the old self ending. | -
+
+@ Line 22 | recognize
+who: Mike, to “you.”
+p: He changed so much you wouldn't know him.
+i: The self after the fall is the risen one, and the old friends can't see him.
+- aha corr book | **Luke 24:16 and John 20:14.** On the road to Emmaus: “their eyes were holden that they should not know him.” Mary “saw Jesus standing, and knew not that it was Jesus.” He's mocked (line 18), he loses it all (line 13), and now he's unrecognizable: verse two is the Passion. | -
+- corr tree | **Tiphareth, the dying and rising god.** The adept's attainment there is the Knowledge and Conversation of the Holy Guardian Angel. | -
+
+@ Line 23 | back
+who: Mike, to “you.”
+p: In the end, he remembers everything.
+i: The climb comes back down. Whoever reaches the top returns to the world, changed.
+- corr book | **The Gospel of Thomas, 3.** When you come to know yourselves you will be known, and if you don't know yourselves you live in poverty. The other half never knew him, because he didn't know himself. | -
+- aha ours count | **Both voices land on the same three words.** Mike ends his verse with it all coming back “in the end,” and Chester's chorus answers “in the end.” The angel and the demon say the same thing to the one man in the middle. | -
+- corr tree | **The return.** The Golden Dawn's maxim: Kether is in Malkuth and Malkuth is in Kether. You end up where you began. The Fool's return by another path (line 7). | -
+
+@ Line 24 | inside (the “you” line)
+who: Mike, to “you.”
+p: Now he blames the other one.
+i: There was never anyone else. The “you” is the self.
+- aha ours count | **The pronoun flip.** In line 9 it was “I” who kept everything inside. Here it's “you.” Same line, and the I and the you trade places. The singer and the one he sings to are the same person. | -
+- corr book | **The Gospel of Thomas, 22.** Make the two into one, and the inside like the outside. | -
+
+@ Line 25 | memory (second time)
+who: Mike, and Chester finishes it again.
+p: The lead-in again.
+i: Two voices, one sentence.
+- ours count | **The sentence is handed over a second time.** | -
+
+@ Lines 26 to 29 | far, matter, fall, matter
+who: Chester. The chorus, second time.
+p: The same chorus.
+i: The same words land differently now.
+- ours count | **After verse two's Passion**, the fall reads as the crucifixion, and the chorus's verdict reads as the risen one's calm. | -
+
+@ Line 30 | trust
+who: Chester, to “you.”
+p: He trusted someone, and it wasn't enough.
+i: After the Tower comes the Star. The trust comes after the fall.
+- corr card | **The Star**, the card that follows the Tower. Waite's meanings for it: “loss, theft, privation, abandonment; another reading says hope and bright prospects.” Losing it all and trusting, together on one card. | -
+- ours count | **Read with the lens**, “you” is the higher self. The heart has put its trust in its angel. | -
+
+@ Line 31 | pushed
+who: Chester.
+p: He gave all he had.
+i: Aspiration goes as far as it can, then it has to let go.
+- corr card | **Art.** Samekh, Sagittarius, the archer. Samekh's arrow is shot straight up the Middle Pillar, from Yesod to Tiphareth. Pushed as far as it can go is the arrow at the top of its flight. | -
+- ours card | **The edge again.** The Fool's cliff from line 7. | -
+
+@ Line 32 | know
+who: Chester, to “you.”
+p: He has one last thing to say.
+i: The one thing can't be said. You have to know it.
+- aha ours count | **He never says it.** He says there's one thing you should know, and he never says what it is. The song names the One and withholds it. | -
+- poss book | **Liber AL, chapter one, verse 22.** Nuit has a secret name she will give him “when at last he knoweth me.” | -
+- poss book | **The Tao Te Ching, chapter one.** The Way that can be spoken is not the eternal Way. Crowley translated it as Liber 157. | -
+- corr book | **The one thing** takes us back to the first two lines, and to the Emerald Tablet's one thing. | -
+
+@ Lines 33 to 35 | trust, pushed, know
+who: Chester. The bridge repeats.
+p: The bridge again.
+i: Said twice, like the two voices.
+- weak count | **The bridge is said twice**, like the two voices. | -
+
+@ Lines 36 to 39 | far, matter, fall, matter
+who: Chester. The last chorus.
+p: It ends on the chorus's last word.
+i: The One comes down into matter, and the song leaves you where you started, knowing what you didn't know before.
+- aha ours tree | **From one to matter.** The song's first key word is one, and its last word is matter. Kether to Malkuth is the Lightning Flash, the path the One takes down into the world. The song is the descent, and the climb runs back up it. | -
+- ours tree | **Matter is Malkuth**, so the song ends back on the floor of the Tree. The return. | -
+
+== voices | Four proofs they're one self
+They finish each other's sentences (line 10 into line 11, and line 25 into line 26).
+The second verse speaks the chorus's words, about trying hard, getting far, and the end (lines 17, 20 and 23).
+The pronoun flip: “I” kept everything inside, then “you” did (lines 9 and 24).
+Both voices end on “in the end” (lines 12 and 23).
+close: Read together, it's the angel and the demon whispering to the same man and saying the same thing. The man in the middle is the Middle Pillar.
+
+== climb
+Start | Malkuth, inside time (lines 5 and 6).
+Door | Tav, the World card, Saturn's door (lines 5 and 6).
+Yesod | Memory and the storehouse (lines 9 and 10).
+Hod and Netzach | Mike and Chester, with the Tower between them (lines 4, 11 and 13).
+Samekh | The arrow, pushed as far as it goes (lines 17 and 31).
+Tiphareth | The Passion in verse two: mocked, fallen, unrecognized (lines 18, 13 and 22).
+Kether | The one thing, named and never said (lines 1 and 32).
+Return | The last word, matter (line 39).
+
+== endings
+It comes all the way home. | It reaches Tiphareth in verse two and walks back down to the world, knowing what it didn't know before. | -
+It's still on the pendulum. | The chorus keeps swinging it back down. | -
+
+== found
+Antichrist | The voices are the missing elements: Mike is the water and Chester is the fire.
+Mother | The rest of this sheet.
+The four Horsemen | Their own sheets on this song are being written. When they're finished and checked, what each one found is added here under their name.
+
+== dropped
+The Wheel of Fortune for the clock: the clock counts down. It doesn't turn in cycles.
+The Hanged Man for holding on: he hangs. He doesn't hold.
+The High Priestess for everything kept inside: her secret is holy, and his is bottled up.
+The Chariot for pushing: there's no chariot, driver or drive forward in the line.
+
+== unknown
+Exactly who sings each line: the bridge, the pre-chorus, and any doubled vocals.
+Whether the video counts. The band plays on top of a giant statue in a wasteland, and near the end rain falls and the desert turns green. A tower-like figure, then water pouring down: the Tower, then the Star. The rain is also the only water in the whole piece. It's the video, not the lyric.
+
+== links

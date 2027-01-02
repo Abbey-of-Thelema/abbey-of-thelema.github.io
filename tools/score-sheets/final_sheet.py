@@ -82,7 +82,7 @@ def find(s):
     pills = ''.join(f'<span class="pill {g}">{LABEL[g]}</span>' for g in grades)
     nc = ' Quoted as the house has it. The book isn\'t in our Library.' if len(p) > 3 and p[3] == 'nc' else ''
     return grades, kind, (f'<li class="find" data-g="{" ".join(grades)}"><div class="row">{pills}<span class="kind">{KIND[kind]}</span></div>'
-            f'<p>{rich(p[1])} <span class="cred">({rich(p[2])}.{nc})</span></p></li>\n')
+            + (f'<p>{rich(p[1])}</p></li>\n' if p[2] == '-' else f'<p>{rich(p[1])} <span class="cred">({rich(p[2])}.{nc})</span></p></li>\n'))  # "-" = the sheet's own author, no name needed
 
 def build(path):
     h, secs = parse(path); S = {k: (t, ls) for k, t, ls in secs}
@@ -104,9 +104,9 @@ def build(path):
         for f in e['f']:
             g, k, li = find(f); out += li; n['all'] += 1; n['aha'] += 'aha' in g; n['books'] += 'says' in g
         lines += (f'<div class="card" id="{slug(ln)}">\n<p class="ln">{E(ln.strip())}</p>\n<p class="lyric">{E(kw.strip())}</p>\n'
-                  f'<p class="who">Who: {rich(e["who"])}</p>\n<p class="hear">{rich(e["hear"])}</p>\n'
+                  f'<p class="who">Who: {rich(e["who"])}</p>\n' + (f'<p class="hear">{rich(e["hear"])}</p>' if e.get('hear') else '') + '\n'
                   f'<div class="pi"><span class="lab">Profane</span><span>{rich(e["p"])}</span><span class="lab">Initiate</span><span>{rich(e["i"])}</span></div>\n'
-                  f'<ol class="finds">\n{out}</ol>\n</div>\n')
+                  + (f'<ol class="finds">\n{out}</ol>\n' if out else '') + '</div>\n')
     sec('The reading', card(paras(S['reading'][1])), 'reading', 'Reading')
     ls, c = split_credit(S['big'][1]); sec('The big A-HA', card(paras(ls) + c, ' bigone'), 'big')
     dl = lambda ls: '<dl class="facts">' + ''.join('<dt>%s</dt><dd>%s</dd>\n' % tuple(rich(x.strip()) for x in s.split(' | ', 1)) for s in ls) + '</dl>\n'
@@ -123,7 +123,7 @@ def build(path):
     sec('The climb', card(dl(S['climb'][1])), 'climb')
     out = '<p class="note">The song holds both. We don\'t pick one for you.</p>\n'
     for s in S['endings'][1]:
-        a, b, c = [x.strip() for x in s.split(' | ')]; out += card(f'<h3>{rich(a)}</h3><p>{rich(b)}</p><p class="cred">({rich(c)})</p>\n')
+        a, b, c = [x.strip() for x in s.split(' | ')]; out += card(f'<h3>{rich(a)}</h3><p>{rich(b)}</p>' + ('' if c == '-' else f'<p class="cred">({rich(c)})</p>') + '\n')
     sec('Two endings', out, 'endings')
     ul = lambda ls: '<ul class="plain">' + ''.join(f'<li>{rich(x)}</li>\n' for x in ls) + '</ul>\n'
     sec('Who found what', card(dl(S['found'][1])), 'found')
@@ -142,10 +142,12 @@ def build(path):
     vid = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', r'<a href="\2">\1</a>', rich(h['video'])) if h.get('video') else ''
     vid = vid.replace('<a href="http', '<a rel="noopener" href="http')
     if vid: state += f'\n<p class="state"><span>{vid}</span></p>'
+    # optional head line, "lede:", for a sheet that wasn't built from the four Horsemen's sheets
+    lede = rich(h.get('lede') or 'All four Horsemen scored this song. Mother worked from their sheets, checked the quotes against the books in our Library and wrote this one: {all} finds, line by line, {aha} of them A-HAs.').replace('{all}', str(n['all'])).replace('{aha}', str(n['aha']))
     hero = (f'<div class="hero"><span class="tag">Final score sheet</span><h1>{E(song)}</h1><p class="by">{E(artist)} · {E(h["album"])} ({h["year"]})</p>\n{state}\n'
         f'<div class="glancebox">{tree(h["route"], h["lit"], h["routealt"])}<dl class="facts"><dt>Way in</dt><dd>{rich(h["gate"])}</dd><dt>Where it goes</dt><dd>{rich(h["lands"])}</dd>'
         f'<dt>Where it stops</dt><dd>{rich(h["stops"])}</dd><dt>The higher self</dt><dd>{rich(h["self"])}</dd></dl></div>\n'
-        f'<p class="lede" style="margin-top:14px">All four Horsemen scored this song. Mother worked from their sheets, checked the quotes against the books in our Library and wrote this one: {n["all"]} finds, line by line, {n["aha"]} of them A-HAs.</p>\n'
+        f'<p class="lede" style="margin-top:14px">{lede}</p>\n'
         '<p class="lab">The grades</p><div class="key">' + ''.join(f'<span class="pill {k}">{v}</span>' for k, v in LABEL.items()) + '</div>\n'
         '<p class="note"><b>The book says it</b> means those words are in that book. Tying them to the song is always our reading. <b>Profane</b> is what anyone hears. <b>Initiate</b> is what the Tree hears.</p></div>\n')
     jump = '<nav class="jump" aria-label="On this page">' + ''.join(f'<a href="#{i}">{E(t)}</a>' for i, t in nav) + '</nav>\n'
@@ -176,6 +178,19 @@ def build(path):
     page = page.replace('/songs/queen/bohemian-rhapsody-score-sheet.svg', url.rstrip('/') + '.svg').replace('Visits to this page since December 19, 2026', 'Visits to this page since ' + since(h.get('date', '2026-12-29')))
     left = [m for m in re.findall(r'bohemian-rhapsody-score-sheet[^"]*', page.replace(main, ''))]
     assert not left, left
+    # optional head lines, "share:" and "sharealt:", the song's own picture for when the page is shared
+    if h.get('share'):
+        assert (ROOT / h['share'].strip('/')).exists(), h['share']
+        page = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m[1] + SITE + h['share'], page)
+        page = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', lambda m: m[1] + html.escape(h['sharealt'], quote=True), page)
+    # optional head line, "count: hidden": the visit is still counted, the number isn't shown (the house's vote, Jan 2, 2027)
+    if h.get('count') == 'hidden':
+        px = 'alt="" width="1" height="1" aria-hidden="true" decoding="async" loading="eager" fetchpriority="low" referrerpolicy="no-referrer"'
+        def quiet(m):
+            own = re.search(r'https://hits\.sh/[^"]*?\.svg\?[^"]*', m[0])[0]
+            return ('<p class="pagevisits" style="position:absolute;width:1px;height:1px;margin:0;overflow:hidden;opacity:0;pointer-events:none">'
+                    f'<img src="{own}" {px}><img class="sitevisit" src="https://hits.sh/abbeyofthelema.com.svg?view=total" {px}></p>')
+        page = re.sub(r'<p class="pagevisits".*?</p>', quiet, page, flags=re.S)
     out = ROOT / url.strip('/') / 'index.html'; out.parent.mkdir(parents=True, exist_ok=True); out.write_text(page)
     print(f'{url}  entries {len(entries)}  finds {n["all"]}  A-HA {n["aha"]}  says {n["books"]}  library {len(cites)}  {len(page)//1024} KB  words {len(text.split())}')
 
