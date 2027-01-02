@@ -138,6 +138,10 @@ def build(path):
     sec('The sheets behind this one', f'<div class="links">{links}<a href="/score-sheets/">All score sheets</a></div>\n', 'sheets', 'House sheets')
     state = (f'<p class="state"><span><b>Antichrist has decoded this song.</b> <a href="{dec}">Read his decode</a>. It comes first. This is the score sheet under it.</span></p>' if dec else
              '<p class="state"><span><b>Waiting for Antichrist\'s decode.</b> This is the final score sheet. His reading comes next, and it will go above this one.</span></p>')
+    # optional head line, "video: text with [words](address) in it": a second box, under the state
+    vid = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', r'<a href="\2">\1</a>', rich(h['video'])) if h.get('video') else ''
+    vid = vid.replace('<a href="http', '<a rel="noopener" href="http')
+    if vid: state += f'\n<p class="state"><span>{vid}</span></p>'
     hero = (f'<div class="hero"><span class="tag">Final score sheet</span><h1>{E(song)}</h1><p class="by">{E(artist)} · {E(h["album"])} ({h["year"]})</p>\n{state}\n'
         f'<div class="glancebox">{tree(h["route"], h["lit"], h["routealt"])}<dl class="facts"><dt>Way in</dt><dd>{rich(h["gate"])}</dd><dt>Where it goes</dt><dd>{rich(h["lands"])}</dd>'
         f'<dt>Where it stops</dt><dd>{rich(h["stops"])}</dd><dt>The higher self</dt><dd>{rich(h["self"])}</dd></dl></div>\n'
